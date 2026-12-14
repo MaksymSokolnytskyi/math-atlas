@@ -1,0 +1,91 @@
+/* ---------------------------------------------------------------------------
+   Крок 1: прибрати плашки й панелі.
+
+   Робить рівно дві речі з аудиту — згадки/теги перестають бути чипами, а
+   callout перестає бути коробкою. Хром, навігація, шрифти й розміри НЕ
+   чіпаються: це територія теми й твоїх налаштувань.
+
+   Кольори беруться зі змінних теми, тож при зміні палітри поїде разом із нею.
+
+   Увімкнути: Settings → Appearance → CSS snippets → journal (тумблер).
+   Вимкнути тим самим тумблером — жодних наслідків.
+   --------------------------------------------------------------------------- */
+
+/* --- 1. Згадки: ім'я — це слово, а не чип ------------------------------- */
+/* Плагін фарбує їх у зелений (mentionStyleColor). На пергаменті це єдине
+   холодне пляма в тексті. Лишаємо те саме чорнило, трохи важче, і тонку
+   лінію знизу — так ім'я читається як ім'я, а не як елемент інтерфейсу. */
+
+.simple-mention {
+  background: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-weight: 600;
+  border-bottom: 1px solid currentColor;
+  opacity: 0.9;
+}
+
+/* --- 2. Теги: функція пошукова, а не читацька -------------------------- */
+/* Відкрите питання лишається помітним, закрите гасне. Різниця у вазі, не в
+   заливці: два кольорові прямокутники в абзаці конкурують із текстом. */
+
+a.tag {
+  background: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  font-size: 0.85em;
+  letter-spacing: 0.02em;
+}
+
+a.tag[href="#q"] {
+  color: var(--text-accent);
+  font-weight: 600;
+  border-bottom: 1px solid var(--text-accent);
+}
+
+a.tag[href="#done"] {
+  color: var(--text-faint);
+  opacity: 0.55;
+}
+
+/* --- 3. Callout: відступ убік, а не панель ------------------------------ */
+/* У книжці вставку виділяють втяжкою й лінійкою на полях. Заливка з іконкою
+   тут була єдиною холодною плямою на розвороті. */
+
+.markdown-preview-view .callout,
+.markdown-source-view .callout {
+  background: transparent !important;
+  border: none !important;
+  border-left: 2px solid var(--callout-color-fallback, currentColor) !important;
+  border-radius: 0 !important;
+  padding: 0.2em 0 0.2em 1.2em;
+  margin-block: 1.5em;
+  mix-blend-mode: normal;
+  opacity: 0.95;
+}
+
+.callout .callout-title {
+  padding: 0 0 0.3em 0;
+  color: inherit;
+  font-weight: 600;
+}
+
+/* Іконка callout-а — це елемент інтерфейсу; у щоденнику їй місця немає. */
+.callout .callout-icon {
+  display: none;
+}
+
+.callout .callout-content {
+  background: transparent !important;
+  padding: 0;
+}
+
+/* Дві станції відрізняються лінійкою на полях: холодне чорнило проти теплої
+   сепії. Різниця навмисно мала — обидві мають виглядати написаними одним
+   пером на одному папері. */
+.callout[data-callout="lab"]   { border-left-color: #5a6a7a !important; }
+.callout[data-callout="bench"] { border-left-color: #7a6446 !important; }
+.callout[data-callout="q"]     { border-left-color: var(--text-accent) !important; }

@@ -1,0 +1,28 @@
+# ── Книги: ніколи не публікуються. У git лише каталог і змісти (*.yaml). ──
+library/**/*.pdf
+library/**/*.djvu
+library/**/*.epub
+*.crdownload
+
+# ── Кеш: відрендерені сторінки сканів, тимчасові рендери Manim ──
+.cache/
+media/
+
+# ── Python ──
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+
+# ── Obsidian: особисте робоче місце й сторонні теми не комітимо ──
+vault/.obsidian/workspace*.json
+vault/.obsidian/themes/
+vault/.obsidian/plugins/
+vault/.trash/
+
+# ── ОС ──
+Thumbs.db
+desktop.ini
+.DS_Store

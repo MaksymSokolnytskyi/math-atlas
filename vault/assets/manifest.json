@@ -1,0 +1,45 @@
+{
+  "an.02.12-cobweb": {
+    "file": "an.02.12-cobweb.svg",
+    "node": "an.02.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4bbbfef84cf1e6b8",
+    "source": "src/mathkit/figures/analysis/an_02_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.02.12-cobweb-anim": {
+    "file": "an.02.12-cobweb-anim.gif",
+    "node": "an.02.12",
+    "kind": "gif",
+    "seed": 0,
+    "hash": "c4d44fa483fad506",
+    "source": "src/mathkit/figures/analysis/an_02_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.02.12-contraction-cloud": {
+    "file": "an.02.12-contraction-cloud.mp4",
+    "node": "an.02.12",
+    "kind": "manim",
+    "seed": 0,
+    "hash": "587884166d9b5a15",
+    "source": "src/mathkit/figures/analysis/an_02_topology_manim.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "manim": "0.22.1"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+# Каталог бібліотеки. Єдине джерело правди про книги.
+#
+# PDF-файли НЕ потрапляють у git (див. .gitignore) — тут лише опис.
+# Шлях до файлу: library/<track>/<book id>/<volume.file>
+#
+# page_offset: номер сторінки в PDF = друкований номер + page_offset.
+#   null — ще не визначено; визначається один раз, коли книга вперше знадобиться,
+#   звіркою колонтитула (`mathkit pages <volume> <printed>` і подивитись).
+# role: spine — хребет треку; companion — паралельне читання; later — на потім.
+
+books:
+  # ─────────────────────────────── АНАЛІЗ ───────────────────────────────
+  schwartz:
+    track: analysis
+    role: spine
+    authors: [Laurent Schwartz]
+    title: Анализ
+    title_en: Analysis
+    original: Cours d'analyse (Hermann, 1967)
+    publisher: Мир
+    year: 1972
+    lang: ru
+    volumes:
+      - {id: schwartz-1, file: "Schwartz - Analysis, Vol. 1 (1972, ru).pdf", pages: 825, text_layer: false, page_offset: 1, toc: toc-v1.yaml}
+      - {id: schwartz-2, file: "Schwartz - Analysis, Vol. 2 (1972, ru).pdf", pages: 529, text_layer: false, page_offset: 1, toc: toc-v2.yaml}
+
+  zorich:
+    track: analysis
+    role: companion
+    authors: [В. А. Зорич]
+    title: Математический анализ
+    title_en: Mathematical Analysis
+    publisher: МЦНМО
+    year: 2012
+    edition: 6
+    lang: ru
+    volumes:
+      - {id: zorich-1, file: "Zorich - Mathematical Analysis, Part I (2012, 6th ed, ru).pdf", pages: 711, text_layer: true, page_offset: null}
+      - {id: zorich-2, file: "Zorich - Mathematical Analysis, Part II (2012, 6th ed, ru).pdf", pages: 817, text_layer: true, page_offset: null}
+
+  rudin-rca:
+    track: analysis
+    role: companion
+    authors: [Walter Rudin]
+    title: Real and Complex Analysis
+    publisher: McGraw-Hill
+    year: 1987
+    edition: 3
+    lang: en
+    volumes:
+      - {id: rudin-rca, file: "Rudin - Real and Complex Analysis (1987, 3rd ed).pdf", pages: 433, text_layer: true, page_offset: null}
+
+  shabat:
+    track: analysis
+    role: companion        # продовження гл. VII Шварца
+    authors: [Б. В. Шабат]
+    title: Введение в комплексный анализ
+    title_en: Introduction to Complex Analysis
+    publisher: Наука
+    year: 1969             # за обсягом (577 с., обидві частини в одному томі); у назві файлу було 1961
+    lang: ru
+    volumes:
+      - {id: shabat, file: "Shabat - Introduction to Complex Analysis (1969, ru).pdf", pages: 577, text_layer: false, page_offset: null}
+
+  brezis:
+    track: analysis
+    role: companion        # головний міст до Scientific ML: Соболєв, слабкі розв'язки
+    authors: [Haim Brezis]
+    title: Functional Analysis, Sobolev Spaces and Partial Differential Equations
+    publisher: Springer (Universitext)
+    year: 2011
+    lang: en
+    volumes:
+      - {id: brezis, file: "Brezis - Functional Analysis, Sobolev Spaces and PDE (2011).pdf", pages: 603, text_layer: true, page_offset: null}
+
+  arnold-ode:
+    track: analysis
+    role: companion        # паралельно до гл. V Шварца
+    authors: [В. И. Арнольд]
+    title: Обыкновенные дифференциальные уравнения
+    title_en: Ordinary Differential Equations
+    publisher: МЦНМО (электронное издание)
+    year: 2014
+    lang: ru
+    volumes:
+      - {id: arnold-ode, file: "Arnold - Ordinary Differential Equations (2014, ru).pdf", pages: 342, text_layer: true, page_offset: null}
+
+  rudin-fa:
+    track: analysis
+    role: later
+    authors: [Walter Rudin]
+    title: Functional Analysis
+    publisher: McGraw-Hill
+    year: 1991
+    edition: 2
+    lang: en
+    volumes:
+      - {id: rudin-fa, file: "Rudin - Functional Analysis (1991, 2nd ed).pdf", pages: 441, text_layer: true, page_offset: null}
+
+  reed-simon:
+    track: analysis
+    role: later
+    authors: [Michael Reed, Barry Simon]
+    title: "Methods of Modern Mathematical Physics I: Functional Analysis"
+    publisher: Academic Press
+    year: 1980
+    edition: revised and enlarged
+    lang: en
+    volumes:
+      - {id: reed-simon-1, file: "Reed, Simon - Methods of Modern Mathematical Physics I. Functional Analysis (1980).pdf", pages: 412, text_layer: false, page_offset: null}
+
+  evans-pde:
+    track: analysis
+    role: later
+    authors: [Lawrence C. Evans]
+    title: Partial Differential Equations
+    publisher: AMS (Graduate Studies in Mathematics 19)
+    year: 1998             # за обсягом (664 с.) — 1-ше видання
+    edition: 1
+    lang: en
+    volumes:
+      - {id: evans-pde, file: "Evans - Partial Differential Equations (1998, 1st ed).pdf", pages: 664, text_layer: false, page_offset: null}
+
+  # ─────────────────────────────── АЛГЕБРА ──────────────────────────────
+  horn-johnson:
+    track: algebra
+    role: companion
+    authors: [R. Horn, Ch. Johnson]
+    title: Матричный анализ
+    title_en: Matrix Analysis
+    original: Matrix Analysis (Cambridge, 1985) — 1-ше видання
+    publisher: Мир
+    year: 1989
+    lang: ru
+    volumes:
+      - {id: horn-johnson, file: "Horn, Johnson - Matrix Analysis (1989, ru).pdf", pages: 666, text_layer: true, page_offset: null}
+
+  serre-reps:
+    track: algebra
+    role: companion        # еквіваріантні мережі / geometric deep learning
+    authors: [Jean-Pierre Serre]
+    title: Linear Representations of Finite Groups
+    publisher: Springer (GTM 42)
+    year: 1977
+    lang: en
+    volumes:
+      - {id: serre-reps, file: "Serre - Linear Representations of Finite Groups (1977).pdf", pages: 178, text_layer: true, page_offset: null}
+
+# Ще не дістали (порядок = пріоритет):
+wanted:
+  - {track: algebra, title: "Винберг — Курс алгебры", role: spine, note: "хребет треку алгебри — без нього трек не стартує"}
+  - {track: algebra, title: "Davey, Priestley — Introduction to Lattices and Order (2nd ed)", role: companion}
+  - {track: algebra, title: "Кострикин (ред.) — Сборник задач по алгебре", role: companion}
+  - {track: algebra, title: "Aluffi — Algebra: Chapter 0", role: later}
+  - {track: algebra, title: "Riehl — Category Theory in Context", role: later, note: "безкоштовно на сайті авторки"}
+  - {track: analysis, title: "Владимиров — Обобщённые функции в математической физике", role: later}

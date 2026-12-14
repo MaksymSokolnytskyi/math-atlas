@@ -1,0 +1,129 @@
+# Хребет треку «Аналіз». Порядок і нумерація — за Шварцем.
+#
+# Вузол = один § (одна папка у vault/analysis/). id вузла: an.<глава>.<§>, напр. an.02.12.
+# src  — звідки читаємо: "<volume id>:<глава>.<§>" (сторінки беруться зі змісту в library/)
+#        або "<volume id>:p<первая>-<остання>" для ненумерованих частин.
+# also — паралельне читання в інших книгах (заповнюється, коли дійдемо до вузла).
+# status: todo → reading → drafted → verified
+#   drafted  — нотатки написані Claude;
+#   verified — ти пройшов логіку доведень і звірив формули зі сканом.
+# Великі § (понад ~25 с.) ділимо на сесії за пунктами змісту — це видно в `mathkit section`.
+
+track: analysis
+title: Аналіз
+order: 1
+id_prefix: an
+spine: schwartz
+
+chapters:
+  - n: 1
+    slug: set-theory
+    uk: Теорія множин
+    en: Set theory
+    sections:
+      - {n: 1, slug: sets, uk: "Множини. Елементарні операції", en: "Sets. Elementary operations", src: ["schwartz-1:1.1"], status: todo}
+      - {n: 2, slug: maps, uk: "Відображення. Функції", en: "Maps. Functions", src: ["schwartz-1:1.2"], status: todo}
+      - {n: 3, slug: equivalence-quotient, uk: "Відношення еквівалентності. Фактормножина", en: "Equivalence relations. Quotient set", src: ["schwartz-1:1.3"], status: todo}
+      - {n: 4, slug: order, uk: "Відношення порядку", en: "Order relations", src: ["schwartz-1:1.4"], status: todo}
+      - {n: 5, slug: cardinality, uk: "Потужності. Зліченні множини", en: "Cardinality. Countable sets", src: ["schwartz-1:1.5"], status: todo}
+      - {n: 6, slug: logic, uk: "Деякі основні поняття логіки", en: "Some basic notions of logic", src: ["schwartz-1:1.6"], status: todo}
+
+  - n: 2
+    slug: topology
+    uk: Топологія
+    en: Topology
+    sections:
+      - {n: 1, slug: metric-spaces, uk: "Метричні простори. Елементарні приклади", en: "Metric spaces. Elementary examples", src: ["schwartz-1:2.1"], status: todo}
+      - {n: 2, slug: open-closed-sets, uk: "Відкриті й замкнені множини. Околи, внутрішність, межа, замикання, щільність", en: "Open and closed sets. Neighbourhoods, interior, boundary, closure, density", src: ["schwartz-1:2.2"], status: todo}
+      - {n: 3, slug: continuity, uk: "Неперервні функції. Гомеоморфізми", en: "Continuous maps. Homeomorphisms", src: ["schwartz-1:2.3"], status: todo}
+      - {n: 4, slug: metric-vs-topological, uk: "Метричні й топологічні простори", en: "Metric spaces and topological spaces", src: ["schwartz-1:2.4"], status: todo}
+      - {n: 5, slug: sequences-limits, uk: "Послідовності. Границі. Збіжність", en: "Sequences. Limits. Convergence", src: ["schwartz-1:2.5"], status: todo}
+      - {n: 6, slug: product-topology, uk: "Топологічний добуток", en: "Product topology", src: ["schwartz-1:2.6"], status: todo}
+      - {n: 7, slug: compactness, uk: "Компактні простори. Елементарні властивості", en: "Compact spaces. Elementary properties", src: ["schwartz-1:2.7"], status: todo}
+      - {n: 8, slug: continuity-on-compacts, uk: "Неперервні функції на компактах", en: "Continuous functions on compact spaces", src: ["schwartz-1:2.8"], status: todo}
+      - {n: 9, slug: connectedness, uk: "Зв'язні простори", en: "Connected spaces", src: ["schwartz-1:2.9"], status: todo}
+      - {n: 10, slug: connectedness-supplement, uk: "Доповнення: загальна топологія зв'язних просторів", en: "Supplement: general topology of connected spaces", src: ["schwartz-1:2.10"], status: todo}
+      - {n: 11, slug: completeness, uk: "Повні метричні простори", en: "Complete metric spaces", src: ["schwartz-1:2.11"], status: todo}
+      - {n: 12, slug: fixed-point, uk: "Теорема про нерухому точку", en: "Fixed-point theorem", src: ["schwartz-1:2.12"], status: todo}
+      - {n: 13, slug: normed-banach, uk: "Нормовані векторні простори і банахові простори", en: "Normed vector spaces and Banach spaces", src: ["schwartz-1:2.13"], status: todo}
+      - {n: 14, slug: series-normed, uk: "Ряди в нормованих просторах", en: "Series in normed spaces", src: ["schwartz-1:2.14"], status: todo}
+      - {n: 15, slug: function-spaces, uk: "Найуживаніші функціональні простори. Поточкова і рівномірна збіжність", en: "Common function spaces. Pointwise and uniform convergence", src: ["schwartz-1:2.15"], status: todo}
+      - {n: 16, slug: infinite-products, uk: "Нескінченні добутки чисел і функцій", en: "Infinite products of numbers and functions", src: ["schwartz-1:2.16"], status: todo}
+
+  - n: 3
+    slug: differential-calculus
+    uk: Диференціальне числення
+    en: Differential calculus
+    sections:
+      - {n: 1, slug: affine-spaces, uk: "Афінні простори", en: "Affine spaces", src: ["schwartz-1:3.1"], status: todo}
+      - {n: 2, slug: real-functions, uk: "Дійсні функції дійсної змінної. Однобічна неперервність", en: "Real functions of a real variable. One-sided continuity", src: ["schwartz-1:3.2"], status: todo}
+      - {n: 3, slug: derivative, uk: "Похідна відображення афінних просторів", en: "Derivative of a map between affine spaces", src: ["schwartz-1:3.3"], status: todo}
+      - {n: 4, slug: chain-rule, uk: "Теорема про складену функцію", en: "Chain rule", src: ["schwartz-1:3.4"], status: todo}
+      - {n: 5, slug: mean-value, uk: "Формула скінченних приростів", en: "Mean value inequality", src: ["schwartz-1:3.5"], status: todo}
+      - {n: 6, slug: higher-derivatives, uk: "Похідні вищих порядків", en: "Higher-order derivatives", src: ["schwartz-1:3.6"], status: todo}
+      - {n: 7, slug: taylor-extrema, uk: "Формула Тейлора. Максимум і мінімум", en: "Taylor's formula. Maxima and minima", src: ["schwartz-1:3.7"], status: todo}
+      - {n: 8, slug: implicit-function, uk: "Теорема про неявну функцію", en: "Implicit function theorem", src: ["schwartz-1:3.8"], status: todo}
+      - {n: 9, slug: manifolds, uk: "Диференційовні многовиди", en: "Differentiable manifolds", src: ["schwartz-1:3.9"], status: todo}
+      - {n: 10, slug: constrained-extrema, uk: "Умовні екстремуми", en: "Constrained extrema", src: ["schwartz-1:3.10"], status: todo}
+      - {n: 11, slug: calculus-of-variations, uk: "Варіаційне числення", en: "Calculus of variations", src: ["schwartz-1:3.11"], status: todo}
+
+  - n: 4
+    slug: integral-calculus
+    uk: Інтегральне числення
+    en: Integral calculus
+    sections:
+      - {n: 1, slug: riemann-integral, uk: "Інтеграл Рімана на прямій", en: "Riemann integral on the line", src: ["schwartz-1:4.1"], status: todo}
+      - {n: 2, slug: radon-measures, uk: "Міри Радона на локально компактному просторі", en: "Radon measures on a locally compact space", src: ["schwartz-1:4.2"], status: todo}
+      - {n: 3, slug: lebesgue-extension, uk: "Продовження додатної міри. Теорія Лебега", en: "Extension of a positive measure. Lebesgue theory", src: ["schwartz-1:4.3"], status: todo}
+      - {n: 4, slug: convergence-l1, uk: "Теорема Лебега про збіжність. Простір L¹", en: "Lebesgue convergence theorem. The space L¹", src: ["schwartz-1:4.4"], status: todo}
+      - {n: 5, slug: densities, uk: "Множення міри на функцію", en: "Multiplying a measure by a function (densities)", src: ["schwartz-1:4.5"], status: todo}
+      - {n: 6, slug: image-measure, uk: "Образ міри при відображенні", en: "Image (push-forward) of a measure", src: ["schwartz-1:4.6"], status: todo}
+      - {n: 7, slug: narrow-convergence, uk: "Широка збіжність мір Радона", en: "Narrow convergence of Radon measures", src: ["schwartz-1:4.7"], status: todo}
+      - {n: 8, slug: product-measures, uk: "Тензорний добуток мір. Кратні інтеграли", en: "Product of measures. Multiple integrals", src: ["schwartz-1:4.8"], status: todo}
+      - {n: 9, slug: measures-on-line, uk: "Особливі властивості мір Радона на прямій", en: "Radon measures on the real line", src: ["schwartz-1:4.9"], status: todo}
+      - {n: 10, slug: change-of-variables, uk: "Кратні інтеграли в ℝⁿ. Довжини, площі, об'єми. Заміна змінних", en: "Multiple integrals in ℝⁿ. Lengths, areas, volumes. Change of variables", src: ["schwartz-1:4.10"], status: todo}
+      - {n: 11, slug: series-and-parametric-integrals, uk: "Функції, задані рядами або інтегралами", en: "Functions defined by series or integrals", src: ["schwartz-1:4.11"], status: todo}
+
+  - n: 5
+    slug: differential-equations
+    uk: Диференціальні рівняння
+    en: Differential equations
+    sections:
+      - {n: 1, slug: setting, uk: "Постановка задачі", en: "Setting of the problem", src: ["schwartz-2:5.1"], status: todo}
+      - {n: 2, slug: existence-uniqueness, uk: "Теореми існування та єдиності", en: "Existence and uniqueness theorems", src: ["schwartz-2:5.2"], status: todo}
+      - {n: 3, slug: linear, uk: "Лінійні диференціальні рівняння", en: "Linear differential equations", src: ["schwartz-2:5.3"], status: todo}
+      - {n: 4, slug: constant-coefficients, uk: "Лінійні рівняння зі сталими коефіцієнтами", en: "Linear equations with constant coefficients", src: ["schwartz-2:5.4"], status: todo}
+
+  - n: 6
+    slug: exterior-calculus
+    uk: Зовнішнє диференціальне числення
+    en: Exterior differential calculus
+    sections:
+      - {n: 1, slug: alternating-maps, uk: "Мультилінійні альтернуючі відображення", en: "Alternating multilinear maps", src: ["schwartz-2:6.1"], status: todo}
+      - {n: 2, slug: orientation-vector-spaces, uk: "Орієнтація скінченновимірного простору над ℝ", en: "Orientation of a finite-dimensional real vector space", src: ["schwartz-2:6.2"], status: todo}
+      - {n: 3, slug: differential-forms, uk: "Диференціальні форми в афінному просторі", en: "Differential forms on an affine space", src: ["schwartz-2:6.3"], status: todo}
+      - {n: 4, slug: exterior-derivative, uk: "Кограниця, або зовнішній диференціал", en: "Coboundary (exterior derivative)", src: ["schwartz-2:6.4"], status: todo}
+      - {n: 5, slug: orientation-manifolds, uk: "Орієнтація диференційовних многовидів", en: "Orientation of differentiable manifolds", src: ["schwartz-2:6.5"], status: todo}
+      - {n: 6, slug: integration-of-forms, uk: "Інтегрування форм на орієнтованому многовиді", en: "Integration of forms on an oriented manifold", src: ["schwartz-2:6.6"], status: todo}
+      - {n: 7, slug: stokes, uk: "Формула Стокса", en: "Stokes' formula", src: ["schwartz-2:6.7"], status: todo}
+      - {n: 8, slug: algebraic-topology, uk: "Застосування форм до алгебраїчної топології", en: "Applications of forms to algebraic topology", src: ["schwartz-2:6.8"], status: todo}
+
+  - n: 7
+    slug: complex-analysis
+    uk: Функції комплексних змінних
+    en: Functions of complex variables
+    sections:
+      - {n: 1, slug: real-vs-complex-differentiability, uk: "Диференційовність над ℝ і над ℂ", en: "Real vs complex differentiability", src: ["schwartz-2:7.1"], status: todo}
+      - {n: 2, slug: holomorphic-cauchy, uk: "Голоморфні функції. Інтегральні формули Коші", en: "Holomorphic functions. Cauchy integral formulas", src: ["schwartz-2:7.2"], status: todo}
+      - {n: 3, slug: cauchy-consequences, uk: "Наслідки другої інтегральної формули Коші", en: "Consequences of Cauchy's second integral formula", src: ["schwartz-2:7.3"], status: todo}
+      - {n: 4, slug: meromorphic-residues, uk: "Мероморфні функції. Полюси, істотно особливі точки, лишки", en: "Meromorphic functions. Poles, essential singularities, residues", src: ["schwartz-2:7.4"], status: todo}
+      - {n: 5, slug: residue-integrals, uk: "Обчислення визначених інтегралів лишками", en: "Definite integrals by residues", src: ["schwartz-2:7.5"], status: todo}
+      - {n: 6, slug: ascoli-montel, uk: "Доповнення з топології. Теореми Асколі й Монтеля", en: "Supplement: Ascoli and Montel theorems", src: ["schwartz-2:7.6"], status: todo}
+
+  - n: 8
+    slug: appendix-fourier
+    kind: appendix
+    uk: "Додаток: збіжність рядів та інтегралів Фур'є"
+    en: "Appendix: convergence of Fourier series and integrals"
+    sections:
+      - {n: 1, slug: fourier-convergence, uk: "Поточкова й рівномірна збіжність ряду та інтеграла Фур'є", en: "Pointwise and uniform convergence of Fourier series and integrals", src: ["schwartz-2:p502-521"], status: todo}
