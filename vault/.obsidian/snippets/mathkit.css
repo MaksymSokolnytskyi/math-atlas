@@ -6,7 +6,8 @@
    яскравості, щоб сторінка лишалась «написаною одним пером».
 
    Типи:  def · thm · lemma · prop · proof · ex · counterex · intuition
-          gap (Шварц пропускає крок) · verify (звір зі сканом) · ml · lean · code
+          gap (Шварц пропускає крок) · verify (звір зі сканом) · ml · app (інші галузі)
+          en (коротко англійською) · lean · code
    Згорнутий блок: > [!proof]-  Розгорнутий: > [!proof]+
    --------------------------------------------------------------------------- */
 
@@ -21,6 +22,9 @@
 .callout[data-callout="gap"]       { border-left-color: #a0522d !important; border-left-style: dashed !important; }
 .callout[data-callout="verify"]    { border-left-color: #b08a2e !important; border-left-style: dotted !important; }
 .callout[data-callout="ml"]        { border-left-color: #7a4a8a !important; }
+.callout[data-callout="app"]       { border-left-color: #3f7f7a !important; }
+.callout[data-callout="en"]        { border-left-color: #9a9a9a !important; border-left-style: dotted !important; }
+.callout[data-callout="en"] .callout-content { color: var(--text-muted); }
 .callout[data-callout="lean"]      { border-left-color: #5a6a7a !important; }
 .callout[data-callout="code"]      { border-left-color: #5a6a7a !important; }
 

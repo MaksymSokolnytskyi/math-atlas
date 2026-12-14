@@ -4,10 +4,12 @@
 де Шварц дає лише включення, перевіряємо й точну умову рівності.
 """
 
+import numpy as np
 import pytest
 from hypothesis import assume, given
 from hypothesis import strategies as st
 
+from mathkit.core import flows
 from mathkit.core.finite_maps import (
     Map,
     all_maps,
@@ -199,3 +201,24 @@ def test_pullback_is_contravariant(uf, data):
     w, u = uf  # w: E₂ → E₁, u: E₁ → E
     f = data.draw(maps(domain=u.codomain))
     assert pullback(compose(u, w), f) == pullback(w, pullback(u, f))
+
+
+# ── Застосування: нормалізаційний потік — композиція бієкцій ℝ² → ℝ² ─────────
+
+
+@given(st.lists(st.tuples(st.floats(-4, 4), st.floats(-4, 4)), min_size=1, max_size=20))
+def test_flow_inverse_reverses_order(points):
+    """f = f₂ ∘ f₁ з коупінг-шарів — бієкція, і f⁻¹ = f₁⁻¹ ∘ f₂⁻¹ повертає кожну точку."""
+    layers = flows.banana()
+    p = np.array(points)
+    x = flows.forward(layers, p)
+    assert np.allclose(flows.inverse(layers, x), p, atol=1e-9)
+
+
+def test_flow_wrong_order_fails():
+    """Обертати в тому самому порядку (f₂⁻¹ ∘ f₁⁻¹) — помилка: точку не повертає."""
+    f1, f2 = flows.banana()
+    p = np.array([[1.0, 0.5]])
+    x = f2.forward(f1.forward(p))
+    assert np.allclose(f1.inverse(f2.inverse(x)), p)
+    assert not np.allclose(f2.inverse(f1.inverse(x)), p)

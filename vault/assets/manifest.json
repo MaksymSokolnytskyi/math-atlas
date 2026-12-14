@@ -1,10 +1,66 @@
 {
+  "an.01.01-de-morgan-venn": {
+    "file": "an.01.01-de-morgan-venn.svg",
+    "node": "an.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d5dcaa84bdccb330",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.01-grid-vs-random": {
+    "file": "an.01.01-grid-vs-random.svg",
+    "node": "an.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8ddae83a23822113",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.01-indicator-masks": {
+    "file": "an.01.01-indicator-masks.svg",
+    "node": "an.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f406ddfc0f75fd9a",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-powerset-cube": {
     "file": "an.01.01-powerset-cube.svg",
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "330e7c7ad47b068b",
+    "hash": "515de4c903eca1b0",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.01-shapley": {
+    "file": "an.01.01-shapley.svg",
+    "node": "an.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9f1c7e3297d2f490",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -18,8 +74,50 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "8edba6e28d62713e",
+    "hash": "e5a1a0d9809426ca",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-flow": {
+    "file": "an.01.02-flow.svg",
+    "node": "an.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "736b45e66f393106",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-flow-anim": {
+    "file": "an.01.02-flow-anim.gif",
+    "node": "an.01.02",
+    "kind": "gif",
+    "seed": 0,
+    "hash": "84269180e5910fb5",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-hashing": {
+    "file": "an.01.02-hashing.svg",
+    "node": "an.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "eb98e295e8610ab5",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
@@ -32,8 +130,64 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "a4665e87484691f2",
+    "hash": "bc686013b4868db0",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-map-types": {
+    "file": "an.01.02-map-types.svg",
+    "node": "an.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d2a2d0aac1118d92",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-polar-pullback": {
+    "file": "an.01.02-polar-pullback.svg",
+    "node": "an.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ab47fb12aba0400b",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-random-variable": {
+    "file": "an.01.02-random-variable.svg",
+    "node": "an.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "acf159994742bd65",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-relu-fold": {
+    "file": "an.01.02-relu-fold.svg",
+    "node": "an.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c5d7142a3c366b19",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
@@ -46,7 +200,7 @@
     "node": "an.02.12",
     "kind": "svg",
     "seed": 0,
-    "hash": "d20c75204bada7d5",
+    "hash": "b77030cae2265766",
     "source": "src/mathkit/figures/analysis/an_02_topology.py",
     "versions": {
       "python": "3.12.12",
@@ -60,7 +214,7 @@
     "node": "an.02.12",
     "kind": "gif",
     "seed": 0,
-    "hash": "9294a636275baa9a",
+    "hash": "4a27d47b73f31c64",
     "source": "src/mathkit/figures/analysis/an_02_topology.py",
     "versions": {
       "python": "3.12.12",
@@ -74,7 +228,7 @@
     "node": "an.02.12",
     "kind": "manim",
     "seed": 0,
-    "hash": "8c8c61fddc0d12ea",
+    "hash": "0aee647136c4fe6f",
     "source": "src/mathkit/figures/analysis/an_02_topology_manim.py",
     "versions": {
       "python": "3.12.12",
