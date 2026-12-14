@@ -5,13 +5,14 @@
    Тут лише колір лінійки для кожного типу блоку: різниця в тоні, а не в
    яскравості, щоб сторінка лишалась «написаною одним пером».
 
-   Типи:  def · thm · lemma · prop · proof · ex · counterex · intuition
+   Типи:  axiom · def · thm · lemma · prop · proof · ex · counterex · intuition
           gap (Шварц пропускає крок) · verify (звір зі сканом) · ml · app (інші галузі)
-          en (коротко англійською) · lean · code
+          en (коротко англійською) · solution (згорнутий розв'язок) · lean · code
    Згорнутий блок: > [!proof]-  Розгорнутий: > [!proof]+
    --------------------------------------------------------------------------- */
 
 .callout[data-callout="def"]       { border-left-color: #2f5d8a !important; }
+.callout[data-callout="axiom"]     { border-left-color: #b08a2e !important; border-left-width: 3px !important; }
 .callout[data-callout="thm"],
 .callout[data-callout="lemma"],
 .callout[data-callout="prop"]      { border-left-color: #2b2b2b !important; border-left-width: 3px !important; }
@@ -25,6 +26,7 @@
 .callout[data-callout="app"]       { border-left-color: #3f7f7a !important; }
 .callout[data-callout="en"]        { border-left-color: #9a9a9a !important; border-left-style: dotted !important; }
 .callout[data-callout="en"] .callout-content { color: var(--text-muted); }
+.callout[data-callout="solution"]  { border-left-color: #5a7a3a !important; border-left-style: dashed !important; }
 .callout[data-callout="lean"]      { border-left-color: #5a6a7a !important; }
 .callout[data-callout="code"]      { border-left-color: #5a6a7a !important; }
 

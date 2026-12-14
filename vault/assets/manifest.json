@@ -4,7 +4,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "d5dcaa84bdccb330",
+    "hash": "350c9d47212d6348",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -18,7 +18,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "8ddae83a23822113",
+    "hash": "107c4cca7c7067e3",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -32,7 +32,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "f406ddfc0f75fd9a",
+    "hash": "7ec3e24c1d6f14d5",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -46,7 +46,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "515de4c903eca1b0",
+    "hash": "4e8f85d25c6d9040",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -60,7 +60,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "9f1c7e3297d2f490",
+    "hash": "5eae2d1aaa788fc8",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -74,7 +74,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "e5a1a0d9809426ca",
+    "hash": "c19d827cc2bf5de5",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -88,7 +88,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "736b45e66f393106",
+    "hash": "66c19142f181b28a",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -98,11 +98,11 @@
     }
   },
   "an.01.02-flow-anim": {
-    "file": "an.01.02-flow-anim.gif",
+    "file": "an.01.02-flow-anim.webp",
     "node": "an.01.02",
-    "kind": "gif",
+    "kind": "webp",
     "seed": 0,
-    "hash": "84269180e5910fb5",
+    "hash": "3d829302b8673fab",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -116,7 +116,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "eb98e295e8610ab5",
+    "hash": "9369cd646bc3c367",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -130,7 +130,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "bc686013b4868db0",
+    "hash": "ee46d447b50425c2",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -144,7 +144,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d2a2d0aac1118d92",
+    "hash": "387871941fc17a8e",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -158,7 +158,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "ab47fb12aba0400b",
+    "hash": "d0179a54719c650b",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -172,7 +172,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "acf159994742bd65",
+    "hash": "b43fa7a838dec576",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -186,8 +186,190 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "c5d7142a3c366b19",
+    "hash": "a9fe68b02205c88d",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-cayley-cosets": {
+    "file": "an.01.03-cayley-cosets.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "47b418001089b2be",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-classes-proof": {
+    "file": "an.01.03-classes-proof.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8512b85ca9db363b",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-factorization": {
+    "file": "an.01.03-factorization.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a0d359390027e099",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-gluing": {
+    "file": "an.01.03-gluing.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e9fb4a76a3cade89",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-invariance": {
+    "file": "an.01.03-invariance.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "13d63c06af6b169c",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-partitions": {
+    "file": "an.01.03-partitions.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5a529fbdcaa06a05",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-quotient-space": {
+    "file": "an.01.03-quotient-space.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f26b356337f8d12b",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-quotient-space-anim": {
+    "file": "an.01.03-quotient-space-anim.webp",
+    "node": "an.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "19606c7a573a95b8",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-relation-matrices": {
+    "file": "an.01.03-relation-matrices.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "47c348cc28441175",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-tolerance-chain": {
+    "file": "an.01.03-tolerance-chain.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0c17201cdb2a1a9f",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-torus-anim": {
+    "file": "an.01.03-torus-anim.webp",
+    "node": "an.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "45ea2b6690dfd96b",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-union-find-anim": {
+    "file": "an.01.03-union-find-anim.webp",
+    "node": "an.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e18aa517aa4f79f0",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.03-weight-symmetry": {
+    "file": "an.01.03-weight-symmetry.svg",
+    "node": "an.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8f16f7d07677a628",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
@@ -200,7 +382,7 @@
     "node": "an.02.12",
     "kind": "svg",
     "seed": 0,
-    "hash": "b77030cae2265766",
+    "hash": "e7fe79b75f5b1483",
     "source": "src/mathkit/figures/analysis/an_02_topology.py",
     "versions": {
       "python": "3.12.12",
@@ -210,11 +392,11 @@
     }
   },
   "an.02.12-cobweb-anim": {
-    "file": "an.02.12-cobweb-anim.gif",
+    "file": "an.02.12-cobweb-anim.webp",
     "node": "an.02.12",
-    "kind": "gif",
+    "kind": "webp",
     "seed": 0,
-    "hash": "4a27d47b73f31c64",
+    "hash": "a1c8b9971678fb2a",
     "source": "src/mathkit/figures/analysis/an_02_topology.py",
     "versions": {
       "python": "3.12.12",
@@ -228,7 +410,7 @@
     "node": "an.02.12",
     "kind": "manim",
     "seed": 0,
-    "hash": "0aee647136c4fe6f",
+    "hash": "32180bff45393e72",
     "source": "src/mathkit/figures/analysis/an_02_topology_manim.py",
     "versions": {
       "python": "3.12.12",

@@ -96,6 +96,31 @@ def new(node_id: str) -> None:
 
 
 @app.command()
+def review(
+    node_id: str = typer.Argument(None, help="Вузол; без нього — усі нотатки"),
+    render: bool = typer.Option(False, "--render", help="Відрендерити сторінки скану з [!verify]."),
+) -> None:
+    """Що перевірити: відкриті пункти чек-листа і сторінки скану для звірки."""
+    from mathkit import pages
+    from mathkit import review as rv
+
+    for r in rv.reviews():
+        if node_id and (r.node is None or r.node.id != node_id):
+            continue
+        head = f"§{r.node.number} {r.node.uk}" if r.node else r.note.name
+        typer.echo(f"\n{head}  —  відкрито {len(r.open_items)} з {len(r.items)}")
+        for it in r.open_items:
+            typer.echo(f"  [ ] {it.text}")
+        for v in r.verifies:
+            typer.echo(f"  скан: {v.title}  (с. {', '.join(map(str, v.pages)) or '?'})")
+        if render and r.pages and r.node:
+            vol = r.node.sources()[0].volume.id
+            for pg in r.pages:
+                for p in pages.render(vol, pg, pg):
+                    typer.echo(f"  {p}")
+
+
+@app.command()
 def build(
     ids: list[str] = typer.Argument(None, help="Які рисунки (за замовчуванням — усі)"),
     force: bool = typer.Option(False, "--force", help="Перезібрати навіть незмінені"),

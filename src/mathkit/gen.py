@@ -5,10 +5,11 @@
 
 from __future__ import annotations
 
+import re
 from collections import Counter
 from pathlib import Path
 
-from mathkit import course, paths, vault
+from mathkit import course, paths, refs, review, vault
 from mathkit.figures import build as fbuild
 from mathkit.figures import discover
 
@@ -100,5 +101,101 @@ def glossary() -> Path:
     return _write("_glossary.md", "\n".join(lines) + "\n")
 
 
+KIND_LABEL = {"axiom": "аксіома", "def": "озн.", "thm": "теорема", "lemma": "лема",
+              "prop": "твердж.", "cor": "наслідок"}  # fmt: skip
+
+
+def _mid(label: str) -> str:
+    return re.sub(r"[^A-Za-z0-9_]", "_", label)
+
+
+def cascade() -> Path:
+    g = refs.graph()
+    lines = ["---", "tags: [moc, generated]", "---", "", "# Каскад", "", HEADER, "",
+             "Як одне будується на іншому. Стрілка $A \\to B$: «$B$ спирається на $A$» — "
+             "посилання на $A$ стоїть у формулюванні або доведенні $B$. "
+             "Мітки й посилання — див. `src/mathkit/refs.py`.", ""]  # fmt: skip
+    if not g.order:
+        lines.append("*Поки порожньо.*")
+        return _write("_cascade.md", "\n".join(lines) + "\n")
+    nodes = course.all_nodes()
+    by_note: dict[str, list[str]] = {}
+    for label in g.order:
+        by_note.setdefault(g.statements[label].note, []).append(label)
+
+    lines += ["```mermaid", "flowchart TB"]
+    for note, labels in by_note.items():
+        nid = g.node_of.get(note, "")
+        title = f"§{nodes[nid].number} {nodes[nid].uk}" if nid in nodes else note
+        lines.append(f'  subgraph {_mid(nid or note)}["{title}"]')
+        for label in labels:
+            s = g.statements[label]
+            lines.append(f'    {_mid(label)}["{KIND_LABEL[s.kind]}: {s.short}"]:::{s.kind}')
+        lines.append("  end")
+    for label in g.order:
+        for d in g.deps(label):
+            lines.append(f"  {_mid(d)} --> {_mid(label)}")
+    lines += [
+        "  classDef axiom fill:#f3ead7,stroke:#b08a2e",
+        "  classDef def fill:#e6eef6,stroke:#2f5d8a",
+        "  classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px",
+        "  classDef lemma fill:#ececec,stroke:#2b2b2b",
+        "  classDef prop fill:#ececec,stroke:#2b2b2b",
+        "  classDef cor fill:#f4f4f4,stroke:#2b2b2b",
+        "```",
+    ]
+
+    def link(label: str) -> str:
+        s = g.statements[label]
+        return f"[[{s.note}#^{label}\\|{s.short}]]"
+
+    for note, labels in by_note.items():
+        nid = g.node_of.get(note, "")
+        title = f"§{nodes[nid].number} {nodes[nid].uk}" if nid in nodes else note
+        lines += ["", f"## [[{note}\\|{title}]]", "",
+                  "| Твердження | Тип | Спирається на | Використовується в |", "|---|---|---|---|"]  # fmt: skip
+        for label in labels:
+            deps = ", ".join(link(d) for d in g.deps(label)) or "—"
+            used = ", ".join(link(u) for u in g.used_by(label)) or "—"
+            lines.append(
+                f"| {link(label)} | {KIND_LABEL[g.statements[label].kind]} | {deps} | {used} |"
+            )
+    return _write("_cascade.md", "\n".join(lines) + "\n")
+
+
+def verify() -> Path:
+    rs = [r for r in review.reviews() if r.items or r.verifies]
+    total = sum(len(r.items) for r in rs)
+    left = sum(len(r.open_items) for r in rs)
+    lines = ["---", "tags: [moc, generated]", "---", "", "# Перевірка", "", HEADER, "",
+             "Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** "
+             "(розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує "
+             "`uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла "
+             "в `course/` можна міняти на `verified`.", "",
+             f"**Відкрито {left} з {total} пунктів.**", "",
+             "| § | Статус | Відкрито | Звірка зі сканом |", "|---|---|--:|---|"]  # fmt: skip
+    for r in rs:
+        num = f"§{r.node.number}" if r.node else r.note.name
+        status = STATUS_LABEL.get(r.node.status, "?") if r.node else "?"
+        pages = ", ".join(map(str, r.pages)) or "—"
+        lines.append(
+            f"| [[{r.note.name}#{review.SECTION}\\|{num}]] | {status} | "
+            f"{len(r.open_items)} / {len(r.items)} | с. {pages} |"
+        )
+    for r in rs:
+        if not r.open_items:
+            continue
+        title = f"§{r.node.number} {r.node.uk}" if r.node else r.note.name
+        nid = r.node.id if r.node else ""
+        lines += ["", f"## {title}", ""]
+        if r.pages:
+            lines.append(f"Сторінки скану: с. {', '.join(map(str, r.pages))} · "
+                         f"`uv run mathkit review {nid} --render`")  # fmt: skip
+            lines.append("")
+        for it in r.open_items:
+            lines.append(f"- ☐ {review.globalize(it.text, r.note.name)}")
+    return _write("_verify.md", "\n".join(lines) + "\n")
+
+
 def all_pages() -> list[Path]:
-    return [progress(), figures(), glossary()]
+    return [progress(), figures(), glossary(), cascade(), verify()]

@@ -76,7 +76,7 @@ def cobweb(rng: np.random.Generator) -> plt.Figure:
 
 
 @figure(
-    "an.02.12-cobweb-anim", node="an.02.12", kind="gif", fps=2, caption="Павутинка крок за кроком."
+    "an.02.12-cobweb-anim", node="an.02.12", kind="webp", fps=2, caption="Павутинка крок за кроком."
 )
 def cobweb_anim(rng: np.random.Generator) -> FuncAnimation:
     xs = fp.orbit(F, X0, 10)

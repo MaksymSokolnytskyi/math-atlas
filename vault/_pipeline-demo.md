@@ -38,7 +38,7 @@ tags: [demo]
 
 ![[an.02.12-cobweb.svg]]
 
-![[an.02.12-cobweb-anim.gif]]
+![[an.02.12-cobweb-anim.webp]]
 
 ![[an.02.12-contraction-cloud.mp4]]
 

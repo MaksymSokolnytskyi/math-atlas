@@ -12,7 +12,7 @@ import yaml
 from mathkit import paths
 
 _FM = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
-_EMBED = re.compile(r"!\[\[([^\]|#]+?\.(?:svg|gif|mp4|png|webm))(?:[|#][^\]]*)?\]\]")
+_EMBED = re.compile(r"!\[\[([^\]|#]+?\.(?:svg|gif|webp|mp4|png|webm))(?:[|#][^\]]*)?\]\]")
 
 
 @dataclass(frozen=True)

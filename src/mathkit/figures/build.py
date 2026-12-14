@@ -16,6 +16,7 @@ from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 
 import numpy as np
+from matplotlib.animation import PillowWriter
 
 from mathkit import paths
 from mathkit.figures import FigureSpec, discover
@@ -26,7 +27,8 @@ _SHARED = [_PKG / "core", _PKG / "viz"]
 _DEPS = ("numpy", "scipy", "matplotlib", "manim")
 # Налаштування рендеру входять у хеш: змінив якість/формат — рисунки перезберуться.
 MANIM_QUALITY = "-qm"  # 720p30
-RENDER_SETTINGS = f"svg:bbox=tight|gif:pillow:opaque|manim:{MANIM_QUALITY}:mp4"
+WEBP = {"quality": 80, "method": 6}  # анімований WebP: удвічі менший за GIF, крутиться сам
+RENDER_SETTINGS = f"svg:bbox=tight|webp:pillow:opaque:{WEBP}|manim:{MANIM_QUALITY}:mp4"
 
 
 def _versions() -> dict[str, str]:
@@ -64,19 +66,28 @@ def load_manifest(path: Path = paths.MANIFEST) -> dict[str, dict]:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
+class _WebPWriter(PillowWriter):
+    """PillowWriter обирає формат за розширенням файлу; додаємо якість WebP і нескінченний цикл."""
+
+    def finish(self) -> None:
+        self._frames[0].save(
+            self.outfile, save_all=True, append_images=self._frames[1:],
+            duration=int(1000 / self.fps), loop=0, **WEBP,
+        )  # fmt: skip
+
+
 def _render(spec: FigureSpec, out: Path) -> None:
     style.use()
     rng = np.random.default_rng(spec.seed)
     if spec.kind == "svg":
         style.save(spec.obj(rng), out)
-    elif spec.kind == "gif":
+    elif spec.kind == "webp":
         import matplotlib.pyplot as plt
-        from matplotlib.animation import PillowWriter
 
-        # Прозорі кадри GIF не стирають попередні — текст і точки «наповзають». Тому тло суцільне.
+        # Суцільне тло: прозорі кадри анімації не стирають попередні — текст і точки «наповзають».
         spec.obj(rng).save(
             out,
-            writer=PillowWriter(fps=spec.fps),
+            writer=_WebPWriter(fps=spec.fps),
             savefig_kwargs={"transparent": False, "facecolor": style.PAPER},
         )
         plt.close("all")

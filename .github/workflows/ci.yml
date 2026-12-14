@@ -22,3 +22,12 @@ jobs:
       - run: uv run pytest
       # PDF у CI немає — це попередження, не помилки; помилки (напр. книга в git) ламають збірку.
       - run: uv run mathkit check
+
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Ставить toolchain з lean/lean-toolchain, тягне кеш mathlib і робить `lake build`.
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean

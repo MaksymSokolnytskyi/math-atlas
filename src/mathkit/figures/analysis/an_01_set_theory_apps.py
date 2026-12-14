@@ -184,7 +184,7 @@ def flow(rng: np.random.Generator) -> plt.Figure:
 @figure(
     "an.01.02-flow-anim",
     node="an.01.02",
-    kind="gif",
+    kind="webp",
     fps=12,
     caption="Той самий потік покроково: спершу вмикається f₁, потім f₂. Сітка деформується, але не рветься і не злипається.",
 )

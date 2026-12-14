@@ -6,7 +6,7 @@ import subprocess
 from collections import Counter
 from dataclasses import dataclass
 
-from mathkit import catalog, course, paths, toc, vault
+from mathkit import catalog, course, lean, paths, refs, review, toc, vault
 from mathkit.figures import SKIPPED, discover
 from mathkit.figures import build as fbuild
 
@@ -95,6 +95,75 @@ def _notes() -> list[Problem]:
     return out
 
 
+def _refs() -> list[Problem]:
+    out: list[Problem] = []
+    g = refs.graph()
+    index = refs.label_index()
+    for label, note in g.duplicates:
+        out.append(
+            Problem("error", note, f"мітка ^{label} повторюється — мітки глобально унікальні")
+        )
+    for r in g.refs:
+        if r.target_note not in g.note_names:
+            out.append(Problem("error", r.note, f"р. {r.line}: немає нотатки '{r.target_note}'"))
+        elif index.get(r.label) != r.target_note:
+            where = f" (вона в '{index[r.label]}')" if r.label in index else ""
+            out.append(
+                Problem(
+                    "error", r.note, f"р. {r.line}: у '{r.target_note}' немає ^{r.label}{where}"
+                )
+            )
+    for note, line, kind in g.unlabeled:
+        out.append(Problem("warn", note, f"р. {line}: [!{kind}] без мітки ^{refs.PREFIX[kind]}-…"))
+    for cyc in g.cycles():
+        out.append(Problem("error", cyc[0], "цикл залежностей: " + " → ".join(cyc)))
+    position = {nid: k for k, nid in enumerate(course.all_nodes())}
+    for label in g.order:
+        s = g.statements[label]
+        here = position.get(g.node_of.get(s.note, ""), -1)
+        for d in g.deps(label):
+            there = position.get(g.node_of.get(g.statements[d].note, ""), -1)
+            if there > here:
+                out.append(
+                    Problem(
+                        "warn", s.note, f"^{label} спирається на пізніше ^{d} (посилання вперед)"
+                    )
+                )
+    return out
+
+
+def _review() -> list[Problem]:
+    out: list[Problem] = []
+    for r in review.reviews():
+        status = r.node.status if r.node else None
+        if status in ("drafted", "verified") and not r.has_section:
+            out.append(Problem("warn", r.note.name, f"немає розділу «## {review.SECTION}»"))
+        for v in r.verifies:
+            if v.label is None:
+                out.append(
+                    Problem("warn", r.note.name, f"р. {v.line}: [!verify] без мітки ^verify-…")
+                )
+        if status == "verified" and r.open_items:
+            out.append(
+                Problem(
+                    "error",
+                    r.note.name,
+                    f"статус verified, але відкрито {len(r.open_items)} пунктів",
+                )
+            )
+    return out
+
+
+def _lean() -> list[Problem]:
+    decls = lean.declarations()
+    out: list[Problem] = []
+    for note in vault.notes():
+        for line, name in lean.cited(note):
+            if name not in decls:
+                out.append(Problem("error", note.name, f"р. {line}: у lean/ немає `{name}`"))
+    return out
+
+
 def _git() -> list[Problem]:
     try:
         files = (
@@ -117,4 +186,4 @@ def _git() -> list[Problem]:
 
 
 def run() -> list[Problem]:
-    return _library() + _course() + _figures() + _notes() + _git()
+    return _library() + _course() + _figures() + _notes() + _refs() + _review() + _lean() + _git()

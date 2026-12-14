@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt
 
 INK = "#2b2b2b"
 FAINT = "#9a9a9a"
-# Тло для форматів без прозорості (GIF, MP4). SVG лишаються прозорими й лягають на фон теми.
+# Тло для форматів без прозорості (анімований WebP, MP4). SVG лишаються прозорими й лягають на фон теми.
 PAPER = "#faf8f3"
 # Приглушена «чорнильна» палітра: синє, сепія, оливкове, сливове, охра.
 PALETTE = ("#2f5d8a", "#a0522d", "#5a7a3a", "#7a4a8a", "#b08a2e")
@@ -25,7 +25,7 @@ _RC = {
     "font.serif": ["Georgia", "DejaVu Serif"],
     "mathtext.fontset": "cm",
     "font.size": 11,
-    "axes.facecolor": "none",  # поле графіка бере тло фігури: папір у GIF, тему в SVG
+    "axes.facecolor": "none",  # поле графіка бере тло фігури: папір в анімаціях, тему в SVG
     "axes.edgecolor": INK,
     "axes.labelcolor": INK,
     "axes.titlesize": 12,
@@ -51,5 +51,6 @@ def save(fig: plt.Figure, path: Path) -> None:
     """SVG/PNG з однаковими налаштуваннями для всіх рисунків."""
     path.parent.mkdir(parents=True, exist_ok=True)
     meta = {"Date": None} if path.suffix == ".svg" else {}
-    fig.savefig(path, bbox_inches="tight", metadata=meta)
+    # dpi діє лише на растеризовані шари всередині SVG (заливки контурів): чіткість без мегабайтів
+    fig.savefig(path, bbox_inches="tight", metadata=meta, dpi=200)
     plt.close(fig)

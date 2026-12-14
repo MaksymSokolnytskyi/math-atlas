@@ -23,7 +23,7 @@ chapters:
     sections:
       - {n: 1, slug: sets, uk: "Множини. Елементарні операції", en: "Sets. Elementary operations", src: ["schwartz-1:1.1"], status: drafted}
       - {n: 2, slug: maps, uk: "Відображення. Функції", en: "Maps. Functions", src: ["schwartz-1:1.2"], status: drafted}
-      - {n: 3, slug: equivalence-quotient, uk: "Відношення еквівалентності. Фактормножина", en: "Equivalence relations. Quotient set", src: ["schwartz-1:1.3"], status: todo}
+      - {n: 3, slug: equivalence-quotient, uk: "Відношення еквівалентності. Фактормножина", en: "Equivalence relations. Quotient set", src: ["schwartz-1:1.3"], status: drafted}
       - {n: 4, slug: order, uk: "Відношення порядку", en: "Order relations", src: ["schwartz-1:1.4"], status: todo}
       - {n: 5, slug: cardinality, uk: "Потужності. Зліченні множини", en: "Cardinality. Countable sets", src: ["schwartz-1:1.5"], status: todo}
       - {n: 6, slug: logic, uk: "Деякі основні поняття логіки", en: "Some basic notions of logic", src: ["schwartz-1:1.6"], status: todo}

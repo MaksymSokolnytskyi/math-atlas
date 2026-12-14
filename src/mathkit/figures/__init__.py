@@ -6,8 +6,8 @@
     @figure("an.02.12-cobweb", node="an.02.12", caption="…")
     def cobweb(rng): ...            # повертає matplotlib Figure → .svg
 
-    @figure("an.02.12-cobweb-anim", node="an.02.12", kind="gif", fps=2)
-    def cobweb_anim(rng): ...       # повертає matplotlib Animation → .gif
+    @figure("an.02.12-cobweb-anim", node="an.02.12", kind="webp", fps=2)
+    def cobweb_anim(rng): ...       # повертає matplotlib Animation → анімований .webp
 
     @figure("an.02.12-orbit", node="an.02.12", kind="manim")
     class Orbit(Scene): ...         # сцена Manim → .mp4 (потрібна група `anim`)
@@ -24,8 +24,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Literal
 
-Kind = Literal["svg", "gif", "manim"]
-EXT: dict[str, str] = {"svg": "svg", "gif": "gif", "manim": "mp4"}
+Kind = Literal["svg", "webp", "manim"]
+EXT: dict[str, str] = {"svg": "svg", "webp": "webp", "manim": "mp4"}
 
 
 @dataclass(frozen=True)
