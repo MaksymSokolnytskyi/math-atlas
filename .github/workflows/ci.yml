@@ -8,11 +8,15 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      # `uv run` за замовчуванням пересинхронізує середовище з default-groups (а там і anim).
+      # Синхронізуємо один раз явно — без Manim — і забороняємо run це переробляти.
+      UV_NO_SYNC: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
       # Без Manim: у CI рисунки не збираються, лише перевіряються код, тести й цілісність.
-      - run: uv sync --locked --no-group anim
+      - run: uv sync --locked --no-default-groups --group dev
       - run: uv run ruff check src tests
       - run: uv run ruff format --check src tests
       - run: uv run pytest
