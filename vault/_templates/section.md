@@ -2,7 +2,6 @@
 type: section
 node: {{id}}
 src: "{{src}}"
-status: reading
 created: {{created}}
 tags: [section]
 ---

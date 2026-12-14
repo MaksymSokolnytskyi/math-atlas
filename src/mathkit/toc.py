@@ -55,12 +55,17 @@ def load(path: Path) -> Toc:
         nxt = flat[i + 1][1]["page"] if i + 1 < len(flat) else sentinel
         if nxt is None:
             raise ValueError(f"{path.name}: не можу визначити кінець §{ch_n}.{s['n']}")
+        # § у Шварца починаються посеред сторінки, тож попередній закінчується на тій самій сторінці
+        # (гл. I: §1 — на с. 11, де починається §2; §2 — на с. 17, де починається §3). Зміст цього не
+        # видає, тому сторінка початку наступного § завжди входить і в попередній. Останній § тому
+        # закінчується перед кінцевою частиною (указатель, дополнение) — вона йде з нової сторінки.
+        is_last = i + 1 == len(flat)
         sections[(ch_n, s["n"])] = Section(
             chapter=ch_n,
             n=s["n"],
             title=s["title_ru"],
             first=s["page"],
-            last=nxt - 1,
+            last=nxt - 1 if is_last else nxt,
             items=tuple(Item(it["title_ru"], it.get("page")) for it in s.get("items", [])),
         )
     return Toc(

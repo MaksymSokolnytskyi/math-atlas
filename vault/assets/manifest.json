@@ -1,10 +1,52 @@
 {
+  "an.01.01-powerset-cube": {
+    "file": "an.01.01-powerset-cube.svg",
+    "node": "an.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "330e7c7ad47b068b",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-decision-regions": {
+    "file": "an.01.02-decision-regions.svg",
+    "node": "an.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8edba6e28d62713e",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.02-image-preimage": {
+    "file": "an.01.02-image-preimage.svg",
+    "node": "an.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a4665e87484691f2",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.02.12-cobweb": {
     "file": "an.02.12-cobweb.svg",
     "node": "an.02.12",
     "kind": "svg",
     "seed": 0,
-    "hash": "4bbbfef84cf1e6b8",
+    "hash": "d20c75204bada7d5",
     "source": "src/mathkit/figures/analysis/an_02_topology.py",
     "versions": {
       "python": "3.12.12",
@@ -18,7 +60,7 @@
     "node": "an.02.12",
     "kind": "gif",
     "seed": 0,
-    "hash": "c4d44fa483fad506",
+    "hash": "9294a636275baa9a",
     "source": "src/mathkit/figures/analysis/an_02_topology.py",
     "versions": {
       "python": "3.12.12",
@@ -32,7 +74,7 @@
     "node": "an.02.12",
     "kind": "manim",
     "seed": 0,
-    "hash": "587884166d9b5a15",
+    "hash": "8c8c61fddc0d12ea",
     "source": "src/mathkit/figures/analysis/an_02_topology_manim.py",
     "versions": {
       "python": "3.12.12",

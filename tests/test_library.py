@@ -24,12 +24,19 @@ def test_unknown_offset_is_explicit():
 
 
 def test_toc_sections_tile_the_volume():
-    """§ ідуть підряд без дірок і накладань: кінець кожного = початок наступного − 1."""
+    """§ ідуть підряд без дірок; сусідні мають рівно одну спільну сторінку."""
     for vid in ("schwartz-1", "schwartz-2"):
         t = toc.load(catalog.volume(vid).toc_file)
         secs = list(t.sections.values())
         assert all(s.length > 0 for s in secs)
-        assert all(a.last + 1 == b.first for a, b in itertools.pairwise(secs))
+        assert all(b.first == a.last for a, b in itertools.pairwise(secs))
+
+
+def test_shared_page_between_sections():
+    """Звірено зі сканом: §1 гл. I закінчується на с. 11, §2 — на с. 17 (там же починаються §2 і §3)."""
+    t = toc.load(catalog.volume("schwartz-1").toc_file)
+    assert (t.section(1, 1).first, t.section(1, 1).last) == (9, 11)
+    assert (t.section(1, 2).first, t.section(1, 2).last) == (11, 17)
 
 
 def test_every_course_node_resolves():
@@ -42,7 +49,11 @@ def test_every_course_node_resolves():
 def test_fixed_point_node():
     n = course.node("an.02.12")
     (s,) = n.sources()
-    assert (s.volume.id, s.first, s.last) == ("schwartz-1", 107, 109)
+    assert (s.volume.id, s.first, s.last) == (
+        "schwartz-1",
+        107,
+        110,
+    )  # 110 — початок §13, спільна сторінка
     assert n.note.name == "02.12 Fixed-point theorem.md"
 
 

@@ -30,6 +30,10 @@ def _sources_cell(node: course.Node) -> tuple[str, int]:
     return "; ".join(cells), total
 
 
+def _pages(node: course.Node) -> set[tuple[str, int]]:
+    return {(s.volume.id, p) for s in node.sources() for p in range(s.first, s.last + 1)}
+
+
 def progress() -> Path:
     lines = ["---", "tags: [moc, generated]", "---", "", "# Прогрес", "", HEADER]
     for track in course.tracks():
@@ -39,11 +43,10 @@ def progress() -> Path:
             lines.append(f"*Хребет ще порожній — див. course/{track}.yaml.*")
             continue
         counts = Counter(n.status for n in nodes)
-        pages = {st: 0 for st in course.STATUSES}
-        for n in nodes:
-            pages[n.status] += _sources_cell(n)[1]
-        total_pages = sum(pages.values())
-        done = pages["drafted"] + pages["verified"]
+        # Сусідні § ділять сторінку, тож рахуємо унікальні (том, сторінка), а не суму довжин.
+        total_pages = len(set().union(*(_pages(n) for n in nodes)))
+        done_nodes = [n for n in nodes if n.status in ("drafted", "verified")]
+        done = len(set().union(*(_pages(n) for n in done_nodes)))
         lines.append(
             f"**{len(nodes)} §, {total_pages} с.** · пройдено {done} с. "
             f"({100 * done / total_pages:.1f}%) · "
