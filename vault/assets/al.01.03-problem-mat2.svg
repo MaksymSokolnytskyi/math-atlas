@@ -1,0 +1,933 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="202.896pt" viewBox="0 0 684 202.896" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 202.896 
+L 684 202.896 
+L 684 -0 
+L 0 -0 
+L 0 202.896 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 92.88 
+L 78.434043 92.88 
+L 78.434043 7.2 
+L 7.2 7.2 
+L 7.2 92.88 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 10.761702 90.3096 
+L 74.87234 90.3096 
+Q 76.297021 90.3096 76.297021 88.596 
+L 76.297021 11.484 
+Q 76.297021 9.7704 74.87234 9.7704 
+L 10.761702 9.7704 
+Q 9.337021 9.7704 9.337021 11.484 
+L 9.337021 88.596 
+Q 9.337021 90.3096 10.761702 90.3096 
+z
+" clip-path="url(#pb65c8737d9)" style="fill: #9ecae1; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <!-- 0 1 -->
+    <g style="fill: #2b2b2b" transform="translate(31.077412 41.331684) scale(0.13 -0.13)">
+     <defs>
+      <path id="DejaVuSansMono-13" d="M 1509 2344 
+Q 1509 2516 1629 2641 
+Q 1750 2766 1919 2766 
+Q 2094 2766 2219 2641 
+Q 2344 2516 2344 2344 
+Q 2344 2169 2220 2047 
+Q 2097 1925 1919 1925 
+Q 1744 1925 1626 2044 
+Q 1509 2163 1509 2344 
+z
+M 1925 4250 
+Q 1484 4250 1267 3775 
+Q 1050 3300 1050 2328 
+Q 1050 1359 1267 884 
+Q 1484 409 1925 409 
+Q 2369 409 2586 884 
+Q 2803 1359 2803 2328 
+Q 2803 3300 2586 3775 
+Q 2369 4250 1925 4250 
+z
+M 1925 4750 
+Q 2672 4750 3055 4137 
+Q 3438 3525 3438 2328 
+Q 3438 1134 3055 521 
+Q 2672 -91 1925 -91 
+Q 1178 -91 797 521 
+Q 416 1134 416 2328 
+Q 416 3525 797 4137 
+Q 1178 4750 1925 4750 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSansMono-3" transform="scale(0.015625)"/>
+      <path id="DejaVuSansMono-14" d="M 844 531 
+L 1825 531 
+L 1825 4097 
+L 769 3859 
+L 769 4434 
+L 1819 4666 
+L 2450 4666 
+L 2450 531 
+L 3419 531 
+L 3419 0 
+L 844 0 
+L 844 531 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 1 0 -->
+    <g style="fill: #2b2b2b" transform="translate(31.077412 56.934223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 92.680851 92.88 
+L 163.914894 92.88 
+L 163.914894 7.2 
+L 92.680851 7.2 
+L 92.680851 92.88 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 96.242553 90.3096 
+L 160.353191 90.3096 
+Q 161.777872 90.3096 161.777872 88.596 
+L 161.777872 11.484 
+Q 161.777872 9.7704 160.353191 9.7704 
+L 96.242553 9.7704 
+Q 94.817872 9.7704 94.817872 11.484 
+L 94.817872 88.596 
+Q 94.817872 90.3096 96.242553 90.3096 
+z
+" clip-path="url(#p4817e0084e)" style="fill: #9ecae1; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="text_2">
+    <!-- 0 1 -->
+    <g style="fill: #2b2b2b" transform="translate(116.558263 41.331684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 1 1 -->
+    <g style="fill: #2b2b2b" transform="translate(116.558263 56.934223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 178.161702 92.88 
+L 249.395745 92.88 
+L 249.395745 7.2 
+L 178.161702 7.2 
+L 178.161702 92.88 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 181.723404 90.3096 
+L 245.834043 90.3096 
+Q 247.258723 90.3096 247.258723 88.596 
+L 247.258723 11.484 
+Q 247.258723 9.7704 245.834043 9.7704 
+L 181.723404 9.7704 
+Q 180.298723 9.7704 180.298723 11.484 
+L 180.298723 88.596 
+Q 180.298723 90.3096 181.723404 90.3096 
+z
+" clip-path="url(#pd9cc7bd96e)" style="fill: #9ecae1; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="text_3">
+    <!-- 1 0 -->
+    <g style="fill: #2b2b2b" transform="translate(202.039114 41.331684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 0 1 -->
+    <g style="fill: #2b2b2b" transform="translate(202.039114 56.934223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- E -->
+    <g style="fill: #7a4a8a" transform="translate(210.838958 82.5984) scale(0.09 -0.09)">
+     <defs>
+      <path id="Georgia-28" d="M 4034 1306 
+L 3950 0 
+L 269 0 
+L 269 222 
+Q 363 228 519 248 
+Q 675 269 722 291 
+Q 822 338 861 413 
+Q 900 488 900 603 
+L 900 3791 
+Q 900 3894 865 3973 
+Q 831 4053 722 4103 
+Q 638 4144 495 4175 
+Q 353 4206 269 4213 
+L 269 4434 
+L 3700 4434 
+L 3700 3366 
+L 3466 3366 
+Q 3403 3603 3195 3870 
+Q 2988 4138 2800 4163 
+Q 2703 4175 2568 4181 
+Q 2434 4188 2263 4188 
+L 1566 4188 
+L 1566 2425 
+L 2066 2425 
+Q 2306 2425 2417 2470 
+Q 2528 2516 2613 2622 
+Q 2681 2713 2729 2864 
+Q 2778 3016 2794 3150 
+L 3028 3150 
+L 3028 1416 
+L 2794 1416 
+Q 2781 1566 2726 1733 
+Q 2672 1900 2613 1975 
+Q 2516 2097 2392 2134 
+Q 2269 2172 2066 2172 
+L 1566 2172 
+L 1566 841 
+Q 1566 641 1594 525 
+Q 1622 409 1703 350 
+Q 1784 291 1925 273 
+Q 2066 256 2325 256 
+Q 2428 256 2597 256 
+Q 2766 256 2881 269 
+Q 3000 281 3126 314 
+Q 3253 347 3306 403 
+Q 3450 553 3608 858 
+Q 3766 1163 3809 1306 
+L 4034 1306 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Georgia-28"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_8">
+    <path d="M 263.642553 92.88 
+L 334.876596 92.88 
+L 334.876596 7.2 
+L 263.642553 7.2 
+L 263.642553 92.88 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 267.204255 90.3096 
+L 331.314894 90.3096 
+Q 332.739574 90.3096 332.739574 88.596 
+L 332.739574 11.484 
+Q 332.739574 9.7704 331.314894 9.7704 
+L 267.204255 9.7704 
+Q 265.779574 9.7704 265.779574 11.484 
+L 265.779574 88.596 
+Q 265.779574 90.3096 267.204255 90.3096 
+z
+" clip-path="url(#p3e73b02c10)" style="fill: #9ecae1; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8"/>
+   <g id="text_5">
+    <!-- 1 0 -->
+    <g style="fill: #2b2b2b" transform="translate(287.519965 41.331684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 1 1 -->
+    <g style="fill: #2b2b2b" transform="translate(287.519965 56.934223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_10">
+    <path d="M 349.123404 92.88 
+L 420.357447 92.88 
+L 420.357447 7.2 
+L 349.123404 7.2 
+L 349.123404 92.88 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 352.685106 90.3096 
+L 416.795745 90.3096 
+Q 418.220426 90.3096 418.220426 88.596 
+L 418.220426 11.484 
+Q 418.220426 9.7704 416.795745 9.7704 
+L 352.685106 9.7704 
+Q 351.260426 9.7704 351.260426 11.484 
+L 351.260426 88.596 
+Q 351.260426 90.3096 352.685106 90.3096 
+z
+" clip-path="url(#pf449ab4017)" style="fill: #9ecae1; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_9"/>
+   <g id="matplotlib.axis_10"/>
+   <g id="text_6">
+    <!-- 1 1 -->
+    <g style="fill: #2b2b2b" transform="translate(373.000816 41.331684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 0 1 -->
+    <g style="fill: #2b2b2b" transform="translate(373.000816 56.934223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_12">
+    <path d="M 434.604255 92.88 
+L 505.838298 92.88 
+L 505.838298 7.2 
+L 434.604255 7.2 
+L 434.604255 92.88 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 438.165957 90.3096 
+L 502.276596 90.3096 
+Q 503.701277 90.3096 503.701277 88.596 
+L 503.701277 11.484 
+Q 503.701277 9.7704 502.276596 9.7704 
+L 438.165957 9.7704 
+Q 436.741277 9.7704 436.741277 11.484 
+L 436.741277 88.596 
+Q 436.741277 90.3096 438.165957 90.3096 
+z
+" clip-path="url(#pa78a8ecfb6)" style="fill: #9ecae1; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_11"/>
+   <g id="matplotlib.axis_12"/>
+   <g id="text_7">
+    <!-- 1 1 -->
+    <g style="fill: #2b2b2b" transform="translate(458.481667 41.331684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 1 0 -->
+    <g style="fill: #2b2b2b" transform="translate(458.481667 56.934223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_14">
+    <path d="M 520.085106 92.88 
+L 591.319149 92.88 
+L 591.319149 7.2 
+L 520.085106 7.2 
+L 520.085106 92.88 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 523.646809 90.3096 
+L 587.757447 90.3096 
+Q 589.182128 90.3096 589.182128 88.596 
+L 589.182128 11.484 
+Q 589.182128 9.7704 587.757447 9.7704 
+L 523.646809 9.7704 
+Q 522.222128 9.7704 522.222128 11.484 
+L 522.222128 88.596 
+Q 522.222128 90.3096 523.646809 90.3096 
+z
+" clip-path="url(#p7e4d137ac0)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_13"/>
+   <g id="matplotlib.axis_14"/>
+   <g id="text_8">
+    <!-- 0 0 -->
+    <g style="fill: #2b2b2b" transform="translate(543.962518 41.331684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 0 1 -->
+    <g style="fill: #2b2b2b" transform="translate(543.962518 56.934223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- E -->
+    <g style="fill: #7a4a8a" transform="translate(552.762362 82.5984) scale(0.09 -0.09)">
+     <use xlink:href="#Georgia-28"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_16">
+    <path d="M 605.565957 92.88 
+L 676.8 92.88 
+L 676.8 7.2 
+L 605.565957 7.2 
+L 605.565957 92.88 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 609.12766 90.3096 
+L 673.238298 90.3096 
+Q 674.662979 90.3096 674.662979 88.596 
+L 674.662979 11.484 
+Q 674.662979 9.7704 673.238298 9.7704 
+L 609.12766 9.7704 
+Q 607.702979 9.7704 607.702979 11.484 
+L 607.702979 88.596 
+Q 607.702979 90.3096 609.12766 90.3096 
+z
+" clip-path="url(#p0da7c9568e)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_15"/>
+   <g id="matplotlib.axis_16"/>
+   <g id="text_10">
+    <!-- 0 0 -->
+    <g style="fill: #2b2b2b" transform="translate(629.443369 41.331684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 1 0 -->
+    <g style="fill: #2b2b2b" transform="translate(629.443369 56.934223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- N -->
+    <g style="fill: #7a4a8a" transform="translate(637.731338 82.5984) scale(0.09 -0.09)">
+     <defs>
+      <path id="Georgia-31" d="M 4856 4213 
+Q 4769 4209 4587 4162 
+Q 4406 4116 4328 4066 
+Q 4216 3988 4177 3766 
+Q 4138 3544 4138 3203 
+L 4138 -44 
+L 3866 -44 
+L 1178 3584 
+L 1178 1297 
+Q 1178 913 1226 706 
+Q 1275 500 1375 413 
+Q 1447 344 1672 284 
+Q 1897 225 1969 222 
+L 1969 0 
+L 150 0 
+L 150 222 
+Q 234 228 434 283 
+Q 634 338 684 381 
+Q 794 469 834 648 
+Q 875 828 875 1263 
+L 875 3447 
+Q 875 3591 825 3734 
+Q 775 3878 691 3956 
+Q 578 4059 386 4132 
+Q 194 4206 75 4213 
+L 75 4434 
+L 1341 4434 
+L 3834 1053 
+L 3834 3163 
+Q 3834 3550 3784 3758 
+Q 3734 3966 3641 4034 
+Q 3553 4094 3354 4150 
+Q 3156 4206 3053 4213 
+L 3053 4434 
+L 4856 4434 
+L 4856 4213 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Georgia-31"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_9">
+   <g id="patch_18">
+    <path d="M 7.2 195.696 
+L 78.434043 195.696 
+L 78.434043 110.016 
+L 7.2 110.016 
+L 7.2 195.696 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 10.761702 193.1256 
+L 74.87234 193.1256 
+Q 76.297021 193.1256 76.297021 191.412 
+L 76.297021 114.3 
+Q 76.297021 112.5864 74.87234 112.5864 
+L 10.761702 112.5864 
+Q 9.337021 112.5864 9.337021 114.3 
+L 9.337021 191.412 
+Q 9.337021 193.1256 10.761702 193.1256 
+z
+" clip-path="url(#pee2fc3cf1c)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_17"/>
+   <g id="matplotlib.axis_18"/>
+   <g id="text_12">
+    <!-- 0 0 -->
+    <g style="fill: #2b2b2b" transform="translate(31.077412 144.147684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 1 1 -->
+    <g style="fill: #2b2b2b" transform="translate(31.077412 159.750223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- E -->
+    <g style="fill: #7a4a8a" transform="translate(39.877256 185.4144) scale(0.09 -0.09)">
+     <use xlink:href="#Georgia-28"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_10">
+   <g id="patch_20">
+    <path d="M 92.680851 195.696 
+L 163.914894 195.696 
+L 163.914894 110.016 
+L 92.680851 110.016 
+L 92.680851 195.696 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 96.242553 193.1256 
+L 160.353191 193.1256 
+Q 161.777872 193.1256 161.777872 191.412 
+L 161.777872 114.3 
+Q 161.777872 112.5864 160.353191 112.5864 
+L 96.242553 112.5864 
+Q 94.817872 112.5864 94.817872 114.3 
+L 94.817872 191.412 
+Q 94.817872 193.1256 96.242553 193.1256 
+z
+" clip-path="url(#pdb25d9cf47)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_19"/>
+   <g id="matplotlib.axis_20"/>
+   <g id="text_14">
+    <!-- 0 1 -->
+    <g style="fill: #2b2b2b" transform="translate(116.558263 144.147684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 0 0 -->
+    <g style="fill: #2b2b2b" transform="translate(116.558263 159.750223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- N -->
+    <g style="fill: #7a4a8a" transform="translate(124.846232 185.4144) scale(0.09 -0.09)">
+     <use xlink:href="#Georgia-31"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_11">
+   <g id="patch_22">
+    <path d="M 178.161702 195.696 
+L 249.395745 195.696 
+L 249.395745 110.016 
+L 178.161702 110.016 
+L 178.161702 195.696 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 181.723404 193.1256 
+L 245.834043 193.1256 
+Q 247.258723 193.1256 247.258723 191.412 
+L 247.258723 114.3 
+Q 247.258723 112.5864 245.834043 112.5864 
+L 181.723404 112.5864 
+Q 180.298723 112.5864 180.298723 114.3 
+L 180.298723 191.412 
+Q 180.298723 193.1256 181.723404 193.1256 
+z
+" clip-path="url(#p93d8917f2b)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_21"/>
+   <g id="matplotlib.axis_22"/>
+   <g id="text_16">
+    <!-- 0 1 -->
+    <g style="fill: #2b2b2b" transform="translate(202.039114 144.147684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 0 1 -->
+    <g style="fill: #2b2b2b" transform="translate(202.039114 159.750223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- E -->
+    <g style="fill: #7a4a8a" transform="translate(210.838958 185.4144) scale(0.09 -0.09)">
+     <use xlink:href="#Georgia-28"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_12">
+   <g id="patch_24">
+    <path d="M 263.642553 195.696 
+L 334.876596 195.696 
+L 334.876596 110.016 
+L 263.642553 110.016 
+L 263.642553 195.696 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 267.204255 193.1256 
+L 331.314894 193.1256 
+Q 332.739574 193.1256 332.739574 191.412 
+L 332.739574 114.3 
+Q 332.739574 112.5864 331.314894 112.5864 
+L 267.204255 112.5864 
+Q 265.779574 112.5864 265.779574 114.3 
+L 265.779574 191.412 
+Q 265.779574 193.1256 267.204255 193.1256 
+z
+" clip-path="url(#pd0d2d3f3c9)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_23"/>
+   <g id="matplotlib.axis_24"/>
+   <g id="text_18">
+    <!-- 1 0 -->
+    <g style="fill: #2b2b2b" transform="translate(287.519965 144.147684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 0 0 -->
+    <g style="fill: #2b2b2b" transform="translate(287.519965 159.750223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- E -->
+    <g style="fill: #7a4a8a" transform="translate(296.319809 185.4144) scale(0.09 -0.09)">
+     <use xlink:href="#Georgia-28"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_13">
+   <g id="patch_26">
+    <path d="M 349.123404 195.696 
+L 420.357447 195.696 
+L 420.357447 110.016 
+L 349.123404 110.016 
+L 349.123404 195.696 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 352.685106 193.1256 
+L 416.795745 193.1256 
+Q 418.220426 193.1256 418.220426 191.412 
+L 418.220426 114.3 
+Q 418.220426 112.5864 416.795745 112.5864 
+L 352.685106 112.5864 
+Q 351.260426 112.5864 351.260426 114.3 
+L 351.260426 191.412 
+Q 351.260426 193.1256 352.685106 193.1256 
+z
+" clip-path="url(#pf1c9077614)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_25"/>
+   <g id="matplotlib.axis_26"/>
+   <g id="text_20">
+    <!-- 1 0 -->
+    <g style="fill: #2b2b2b" transform="translate(373.000816 144.147684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 1 0 -->
+    <g style="fill: #2b2b2b" transform="translate(373.000816 159.750223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- E -->
+    <g style="fill: #7a4a8a" transform="translate(381.80066 185.4144) scale(0.09 -0.09)">
+     <use xlink:href="#Georgia-28"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_14">
+   <g id="patch_28">
+    <path d="M 434.604255 195.696 
+L 505.838298 195.696 
+L 505.838298 110.016 
+L 434.604255 110.016 
+L 434.604255 195.696 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 438.165957 193.1256 
+L 502.276596 193.1256 
+Q 503.701277 193.1256 503.701277 191.412 
+L 503.701277 114.3 
+Q 503.701277 112.5864 502.276596 112.5864 
+L 438.165957 112.5864 
+Q 436.741277 112.5864 436.741277 114.3 
+L 436.741277 191.412 
+Q 436.741277 193.1256 438.165957 193.1256 
+z
+" clip-path="url(#p503387410f)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_27"/>
+   <g id="matplotlib.axis_28"/>
+   <g id="text_22">
+    <!-- 1 1 -->
+    <g style="fill: #2b2b2b" transform="translate(458.481667 144.147684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 0 0 -->
+    <g style="fill: #2b2b2b" transform="translate(458.481667 159.750223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- E -->
+    <g style="fill: #7a4a8a" transform="translate(467.281511 185.4144) scale(0.09 -0.09)">
+     <use xlink:href="#Georgia-28"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_15">
+   <g id="patch_30">
+    <path d="M 520.085106 195.696 
+L 591.319149 195.696 
+L 591.319149 110.016 
+L 520.085106 110.016 
+L 520.085106 195.696 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 523.646809 193.1256 
+L 587.757447 193.1256 
+Q 589.182128 193.1256 589.182128 191.412 
+L 589.182128 114.3 
+Q 589.182128 112.5864 587.757447 112.5864 
+L 523.646809 112.5864 
+Q 522.222128 112.5864 522.222128 114.3 
+L 522.222128 191.412 
+Q 522.222128 193.1256 523.646809 193.1256 
+z
+" clip-path="url(#p7c93ab4273)" style="fill: #f4a582; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_29"/>
+   <g id="matplotlib.axis_30"/>
+   <g id="text_24">
+    <!-- 1 1 -->
+    <g style="fill: #2b2b2b" transform="translate(543.962518 144.147684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 1 1 -->
+    <g style="fill: #2b2b2b" transform="translate(543.962518 159.750223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-14"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <!-- N -->
+    <g style="fill: #7a4a8a" transform="translate(552.250487 185.4144) scale(0.09 -0.09)">
+     <use xlink:href="#Georgia-31"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_16">
+   <g id="patch_32">
+    <path d="M 605.565957 195.696 
+L 676.8 195.696 
+L 676.8 110.016 
+L 605.565957 110.016 
+L 605.565957 195.696 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 609.12766 193.1256 
+L 673.238298 193.1256 
+Q 674.662979 193.1256 674.662979 191.412 
+L 674.662979 114.3 
+Q 674.662979 112.5864 673.238298 112.5864 
+L 609.12766 112.5864 
+Q 607.702979 112.5864 607.702979 114.3 
+L 607.702979 191.412 
+Q 607.702979 193.1256 609.12766 193.1256 
+z
+" clip-path="url(#pa751230d05)" style="fill: #eeeeee; stroke: #2b2b2b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_31"/>
+   <g id="matplotlib.axis_32"/>
+   <g id="text_26">
+    <!-- 0 0 -->
+    <g style="fill: #2b2b2b" transform="translate(629.443369 144.147684) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+    <!-- 0 0 -->
+    <g style="fill: #2b2b2b" transform="translate(629.443369 159.750223) scale(0.13 -0.13)">
+     <use xlink:href="#DejaVuSansMono-13"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(120.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_27">
+    <!-- N E -->
+    <g style="fill: #7a4a8a" transform="translate(633.705947 185.4144) scale(0.09 -0.09)">
+     <defs>
+      <path id="Georgia-3" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Georgia-31"/>
+     <use xlink:href="#Georgia-3" transform="translate(76.703125 0)"/>
+     <use xlink:href="#Georgia-28" transform="translate(100.828125 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb65c8737d9">
+   <rect x="7.2" y="7.2" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="p4817e0084e">
+   <rect x="92.680851" y="7.2" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="pd9cc7bd96e">
+   <rect x="178.161702" y="7.2" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="p3e73b02c10">
+   <rect x="263.642553" y="7.2" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="pf449ab4017">
+   <rect x="349.123404" y="7.2" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="pa78a8ecfb6">
+   <rect x="434.604255" y="7.2" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="p7e4d137ac0">
+   <rect x="520.085106" y="7.2" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="p0da7c9568e">
+   <rect x="605.565957" y="7.2" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="pee2fc3cf1c">
+   <rect x="7.2" y="110.016" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="pdb25d9cf47">
+   <rect x="92.680851" y="110.016" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="p93d8917f2b">
+   <rect x="178.161702" y="110.016" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="pd0d2d3f3c9">
+   <rect x="263.642553" y="110.016" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="pf1c9077614">
+   <rect x="349.123404" y="110.016" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="p503387410f">
+   <rect x="434.604255" y="110.016" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="p7c93ab4273">
+   <rect x="520.085106" y="110.016" width="71.234043" height="85.68"/>
+  </clipPath>
+  <clipPath id="pa751230d05">
+   <rect x="605.565957" y="110.016" width="71.234043" height="85.68"/>
+  </clipPath>
+ </defs>
+</svg>

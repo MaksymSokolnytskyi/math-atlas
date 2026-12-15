@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 73 з 73 пунктів.**
+**Відкрито 126 з 126 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -21,8 +21,19 @@ tags: [moc, generated]
 | [[an.01.06 Some basic notions of logic#Перевірка\|§01.06]] | чернетка | 7 / 7 | с. 36, 37, 38, 39 |
 | [[an.02.01 Metric spaces. Elementary examples#Перевірка\|§02.01]] | чернетка | 7 / 7 | с. 40, 41, 42, 43 |
 | [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#Перевірка\|§02.02]] | чернетка | 7 / 7 | с. 44, 45, 46, 47, 48, 49, 50, 51, 52 |
+| [[an.02.03 Continuous maps. Homeomorphisms#Перевірка\|§02.03]] | чернетка | 5 / 5 | с. 1, 52, 53, 54, 55 |
+| [[an.02.04 Metric spaces and topological spaces#Перевірка\|§02.04]] | чернетка | 5 / 5 | с. 56, 57, 58, 59, 60 |
+| [[an.02.05 Sequences. Limits. Convergence#Перевірка\|§02.05]] | чернетка | 6 / 6 | с. 60, 61, 62, 63 |
+| [[an.02.06 Product topology#Перевірка\|§02.06]] | чернетка | 4 / 4 | с. 63, 64, 65, 66, 67 |
+| [[an.02.07 Compact spaces. Elementary properties#Перевірка\|§02.07]] | чернетка | 5 / 5 | с. 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79 |
+| [[an.02.08 Continuous functions on compact spaces#Перевірка\|§02.08]] | чернетка | 4 / 4 | с. 79, 80, 81, 82, 83, 84, 85, 86, 87, 88 |
+| [[an.02.09 Connected spaces#Перевірка\|§02.09]] | чернетка | 4 / 4 | с. 88, 89, 90, 91, 92 |
+| [[an.02.10 Supplement general topology of connected spaces#Перевірка\|§02.10]] | чернетка | 5 / 5 | с. 92, 93, 94, 95, 96, 97, 98, 99, 100 |
+| [[an.02.11 Complete metric spaces#Перевірка\|§02.11]] | чернетка | 4 / 4 | с. 100, 101, 102, 103, 104, 105, 106, 107 |
+| [[an.02.12 Fixed-point theorem#Перевірка\|§02.12]] | чернетка | 5 / 5 | с. 107, 108, 109, 110 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
+| [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -121,6 +132,103 @@ tags: [moc, generated]
 - ☐ Задача 1, крок 2: тотожність $kiki=ki$.
 - ☐ Задача 3, крок 4: сума геометричної прогресії.
 
+## §02.03 Неперервні функції. Гомеоморфізми
+
+Сторінки скану: с. 1, 52, 53, 54, 55 · `uv run mathkit review an.02.03 --render`
+
+- ☐ Звірка зі сканом: [[an.02.03 Continuous maps. Homeomorphisms#^verify-p52-defs|означення]], [[an.02.03 Continuous maps. Homeomorphisms#^verify-p53-thm78|теореми 7–8]], [[an.02.03 Continuous maps. Homeomorphisms#^verify-p54-thm910|теореми 9–10]], [[an.02.03 Continuous maps. Homeomorphisms#^verify-p54-homeo|гомеоморфізми й рис. 1]], [[an.02.03 Continuous maps. Homeomorphisms#^verify-terms-continuity|терміни]].
+- ☐ [[an.02.03 Continuous maps. Homeomorphisms#^def-continuity|Рівносильність чотирьох означень]]: крок 3 ⇒ 4 (включення $\mathcal U\subset f^{-1}(\mathcal V)$).
+- ☐ [[an.02.03 Continuous maps. Homeomorphisms#^thm-homeomorphism|Теорема 11]]: $f(A)=(f^{-1})^{-1}(A)$ — простежити позначення.
+- ☐ Задача 1, крок 2: неперервність $\Phi$ у нулі.
+- ☐ Задача 2, крок 2: чому саме $\sigma_{\min}$, а не $|\det|$.
+
+## §02.04 Метричні й топологічні простори
+
+Сторінки скану: с. 56, 57, 58, 59, 60 · `uv run mathkit review an.02.04 --render`
+
+- ☐ Звірка зі сканом: [[an.02.04 Metric spaces and topological spaces#^verify-p56-thm12|теорема 12]], [[an.02.04 Metric spaces and topological spaces#^verify-p57-bounded|$d'$, наслідок, теорема 13]], [[an.02.04 Metric spaces and topological spaces#^verify-p58-topological|топологічний простір]], [[an.02.04 Metric spaces and topological spaces#^verify-p59-regular|регулярність, індукована топологія]], [[an.02.04 Metric spaces and topological spaces#^verify-p60-extended|$\overline{\mathbb R}$]], [[an.02.04 Metric spaces and topological spaces#^verify-terms-topological|терміни]].
+- ☐ [[an.02.04 Metric spaces and topological spaces#^thm-norm-equivalence|Теорема 12]], крок 4: заперечення «∃k''» і нормування гомотетією.
+- ☐ [[an.02.04 Metric spaces and topological spaces#^prop-bounded-metric|Обмежена метрика]]: розбір випадків у нерівності трикутника.
+- ☐ [[an.02.04 Metric spaces and topological spaces#^prop-closed-nbhds-intersection|Перетин замкнених околів]]: чому $\complement\mathcal B$ — окіл $a$.
+- ☐ Задача 1, крок 2: відповідність топологія ↔ передпорядок.
+
+## §02.05 Послідовності. Границі. Збіжність
+
+Сторінки скану: с. 60, 61, 62, 63 · `uv run mathkit review an.02.05 --render`
+
+- ☐ Звірка зі сканом: [[an.02.05 Sequences. Limits. Convergence#^verify-p60-convergence|збіжність]], [[an.02.05 Sequences. Limits. Convergence#^verify-p61-limits|2°–5°]], [[an.02.05 Sequences. Limits. Convergence#^verify-p62-general|загальне означення]], [[an.02.05 Sequences. Limits. Convergence#^verify-p62-theorems|теореми 14–16]], [[an.02.05 Sequences. Limits. Convergence#^verify-terms-sequences|терміни]].
+- ☐ [[an.02.05 Sequences. Limits. Convergence#^def-double|2°) проти 3°)]]: чому 3°) = «усі, крім скінченної кількості».
+- ☐ [[an.02.05 Sequences. Limits. Convergence#^def-limit-along|Виноска 4]]: якщо $a\in A$, то границя дорівнює $f(a)$.
+- ☐ [[an.02.05 Sequences. Limits. Convergence#^thm-closure-sequences|Теорема 15]], крок 2: де саме потрібна зліченність околів.
+- ☐ [[an.02.05 Sequences. Limits. Convergence#^thm-sequential-continuity|Теорема 16]], крок 2: заперечення кванторів.
+- ☐ Задача 4: таблиця.
+
+## §02.06 Топологічний добуток
+
+Сторінки скану: с. 63, 64, 65, 66, 67 · `uv run mathkit review an.02.06 --render`
+
+- ☐ Звірка зі сканом: [[an.02.06 Product topology#^verify-p63-product|метрики й топологія добутку]], [[an.02.06 Product topology#^verify-p64-thm17|теорема 17]], [[an.02.06 Product topology#^verify-p65-several|теорема 17₂]], [[an.02.06 Product topology#^verify-p66-tvs|ТВП, (II, 6; 2)]], [[an.02.06 Product topology#^verify-p67-separate|(II, 6; 3)]], [[an.02.06 Product topology#^verify-terms-product|терміни]].
+- ☐ [[an.02.06 Product topology#^def-product-topology|Топологія добутку]], крок 4: куля метрики max = прямокутник з куль.
+- ☐ [[an.02.06 Product topology#^thm-normed-tvs|ТВП]], крок 3: обмеженість $\|x_n\|$.
+- ☐ Задача 4, крок 2: тотожність $(A+E)^{-1}-A^{-1}=-(A+E)^{-1}EA^{-1}$.
+
+## §02.07 Компактні простори. Елементарні властивості
+
+Сторінки скану: с. 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79 · `uv run mathkit review an.02.07 --render`
+
+- ☐ Звірка зі сканом: [[an.02.07 Compact spaces. Elementary properties#^verify-p67-cover|покриття]], [[an.02.07 Compact spaces. Elementary properties#^verify-p69-heine-borel|теореми 18–19]], [[an.02.07 Compact spaces. Elementary properties#^verify-p70-thm20|теорема 20]], [[an.02.07 Compact spaces. Elementary properties#^verify-p71-thm21|теореми 21–22₂]], [[an.02.07 Compact spaces. Elementary properties#^verify-p72-thm23|теорема 23]], [[an.02.07 Compact spaces. Elementary properties#^verify-p75-bw|теореми 24–27]], [[an.02.07 Compact spaces. Elementary properties#^verify-p79-limsup|lim sup]], [[an.02.07 Compact spaces. Elementary properties#^verify-terms-compact|терміни]].
+- ☐ [[an.02.07 Compact spaces. Elementary properties#^thm-heine-borel|Теорема 18]], крок 3: існування $\alpha$ спирається на повноту $\mathbb R$ (sup).
+- ☐ [[an.02.07 Compact spaces. Elementary properties#^thm-finite-dim-compact|Теорема 23]], кроки 6–8: гомотетія від $\|x\|\le\rho\Rightarrow|x|<1$ до (II, 7; 2).
+- ☐ [[an.02.07 Compact spaces. Elementary properties#^lem-eps-net|Лема 2]], крок 3: $\varepsilon/3$ дає суперечність.
+- ☐ [[an.02.07 Compact spaces. Elementary properties#^thm-unique-cluster|Теорема 27]], крок 3: використано лише напрям «компакт ⇒ Б–В», що не потребує метрики.
+
+## §02.08 Неперервні функції на компактах
+
+Сторінки скану: с. 79, 80, 81, 82, 83, 84, 85, 86, 87, 88 · `uv run mathkit review an.02.08 --render`
+
+- ☐ Звірка зі сканом: [[an.02.08 Continuous functions on compact spaces#^verify-p79-thm28|теорема 28]], [[an.02.08 Continuous functions on compact spaces#^verify-p81-thm29|теорема 29]], [[an.02.08 Continuous functions on compact spaces#^verify-p82-distance|відстань]], [[an.02.08 Continuous functions on compact spaces#^verify-p84-dalembert|Д'Аламбер]], [[an.02.08 Continuous functions on compact spaces#^verify-p85-semicontinuity|напівнеперервність]], [[an.02.08 Continuous functions on compact spaces#^verify-p86-uniform|рівномірна неперервність]], [[an.02.08 Continuous functions on compact spaces#^verify-terms-compact-functions|терміни]].
+- ☐ [[an.02.08 Continuous functions on compact spaces#^thm-dalembert|Теорема 30]], крок 5: чому коло навколо $P(z_0)$ перетинає відрізок $[0,P(z_0)]$ і чому $|P(z_0)+c_k(z_1-z_0)^k|=\mu-|c_k|\rho^k$.
+- ☐ [[an.02.08 Continuous functions on compact spaces#^prop-nearest-point|Найближча точка]], крок 3: точки поза кулею далі за $d+1$.
+- ☐ [[an.02.08 Continuous functions on compact spaces#^thm-heine-cantor|Теорема 31]], крок 3: $x''_{p_n}\to x$ з $d(x'_n,x''_n)\le1/n$.
+
+## §02.09 Зв'язні простори
+
+Сторінки скану: с. 88, 89, 90, 91, 92 · `uv run mathkit review an.02.09 --render`
+
+- ☐ Звірка зі сканом: [[an.02.09 Connected spaces#^verify-p88-thm32|теорема 32]], [[an.02.09 Connected spaces#^verify-p89-thm33|теореми 33–34]], [[an.02.09 Connected spaces#^verify-p90-paths|шляхи, теорема 35]], [[an.02.09 Connected spaces#^verify-p92-customs|теорема 36]], [[an.02.09 Connected spaces#^verify-terms-connected|терміни]].
+- ☐ [[an.02.09 Connected spaces#^thm-intervals|Теорема 32]], крок 4: чому $\gamma<a$ дає суперечність (відкритість $A$ в $E$).
+- ☐ [[an.02.09 Connected spaces#^counterex-sine|Синусоїда тополога]]: аргумент «немає шляху» через $t_0=\inf\{t:\gamma_1(t)=0\}$.
+- ☐ [[an.02.09 Connected spaces#^gap-sphere|Сфера]]: умова $\dim_{\mathbb R}\ge2$, якої немає у Шварца.
+
+## §02.10 Доповнення: загальна топологія зв'язних просторів
+
+Сторінки скану: с. 92, 93, 94, 95, 96, 97, 98, 99, 100 · `uv run mathkit review an.02.10 --render`
+
+- ☐ Звірка зі сканом: [[an.02.10 Supplement general topology of connected spaces#^verify-p92-thm362|теореми 36₂–36₃]], [[an.02.10 Supplement general topology of connected spaces#^verify-p93-components|компоненти (дві «36₄»)]], [[an.02.10 Supplement general topology of connected spaces#^verify-p94-local|локальна зв'язність]], [[an.02.10 Supplement general topology of connected spaces#^verify-p97-nonhomeo|негомеоморфність]], [[an.02.10 Supplement general topology of connected spaces#^verify-p98-thm37|теорема 37]], [[an.02.10 Supplement general topology of connected spaces#^verify-p99-thm38|теорема 38 і формули]], [[an.02.10 Supplement general topology of connected spaces#^verify-terms-supplement|терміни]].
+- ☐ [[an.02.10 Supplement general topology of connected spaces#^thm-locally-path|Теорема 36₇]], крок 3: чому доповнення до $F_x$ відкрите.
+- ☐ [[an.02.10 Supplement general topology of connected spaces#^thm-monotone-inverse|Теорема 37]], крок 4 і [[an.02.10 Supplement general topology of connected spaces#^gap-open-base|прогалина]] про базу відкритих інтервалів.
+- ☐ [[an.02.10 Supplement general topology of connected spaces#^counterex-domain|Контрприклад]] з незв'язною областю: обернена справді розривна в 1.
+- ☐ [[an.02.10 Supplement general topology of connected spaces#^gap-dimension|Розмірність]]: чому вилучення точки не розрізняє $\mathbb R^2$ і $\mathbb R^3$.
+
+## §02.11 Повні метричні простори
+
+Сторінки скану: с. 100, 101, 102, 103, 104, 105, 106, 107 · `uv run mathkit review an.02.11 --render`
+
+- ☐ Звірка зі сканом: [[an.02.11 Complete metric spaces#^verify-p100-cauchy|послідовності Коші]], [[an.02.11 Complete metric spaces#^verify-p102-thm41|теорема 41 («теорема 29»)]], [[an.02.11 Complete metric spaces#^verify-p101-complete|теореми 42–44]], [[an.02.11 Complete metric spaces#^verify-p104-thm45|теорема 45]], [[an.02.11 Complete metric spaces#^verify-p106-riesz|теорема Рісса («наслідок 2 теореми 41»)]], [[an.02.11 Complete metric spaces#^verify-terms-completeness|терміни]].
+- ☐ [[an.02.11 Complete metric spaces#^thm-extension|Теорема 45]], крок 4: «змішана» послідовність і чому дві границі збігаються.
+- ☐ [[an.02.11 Complete metric spaces#^thm-riesz|Теорема Рісса]], крок 4: $M+\mathcal V\supset M+2\mathcal V$ і де використано $M+M=M$.
+- ☐ Задача 4, крок 1: оцінка $2^h-1\le h\ln2\cdot2^h$.
+
+## §02.12 Теорема про нерухому точку
+
+Сторінки скану: с. 107, 108, 109, 110 · `uv run mathkit review an.02.12 --render`
+
+- ☐ Звірка зі сканом: [[an.02.12 Fixed-point theorem#^verify-p108-banach|теорема 46 і (II, 12; 1)–(II, 12; 6)]], [[an.02.12 Fixed-point theorem#^verify-p109-iterate|зауваження 1°, 2°]], [[an.02.12 Fixed-point theorem#^verify-p110-parameter|теорема 46₂, (II, 12; 8)]], [[an.02.12 Fixed-point theorem#^verify-terms-fixed-point|терміни]].
+- ☐ [[an.02.12 Fixed-point theorem#^thm-banach|Теорема 46]], крок 4: сума геометричної прогресії і чому оцінка не залежить від $p$.
+- ☐ [[an.02.12 Fixed-point theorem#^thm-iterate|Зауваження 2°]], крок 3: збіжність $p$ підпослідовностей ⇒ збіжність усієї послідовності.
+- ☐ [[an.02.12 Fixed-point theorem#^counterex-conditions|Контрприклад]] $x+1/x$: $x_n\approx\sqrt{2n}$.
+- ☐ Задача 5, крок 2: індукція для $t^n/n!$.
+
 ## §01.01 Вступ
 
 Сторінки скану: с. 9, 10, 11, 12 · `uv run mathkit review al.01.01 --render`
@@ -144,3 +252,14 @@ tags: [moc, generated]
 - ☐ [[al.01.02 Abelian groups#^prop-subgroup-criterion|Критерій підгрупи]], п. 4: перевір випадок $k=1$.
 - ☐ [[al.01.02 Abelian groups#^thm-subgroups-of-r|Підгрупи ℝ]]: крок 2 (чому $\inf P\in P$ при $a>0$).
 - ☐ Задачі: перевір відповіді $9/12/2$, $y\equiv3x\ (8)$ й індекс 8, $p+3$, $P(f)=\{0\}$, $14/4/4$, 21 значення $n$.
+
+## §01.03 Кільця і поля
+
+Сторінки скану: с. 17, 18, 19, 20, 21, 22 · `uv run mathkit review al.01.03 --render`
+
+- ☐ Звірка зі сканом: [[al.01.03 Rings and fields#^verify-p18-def1|означення 1]], [[al.01.03 Rings and fields#^verify-p18-consequences|наслідки 1)–3)]], [[al.01.03 Rings and fields#^verify-p19-examples|приклади й Якобі]], [[al.01.03 Rings and fields#^verify-p20-field|поле, скорочення, приклад 5]], [[al.01.03 Rings and fields#^verify-p21-subring|підкільця й підполя]], [[al.01.03 Rings and fields#^verify-terms-rings|терміни]].
+- ☐ [[al.01.03 Rings and fields#^prop-ring-consequences|Наслідки]]: жоден крок не використовує асоціативність множення чи одиницю.
+- ☐ [[al.01.03 Rings and fields#^prop-boolean-ring|Булеве кільце]]: перенесення структури через $M\mapsto\chi_M$ — чи переконливо замість перевірки аксіом руками?
+- ☐ [[al.01.03 Rings and fields#^prop-subfield-criterion|Критерій підполя]], крок 4: випадок $b=0$.
+- ☐ Вправа 2 (Ганкель): скорочення з обох боків у некомутативній групі.
+- ☐ Задача 4: КТЛ і перелік восьми ідемпотентів; задача 6: формула Гамільтона–Келі для $2\times2$.

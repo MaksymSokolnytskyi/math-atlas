@@ -6,5 +6,16 @@ import MathAtlas.Analysis.Ch01.Cardinality
 import MathAtlas.Analysis.Ch01.Logic
 import MathAtlas.Analysis.Ch02.MetricSpaces
 import MathAtlas.Analysis.Ch02.OpenClosed
+import MathAtlas.Analysis.Ch02.Continuity
+import MathAtlas.Analysis.Ch02.TopologicalSpaces
+import MathAtlas.Analysis.Ch02.Sequences
+import MathAtlas.Analysis.Ch02.ProductTopology
+import MathAtlas.Analysis.Ch02.Compactness
+import MathAtlas.Analysis.Ch02.CompactContinuity
+import MathAtlas.Analysis.Ch02.Connectedness
+import MathAtlas.Analysis.Ch02.ConnectednessSupplement
+import MathAtlas.Analysis.Ch02.Completeness
+import MathAtlas.Analysis.Ch02.FixedPoint
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
+import MathAtlas.Algebra.Ch01.RingsFields

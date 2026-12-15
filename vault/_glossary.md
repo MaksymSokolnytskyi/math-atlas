@@ -19,24 +19,38 @@ tags: [moc, generated]
 | [[Equivalence relation\|Відношення еквівалентності]] | *Equivalence relation* | Отношение эквивалентности | Relation d'équivalence | def |
 | [[Partial order\|Відношення порядку (частковий порядок)]] | *Partial order* | Отношение порядка | Relation d'ordre | def |
 | [[Map\|Відображення]] | *Map* | Отображение | Application | def |
+| [[Homeomorphism\|Гомеоморфізм]] | *Homeomorphism* | Гомеоморфизм | Homéomorphisme | def |
 | [[Cartesian product\|Декартів добуток]] | *Cartesian product* | Произведение множеств | Produit cartésien | def |
+| [[Zero divisor\|Дільник нуля]] | *Zero divisor* | Делитель нуля | Diviseur de zéro | def |
+| [[Equivalent norms\|Еквівалентні норми]] | *Equivalent norms* | Эквивалентные нормы | Normes équivalentes | thm |
 | [[De Morgan laws\|Закони де Моргана]] | *De Morgan laws* | Законы де Моргана | Lois de De Morgan | thm |
 | [[Closure and interior\|Замикання і внутрішність]] | *Closure and interior* | Замыкание и внутренность | Adhérence et intérieur | def |
 | [[Pullback and pushforward of functions\|Заміна змінних і заміна функції]] | *Pullback and pushforward of functions* | Замена переменных | Changement de variables | def |
+| [[Convergent sequence\|Збіжна послідовність]] | *Convergent sequence* | Сходящаяся последовательность | Suite convergente | def |
+| [[Connected space\|Зв'язний простір]] | *Connected space* | Связное пространство | Espace connexe | def |
 | [[Countable set\|Зліченна множина]] | *Countable set* | Счетное множество | Ensemble dénombrable | def |
 | [[Quantifiers\|Квантори]] | *Quantifiers* | Кванторы | Quantificateurs | def |
+| [[Compact space\|Компактний простір]] | *Compact space* | Компактное пространство | Espace compact | def |
+| [[Ring\|Кільце]] | *Ring* | Кольцо | Anneau | def |
 | [[Left and right inverses\|Ліве й праве обернене]] | *Left and right inverses* | Левое и правое обратное | Inverse à gauche et à droite | thm |
 | [[Metric space\|Метричний простір]] | *Metric space* | Метрическое пространство | Espace métrique | def |
 | [[Power set\|Множина всіх частин]] | *Power set* | Множество всех частей | Ensemble des parties | def |
+| [[Continuous map\|Неперервне відображення]] | *Continuous map* | Непрерывное отображение | Application continue | def |
 | [[Cauchy-Schwarz inequality\|Нерівність Коші — Буняковського — Шварца]] | *Cauchy-Schwarz inequality* | Неравенство Коши — Буняковского — Шварца | Inégalité de Cauchy–Schwarz | thm |
 | [[Norm\|Норма]] | *Norm* | Норма | Norme | def |
 | [[Image and preimage\|Образ і прообраз]] | *Image and preimage* | Образ и прообраз | Image et image réciproque | def |
+| [[Complete metric space\|Повний метричний простір]] | *Complete metric space* | Полное метрическое пространство | Espace métrique complet | def |
+| [[Field\|Поле]] | *Field* | Поле | Corps | def |
 | [[Extended real line\|Пополнена пряма]] | *Extended real line* | Пополненная прямая | Droite achevée | def |
 | [[Cardinality\|Потужність (кардинальне число)]] | *Cardinality* | Мощность (кардинальное число) | Cardinal (puissance) | def |
 | [[Subgroup\|Підгрупа]] | *Subgroup* | Подгруппа | Sous-groupe | def |
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
+| [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
 | [[Cantor's theorem\|Теорема Кантора]] | *Cantor's theorem* | Теорема Кантора | Théorème de Cantor | thm |
 | [[Cantor-Bernstein theorem\|Теорема Кантора–Бернштейна]] | *Cantor-Bernstein theorem* | Теорема Кантора–Бернштейна | Théorème de Cantor–Bernstein | thm |
+| [[Topological vector space\|Топологічний векторний простір]] | *Topological vector space* | Топологическое векторное пространство | Espace vectoriel topologique | def |
+| [[Topological space\|Топологічний простір]] | *Topological space* | Топологическое пространство | Espace topologique | def |
+| [[Product topology\|Топологія добутку]] | *Product topology* | Топологическое произведение | Topologie produit | def |
 | [[Supremum and infimum\|Точна верхня (нижня) грань]] | *Supremum and infimum* | Точная верхняя (нижняя) грань | Borne supérieure (inférieure) | def |
 | [[Quotient vector space\|Фактопростір]] | *Quotient vector space* | Факторпространство | Espace vectoriel quotient | def |
 | [[Quotient set\|Фактормножина]] | *Quotient set* | Фактормножество | Ensemble quotient | thm |
