@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 52 з 52 пунктів.**
+**Відкрито 73 з 73 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -18,6 +18,9 @@ tags: [moc, generated]
 | [[an.01.03 Equivalence relations. Quotient set#Перевірка\|§01.03]] | чернетка | 8 / 8 | с. 17, 18, 19, 20, 21 |
 | [[an.01.04 Order relations#Перевірка\|§01.04]] | чернетка | 8 / 8 | с. 21, 22, 23, 24, 25, 26, 27 |
 | [[an.01.05 Cardinality. Countable sets#Перевірка\|§01.05]] | чернетка | 9 / 9 | с. 27, 28, 29, 30, 31, 32, 33, 34, 35 |
+| [[an.01.06 Some basic notions of logic#Перевірка\|§01.06]] | чернетка | 7 / 7 | с. 36, 37, 38, 39 |
+| [[an.02.01 Metric spaces. Elementary examples#Перевірка\|§02.01]] | чернетка | 7 / 7 | с. 40, 41, 42, 43 |
+| [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#Перевірка\|§02.02]] | чернетка | 7 / 7 | с. 44, 45, 46, 47, 48, 49, 50, 51, 52 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 
@@ -81,6 +84,42 @@ tags: [moc, generated]
 - ☐ [[an.01.05 Cardinality. Countable sets#^cor-continuum-examples|Наслідок 4°]], п. 1: ін'єктивність $f\mapsto f|_{\mathbb Q}$ спирається на неперервність — звір, що Шварц каже саме це.
 - ☐ Задача 1, п. 3: класифікація ланцюгів, особливо точка $0$.
 - ☐ Задача 6, п. 1: чому $P(\frac pq)\ne0$ (мінімальний многочлен).
+
+## §01.06 Деякі основні поняття логіки
+
+Сторінки скану: с. 36, 37, 38, 39 · `uv run mathkit review an.01.06 --render`
+
+- ☐ Звірка зі сканом: [[an.01.06 Some basic notions of logic#^verify-p36-notation|позначення с. 36]], [[an.01.06 Some basic notions of logic#^verify-p36-thm11|теорема 11 і приклад]], [[an.01.06 Some basic notions of logic#^verify-p37-continuity|(I, 6; 1)]], [[an.01.06 Some basic notions of logic#^verify-p37-thm12|теорема 12 і (I, 6; 2)]].
+- ☐ Звірка зі сканом: [[an.01.06 Some basic notions of logic#^verify-p38-uniform|(I, 6; 3), (I, 6; 4) і фраза з $p/10^b$]], [[an.01.06 Some basic notions of logic#^verify-p39-nb|N.B.]], [[an.01.06 Some basic notions of logic#^verify-terms-logic|терміни]].
+- ☐ [[an.01.06 Some basic notions of logic#^thm-contrapositive|Теорема 11]]: чому крок 1 конструктивний, а крок 3 — ні.
+- ☐ [[an.01.06 Some basic notions of logic#^thm-negation|Теорема 12]], крок 1: розшифровка обмеженого квантора $\neg(S\Rightarrow P)\iff S\wedge\neg P$.
+- ☐ [[an.01.06 Some basic notions of logic#^prop-strong-constant|(I, 6; 4)]], крок 3: архімедовість з теореми 2 §4.
+- ☐ Задача 1, крок 2: нижня межа для $x^2$ справді не заважає.
+- ☐ Задача 4, крок 3: чому $]s,s+\frac\eta2[$ без точок $E$ — це дірка.
+
+## §02.01 Метричні простори. Елементарні приклади
+
+Сторінки скану: с. 40, 41, 42, 43 · `uv run mathkit review an.02.01 --render`
+
+- ☐ Звірка зі сканом: [[an.02.01 Metric spaces. Elementary examples#^verify-p40-axioms|(II, 1; 1)]], [[an.02.01 Metric spaces. Elementary examples#^verify-p40-examples|приклади 1°–4°]], [[an.02.01 Metric spaces. Elementary examples#^verify-p41-balls|позначення куль]], [[an.02.01 Metric spaces. Elementary examples#^verify-p42-norm|(II, 1; 4)]].
+- ☐ Звірка зі сканом: [[an.02.01 Metric spaces. Elementary examples#^verify-p43-convex|(II, 1; 7)]], [[an.02.01 Metric spaces. Elementary examples#^verify-p43-cbs|(II, 1; 8)–(II, 1; 10)]], [[an.02.01 Metric spaces. Elementary examples#^verify-terms-metric|терміни]].
+- ☐ [[an.02.01 Metric spaces. Elementary examples#^thm-norm-metric|Норма ⟺ метрика]], крок 4: де саме використано інваріантність щодо зсуву.
+- ☐ [[an.02.01 Metric spaces. Elementary examples#^thm-cauchy-schwarz|КБШ]], крок 2: групування доданків у тотожності Лагранжа.
+- ☐ [[an.02.01 Metric spaces. Elementary examples#^prop-standard-norms|Три норми]], крок 3: перехід від $|x_i+y_i|$ до $|x_i|+|y_i|$ для комплексних чисел.
+- ☐ Задача 2, крок 1: заміна змінної в бета-функції.
+- ☐ Задача 5, крок 2: чому мінімальна відстань лінійного коду — мінімальна вага.
+
+## §02.02 Відкриті й замкнені множини. Околи, внутрішність, межа, замикання, щільність
+
+Сторінки скану: с. 44, 45, 46, 47, 48, 49, 50, 51, 52 · `uv run mathkit review an.02.02 --render`
+
+- ☐ Звірка зі сканом: [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p44-open|означення і виноски с. 44]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p44-axioms|(II, 2; 1)]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p45-closed|(II, 2; 2)]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p46-remarks|зауваження 1°–3°]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p46-nbhd|(II, 2; 3)]].
+- ☐ Звірка зі сканом: [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p48-boundary|теореми 2–3]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p49-closure|теорема 4]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p50-dense|щільність]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p51-subspace|теорема 5]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-p52-thm6|теорема 6]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^verify-terms-open-closed|терміни]].
+- ☐ [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^prop-balls-open|Кулі відкриті]], крок 4: чому для всіх трьох норм $|y_i-x_i|\le\|y-x\|$.
+- ☐ [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^thm-closure|Теорема 4]], крок 1: перехід «найменша замкнена ⊃ A» ⟺ «найбільша відкрита ⊂ ∁A».
+- ☐ [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^thm-subspace|Теорема 5]], крок 4: чому $\mathcal V_1=A_1\cup\mathcal V$ — окіл в $E$.
+- ☐ Задача 1, крок 2: тотожність $kiki=ki$.
+- ☐ Задача 3, крок 4: сума геометричної прогресії.
 
 ## §01.01 Вступ
 

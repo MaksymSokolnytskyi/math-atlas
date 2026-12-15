@@ -3,5 +3,8 @@ import MathAtlas.Analysis.Ch01.Maps
 import MathAtlas.Analysis.Ch01.Equivalence
 import MathAtlas.Analysis.Ch01.Order
 import MathAtlas.Analysis.Ch01.Cardinality
+import MathAtlas.Analysis.Ch01.Logic
+import MathAtlas.Analysis.Ch02.MetricSpaces
+import MathAtlas.Analysis.Ch02.OpenClosed
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
