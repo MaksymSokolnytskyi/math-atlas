@@ -122,6 +122,19 @@ books:
       - {id: evans-pde, file: "Evans - Partial Differential Equations (1998, 1st ed).pdf", pages: 664, text_layer: false, page_offset: null}
 
   # ─────────────────────────────── АЛГЕБРА ──────────────────────────────
+  vinberg:
+    track: algebra
+    role: spine
+    authors: [Э. Б. Винберг]
+    title: Курс алгебры
+    title_en: A Course in Algebra
+    publisher: МЦНМО (электронное издание)
+    year: 2014
+    lang: ru
+    # Текстовий шар є, але цифри — окремим шрифтом (символи U+F639…U+F6DC); формули читати з рендеру.
+    volumes:
+      - {id: vinberg, file: "Vinberg - A Course in Algebra (2014, ru).pdf", pages: 592, text_layer: true, page_offset: 1, toc: toc.yaml}
+
   horn-johnson:
     track: algebra
     role: companion
@@ -148,7 +161,6 @@ books:
 
 # Ще не дістали (порядок = пріоритет):
 wanted:
-  - {track: algebra, title: "Винберг — Курс алгебры", role: spine, note: "хребет треку алгебри — без нього трек не стартує"}
   - {track: algebra, title: "Davey, Priestley — Introduction to Lattices and Order (2nd ed)", role: companion}
   - {track: algebra, title: "Кострикин (ред.) — Сборник задач по алгебре", role: companion}
   - {track: algebra, title: "Aluffi — Algebra: Chapter 0", role: later}

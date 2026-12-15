@@ -41,7 +41,9 @@ def test_shared_page_between_sections():
 
 def test_every_course_node_resolves():
     nodes = course.all_nodes()
-    assert len(nodes) == 63  # 62 § Шварца + додаток про Фур'є
+    assert len(course.load("analysis")) == 63  # 62 § Шварца + додаток про Фур'є
+    assert len(course.load("algebra")) == 74  # 12 глав Вінберга
+    assert len(nodes) == 63 + 74
     for n in nodes.values():
         assert n.sources(), n.id
 

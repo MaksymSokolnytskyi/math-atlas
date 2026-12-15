@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import subprocess
 from collections import Counter
 from dataclasses import dataclass
@@ -92,6 +93,15 @@ def _notes() -> list[Problem]:
             out.append(
                 Problem("warn", note.name, f"лежить не там, де чекає course: {nodes[nid].note}")
             )
+        # Рисунок усередині колаута: тема Olivier's робить абзаци такого колаута сіткою
+        # (див. mathkit.css), і текст розсипається на колонки. Рисунок — окремим рядком після.
+        for k, line in enumerate(note.body.splitlines(), 1):
+            if re.match(r">\s*!\[\[", line):
+                out.append(
+                    Problem(
+                        "warn", note.name, f"р. {k}: рисунок усередині колаута — винеси за нього"
+                    )
+                )
     return out
 
 

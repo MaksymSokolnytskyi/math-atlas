@@ -1,17 +1,164 @@
-# Хребет треку «Алгебра». Порядок і нумерація — за Вінбергом («Курс алгебры»).
+# Хребет треку «Алгебра». Порядок і нумерація — за Вінбергом («Курс алгебры», МЦНМО 2014).
 #
-# ПОРОЖНІЙ, поки немає книги-хребта (див. library/catalog.yaml → wanted).
-# Коли PDF Вінберга з'явиться: переписати його зміст у library/algebra/vinberg/toc.yaml
-# і заповнити chapters так само, як у course/analysis.yaml (id вузлів: al.<глава>.<§>).
+# Вузол = один § (папка у vault/algebra/). id: al.<глава>.<§>. Формат — як у course/analysis.yaml.
+# Параграфи Вінберга короткі (4–14 с.); пунктів змісту немає.
 #
-# Точки зустрічі з аналізом, які варто синхронізувати:
-#   an.01.03–04 (еквівалентність, порядок)  ↔  решітки й порядки (Davey–Priestley)
-#   an.03.01    (афінні простори)           ↔  афінна й лінійна геометрія
-#   an.06.01    (альтернуючі відображення)  ↔  зовнішня алгебра, тензори
+# Точки зустрічі з аналізом (у каскаді — прямі посилання між нотатками):
+#   an.01.03 (фактормножина, фактогрупа)   ↔  al.01.05 (кільця лишків), al.04.05 (суміжні класи)
+#   an.01.04 (порядок)                     ↔  решітки (Davey–Priestley, коли буде)
+#   an.03.01 (афінні простори)             ↔  al.07.01–02
+#   an.06.01 (альтернуючі відображення)    ↔  al.08.04 (алгебра Грассмана)
 
 track: algebra
 title: Алгебра
 order: 2
 id_prefix: al
 spine: vinberg
-chapters: []
+
+chapters:
+
+  - n: 1
+    slug: structures
+    uk: Алгебраїчні структури
+    en: Algebraic structures
+    sections:
+      - {n: 1, slug: intro, uk: "Вступ", en: "Introduction", src: ["vinberg:1.1"], status: drafted}
+      - {n: 2, slug: abelian-groups, uk: "Абелеві групи", en: "Abelian groups", src: ["vinberg:1.2"], status: todo}
+      - {n: 3, slug: rings-fields, uk: "Кільця і поля", en: "Rings and fields", src: ["vinberg:1.3"], status: todo}
+      - {n: 4, slug: complex-numbers, uk: "Поле комплексних чисел", en: "The field of complex numbers", src: ["vinberg:1.4"], status: todo}
+      - {n: 5, slug: residue-rings, uk: "Кільця лишків", en: "Residue rings", src: ["vinberg:1.5"], status: todo}
+      - {n: 6, slug: vector-spaces, uk: "Векторні простори", en: "Vector spaces", src: ["vinberg:1.6"], status: todo}
+      - {n: 7, slug: algebras, uk: "Алгебри", en: "Algebras", src: ["vinberg:1.7"], status: todo}
+      - {n: 8, slug: matrix-algebra, uk: "Алгебра матриць", en: "The matrix algebra", src: ["vinberg:1.8"], status: todo}
+
+  - n: 2
+    slug: linear-algebra
+    uk: Початки лінійної алгебри
+    en: Foundations of linear algebra
+    sections:
+      - {n: 1, slug: linear-systems, uk: "Системи лінійних рівнянь", en: "Systems of linear equations", src: ["vinberg:2.1"], status: todo}
+      - {n: 2, slug: basis-dimension, uk: "Базис і розмірність векторного простору", en: "Basis and dimension of a vector space", src: ["vinberg:2.2"], status: todo}
+      - {n: 3, slug: rank, uk: "Ранг матриці", en: "Rank of a matrix", src: ["vinberg:2.3"], status: todo}
+      - {n: 4, slug: determinants, uk: "Визначники", en: "Determinants", src: ["vinberg:2.4"], status: todo}
+      - {n: 5, slug: determinant-applications, uk: "Деякі застосування визначників", en: "Some applications of determinants", src: ["vinberg:2.5"], status: todo}
+
+  - n: 3
+    slug: polynomials
+    uk: Початки алгебри многочленів
+    en: Foundations of polynomial algebra
+    sections:
+      - {n: 1, slug: polynomial-algebra, uk: "Побудова й основні властивості алгебри многочленів", en: "Construction and basic properties of the polynomial algebra", src: ["vinberg:3.1"], status: todo}
+      - {n: 2, slug: roots, uk: "Загальні властивості коренів многочленів", en: "General properties of polynomial roots", src: ["vinberg:3.2"], status: todo}
+      - {n: 3, slug: fundamental-theorem, uk: "Основна теорема алгебри комплексних чисел", en: "Fundamental theorem of algebra", src: ["vinberg:3.3"], status: todo}
+      - {n: 4, slug: real-roots, uk: "Корені многочленів з дійсними коефіцієнтами", en: "Roots of polynomials with real coefficients", src: ["vinberg:3.4"], status: todo}
+      - {n: 5, slug: euclidean-rings, uk: "Теорія подільності в евклідових кільцях", en: "Divisibility in Euclidean rings", src: ["vinberg:3.5"], status: todo}
+      - {n: 6, slug: rational-polynomials, uk: "Многочлени з раціональними коефіцієнтами", en: "Polynomials with rational coefficients", src: ["vinberg:3.6"], status: todo}
+      - {n: 7, slug: multivariate, uk: "Многочлени від кількох змінних", en: "Polynomials in several variables", src: ["vinberg:3.7"], status: todo}
+      - {n: 8, slug: symmetric-polynomials, uk: "Симетричні многочлени", en: "Symmetric polynomials", src: ["vinberg:3.8"], status: todo}
+      - {n: 9, slug: cubic-equations, uk: "Кубічні рівняння", en: "Cubic equations", src: ["vinberg:3.9"], status: todo}
+      - {n: 10, slug: rational-functions, uk: "Поле раціональних дробів", en: "The field of rational functions", src: ["vinberg:3.10"], status: todo}
+
+  - n: 4
+    slug: group-theory
+    uk: Початки теорії груп
+    en: Foundations of group theory
+    sections:
+      - {n: 1, slug: definition-examples, uk: "Означення й приклади", en: "Definition and examples", src: ["vinberg:4.1"], status: todo}
+      - {n: 2, slug: groups-geometry-physics, uk: "Групи в геометрії й фізиці", en: "Groups in geometry and physics", src: ["vinberg:4.2"], status: todo}
+      - {n: 3, slug: cyclic-groups, uk: "Циклічні групи", en: "Cyclic groups", src: ["vinberg:4.3"], status: todo}
+      - {n: 4, slug: generators, uk: "Системи твірних", en: "Generating sets", src: ["vinberg:4.4"], status: todo}
+      - {n: 5, slug: cosets, uk: "Розбиття на суміжні класи", en: "Partition into cosets", src: ["vinberg:4.5"], status: todo}
+      - {n: 6, slug: homomorphisms, uk: "Гомоморфізми", en: "Homomorphisms", src: ["vinberg:4.6"], status: todo}
+
+  - n: 5
+    slug: vector-spaces
+    uk: Векторні простори
+    en: Vector spaces
+    sections:
+      - {n: 1, slug: subspaces, uk: "Підпростори", en: "Subspaces", src: ["vinberg:5.1"], status: todo}
+      - {n: 2, slug: linear-maps, uk: "Лінійні відображення", en: "Linear maps", src: ["vinberg:5.2"], status: todo}
+      - {n: 3, slug: dual-space, uk: "Спряжений простір", en: "The dual space", src: ["vinberg:5.3"], status: todo}
+      - {n: 4, slug: bilinear-quadratic, uk: "Білінійні й квадратичні функції", en: "Bilinear and quadratic functions", src: ["vinberg:5.4"], status: todo}
+      - {n: 5, slug: euclidean-space, uk: "Евклідів простір", en: "Euclidean space", src: ["vinberg:5.5"], status: todo}
+      - {n: 6, slug: hermitian-spaces, uk: "Ермітові простори", en: "Hermitian spaces", src: ["vinberg:5.6"], status: todo}
+
+  - n: 6
+    slug: linear-operators
+    uk: Лінійні оператори
+    en: Linear operators
+    sections:
+      - {n: 1, slug: operator-matrix, uk: "Матриця лінійного оператора", en: "The matrix of a linear operator", src: ["vinberg:6.1"], status: todo}
+      - {n: 2, slug: eigenvectors, uk: "Власні вектори", en: "Eigenvectors", src: ["vinberg:6.2"], status: todo}
+      - {n: 3, slug: operators-euclidean, uk: "Лінійні оператори й білінійні функції в евклідовому просторі", en: "Linear operators and bilinear functions in Euclidean space", src: ["vinberg:6.3"], status: todo}
+      - {n: 4, slug: jordan-form, uk: "Жорданова форма", en: "Jordan normal form", src: ["vinberg:6.4"], status: todo}
+      - {n: 5, slug: operator-functions, uk: "Функції від лінійного оператора", en: "Functions of a linear operator", src: ["vinberg:6.5"], status: todo}
+
+  - n: 7
+    slug: affine-projective
+    uk: Афінні й проективні простори
+    en: Affine and projective spaces
+    sections:
+      - {n: 1, slug: affine-spaces, uk: "Афінні простори", en: "Affine spaces", src: ["vinberg:7.1"], status: todo}
+      - {n: 2, slug: affine-maps, uk: "Афінні відображення", en: "Affine maps", src: ["vinberg:7.2"], status: todo}
+      - {n: 3, slug: convex-sets, uk: "Опуклі множини", en: "Convex sets", src: ["vinberg:7.3"], status: todo}
+      - {n: 4, slug: euclidean-affine, uk: "Евклідові афінні простори", en: "Euclidean affine spaces", src: ["vinberg:7.4"], status: todo}
+      - {n: 5, slug: quadrics, uk: "Квадрики", en: "Quadrics", src: ["vinberg:7.5"], status: todo}
+      - {n: 6, slug: projective-spaces, uk: "Проективні простори", en: "Projective spaces", src: ["vinberg:7.6"], status: todo}
+
+  - n: 8
+    slug: tensor-algebra
+    uk: Тензорна алгебра
+    en: Tensor algebra
+    sections:
+      - {n: 1, slug: tensor-product, uk: "Тензорний добуток векторних просторів", en: "Tensor product of vector spaces", src: ["vinberg:8.1"], status: todo}
+      - {n: 2, slug: tensor-algebra, uk: "Тензорна алгебра векторного простору", en: "The tensor algebra of a vector space", src: ["vinberg:8.2"], status: todo}
+      - {n: 3, slug: symmetric-algebra, uk: "Симетрична алгебра", en: "The symmetric algebra", src: ["vinberg:8.3"], status: todo}
+      - {n: 4, slug: grassmann-algebra, uk: "Алгебра Грассмана", en: "The Grassmann algebra", src: ["vinberg:8.4"], status: todo}
+
+  - n: 9
+    slug: commutative-algebra
+    uk: Комутативна алгебра
+    en: Commutative algebra
+    sections:
+      - {n: 1, slug: fg-abelian-groups, uk: "Скінченнопороджені абелеві групи", en: "Finitely generated abelian groups", src: ["vinberg:9.1"], status: todo}
+      - {n: 2, slug: ideals-quotient-rings, uk: "Ідеали й факторкільця", en: "Ideals and quotient rings", src: ["vinberg:9.2"], status: todo}
+      - {n: 3, slug: pid-modules, uk: "Модулі над кільцями головних ідеалів", en: "Modules over principal ideal domains", src: ["vinberg:9.3"], status: todo}
+      - {n: 4, slug: noetherian-rings, uk: "Нетерові кільця", en: "Noetherian rings", src: ["vinberg:9.4"], status: todo}
+      - {n: 5, slug: algebraic-extensions, uk: "Алгебраїчні розширення", en: "Algebraic extensions", src: ["vinberg:9.5"], status: todo}
+      - {n: 6, slug: affine-varieties, uk: "Скінченнопороджені алгебри й афінні алгебраїчні многовиди", en: "Finitely generated algebras and affine algebraic varieties", src: ["vinberg:9.6"], status: todo}
+      - {n: 7, slug: factorization, uk: "Розклад на прості множники", en: "Factorization into primes", src: ["vinberg:9.7"], status: todo}
+
+  - n: 10
+    slug: groups
+    uk: Групи
+    en: Groups
+    sections:
+      - {n: 1, slug: direct-semidirect, uk: "Прямі й напівпрямі добутки", en: "Direct and semidirect products", src: ["vinberg:10.1"], status: todo}
+      - {n: 2, slug: commutator, uk: "Комутант", en: "The commutator subgroup", src: ["vinberg:10.2"], status: todo}
+      - {n: 3, slug: actions, uk: "Дії", en: "Group actions", src: ["vinberg:10.3"], status: todo}
+      - {n: 4, slug: sylow, uk: "Теореми Силова", en: "Sylow theorems", src: ["vinberg:10.4"], status: todo}
+      - {n: 5, slug: simple-groups, uk: "Прості групи", en: "Simple groups", src: ["vinberg:10.5"], status: todo}
+      - {n: 6, slug: galois-extensions, uk: "Розширення Галуа", en: "Galois extensions", src: ["vinberg:10.6"], status: todo}
+      - {n: 7, slug: galois-theorem, uk: "Основна теорема теорії Галуа", en: "The fundamental theorem of Galois theory", src: ["vinberg:10.7"], status: todo}
+
+  - n: 11
+    slug: representations
+    uk: Лінійні представлення й асоціативні алгебри
+    en: Linear representations and associative algebras
+    sections:
+      - {n: 1, slug: invariant-subspaces, uk: "Інваріантні підпростори", en: "Invariant subspaces", src: ["vinberg:11.1"], status: todo}
+      - {n: 2, slug: complete-reducibility, uk: "Повна звідність представлень скінченних і компактних груп", en: "Complete reducibility of representations of finite and compact groups", src: ["vinberg:11.2"], status: todo}
+      - {n: 3, slug: associative-algebras, uk: "Скінченновимірні асоціативні алгебри", en: "Finite-dimensional associative algebras", src: ["vinberg:11.3"], status: todo}
+      - {n: 4, slug: finite-group-reps, uk: "Лінійні представлення скінченних груп", en: "Linear representations of finite groups", src: ["vinberg:11.4"], status: todo}
+      - {n: 5, slug: invariants, uk: "Інваріанти", en: "Invariants", src: ["vinberg:11.5"], status: todo}
+      - {n: 6, slug: division-algebras, uk: "Алгебри з діленням", en: "Division algebras", src: ["vinberg:11.6"], status: todo}
+
+  - n: 12
+    slug: lie-groups
+    uk: Групи Лі
+    en: Lie groups
+    sections:
+      - {n: 1, slug: lie-groups, uk: "Означення й найпростіші властивості груп Лі", en: "Definition and basic properties of Lie groups", src: ["vinberg:12.1"], status: todo}
+      - {n: 2, slug: exponential-map, uk: "Експоненційне відображення", en: "The exponential map", src: ["vinberg:12.2"], status: todo}
+      - {n: 3, slug: lie-algebra-adjoint, uk: "Дотична алгебра Лі і приєднане представлення", en: "Tangent Lie algebra and the adjoint representation", src: ["vinberg:12.3"], status: todo}
+      - {n: 4, slug: lie-group-reps, uk: "Лінійні представлення груп Лі", en: "Linear representations of Lie groups", src: ["vinberg:12.4"], status: todo}

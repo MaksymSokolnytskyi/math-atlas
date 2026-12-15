@@ -42,3 +42,12 @@
 /* Рисунки з assets: по центру, не ширші за колонку тексту. */
 .markdown-rendered img[src*="an."],
 .markdown-rendered img[src*="al."] { display: block; margin: 1.2em auto; max-width: 100%; }
+
+/* Тема Olivier's робить сіткою (галереєю) кожен <p> усередині div, де є хоч одна картинка:
+   `.markdown-preview-section div:has(img) p { display: grid }`. Колаут — такий div, тож текст
+   колаута з рисунком розсипається на вузькі колонки. Повертаємо звичайні абзаци; справжні
+   галереї (кілька картинок в одному абзаці) лишаються сіткою. Рисунки й так ставимо поза колаутами
+   (`mathkit check` попереджає). */
+.callout-content p:not(:has(> :is(.image-embed, img) ~ :is(.image-embed, img))) {
+  display: block !important;
+}

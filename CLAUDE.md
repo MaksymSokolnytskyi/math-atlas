@@ -64,9 +64,14 @@ uv run mathkit new an.02.12                # папка + нотатка з vaul
   рендеру + версії бібліотек); `vault/assets/manifest.json` фіксує, з чого зібрано кожен файл.
 - Підписи в LaTeX-сценах Manim — англійською (кирилиця в LaTeX потребує окремих пакетів).
 - Похідні сторінки vault (`_progress`, `_figures`, `_glossary`) руками не правити.
-- Трек «Алгебра» чекає Вінберга (`library/catalog.yaml → wanted`).
-- Lean 4 + mathlib — у `lean/` (elan у `~/.elan`). Файл на параграф `MathAtlas/Analysis/ChNN/<Slug>.lean`,
-  простір імен `Atlas.AnNNSS`; у нотатці — блок `[!lean]` з іменами в бектиках (`check` звіряє їх із файлами).
+- Трек «Алгебра» — за Вінбергом (`vinberg`, вузли `al.NN.SS`): рисунки `figures/algebra/al_<глава>_<slug>.py`,
+  тести `tests/theorems/test_al_<глава>_<§>_<slug>.py`. У PDF є текстовий шар, але цифри набрані
+  окремим шрифтом (U+F639…U+F6DC) — текст для чернетки, формули звіряти з рендером `mathkit pages`.
+  Спільне з аналізом — посиланнями в каскаді (напр. фактормножина an.01.03 ↔ кільця лишків al.01.05).
+- Lean 4 + mathlib — у `lean/` (elan у `~/.elan`). Файл на параграф `MathAtlas/Analysis/ChNN/<Slug>.lean`
+  (алгебра — `MathAtlas/Algebra/ChNN/…`), простір імен `Atlas.AnNNSS` / `Atlas.AlNNSS`; у нотатці — блок `[!lean]` з іменами в бектиках (`check` звіряє їх із файлами).
   Збірка: `cd lean; lake build` (перший раз — `lake exe cache get`).
+- Рисунок — завжди окремим рядком **поза** колаутом (`> ![[…]]` ламає абзаци колаута в темі Olivier's;
+  `check` попереджає).
 - Анімації — анімований WebP (`kind="webp"`): крутиться сам в Obsidian і вдвічі менший за GIF.
   Довгі сцени — Manim у MP4 (`kind="manim"`).

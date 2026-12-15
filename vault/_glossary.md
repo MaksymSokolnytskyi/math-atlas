@@ -11,8 +11,11 @@ tags: [moc, generated]
 
 | Українською | English | Русский | Français | Тип |
 |---|---|---|---|---|
+| [[Isomorphism\|Ізоморфізм]] | *Isomorphism* | Изоморфизм | Isomorphisme | def |
 | [[Injection surjection bijection\|Ін'єкція, сюр'єкція, бієкція]] | *Injection surjection bijection* | Инъекция, сюръекция, биекция | Injection, surjection, bijection | def |
+| [[Algebraic operation\|Алгебраїчна операція]] | *Algebraic operation* | Алгебраическая операция | Loi de composition interne | def |
 | [[Equivalence relation\|Відношення еквівалентності]] | *Equivalence relation* | Отношение эквивалентности | Relation d'équivalence | def |
+| [[Partial order\|Відношення порядку (частковий порядок)]] | *Partial order* | Отношение порядка | Relation d'ordre | def |
 | [[Map\|Відображення]] | *Map* | Отображение | Application | def |
 | [[Cartesian product\|Декартів добуток]] | *Cartesian product* | Произведение множеств | Produit cartésien | def |
 | [[De Morgan laws\|Закони де Моргана]] | *De Morgan laws* | Законы де Моргана | Lois de De Morgan | thm |
@@ -20,5 +23,7 @@ tags: [moc, generated]
 | [[Left and right inverses\|Ліве й праве обернене]] | *Left and right inverses* | Левое и правое обратное | Inverse à gauche et à droite | thm |
 | [[Power set\|Множина всіх частин]] | *Power set* | Множество всех частей | Ensemble des parties | def |
 | [[Image and preimage\|Образ і прообраз]] | *Image and preimage* | Образ и прообраз | Image et image réciproque | def |
+| [[Extended real line\|Пополнена пряма]] | *Extended real line* | Пополненная прямая | Droite achevée | def |
+| [[Supremum and infimum\|Точна верхня (нижня) грань]] | *Supremum and infimum* | Точная верхняя (нижняя) грань | Borne supérieure (inférieure) | def |
 | [[Quotient vector space\|Фактопростір]] | *Quotient vector space* | Факторпространство | Espace vectoriel quotient | def |
 | [[Quotient set\|Фактормножина]] | *Quotient set* | Фактормножество | Ensemble quotient | thm |
