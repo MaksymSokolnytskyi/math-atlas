@@ -26,7 +26,7 @@ chapters:
       - {n: 2, slug: abelian-groups, uk: "Абелеві групи", en: "Abelian groups", src: ["vinberg:1.2"], status: drafted}
       - {n: 3, slug: rings-fields, uk: "Кільця і поля", en: "Rings and fields", src: ["vinberg:1.3"], status: drafted}
       - {n: 4, slug: complex-numbers, uk: "Поле комплексних чисел", en: "The field of complex numbers", src: ["vinberg:1.4"], status: drafted}
-      - {n: 5, slug: residue-rings, uk: "Кільця лишків", en: "Residue rings", src: ["vinberg:1.5"], status: todo}
+      - {n: 5, slug: residue-rings, uk: "Кільця лишків", en: "Residue rings", src: ["vinberg:1.5"], status: drafted}
       - {n: 6, slug: vector-spaces, uk: "Векторні простори", en: "Vector spaces", src: ["vinberg:1.6"], status: todo}
       - {n: 7, slug: algebras, uk: "Алгебри", en: "Algebras", src: ["vinberg:1.7"], status: todo}
       - {n: 8, slug: matrix-algebra, uk: "Алгебра матриць", en: "The matrix algebra", src: ["vinberg:1.8"], status: todo}

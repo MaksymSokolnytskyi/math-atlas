@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 147 з 147 пунктів.**
+**Відкрито 150 з 150 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -39,6 +39,7 @@ tags: [moc, generated]
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
 | [[al.01.04 The field of complex numbers#Перевірка\|§01.04]] | чернетка | 3 / 3 | с. 22, 23, 24, 25, 26, 27, 28 |
+| [[al.01.05 Residue rings#Перевірка\|§01.05]] | чернетка | 3 / 3 | с. 28, 29, 30, 31, 32, 33, 34 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -314,3 +315,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.01.04 The field of complex numbers#^verify-p22-analysis|аналіз, (1)–(4)]], [[al.01.04 The field of complex numbers#^verify-p23-construction|конструкція і спряження]], [[al.01.04 The field of complex numbers#^verify-p25-trig|тригонометрична форма]], [[al.01.04 The field of complex numbers#^verify-p27-axiomatic|аксіоматика]], [[al.01.04 The field of complex numbers#^verify-terms-complex|терміни]].
 - ☐ [[al.01.04 The field of complex numbers#^gap-real-rigid|Доведення зауваження 1]] — крок 3 (щільність $\mathbb Q$) і чи це те, що мав на увазі Вінберг.
 - ☐ [[al.01.04 The field of complex numbers#^gap-two-isomorphisms|Два ізоморфізми]] — формулювання про «дикі» автоморфізми.
+
+## §01.05 Кільця лишків
+
+Сторінки скану: с. 28, 29, 30, 31, 32, 33, 34 · `uv run mathkit review al.01.05 --render`
+
+- ☐ Звірка зі сканом: [[al.01.05 Residue rings#^verify-p28-relations|відношення]], [[al.01.05 Residue rings#^verify-p30-zn|$\mathbb Z_n$, приклади 6–7]], [[al.01.05 Residue rings#^verify-p32-theorem1|теорема 1]], [[al.01.05 Residue rings#^verify-p32-characteristic|характеристика, приклад 8]], [[al.01.05 Residue rings#^verify-terms-residue|терміни]].
+- ☐ Доведення теореми 1, крок 3: лема Евкліда, яку Вінберг використовує неявно.
+- ☐ [[al.01.05 Residue rings#^gap-division-by-k|Ділення на натуральні]] і розбір «чому формула дає всі корені» в прикладі 8.

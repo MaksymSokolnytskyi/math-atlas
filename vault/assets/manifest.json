@@ -713,6 +713,146 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.01.05-crt": {
+    "file": "al.01.05-crt.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "310c49e18854642a",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-pascal": {
+    "file": "al.01.05-pascal.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "08fe0e7db6463701",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-permutation": {
+    "file": "al.01.05-permutation.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1191b8f16199ee10",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-powers": {
+    "file": "al.01.05-powers.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "64b523f51c2b4932",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-quadratic": {
+    "file": "al.01.05-quadratic.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2a139e2888f1dc1f",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-randu": {
+    "file": "al.01.05-randu.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4de5f35c1a3e11cb",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-spiral": {
+    "file": "al.01.05-spiral.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a040d9e0111f0ac1",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-wilson": {
+    "file": "al.01.05-wilson.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8ecffb34f2c39510",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-wrap-anim": {
+    "file": "al.01.05-wrap-anim.webp",
+    "node": "al.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5360864e980060cf",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.05-wraparound": {
+    "file": "al.01.05-wraparound.svg",
+    "node": "al.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "26c61157528e2416",
+    "source": "src/mathkit/figures/algebra/al_01_residue_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

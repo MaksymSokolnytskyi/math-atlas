@@ -24,3 +24,4 @@ import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields
 import MathAtlas.Algebra.Ch01.ComplexNumbers
+import MathAtlas.Algebra.Ch01.ResidueRings
