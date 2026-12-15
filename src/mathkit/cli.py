@@ -142,12 +142,13 @@ def find(
 def build(
     ids: list[str] = typer.Argument(None, help="Які рисунки (за замовчуванням — усі)"),
     force: bool = typer.Option(False, "--force", help="Перезібрати навіть незмінені"),
+    jobs: int = typer.Option(0, "--jobs", "-j", help="Процесів (0 — ядра − 1; 1 — послідовно)"),
 ) -> None:
     """Зібрати рисунки у vault/assets/ (лише ті, чиє джерело змінилось)."""
     from mathkit.figures import SKIPPED
     from mathkit.figures import build as fbuild
 
-    for fid, status in fbuild.build(ids or None, force=force):
+    for fid, status in fbuild.build(ids or None, force=force, jobs=jobs or None):
         typer.echo(f"{status:6} {fid}")
     for module, why in SKIPPED.items():
         typer.echo(f"skip   {module}: {why}")

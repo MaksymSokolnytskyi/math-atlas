@@ -34,8 +34,13 @@ def _ranks(r: Relation) -> dict:
     return rank
 
 
+def _stable(x) -> str:
+    """Ключ сортування, що не залежить від PYTHONHASHSEED (repr множини — залежить)."""
+    return str(sorted(map(_stable, x))) if isinstance(x, frozenset | set) else repr(x)
+
+
 def _hasse(ax, r: Relation, pos: dict, label=str, hi=(), bad=None, color=INK, size=11):
-    for a, b in order.covers(r):
+    for a, b in sorted(order.covers(r), key=lambda e: (_stable(e[0]), _stable(e[1]))):
         ax.plot(*zip(pos[a], pos[b], strict=True), color=FAINT, lw=1.1, zorder=1)
     for x, (px, py) in pos.items():
         c = RUST if x in hi else color
