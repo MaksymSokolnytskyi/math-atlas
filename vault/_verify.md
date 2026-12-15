@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 126 з 126 пунктів.**
+**Відкрито 147 з 147 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -31,9 +31,14 @@ tags: [moc, generated]
 | [[an.02.10 Supplement general topology of connected spaces#Перевірка\|§02.10]] | чернетка | 5 / 5 | с. 92, 93, 94, 95, 96, 97, 98, 99, 100 |
 | [[an.02.11 Complete metric spaces#Перевірка\|§02.11]] | чернетка | 4 / 4 | с. 100, 101, 102, 103, 104, 105, 106, 107 |
 | [[an.02.12 Fixed-point theorem#Перевірка\|§02.12]] | чернетка | 5 / 5 | с. 107, 108, 109, 110 |
+| [[an.02.13 Normed vector spaces and Banach spaces#Перевірка\|§02.13]] | чернетка | 5 / 5 | с. 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128 |
+| [[an.02.14 Series in normed spaces#Перевірка\|§02.14]] | чернетка | 5 / 5 | с. 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146 |
+| [[an.02.15 Common function spaces. Pointwise and uniform convergence#Перевірка\|§02.15]] | чернетка | 4 / 4 | с. 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162 |
+| [[an.02.16 Infinite products of numbers and functions#Перевірка\|§02.16]] | чернетка | 4 / 4 | с. 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
+| [[al.01.04 The field of complex numbers#Перевірка\|§01.04]] | чернетка | 3 / 3 | с. 22, 23, 24, 25, 26, 27, 28 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -229,6 +234,44 @@ tags: [moc, generated]
 - ☐ [[an.02.12 Fixed-point theorem#^counterex-conditions|Контрприклад]] $x+1/x$: $x_n\approx\sqrt{2n}$.
 - ☐ Задача 5, крок 2: індукція для $t^n/n!$.
 
+## §02.13 Нормовані векторні простори і банахові простори
+
+Сторінки скану: с. 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128 · `uv run mathkit review an.02.13 --render`
+
+- ☐ Звірка зі сканом: [[an.02.13 Normed vector spaces and Banach spaces#^verify-p112-thm47|теорема 47]], [[an.02.13 Normed vector spaces and Banach spaces#^verify-p114-norm|норма оператора]], [[an.02.13 Normed vector spaces and Banach spaces#^verify-p116-thm49|теорема 49]], [[an.02.13 Normed vector spaces and Banach spaces#^verify-p117-thm50|теорема 50]], [[an.02.13 Normed vector spaces and Banach spaces#^verify-p120-thm51|теорема 51]], [[an.02.13 Normed vector spaces and Banach spaces#^verify-p124-bilinear|теорема 52 і (II, 13; 39)]], [[an.02.13 Normed vector spaces and Banach spaces#^verify-p126-thm54|теорема 54]], [[an.02.13 Normed vector spaces and Banach spaces#^verify-p127-algebras|алгебри]], [[an.02.13 Normed vector spaces and Banach spaces#^verify-terms-normed|терміни]].
+- ☐ Ймовірна друкарська помилка в (II, 13; 39): $\|(\vec x,\vec y)\|$ замість $\|u(\vec x,\vec y)\|$.
+- ☐ [[an.02.13 Normed vector spaces and Banach spaces#^gap-a-zero|Пропуск]] при $a=0$ у теоремі 52 і [[an.02.13 Normed vector spaces and Banach spaces#^gap-composition-norm|доведення]] норми композиції через Гана–Банаха.
+- ☐ Задача 2, крок 3: чому з $\varphi(f)=1$ випливає $f=\pm1$ на половинах.
+- ☐ Задача 3, крок 1: формула ядра $V^n$.
+
+## §02.14 Ряди в нормованих просторах
+
+Сторінки скану: с. 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146 · `uv run mathkit review an.02.14 --render`
+
+- ☐ Звірка зі сканом: [[an.02.14 Series in normed spaces#^verify-p129-absolute|теореми 55–56]], [[an.02.14 Series in normed spaces#^verify-p131-unconditional|теореми 57–58]], [[an.02.14 Series in normed spaces#^verify-p134-blocks|теорема 59]], [[an.02.14 Series in normed spaces#^verify-p137-bilinear|теореми 60–61]], [[an.02.14 Series in normed spaces#^verify-p140-neumann|теорема 62]], [[an.02.14 Series in normed spaces#^verify-p143-abel|теорема 63]], [[an.02.14 Series in normed spaces#^verify-terms-series|терміни]].
+- ☐ Дві ймовірні друкарські помилки: $j\in I$ замість $j\in J$ у теоремі 61; $(I-v)^{-1}$ замість $(I+v)^{-1}$ на с. 141.
+- ☐ [[an.02.14 Series in normed spaces#^gap-thm58|Доведення теореми 58]] (крок 2–3: побудова «поганої» нумерації).
+- ☐ [[an.02.14 Series in normed spaces#^gap-blocks-general|Загальний випадок теореми 59]] через критерій Коші для мереж.
+- ☐ Задача 1, крок 2: асимптотика $\sum_{k<n}\frac1{2k+1}$.
+
+## §02.15 Найуживаніші функціональні простори. Поточкова і рівномірна збіжність
+
+Сторінки скану: с. 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162 · `uv run mathkit review an.02.15 --render`
+
+- ☐ Звірка зі сканом: [[an.02.15 Common function spaces. Pointwise and uniform convergence#^verify-p148-thm64|теорема 64]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^verify-p150-convergence|поточкова і рівномірна]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^verify-p155-thm65|теорема 65 і наслідки]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^verify-p157-counterexamples|контрприклади]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^verify-p158-thm66|теорема 66]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^verify-p161-thm67|теорема 67]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^verify-terms-function-spaces|терміни]].
+- ☐ Ймовірна друкарська помилка на с. 153: $(x-n^2)$ замість $(x-n)^2$; відсутній номер (II, 15; 25).
+- ☐ [[an.02.15 Common function spaces. Pointwise and uniform convergence#^gap-L-closed|Замкненість $\mathcal L(E;F)$ у $(F^{E_0})_b$]] (крок 2: адитивність продовження).
+- ☐ Вправа 1: контрприклад «без компактності» до теореми Діні.
+
+## §02.16 Нескінченні добутки чисел і функцій
+
+Сторінки скану: с. 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173 · `uv run mathkit review an.02.16 --render`
+
+- ☐ Звірка зі сканом: [[an.02.16 Infinite products of numbers and functions#^verify-p163-cauchy|означення й критерій Коші]], [[an.02.16 Infinite products of numbers and functions#^verify-p165-log|теореми 69–70]], [[an.02.16 Infinite products of numbers and functions#^verify-p168-functions|добутки функцій]], [[an.02.16 Infinite products of numbers and functions#^verify-p169-zeta|ζ, теореми 71–72]], [[an.02.16 Infinite products of numbers and functions#^verify-terms-products|терміни]].
+- ☐ Ймовірна неточність на с. 168: $\Pi(x)$ замість $|\Pi(x)|$ в оцінці $0<a\le\Pi(x)\le b$.
+- ☐ [[an.02.16 Infinite products of numbers and functions#^gap-eta-zeros|Нулі знаменника в (II, 16; 19)]] — чи згоден, що Шварц їх обходить.
+- ☐ Теорема 71 до добутку $G$: моя перевірка умови теореми 70 через $|p^{-s}/(1-p^{-s})|\le p^{-\sigma}/(1-2^{-\sigma})$ (у Шварца — одним реченням).
+
 ## §01.01 Вступ
 
 Сторінки скану: с. 9, 10, 11, 12 · `uv run mathkit review al.01.01 --render`
@@ -263,3 +306,11 @@ tags: [moc, generated]
 - ☐ [[al.01.03 Rings and fields#^prop-subfield-criterion|Критерій підполя]], крок 4: випадок $b=0$.
 - ☐ Вправа 2 (Ганкель): скорочення з обох боків у некомутативній групі.
 - ☐ Задача 4: КТЛ і перелік восьми ідемпотентів; задача 6: формула Гамільтона–Келі для $2\times2$.
+
+## §01.04 Поле комплексних чисел
+
+Сторінки скану: с. 22, 23, 24, 25, 26, 27, 28 · `uv run mathkit review al.01.04 --render`
+
+- ☐ Звірка зі сканом: [[al.01.04 The field of complex numbers#^verify-p22-analysis|аналіз, (1)–(4)]], [[al.01.04 The field of complex numbers#^verify-p23-construction|конструкція і спряження]], [[al.01.04 The field of complex numbers#^verify-p25-trig|тригонометрична форма]], [[al.01.04 The field of complex numbers#^verify-p27-axiomatic|аксіоматика]], [[al.01.04 The field of complex numbers#^verify-terms-complex|терміни]].
+- ☐ [[al.01.04 The field of complex numbers#^gap-real-rigid|Доведення зауваження 1]] — крок 3 (щільність $\mathbb Q$) і чи це те, що мав на увазі Вінберг.
+- ☐ [[al.01.04 The field of complex numbers#^gap-two-isomorphisms|Два ізоморфізми]] — формулювання про «дикі» автоморфізми.

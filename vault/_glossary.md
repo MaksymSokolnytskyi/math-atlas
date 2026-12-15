@@ -15,6 +15,8 @@ tags: [moc, generated]
 | [[Injection surjection bijection\|Ін'єкція, сюр'єкція, бієкція]] | *Injection surjection bijection* | Инъекция, сюръекция, биекция | Injection, surjection, bijection | def |
 | [[Abelian group\|Абелева група]] | *Abelian group* | Абелева группа | Groupe abélien | def |
 | [[Algebraic operation\|Алгебраїчна операція]] | *Algebraic operation* | Алгебраическая операция | Loi de composition interne | def |
+| [[Banach space\|Банахів простір]] | *Banach space* | Банахово пространство | Espace de Banach | def |
+| [[Unconditional convergence\|Безумовна збіжність]] | *Unconditional convergence* | Безусловная сходимость | Convergence commutative | def |
 | [[Open and closed sets\|Відкриті й замкнені множини]] | *Open and closed sets* | Открытые и замкнутые множества | Ouverts et fermés | def |
 | [[Equivalence relation\|Відношення еквівалентності]] | *Equivalence relation* | Отношение эквивалентности | Relation d'équivalence | def |
 | [[Partial order\|Відношення порядку (частковий порядок)]] | *Partial order* | Отношение порядка | Relation d'ordre | def |
@@ -37,13 +39,16 @@ tags: [moc, generated]
 | [[Power set\|Множина всіх частин]] | *Power set* | Множество всех частей | Ensemble des parties | def |
 | [[Continuous map\|Неперервне відображення]] | *Continuous map* | Непрерывное отображение | Application continue | def |
 | [[Cauchy-Schwarz inequality\|Нерівність Коші — Буняковського — Шварца]] | *Cauchy-Schwarz inequality* | Неравенство Коши — Буняковского — Шварца | Inégalité de Cauchy–Schwarz | thm |
+| [[Infinite product\|Нескінченний добуток]] | *Infinite product* | Бесконечное произведение | Produit infini | def |
 | [[Norm\|Норма]] | *Norm* | Норма | Norme | def |
+| [[Bounded linear operator\|Обмежений лінійний оператор]] | *Bounded linear operator* | Линейное непрерывное отображение | Application linéaire continue | def |
 | [[Image and preimage\|Образ і прообраз]] | *Image and preimage* | Образ и прообраз | Image et image réciproque | def |
 | [[Complete metric space\|Повний метричний простір]] | *Complete metric space* | Полное метрическое пространство | Espace métrique complet | def |
 | [[Field\|Поле]] | *Field* | Поле | Corps | def |
 | [[Extended real line\|Пополнена пряма]] | *Extended real line* | Пополненная прямая | Droite achevée | def |
 | [[Cardinality\|Потужність (кардинальне число)]] | *Cardinality* | Мощность (кардинальное число) | Cardinal (puissance) | def |
 | [[Subgroup\|Підгрупа]] | *Subgroup* | Подгруппа | Sous-groupe | def |
+| [[Uniform convergence\|Рівномірна збіжність]] | *Uniform convergence* | Равномерная сходимость | Convergence uniforme | def |
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
 | [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
 | [[Cantor's theorem\|Теорема Кантора]] | *Cantor's theorem* | Теорема Кантора | Théorème de Cantor | thm |

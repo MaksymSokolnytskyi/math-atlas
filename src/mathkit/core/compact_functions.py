@@ -57,21 +57,32 @@ def min_modulus_radius(coeffs: list[complex]) -> float:
 def descent_step(coeffs: list[complex], z0: complex) -> tuple[complex, int]:
     """Крок з доведення теореми 30: k — перший ненульовий c_k (k ≥ 1); напрям такий, що
     c_k (z − z0)^k протилежне до P(z0); ρ зменшуємо вдвічі, поки |P(z1)| ≤ |P(z0)| − ½|c_k|ρ^k
-    (так буде для малих ρ — (II, 8; 4–6)). Повертає (z1, k)."""
+    (так буде для малих ρ — (II, 8; 4–6)). Повертає (z1, k).
+
+    Чисельна поправка: біля критичної точки c_k може бути ненульовим, але таким малим, що гарантоване
+    спадання ½|c_k|ρ^k тоне в округленні й ітерація стоїть. Тоді беремо наступне k — доведення
+    працює для будь-якого k з c_k ≠ 0, перше ненульове воно бере лише для визначеності."""
     c = taylor_at(coeffs, z0)
     p0 = c[0]
     scale = max(1.0, abs(p0))
-    k = next(j for j in range(1, len(c)) if abs(c[j]) > 1e-9 * scale)
-    ck = c[k]
-    phase = (-p0 / abs(p0)) / (ck / abs(ck))  # e^{ikθ}
-    direction = np.exp(1j * np.angle(phase) / k)
-    rho = (abs(p0) / abs(ck)) ** (1 / k)
     p = Polynomial(coeffs)
-    while True:
-        z1 = z0 + rho * direction
-        if abs(p(z1)) <= abs(p0) - 0.5 * abs(ck) * rho**k:
+    best: tuple[complex, int] | None = None
+    for k in (j for j in range(1, len(c)) if abs(c[j]) > 1e-9 * scale):
+        ck = c[k]
+        phase = (-p0 / abs(p0)) / (ck / abs(ck))  # e^{ikθ}
+        direction = np.exp(1j * np.angle(phase) / k)
+        rho = (abs(p0) / abs(ck)) ** (1 / k)
+        while True:
+            z1 = z0 + rho * direction
+            if abs(p(z1)) <= abs(p0) - 0.5 * abs(ck) * rho**k:
+                break
+            rho /= 2
+        if best is None or abs(p(z1)) < abs(p(best[0])):
+            best = (complex(z1), k)
+        if abs(p(z1)) < abs(p0) * (1 - 1e-9):  # помітне спадання — досить
             return complex(z1), k
-        rho /= 2
+    assert best is not None
+    return best
 
 
 def descent_path(coeffs: list[complex], z0: complex, steps: int) -> list[complex]:

@@ -45,10 +45,10 @@ chapters:
       - {n: 10, slug: connectedness-supplement, uk: "Доповнення: загальна топологія зв'язних просторів", en: "Supplement: general topology of connected spaces", src: ["schwartz-1:2.10"], status: drafted}
       - {n: 11, slug: completeness, uk: "Повні метричні простори", en: "Complete metric spaces", src: ["schwartz-1:2.11"], status: drafted}
       - {n: 12, slug: fixed-point, uk: "Теорема про нерухому точку", en: "Fixed-point theorem", src: ["schwartz-1:2.12"], status: drafted}
-      - {n: 13, slug: normed-banach, uk: "Нормовані векторні простори і банахові простори", en: "Normed vector spaces and Banach spaces", src: ["schwartz-1:2.13"], status: todo}
-      - {n: 14, slug: series-normed, uk: "Ряди в нормованих просторах", en: "Series in normed spaces", src: ["schwartz-1:2.14"], status: todo}
-      - {n: 15, slug: function-spaces, uk: "Найуживаніші функціональні простори. Поточкова і рівномірна збіжність", en: "Common function spaces. Pointwise and uniform convergence", src: ["schwartz-1:2.15"], status: todo}
-      - {n: 16, slug: infinite-products, uk: "Нескінченні добутки чисел і функцій", en: "Infinite products of numbers and functions", src: ["schwartz-1:2.16"], status: todo}
+      - {n: 13, slug: normed-banach, uk: "Нормовані векторні простори і банахові простори", en: "Normed vector spaces and Banach spaces", src: ["schwartz-1:2.13"], status: drafted}
+      - {n: 14, slug: series-normed, uk: "Ряди в нормованих просторах", en: "Series in normed spaces", src: ["schwartz-1:2.14"], status: drafted}
+      - {n: 15, slug: function-spaces, uk: "Найуживаніші функціональні простори. Поточкова і рівномірна збіжність", en: "Common function spaces. Pointwise and uniform convergence", src: ["schwartz-1:2.15"], status: drafted}
+      - {n: 16, slug: infinite-products, uk: "Нескінченні добутки чисел і функцій", en: "Infinite products of numbers and functions", src: ["schwartz-1:2.16"], status: drafted}
 
   - n: 3
     slug: differential-calculus
