@@ -22,8 +22,8 @@ aliases: [Алгебраїчна операція, операція, алгеб�
 
 ## Де зустрічається
 
-- Вінберг, [[01.01 Introduction#^def-operation|§01.01]] (с. 9–12): означення, приклади, «довільні» операції.
-- Шварц, гл. I: $\cup$, $\cap$ на $\mathfrak P(E)$ ([[01.01 Sets. Elementary operations|§01.01]]), композиція ([[01.02 Maps. Functions#^thm-composition-props|§01.02]]), фактогрупа ([[01.03 Equivalence relations. Quotient set#^thm-quotient-group|§01.03]]) — без окремого означення операції.
+- Вінберг, [[al.01.01 Introduction#^def-operation|§01.01]] (с. 9–12): означення, приклади, «довільні» операції.
+- Шварц, гл. I: $\cup$, $\cap$ на $\mathfrak P(E)$ ([[an.01.01 Sets. Elementary operations|§01.01]]), композиція ([[an.01.02 Maps. Functions#^thm-composition-props|§01.02]]), фактогрупа ([[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group|§01.03]]) — без окремого означення операції.
 
 ## Пов'язане
 

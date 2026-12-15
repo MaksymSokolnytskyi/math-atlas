@@ -120,6 +120,51 @@ def cascade() -> Path:
         return _write("_cascade.md", "\n".join(lines) + "\n")
     nodes = course.all_nodes()
     by_note: dict[str, list[str]] = {}
+    for k in g.order:
+        by_note.setdefault(g.statements[k].note, []).append(k)
+
+    def sid(k: str) -> str:
+        s = g.statements[k]
+        return _mid(f"{g.node_of.get(s.note) or s.note}_{s.label}")
+
+    def heading(note: str) -> str:
+        nid = g.node_of.get(note, "")
+        return f"{nid} {nodes[nid].uk}" if nid in nodes else note
+
+    lines += ["```mermaid", "flowchart TB"]
+    for note, keys in by_note.items():
+        lines.append(f'  subgraph {_mid(g.node_of.get(note) or note)}["{heading(note)}"]')
+        for k in keys:
+            s = g.statements[k]
+            lines.append(f'    {sid(k)}["{KIND_LABEL[s.kind]}: {s.short}"]:::{s.kind}')
+        lines.append("  end")
+    for k in g.order:
+        for d in g.deps(k):
+            lines.append(f"  {sid(d)} --> {sid(k)}")
+    lines += [
+        "  classDef axiom fill:#f3ead7,stroke:#b08a2e",
+        "  classDef def fill:#e6eef6,stroke:#2f5d8a",
+        "  classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px",
+        "  classDef lemma fill:#ececec,stroke:#2b2b2b",
+        "  classDef prop fill:#ececec,stroke:#2b2b2b",
+        "  classDef cor fill:#f4f4f4,stroke:#2b2b2b",
+        "```",
+    ]
+
+    def link(k: str) -> str:
+        s = g.statements[k]
+        return f"[[{s.note}#^{s.label}\\|{s.short}]]"
+
+    for note, keys in by_note.items():
+        lines += ["", f"## [[{note}\\|{heading(note)}]]", "",
+                  "| Твердження | Тип | Спирається на | Використовується в |", "|---|---|---|---|"]  # fmt: skip
+        for k in keys:
+            deps = ", ".join(link(d) for d in g.deps(k)) or "—"
+            used = ", ".join(link(u) for u in g.used_by(k)) or "—"
+            lines.append(f"| {link(k)} | {KIND_LABEL[g.statements[k].kind]} | {deps} | {used} |")
+    return _write("_cascade.md", "\n".join(lines) + "\n")
+    nodes = course.all_nodes()
+    by_note: dict[str, list[str]] = {}
     for label in g.order:
         by_note.setdefault(g.statements[label].note, []).append(label)
 

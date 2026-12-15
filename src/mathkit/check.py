@@ -110,14 +110,13 @@ def _refs() -> list[Problem]:
     g = refs.graph()
     index = refs.label_index()
     for label, note in g.duplicates:
-        out.append(
-            Problem("error", note, f"мітка ^{label} повторюється — мітки глобально унікальні")
-        )
+        out.append(Problem("error", note, f"мітка ^{label} повторюється в цій нотатці"))
     for r in g.refs:
         if r.target_note not in g.note_names:
             out.append(Problem("error", r.note, f"р. {r.line}: немає нотатки '{r.target_note}'"))
-        elif index.get(r.label) != r.target_note:
-            where = f" (вона в '{index[r.label]}')" if r.label in index else ""
+        elif r.label not in index.get(r.target_note, set()):
+            elsewhere = sorted(n for n, labels in index.items() if r.label in labels)
+            where = f" (є в: {', '.join(elsewhere)})" if elsewhere else ""
             out.append(
                 Problem(
                     "error", r.note, f"р. {r.line}: у '{r.target_note}' немає ^{r.label}{where}"
@@ -127,16 +126,21 @@ def _refs() -> list[Problem]:
         out.append(Problem("warn", note, f"р. {line}: [!{kind}] без мітки ^{refs.PREFIX[kind]}-…"))
     for cyc in g.cycles():
         out.append(Problem("error", cyc[0], "цикл залежностей: " + " → ".join(cyc)))
+    # «Посилання вперед» має сенс лише всередині треку: там порядок повний (порядок книги).
+    # Між треками порядку немає — аналіз може спиратися на алгебру і навпаки; від хаосу
+    # береже лише перевірка циклів вище.
     position = {nid: k for k, nid in enumerate(course.all_nodes())}
-    for label in g.order:
-        s = g.statements[label]
+    for k in g.order:
+        s = g.statements[k]
         here = position.get(g.node_of.get(s.note, ""), -1)
-        for d in g.deps(label):
+        for d in g.deps(k):
+            if g.track_of(d) != g.track_of(k):
+                continue
             there = position.get(g.node_of.get(g.statements[d].note, ""), -1)
             if there > here:
                 out.append(
                     Problem(
-                        "warn", s.note, f"^{label} спирається на пізніше ^{d} (посилання вперед)"
+                        "warn", s.note, f"^{s.label} спирається на пізніше {d} (посилання вперед)"
                     )
                 )
     return out

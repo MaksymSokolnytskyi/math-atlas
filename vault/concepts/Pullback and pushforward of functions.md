@@ -17,7 +17,7 @@ aliases: [Заміна змінних, перенесення функції, pu
 
 ## Де зустрічається
 
-- Шварц, [[01.02 Maps. Functions|§01.02]] (с. 16–17); т. 2, гл. VI — перенесення диференціальних форм, $\int_{u(D)}\omega=\int_D u^*\omega$.
+- Шварц, [[an.01.02 Maps. Functions|§01.02]] (с. 16–17); т. 2, гл. VI — перенесення диференціальних форм, $\int_{u(D)}\omega=\int_D u^*\omega$.
 - Гл. IV — образ міри (pushforward мір).
 - ML: reparametrization trick (pullback), генератор як pushforward розподілу.
 - Код: `mathkit.core.finite_maps.pullback`, `pushforward`; тест `test_pullback_is_contravariant`.

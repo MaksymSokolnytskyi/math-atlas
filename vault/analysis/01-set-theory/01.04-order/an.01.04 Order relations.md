@@ -8,7 +8,7 @@ tags: [section]
 
 # §01.04 Відношення порядку
 
-*Order relations* · 1. Теорія множин · [[_progress|прогрес]] · [[_cascade|каскад]] · назад: [[01.03 Equivalence relations. Quotient set|§01.03]]
+*Order relations* · 1. Теорія множин · [[_progress|прогрес]] · [[_cascade|каскад]] · назад: [[an.01.03 Equivalence relations. Quotient set|§01.03]]
 
 Джерело: Шварц, т. 1, с. 21–27. Сторінки: `uv run mathkit section an.01.04 --render`.
 
@@ -17,7 +17,7 @@ tags: [section]
 
 ## Навіщо цей розділ
 
-Половина аналізу — це нерівності. Границі, неперервність, збіжність, оцінки похибок — усе це речення з $\le$. Шварц робить крок назад і питає: що таке $\le$ сам по собі, без чисел? Відповідь — **відношення порядку**: частина $E\times E$, як і еквівалентність з [[01.03 Equivalence relations. Quotient set|§01.03]], але з іншою третьою аксіомою. Замість симетричності — антисиметричність: якщо $x$ попереду $y$ і $y$ попереду $x$, то це одна точка.
+Половина аналізу — це нерівності. Границі, неперервність, збіжність, оцінки похибок — усе це речення з $\le$. Шварц робить крок назад і питає: що таке $\le$ сам по собі, без чисел? Відповідь — **відношення порядку**: частина $E\times E$, як і еквівалентність з [[an.01.03 Equivalence relations. Quotient set|§01.03]], але з іншою третьою аксіомою. Замість симетричності — антисиметричність: якщо $x$ попереду $y$ і $y$ попереду $x$, то це одна точка.
 
 Друга половина параграфа — **точна верхня грань**. Це найважливіше поняття глави для всього подальшого: норма $\|f\|_\infty=\sup|f|$, верхня й нижня границі послідовності, міра як sup сум, відстань від точки до множини, $\limsup$ у теоремі Коші–Адамара — усе це sup. А теорема 2 про існування sup у $\mathbb R$ — та сама **повнота дійсних чисел**, без якої не працює жодна теорема існування гл. II (Больцано–Коші, компактність, нерухома точка).
 
@@ -27,7 +27,7 @@ tags: [section]
 
 ### Аксіоми порядку (с. 21) · *Order axioms* → [[Partial order]]
 
-Порядок — це знову бінарне відношення, тобто частина $R\subset E\times E$ ([[01.03 Equivalence relations. Quotient set#^def-relation|§01.03]]). Дві аксіоми з трьох збігаються з аксіомами еквівалентності, а третя — протилежна за духом.
+Порядок — це знову бінарне відношення, тобто частина $R\subset E\times E$ ([[an.01.03 Equivalence relations. Quotient set#^def-relation|§01.03]]). Дві аксіоми з трьох збігаються з аксіомами еквівалентності, а третя — протилежна за духом.
 
 > [!def] Відношення порядку · (I, 4; 1) · *Order relation (partial order)* → [[Partial order]]
 > Бінарне відношення $\le$ на $E$ — **відношення порядку**, якщо:
@@ -37,7 +37,7 @@ tags: [section]
 >
 > Пишуть $x\le y$ («$x$ передує $y$»), $y\ge x$ («$y$ іде за $x$»); $x<y$ означає $x\le y$ і $x\ne y$ («строго передує»). $(E,\le)$ — **впорядкована множина** (*ordered set, poset*).
 >
-> *Спирається на:* [[01.03 Equivalence relations. Quotient set#^def-relation|бінарне відношення]]
+> *Спирається на:* [[an.01.03 Equivalence relations. Quotient set#^def-relation|бінарне відношення]]
 
 ^def-order
 
@@ -232,14 +232,14 @@ tags: [section]
 > [!prop] sup і inf у 𝔓(F) · с. 24
 > Для будь-якої сім'ї $\mathcal S\subset\mathfrak P(F)$: $\sup\mathcal S=\bigcup\mathcal S$, $\inf\mathcal S=\bigcap\mathcal S$. Для порожньої сім'ї — $\varnothing$ і $F$.
 >
-> *Спирається на:* [[01.01 Sets. Elementary operations#^def-union-intersection|об'єднання й перетин]] · [[#^def-supremum|sup]]
+> *Спирається на:* [[an.01.01 Sets. Elementary operations#^def-union-intersection|об'єднання й перетин]] · [[#^def-supremum|sup]]
 
 ^prop-powerset-lattice
 
 > [!proof]- Доведення
-> 1. $\bigcup\mathcal S$ — мажоранта: кожна $X\in\mathcal S$ лежить в об'єднанні — *[[01.01 Sets. Elementary operations#^def-union-intersection|означення]].*
+> 1. $\bigcup\mathcal S$ — мажоранта: кожна $X\in\mathcal S$ лежить в об'єднанні — *[[an.01.01 Sets. Elementary operations#^def-union-intersection|означення]].*
 > 2. Найменша: якщо $Y\supset X$ для всіх $X\in\mathcal S$, то кожна точка об'єднання лежить у деякому $X$, отже в $Y$, тобто $\bigcup\mathcal S\subset Y$.
-> 3. Для inf — те саме з перетином. Для $\mathcal S=\varnothing$ мажоранта — будь-яка частина, найменша $\varnothing$; мінoранта — будь-яка, найбільша $F$ (домовленість $\bigcap_\varnothing=F$ з [[01.01 Sets. Elementary operations#^thm-de-morgan|§01.01]]).
+> 3. Для inf — те саме з перетином. Для $\mathcal S=\varnothing$ мажоранта — будь-яка частина, найменша $\varnothing$; мінoранта — будь-яка, найбільша $F$ (домовленість $\bigcap_\varnothing=F$ з [[an.01.01 Sets. Elementary operations#^thm-de-morgan|§01.01]]).
 
 Порядок, у якому **кожна** частина має sup і inf, називають **повною ґраткою** (*complete lattice*). $\mathfrak P(F)$ — головний приклад; $\mathbb R$ — ні (немажоровані частини), а $\overline{\mathbb R}$ — так (див. нижче).
 
@@ -288,7 +288,7 @@ tags: [section]
 > [!def] Зростаюче відображення · (I, 4; 3), (I, 4; 4) · *Increasing (monotone) map*
 > $f:E\to F$ між упорядкованими множинами **зростає**, якщо $x\le y\Rightarrow f(x)\le f(y)$, і **строго зростає**, якщо $x<y\Rightarrow f(x)<f(y)$. Аналогічно — **спадає** й **строго спадає** (нерівність у $F$ обертається).
 >
-> *Спирається на:* [[#^def-order|порядок]] · [[01.02 Maps. Functions#^def-map|відображення]]
+> *Спирається на:* [[#^def-order|порядок]] · [[an.01.02 Maps. Functions#^def-map|відображення]]
 
 ^def-monotone
 
@@ -366,21 +366,21 @@ tags: [section]
 > 1. $x\sim y\iff(x\preceq y$ і $y\preceq x)$ — відношення еквівалентності;
 > 2. на $E/{\sim}$ відношення $\dot x\le\dot y\iff x\preceq y$ коректно визначене і є порядком.
 >
-> *Спирається на:* [[01.03 Equivalence relations. Quotient set#^def-equivalence|еквівалентність]] · [[01.03 Equivalence relations. Quotient set#^def-quotient-set|фактормножина]] · [[#^def-order|порядок]]
+> *Спирається на:* [[an.01.03 Equivalence relations. Quotient set#^def-equivalence|еквівалентність]] · [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set|фактормножина]] · [[#^def-order|порядок]]
 
 ^thm-preorder-quotient
 
 > [!proof]- Доведення
 > 1. **$\sim$ — еквівалентність.** Рефлексивність — *$x\preceq x$.* Симетричність — *означення $\sim$ симетричне за побудовою.* Транзитивність: з $x\preceq y\preceq z$ і $z\preceq y\preceq x$ маємо $x\preceq z$ і $z\preceq x$ — *транзитивність $\preceq$ двічі.*
-> 2. **Коректність.** Нехай $x\sim x'$, $y\sim y'$ і $x\preceq y$. Тоді $x'\preceq x\preceq y\preceq y'$ — *$x'\preceq x$ з $x\sim x'$, $y\preceq y'$ з $y\sim y'$* — тож $x'\preceq y'$ за транзитивністю. Отже, «$\dot x\le\dot y$» не залежить від представників — це рівно умова [[01.03 Equivalence relations. Quotient set#^thm-quotient-universal|переходу до фактора]] для функції двох змінних.
+> 2. **Коректність.** Нехай $x\sim x'$, $y\sim y'$ і $x\preceq y$. Тоді $x'\preceq x\preceq y\preceq y'$ — *$x'\preceq x$ з $x\sim x'$, $y\preceq y'$ з $y\sim y'$* — тож $x'\preceq y'$ за транзитивністю. Отже, «$\dot x\le\dot y$» не залежить від представників — це рівно умова [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal|переходу до фактора]] для функції двох змінних.
 > 3. **Рефлексивність і транзитивність** на класах — *успадковуються від $\preceq$ через п. 2.*
-> 4. **Антисиметричність.** $\dot x\le\dot y$ і $\dot y\le\dot x$ означає $x\preceq y\preceq x$, тобто $x\sim y$, тобто $\dot x=\dot y$ — *[[01.03 Equivalence relations. Quotient set#^thm-classes-disjoint|класи збігаються]].*
+> 4. **Антисиметричність.** $\dot x\le\dot y$ і $\dot y\le\dot x$ означає $x\preceq y\preceq x$, тобто $x\sim y$, тобто $\dot x=\dot y$ — *[[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint|класи збігаються]].*
 >
 > Lean: `Atlas.An0104.quotientOrder` — це `Antisymmetrization` з mathlib.
 
 ![[an.01.04-preorder-quotient.svg]]
 
-Для оцінки $s$ класи — це **рівні** $\{s=c\}$, а порядок на класах — порядок значень. Тобто $E/{\sim}$ «є» образом $s(E)\subset\mathbb R$ — та сама [[01.03 Equivalence relations. Quotient set#^thm-canonical-factorization|канонічна факторизація]] $E\to E/{\sim}\to\mathbb R$, тепер з порядком.
+Для оцінки $s$ класи — це **рівні** $\{s=c\}$, а порядок на класах — порядок значень. Тобто $E/{\sim}$ «є» образом $s(E)\subset\mathbb R$ — та сама [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization|канонічна факторизація]] $E\to E/{\sim}\to\mathbb R$, тепер з порядком.
 
 ## Приклади й контрприклади
 
@@ -529,7 +529,7 @@ tags: [section]
 3. Доведіть, що в $\mathfrak P(F)$ будь-яка сім'я має sup і inf. Що таке sup і inf **порожньої** сім'ї?
 
 > [!solution]- Розв'язок
-> Див. [[#^prop-powerset-lattice|доведення вище]]: sup — об'єднання, inf — перетин. Для порожньої сім'ї мажоранта — будь-яка частина (умова «містить усі елементи сім'ї» порожня), тож $\sup\varnothing=\min\mathfrak P(F)=\varnothing$; мінoранта — теж будь-яка, і $\inf\varnothing=\max\mathfrak P(F)=F$. Узгоджується з $\bigcup_\varnothing=\varnothing$ і $\bigcap_\varnothing=F$ з [[01.01 Sets. Elementary operations#^thm-de-morgan|§01.01]].
+> Див. [[#^prop-powerset-lattice|доведення вище]]: sup — об'єднання, inf — перетин. Для порожньої сім'ї мажоранта — будь-яка частина (умова «містить усі елементи сім'ї» порожня), тож $\sup\varnothing=\min\mathfrak P(F)=\varnothing$; мінoранта — теж будь-яка, і $\inf\varnothing=\max\mathfrak P(F)=F$. Узгоджується з $\bigcup_\varnothing=\varnothing$ і $\bigcap_\varnothing=F$ з [[an.01.01 Sets. Elementary operations#^thm-de-morgan|§01.01]].
 
 4. У $(\mathbb N_1,\mid)$: (а) знайдіть $\sup$ і $\inf$ множини $\{4,6,10\}$; (б) чи має sup множина всіх простих; (в) а inf? (г) Як зміниться відповідь у $(\mathbb N,\mid)$ з нулем?
 

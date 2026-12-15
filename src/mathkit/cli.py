@@ -121,6 +121,24 @@ def review(
 
 
 @app.command()
+def find(
+    query: list[str] = typer.Argument(
+        ..., help="Слова пошуку (усі мають трапитись), будь-якою мовою"
+    ),
+    kind: str = typer.Option(None, "--kind", help="thm / def / prop / axiom / … / concept / node"),
+    track: str = typer.Option(None, "--track", help="Префікс треку: an, al, …"),
+) -> None:
+    """Знайти твердження, поняття й вузли в усіх треках — з готовим посиланням для вставки."""
+    from mathkit import find as fd
+
+    hits = fd.search(" ".join(query), kind=kind, track=track)
+    if not hits:
+        typer.echo("нічого не знайдено")
+    for h in hits:
+        typer.echo(f"{h.what:>8}  {h.where:<9} {h.link}")
+
+
+@app.command()
 def build(
     ids: list[str] = typer.Argument(None, help="Які рисунки (за замовчуванням — усі)"),
     force: bool = typer.Option(False, "--force", help="Перезібрати навіть незмінені"),

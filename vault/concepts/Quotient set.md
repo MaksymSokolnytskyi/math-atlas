@@ -20,7 +20,7 @@ aliases: [Фактормножина, канонічна сюр'єкція, пе
 
 ## Де зустрічається
 
-- Шварц, [[01.03 Equivalence relations. Quotient set#^thm-quotient-universal|§01.03]] (с. 19–21; сама властивість — розширення в нотатці).
+- Шварц, [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal|§01.03]] (с. 19–21; сама властивість — розширення в нотатці).
 - Скрізь, де «перевіряють коректність означення» (*well-definedness*).
 
 ## Пов'язане

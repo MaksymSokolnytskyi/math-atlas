@@ -23,7 +23,7 @@ aliases: [Точна верхня грань, точна нижня грань, 
 
 ## Де зустрічається
 
-- Шварц, [[01.04 Order relations#^def-supremum|§01.04]] (с. 24–25), [[01.04 Order relations#^thm-lub-real|теорема 2]].
+- Шварц, [[an.01.04 Order relations#^def-supremum|§01.04]] (с. 24–25), [[an.01.04 Order relations#^thm-lub-real|теорема 2]].
 - $\|f\|_\infty$, $\limsup$, міра, квантилі $F^{-1}(p)=\inf\{x:F(x)\ge p\}$, спряжена функція Фенхеля, значення задачі оптимізації.
 
 ## Пов'язане

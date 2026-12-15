@@ -14,8 +14,8 @@ aliases: [Декартів добуток, добуток множин]
 
 ## Де зустрічається
 
-- Шварц, [[01.01 Sets. Elementary operations|§01.01]] (с. 11): пари, $E^n$, $\mathbb R^n$, «ототожнення» $(E\times F)\times G\cong E\times F\times G$ (канонічна бієкція, не рівність).
-- [[01.02 Maps. Functions|§01.02]]: відображення $E\to F\times G$ = пара відображень; функції двох змінних; каррування $G^{E\times F}\cong(G^F)^E$.
+- Шварц, [[an.01.01 Sets. Elementary operations|§01.01]] (с. 11): пари, $E^n$, $\mathbb R^n$, «ототожнення» $(E\times F)\times G\cong E\times F\times G$ (канонічна бієкція, не рівність).
+- [[an.01.02 Maps. Functions|§01.02]]: відображення $E\to F\times G$ = пара відображень; функції двох змінних; каррування $G^{E\times F}\cong(G^F)^E$.
 - $\prod_i E_i\ne\emptyset$ при всіх $E_i\ne\emptyset$ — аксіома вибору.
 
 ## Пов'язане

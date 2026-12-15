@@ -21,8 +21,8 @@ aliases: [Ізоморфізм, ізоморфні структури, гомо�
 
 ## Де зустрічається
 
-- Вінберг, [[01.01 Introduction#^def-isomorphism|§01.01]] (означення 1, приклади 3–4, с. 11–12).
-- Шварц, [[01.03 Equivalence relations. Quotient set#^thm-complement-model|§01.03]]: доповнення як (неканонічна) модель фактопростору.
+- Вінберг, [[al.01.01 Introduction#^def-isomorphism|§01.01]] (означення 1, приклади 3–4, с. 11–12).
+- Шварц, [[an.01.03 Equivalence relations. Quotient set#^thm-complement-model|§01.03]]: доповнення як (неканонічна) модель фактопростору.
 - Lean / mathlib: `MulEquiv` (`M ≃* N`), `AddEquiv`; у нас — `Atlas.Al0101.IsIso`.
 
 ## Пов'язане

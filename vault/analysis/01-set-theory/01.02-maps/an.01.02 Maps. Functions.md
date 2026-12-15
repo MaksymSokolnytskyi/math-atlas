@@ -8,7 +8,7 @@ tags: [section]
 
 # §01.02 Відображення. Функції
 
-*Maps. Functions* · 1. Теорія множин · [[_progress|прогрес]] · назад: [[01.01 Sets. Elementary operations|§01.01]]
+*Maps. Functions* · 1. Теорія множин · [[_progress|прогрес]] · назад: [[an.01.01 Sets. Elementary operations|§01.01]]
 
 Джерело: Шварц, т. 1, с. 11–17 (§3 починається на с. 17). Сторінки: `uv run mathkit section an.01.02 --render`.
 
@@ -35,14 +35,14 @@ tags: [section]
 > - Слова «функція» й «відображення» у Шварца синоніми.
 > - **Оператор** (*operator*) — відображення $E\to E$, тобто множини в себе.
 >
-> *Спирається на:* [[01.01 Sets. Elementary operations#^def-cartesian-product|добуток]] — строго відображення задається графіком $\Gamma\subset E\times F$ (див. нижче)
+> *Спирається на:* [[an.01.01 Sets. Elementary operations#^def-cartesian-product|добуток]] — строго відображення задається графіком $\Gamma\subset E\times F$ (див. нижче)
 
 ^def-map
 
 Що таке «закон», Шварц не уточнює. Строге означення пояснює, чому область значень — частина даних і чому «та сама формула» може задавати різні функції.
 
 > [!gap] Що таке відображення формально (*map as a graph*)
-> Відображення — це трійка $(E, F, \Gamma)$, де **графік** $\Gamma \subset E\times F$ ([[01.01 Sets. Elementary operations#^def-cartesian-product|добуток]]) містить для кожного $x\in E$ рівно одну пару $(x,y)$.
+> Відображення — це трійка $(E, F, \Gamma)$, де **графік** $\Gamma \subset E\times F$ ([[an.01.01 Sets. Elementary operations#^def-cartesian-product|добуток]]) містить для кожного $x\in E$ рівно одну пару $(x,y)$.
 >
 > **Область значень — частина даних.** Формула $x\mapsto x^2$ задає різні відображення:
 > - $\mathbb R\to\mathbb R$ — не сюр'єктивне;
@@ -89,7 +89,7 @@ tags: [section]
 >
 > Шварц попереджає (с. 14): позначення $f^{-1}(B)$ збігається з оберненим відображенням $f^{-1}$, але для бієкції обидва прочитання дають ту саму множину, тож конфлікту немає.
 >
-> *Спирається на:* [[#^def-map|відображення]] · [[01.01 Sets. Elementary operations#^ax-separation|виділення]] (прообраз) · [[01.01 Sets. Elementary operations#^def-set|$\mathfrak P(E)$]]
+> *Спирається на:* [[#^def-map|відображення]] · [[an.01.01 Sets. Elementary operations#^ax-separation|виділення]] (прообраз) · [[an.01.01 Sets. Elementary operations#^def-set|$\mathfrak P(E)$]]
 
 ^def-image-preimage
 
@@ -103,12 +103,12 @@ tags: [section]
 >
 > Для образу **доповнення** Шварц нічого не стверджує, і справді: між $f(\complement A)$ і $\complement f(A)$ загалом немає жодного включення.
 >
-> *Спирається на:* [[#^def-image-preimage|образ]] · [[01.01 Sets. Elementary operations#^def-union-intersection|об'єднання й перетин]]
+> *Спирається на:* [[#^def-image-preimage|образ]] · [[an.01.01 Sets. Elementary operations#^def-union-intersection|об'єднання й перетин]]
 
 ^thm-image-ops
 
 > [!proof]- Доведення
-> 1. $y\in f(A\cup B)\iff \exists x\in A\cup B:\ f(x)=y \iff (\exists x\in A: f(x)=y)$ або $(\exists x\in B: f(x)=y)\iff y\in f(A)\cup f(B)$ — *$\exists$ розподіляється по «або»; рівність — за [[01.01 Sets. Elementary operations#^ax-extensionality|об'ємністю]].*
+> 1. $y\in f(A\cup B)\iff \exists x\in A\cup B:\ f(x)=y \iff (\exists x\in A: f(x)=y)$ або $(\exists x\in B: f(x)=y)\iff y\in f(A)\cup f(B)$ — *$\exists$ розподіляється по «або»; рівність — за [[an.01.01 Sets. Elementary operations#^ax-extensionality|об'ємністю]].*
 > 2. $A\subset B$: якщо $y=f(x)$, $x\in A$, то й $x\in B$, тож $y\in f(B)$.
 > 3. $A\cap B\subset A$ і $A\cap B\subset B$, тому за п. 2 $f(A\cap B)\subset f(A)$ і $f(A\cap B)\subset f(B)$, звідки $f(A\cap B)\subset f(A)\cap f(B)$.
 > 4. **Чому не рівність:** $\exists$ **не** розподіляється по «і». З $y = f(x_1)$, $x_1\in A$ і $y=f(x_2)$, $x_2\in B$ не випливає, що є **один** $x\in A\cap B$ — якщо $x_1 \ne x_2$.
@@ -141,13 +141,13 @@ tags: [section]
 > $$f^{-1}(A\cap B)=f^{-1}(A)\cap f^{-1}(B),\quad f^{-1}(\complement_F A) = \complement_E f^{-1}(A).$$
 > Шварц формулює це як «прообраз зберігає символи $\subset, \supset, \cup, \cap, \complement$». Те саме виконується й для довільних сімей.
 >
-> *Спирається на:* [[#^def-image-preimage|прообраз]] · [[01.01 Sets. Elementary operations#^def-union-intersection|об'єднання й перетин]] · [[01.01 Sets. Elementary operations#^def-complement|доповнення]]
+> *Спирається на:* [[#^def-image-preimage|прообраз]] · [[an.01.01 Sets. Elementary operations#^def-union-intersection|об'єднання й перетин]] · [[an.01.01 Sets. Elementary operations#^def-complement|доповнення]]
 
 ^thm-preimage-ops
 
 > [!proof]- Доведення — одне спостереження
 > 1. $x\in f^{-1}(B)\iff f(x)\in B$ — *означення.* Отже, належність $x$ до прообразу — це та сама логічна умова, що й належність точки $f(x)$ до $B$.
-> 2. Звідси, наприклад, $x\in f^{-1}(A\cap B)\iff f(x)\in A$ і $f(x)\in B\iff x\in f^{-1}(A)\cap f^{-1}(B)$ — *та сама умова, отже та сама множина за [[01.01 Sets. Elementary operations#^ax-extensionality|об'ємністю]].*
+> 2. Звідси, наприклад, $x\in f^{-1}(A\cap B)\iff f(x)\in A$ і $f(x)\in B\iff x\in f^{-1}(A)\cap f^{-1}(B)$ — *та сама умова, отже та сама множина за [[an.01.01 Sets. Elementary operations#^ax-extensionality|об'ємністю]].*
 > 3. Для доповнення: $x\in f^{-1}(\complement A)\iff f(x)\notin A \iff x\notin f^{-1}(A)$.
 
 > [!intuition] Чому прообраз «чесний», а образ — ні
@@ -206,7 +206,7 @@ tags: [section]
 > [!intuition] Чому позначення саме $F^E$
 > Якщо $|E| = n$, $|F| = m$, то $|F^E| = m^n$: кожному з $n$ елементів незалежно обираємо одне з $m$ значень. Це перевіряє `test_number_of_maps`.
 >
-> Звідси $|\{0,1\}^E| = 2^n = |\mathfrak P(E)|$, як у [[01.01 Sets. Elementary operations#^thm-powerset-card|теоремі §01.01]] — тепер її третє доведення стає повноправним. Окремий випадок: $|\emptyset^\emptyset| = 0^0 = 1$ — існує рівно одне відображення $\emptyset\to\emptyset$ (порожнє).
+> Звідси $|\{0,1\}^E| = 2^n = |\mathfrak P(E)|$, як у [[an.01.01 Sets. Elementary operations#^thm-powerset-card|теоремі §01.01]] — тепер її третє доведення стає повноправним. Окремий випадок: $|\emptyset^\emptyset| = 0^0 = 1$ — існує рівно одне відображення $\emptyset\to\emptyset$ (порожнє).
 
 «Степеневе» позначення підказує ще одну тотожність, якою Шварц користується, не називаючи її:
 
@@ -249,7 +249,7 @@ tags: [section]
 > [!axiom] Аксіома вибору · *Axiom of choice*
 > Для будь-якої сім'ї $(A_i)_{i\in I}$ непорожніх множин існує **функція вибору** (*choice function*) $c: I\to\bigcup_i A_i$ з $c(i)\in A_i$ для всіх $i$. Рівносильно: добуток $\prod_i A_i$ непорожній.
 >
-> *Спирається на:* [[#^def-map|відображення]] · [[01.01 Sets. Elementary operations#^def-cartesian-product|добуток]]
+> *Спирається на:* [[#^def-map|відображення]] · [[an.01.01 Sets. Elementary operations#^def-cartesian-product|добуток]]
 
 ^ax-choice
 

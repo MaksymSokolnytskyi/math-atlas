@@ -17,7 +17,7 @@ aliases: [Фактопростір, факторпростір, доповнен
 
 ## Де зустрічається
 
-- Шварц, [[01.03 Equivalence relations. Quotient set#^thm-complement-model|§01.03]] (с. 20–21).
+- Шварц, [[an.01.03 Equivalence relations. Quotient set#^thm-complement-model|§01.03]] (с. 20–21).
 - Далі: $L^p$ як фактор за функціями, рівними нулю майже скрізь; коразмірність; калібрувальна свобода у фізиці.
 
 ## Пов'язане

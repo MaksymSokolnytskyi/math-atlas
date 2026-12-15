@@ -13,18 +13,18 @@ tags: [moc, generated]
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
-| [[01.01 Sets. Elementary operations#Перевірка\|§01.01]] | чернетка | 6 / 6 | с. — |
-| [[01.02 Maps. Functions#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 13, 15, 16 |
-| [[01.03 Equivalence relations. Quotient set#Перевірка\|§01.03]] | чернетка | 8 / 8 | с. 17, 18, 19, 20, 21 |
-| [[01.04 Order relations#Перевірка\|§01.04]] | чернетка | 8 / 8 | с. 21, 22, 23, 24, 25, 26, 27 |
-| [[01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
+| [[an.01.01 Sets. Elementary operations#Перевірка\|§01.01]] | чернетка | 6 / 6 | с. — |
+| [[an.01.02 Maps. Functions#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 13, 15, 16 |
+| [[an.01.03 Equivalence relations. Quotient set#Перевірка\|§01.03]] | чернетка | 8 / 8 | с. 17, 18, 19, 20, 21 |
+| [[an.01.04 Order relations#Перевірка\|§01.04]] | чернетка | 8 / 8 | с. 21, 22, 23, 24, 25, 26, 27 |
+| [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 
 ## §01.01 Множини. Елементарні операції
 
-- ☐ [[01.01 Sets. Elementary operations#^thm-powerset-card|Кількість частин]], доведення (2), крок 3: $A\mapsto A\setminus\{n\}$ справді бієкція другої групи на $\mathfrak P(E_{n-1})$ — перевір, що обернене $B\mapsto B\cup\{n\}$ потрапляє в другу групу.
+- ☐ [[an.01.01 Sets. Elementary operations#^thm-powerset-card|Кількість частин]], доведення (2), крок 3: $A\mapsto A\setminus\{n\}$ справді бієкція другої групи на $\mathfrak P(E_{n-1})$ — перевір, що обернене $B\mapsto B\cup\{n\}$ потрапляє в другу групу.
 - ☐ Там само, доведення (3): $\varphi\mapsto\varphi^{-1}(\{1\})$ обернене до $A\mapsto\mathbf 1_A$ з **обох** боків.
-- ☐ Порожня сім'я: при $I=\emptyset$ обидва [[01.01 Sets. Elementary operations#^thm-de-morgan|закони де Моргана]] справджуються саме з домовленістю $\bigcap_\emptyset=E$ (підстав і переконайся).
-- ☐ [[01.01 Sets. Elementary operations#^thm-de-morgan|Де Морган]], крок 4: друга формула з першої через $\complement\complement=\mathrm{id}$ — простеж, до якої сім'ї застосовано першу формулу.
+- ☐ Порожня сім'я: при $I=\emptyset$ обидва [[an.01.01 Sets. Elementary operations#^thm-de-morgan|закони де Моргана]] справджуються саме з домовленістю $\bigcap_\emptyset=E$ (підстав і переконайся).
+- ☐ [[an.01.01 Sets. Elementary operations#^thm-de-morgan|Де Морган]], крок 4: друга формула з першої через $\complement\complement=\mathrm{id}$ — простеж, до якої сім'ї застосовано першу формулу.
 - ☐ Три аксіоми ZF у тексті: чи згоден, що саме вони (а не, скажімо, аксіома пари) — мінімальна опора для цього параграфа.
 - ☐ Гап про «ототожнення»: $((x,y),z)\mapsto(x,(y,z))$ — бієкція, але не рівність множин.
 
@@ -32,48 +32,48 @@ tags: [moc, generated]
 
 Сторінки скану: с. 13, 15, 16 · `uv run mathkit review an.01.02 --render`
 
-- ☐ Звірка зі сканом: [[01.02 Maps. Functions#^verify-p15-label|номер (I, 2; 3₂) на с. 15]].
-- ☐ Звірка зі сканом: [[01.02 Maps. Functions#^verify-terms-maps|російські терміни на с. 13 і 16]].
-- ☐ [[01.02 Maps. Functions#^thm-image-cap-injective|Образ перетину]], ⇒: вибір $A=\{x\}$, $B=\{x'\}$ — чому з $f(A\cap B)\ne\emptyset$ випливає $x=x'$.
-- ☐ [[01.02 Maps. Functions#^thm-image-preimage-exact|Образ прообразу]], п. 1: $f(f^{-1}(B))=B\cap f(E)$ і перехід до сюр'єктивності через $B=F$.
-- ☐ [[01.02 Maps. Functions#^thm-composition-props|Обернене твердження]], п. 3: ланцюжок рівностей для $g=f^{-1}$ — де саме працює асоціативність.
-- ☐ [[01.02 Maps. Functions#^thm-one-sided-inverses|Односторонні обернені]]: для лівого потрібна $E\ne\emptyset$ (точка $x_0$), для правого — [[01.02 Maps. Functions#^ax-choice|аксіома вибору]]; крайній випадок $f:\emptyset\to\{1\}$.
+- ☐ Звірка зі сканом: [[an.01.02 Maps. Functions#^verify-p15-label|номер (I, 2; 3₂) на с. 15]].
+- ☐ Звірка зі сканом: [[an.01.02 Maps. Functions#^verify-terms-maps|російські терміни на с. 13 і 16]].
+- ☐ [[an.01.02 Maps. Functions#^thm-image-cap-injective|Образ перетину]], ⇒: вибір $A=\{x\}$, $B=\{x'\}$ — чому з $f(A\cap B)\ne\emptyset$ випливає $x=x'$.
+- ☐ [[an.01.02 Maps. Functions#^thm-image-preimage-exact|Образ прообразу]], п. 1: $f(f^{-1}(B))=B\cap f(E)$ і перехід до сюр'єктивності через $B=F$.
+- ☐ [[an.01.02 Maps. Functions#^thm-composition-props|Обернене твердження]], п. 3: ланцюжок рівностей для $g=f^{-1}$ — де саме працює асоціативність.
+- ☐ [[an.01.02 Maps. Functions#^thm-one-sided-inverses|Односторонні обернені]]: для лівого потрібна $E\ne\emptyset$ (точка $x_0$), для правого — [[an.01.02 Maps. Functions#^ax-choice|аксіома вибору]]; крайній випадок $f:\emptyset\to\{1\}$.
 - ☐ Гап про контраваріантність: $(u\circ w)^*=w^*\circ u^*$ — порядок справді обертається.
 
 ## §01.03 Відношення еквівалентності. Фактормножина
 
 Сторінки скану: с. 17, 18, 19, 20, 21 · `uv run mathkit review an.01.03 --render`
 
-- ☐ Звірка зі сканом: [[01.03 Equivalence relations. Quotient set#^verify-p21-typo|описка «$x-y\in E$» на с. 21]].
-- ☐ Звірка зі сканом: [[01.03 Equivalence relations. Quotient set#^verify-terms-equiv|терміни на с. 17–21]].
+- ☐ Звірка зі сканом: [[an.01.03 Equivalence relations. Quotient set#^verify-p21-typo|описка «$x-y\in E$» на с. 21]].
+- ☐ Звірка зі сканом: [[an.01.03 Equivalence relations. Quotient set#^verify-terms-equiv|терміни на с. 17–21]].
 - ☐ Гап про асимптотичну еквівалентність: $\frac1{1-\varepsilon}\le1+2\varepsilon$ при $\varepsilon\le\frac12$ і $(1+\varepsilon)^2\le1+3\varepsilon$ при $\varepsilon\le1$.
-- ☐ [[01.03 Equivalence relations. Quotient set#^thm-classes-disjoint|Класи не перетинаються]], кроки 3–4: яка аксіома працює на якому кроці (симетричність потрібна лише в кроці 3).
-- ☐ [[01.03 Equivalence relations. Quotient set#^thm-partition-equivalence|Еквівалентності ⟷ розбиття]], крок 3: обидва переходи взаємно обернені.
-- ☐ [[01.03 Equivalence relations. Quotient set#^thm-quotient-universal|Універсальна властивість]]: чому в п. 2 **не** потрібна аксіома вибору.
-- ☐ [[01.03 Equivalence relations. Quotient set#^thm-quotient-group|Фактогрупа]], п. 1: тотожність $x'y'=a\,(xbx^{-1})\,xy$.
-- ☐ [[01.03 Equivalence relations. Quotient set#^thm-complement-model|Доповнення як модель]], сюр'єктивність: $x-x''=x'\in F$.
+- ☐ [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint|Класи не перетинаються]], кроки 3–4: яка аксіома працює на якому кроці (симетричність потрібна лише в кроці 3).
+- ☐ [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence|Еквівалентності ⟷ розбиття]], крок 3: обидва переходи взаємно обернені.
+- ☐ [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal|Універсальна властивість]]: чому в п. 2 **не** потрібна аксіома вибору.
+- ☐ [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group|Фактогрупа]], п. 1: тотожність $x'y'=a\,(xbx^{-1})\,xy$.
+- ☐ [[an.01.03 Equivalence relations. Quotient set#^thm-complement-model|Доповнення як модель]], сюр'єктивність: $x-x''=x'\in F$.
 
 ## §01.04 Відношення порядку
 
 Сторінки скану: с. 21, 22, 23, 24, 25, 26, 27 · `uv run mathkit review an.01.04 --render`
 
-- ☐ Звірка зі сканом: [[01.04 Order relations#^verify-p21-order-axioms|(I, 4; 1)]], [[01.04 Order relations#^verify-p24-thm2|теорема 2 і виноска с. 24]], [[01.04 Order relations#^verify-p25-envelope|(I, 4; 2)]], [[01.04 Order relations#^verify-p25-monotone|(I, 4; 3–4)]], [[01.04 Order relations#^verify-p26-footnotes|виноски с. 26]].
-- ☐ Звірка зі сканом: [[01.04 Order relations#^verify-terms-order|терміни на с. 21–27]], особливо «вполне упорядочено».
-- ☐ [[01.04 Order relations#^thm-lub-real|Характеризація теореми 2]], крок 3: чому з «$b_1\le x$ неможливе» випливає $x<b_1$ (потрібна повнота порядку).
+- ☐ Звірка зі сканом: [[an.01.04 Order relations#^verify-p21-order-axioms|(I, 4; 1)]], [[an.01.04 Order relations#^verify-p24-thm2|теорема 2 і виноска с. 24]], [[an.01.04 Order relations#^verify-p25-envelope|(I, 4; 2)]], [[an.01.04 Order relations#^verify-p25-monotone|(I, 4; 3–4)]], [[an.01.04 Order relations#^verify-p26-footnotes|виноски с. 26]].
+- ☐ Звірка зі сканом: [[an.01.04 Order relations#^verify-terms-order|терміни на с. 21–27]], особливо «вполне упорядочено».
+- ☐ [[an.01.04 Order relations#^thm-lub-real|Характеризація теореми 2]], крок 3: чому з «$b_1\le x$ неможливе» випливає $x<b_1$ (потрібна повнота порядку).
 - ☐ Гап про щільність: контрприклад $\{0\}\subset\mathbb Z$ з $b=1$ і чому зі строгим $b_1<x$ доведення не потребує середини.
-- ☐ [[01.04 Order relations#^prop-inf-from-sup|inf як sup мінорант]], крок 2: $s$ — мінoранта $A$.
-- ☐ [[01.04 Order relations#^prop-extended-complete|ℝ̄ повна]], кроки 3–5: розбір випадків з $\pm\infty$ в $A$.
-- ☐ [[01.04 Order relations#^thm-preorder-quotient|Передпорядок → порядок]], крок 2 (коректність) і крок 4 (антисиметричність через класи).
+- ☐ [[an.01.04 Order relations#^prop-inf-from-sup|inf як sup мінорант]], крок 2: $s$ — мінoранта $A$.
+- ☐ [[an.01.04 Order relations#^prop-extended-complete|ℝ̄ повна]], кроки 3–5: розбір випадків з $\pm\infty$ в $A$.
+- ☐ [[an.01.04 Order relations#^thm-preorder-quotient|Передпорядок → порядок]], крок 2 (коректність) і крок 4 (антисиметричність через класи).
 - ☐ Розв'язок вправи 7, крок 3: де саме потрібна неперервність справа.
 
 ## §01.01 Вступ
 
 Сторінки скану: с. 9, 10, 11, 12 · `uv run mathkit review al.01.01 --render`
 
-- ☐ Звірка зі сканом: [[01.01 Introduction#^verify-r-plus|$\mathbb R_+$ з нулем на с. 9 і «додатні числа» в прикладі 3 на с. 11]].
-- ☐ Звірка зі сканом: [[01.01 Introduction#^verify-p11-digits|прочитання «числа однакових цифр»]] і контрприклад до асоціативності.
-- ☐ Звірка зі сканом: [[01.01 Introduction#^verify-terms-intro|терміни на с. 9–12]].
-- ☐ [[01.01 Introduction#^thm-transfer|Принцип перенесення]], доведення п. 1: ⇒ використовує лише сюр'єктивність, ⇐ — лише ін'єктивність; чи узгоджується це з двома контрприкладами (sgn і вкладення $A_3$).
-- ☐ [[01.01 Introduction#^prop-translations-isomorphism|Приклад 4]], крок 1 і гап після нього: де саме потрібна комутативність і чому для $t_a(x)=a+x$ вона не потрібна.
-- ☐ [[01.01 Introduction#^prop-exp-isomorphism|Приклад 3]]: кроки 3–4 бієктивності і роль умов $c\ne1$ та $y>0$; гап про розв'язки рівняння Коші.
-- ☐ [[01.01 Introduction#^thm-isomorphism-equivalence|Ізоморфність — еквівалентність]], п. 2: обернене зберігає операцію.
+- ☐ Звірка зі сканом: [[al.01.01 Introduction#^verify-r-plus|$\mathbb R_+$ з нулем на с. 9 і «додатні числа» в прикладі 3 на с. 11]].
+- ☐ Звірка зі сканом: [[al.01.01 Introduction#^verify-p11-digits|прочитання «числа однакових цифр»]] і контрприклад до асоціативності.
+- ☐ Звірка зі сканом: [[al.01.01 Introduction#^verify-terms-intro|терміни на с. 9–12]].
+- ☐ [[al.01.01 Introduction#^thm-transfer|Принцип перенесення]], доведення п. 1: ⇒ використовує лише сюр'єктивність, ⇐ — лише ін'єктивність; чи узгоджується це з двома контрприкладами (sgn і вкладення $A_3$).
+- ☐ [[al.01.01 Introduction#^prop-translations-isomorphism|Приклад 4]], крок 1 і гап після нього: де саме потрібна комутативність і чому для $t_a(x)=a+x$ вона не потрібна.
+- ☐ [[al.01.01 Introduction#^prop-exp-isomorphism|Приклад 3]]: кроки 3–4 бієктивності і роль умов $c\ne1$ та $y>0$; гап про розв'язки рівняння Коші.
+- ☐ [[al.01.01 Introduction#^thm-isomorphism-equivalence|Ізоморфність — еквівалентність]], п. 2: обернене зберігає операцію.

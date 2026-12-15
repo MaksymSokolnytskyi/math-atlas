@@ -56,7 +56,7 @@ def test_fixed_point_node():
         107,
         110,
     )  # 110 — початок §13, спільна сторінка
-    assert n.note.name == "02.12 Fixed-point theorem.md"
+    assert n.note.name == "an.02.12 Fixed-point theorem.md"  # префікс треку — назви унікальні
 
 
 def test_note_paths_are_ascii():

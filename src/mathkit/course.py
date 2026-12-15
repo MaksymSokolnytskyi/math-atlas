@@ -70,7 +70,9 @@ class Node:
     @property
     def note(self) -> Path:
         title = _FORBIDDEN.sub("", self.en.translate(_ASCII_FOLD)).strip()
-        return self.folder / f"{self.number} {title}.md"
+        # id вузла в назві: номери §01.01 повторюються в різних треках, а Obsidian
+        # шукає посилання [[…]] за назвою файлу — без префікса треку назви зіткнулися б.
+        return self.folder / f"{self.id} {title}.md"
 
     def sources(self) -> list[Source]:
         return [resolve(r) for r in self.src]

@@ -10,7 +10,9 @@
 
 Посилання на твердження — `[[Нотатка#^мітка|текст]]` (або `[[#^мітка|текст]]` у тій самій нотатці).
 Залежності твердження — усі такі посилання всередині його блоку та блоку `proof`, що йде одразу
-за ним. Мітки глобально унікальні, тож за міткою твердження знаходиться без назви нотатки.
+за ним. Мітка унікальна в межах своєї нотатки (посилання й так містить назву нотатки), тож
+твердження в графі ключується парою «нотатка#мітка» — `^def-isomorphism` може бути і в алгебрі,
+і в топології.
 """
 
 from __future__ import annotations
@@ -30,6 +32,11 @@ _LABEL = re.compile(r"^\^(?P<label>[A-Za-z0-9-]+)\s*$")
 LINK = re.compile(r"\[\[(?P<note>[^\]|#]*)#\^(?P<label>[A-Za-z0-9-]+)(?:\|(?P<text>[^\]]*))?\]\]")
 
 
+def key(note: str, label: str) -> str:
+    """Ключ твердження в графі: «нотатка#мітка»."""
+    return f"{note}#{label}"
+
+
 @dataclass(frozen=True)
 class Ref:
     note: str  # нотатка, в якій стоїть посилання
@@ -46,6 +53,10 @@ class Statement:
     title: str
     line: int
     deps: list[Ref] = field(default_factory=list)
+
+    @property
+    def key(self) -> str:
+        return key(self.note, self.label)
 
     @property
     def short(self) -> str:
@@ -122,23 +133,27 @@ def parse(name: str, body: str) -> Parsed:
 
 @dataclass
 class Graph:
-    statements: dict[str, Statement]  # мітка → твердження
-    order: list[str]  # мітки в порядку курсу
+    statements: dict[str, Statement]  # «нотатка#мітка» → твердження
+    order: list[str]  # ключі в порядку курсу
     refs: list[Ref]
     unlabeled: list[tuple[str, int, str]]
-    duplicates: list[tuple[str, str]]  # (мітка, нотатка)
+    duplicates: list[tuple[str, str]]  # (мітка, нотатка) — повтор у межах однієї нотатки
     note_names: set[str]
     node_of: dict[str, str]  # нотатка → id вузла
 
-    def deps(self, label: str) -> list[str]:
+    def deps(self, k: str) -> list[str]:
         seen: list[str] = []
-        for r in self.statements[label].deps:
-            if r.label in self.statements and r.label != label and r.label not in seen:
-                seen.append(r.label)
+        for r in self.statements[k].deps:
+            d = key(r.target_note, r.label)
+            if d in self.statements and d != k and d not in seen:
+                seen.append(d)
         return seen
 
-    def used_by(self, label: str) -> list[str]:
-        return [s for s in self.order if label in self.deps(s)]
+    def used_by(self, k: str) -> list[str]:
+        return [s for s in self.order if k in self.deps(s)]
+
+    def track_of(self, k: str) -> str:
+        return self.node_of.get(self.statements[k].note, "").split(".")[0]
 
     def cycles(self) -> list[list[str]]:
         state: dict[str, int] = {}
@@ -177,28 +192,24 @@ def graph() -> Graph:
     duplicates: list[tuple[str, str]] = []
     node_of: dict[str, str] = {}
     sections = {n.name for n in _section_notes()}
-    seen_labels: dict[str, str] = {}
     for note in [*_section_notes(), *(n for n in vault.notes() if n.name not in sections)]:
         p = parse(note.name, note.body)
         if note.name in sections:
             node_of[note.name] = note.meta.get("node", "")
             for s in p.statements:
-                statements.setdefault(s.label, s)
-                order.append(s.label)
+                statements.setdefault(s.key, s)
+                order.append(s.key)
             unlabeled += p.unlabeled
+        seen: set[str] = set()
         for label, _ in p.labels:
-            if label in seen_labels:
+            if label in seen:
                 duplicates.append((label, note.name))
-            seen_labels[label] = note.name
+            seen.add(label)
         refs += p.refs
     names = {p.stem for p in paths.VAULT.rglob("*.md")}
     return Graph(statements, order, refs, unlabeled, duplicates, names, node_of)
 
 
-def label_index() -> dict[str, str]:
-    """Мітка → нотатка, для всіх міток у vault (не лише тверджень)."""
-    out: dict[str, str] = {}
-    for note in vault.notes():
-        for label, _ in parse(note.name, note.body).labels:
-            out.setdefault(label, note.name)
-    return out
+def label_index() -> dict[str, set[str]]:
+    """Нотатка → її мітки, для всіх міток у vault (не лише тверджень)."""
+    return {n.name: {lb for lb, _ in parse(n.name, n.body).labels} for n in vault.notes()}
