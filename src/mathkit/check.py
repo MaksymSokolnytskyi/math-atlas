@@ -95,8 +95,14 @@ def _notes() -> list[Problem]:
             )
         # Рисунок усередині колаута: тема Olivier's робить абзаци такого колаута сіткою
         # (див. mathkit.css), і текст розсипається на колонки. Рисунок — окремим рядком після.
+        # Виняток — згорнутий розв'язок задачі: там рисунок не має спойлерити.
+        kind = None
         for k, line in enumerate(note.body.splitlines(), 1):
-            if re.match(r">\s*!\[\[", line):
+            if m := re.match(r">\s*\[!(\w+)\]", line):
+                kind = m[1]
+            elif not line.startswith(">"):
+                kind = None
+            if re.match(r">\s*!\[\[", line) and kind != "solution":
                 out.append(
                     Problem(
                         "warn", note.name, f"р. {k}: рисунок усередині колаута — винеси за нього"

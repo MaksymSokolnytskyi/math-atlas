@@ -2,7 +2,7 @@ import Mathlib
 
 /-!
 Шварц, т. 1, гл. I §2 — відображення, функції.
-Нотатка: vault/analysis/01-set-theory/01.02-maps/01.02 Maps. Functions.md
+Нотатка: vault/analysis/01-set-theory/01.02-maps/an.01.02 Maps. Functions.md
 -/
 
 namespace Atlas.An0102

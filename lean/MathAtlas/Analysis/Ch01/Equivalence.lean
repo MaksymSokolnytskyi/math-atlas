@@ -2,7 +2,7 @@ import Mathlib
 
 /-!
 Шварц, т. 1, гл. I §3 — відношення еквівалентності, фактормножина.
-Нотатка: vault/analysis/01-set-theory/01.03-equivalence-quotient/01.03 Equivalence relations. Quotient set.md
+Нотатка: vault/analysis/01-set-theory/01.03-equivalence-quotient/an.01.03 Equivalence relations. Quotient set.md
 -/
 
 namespace Atlas.An0103

@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import itertools
+import math
 from collections.abc import Callable, Hashable, Iterable, Mapping, Sequence
 from dataclasses import dataclass
 from typing import Any
@@ -253,3 +254,174 @@ def digits_match(a: int, b: int) -> int:
 def translation(a):
     """Паралельне перенесення t_a: x ↦ x + a (приклад 4)."""
     return lambda x: x + a
+
+
+# ── §2: аксіоми абелевої групи, підгрупи, узагальнена асоціативність ─────────
+
+
+def vinberg_axioms(m: Magma) -> dict[str, Any]:
+    """Аксіоми абелевої групи **у формі Вінберга** (означення 1, с. 14): нуль і протилежний лише
+    з одного боку (a + 0 = a, a + (−a) = 0). Значення — None, якщо аксіома виконується, і свідок
+    порушення, якщо ні. Нуль шукаємо серед правих нейтральних; протилежні — для першого такого.
+    """
+    out: dict[str, Any] = {
+        "comm": m.commutativity_witness(),
+        "assoc": m.associativity_witness(),
+    }
+    zeros = right_identities(m)
+    if not zeros:
+        # свідок: для кожного кандидата e — свій елемент a з a∘e ≠ a
+        out["zero"] = {e: next(a for a in m.elements if m(a, e) != a) for e in m.elements}
+        out["neg"] = "немає нуля"
+        return out
+    out["zero"] = None
+    z = zeros[0]
+    bad = next((a for a in m.elements if all(m(a, b) != z for b in m.elements)), None)
+    out["neg"] = bad
+    return out
+
+
+def is_abelian_group(m: Magma) -> bool:
+    return all(w is None for w in vinberg_axioms(m).values())
+
+
+def right_identities(m: Magma) -> list[Hashable]:
+    """Усі e з a∘e = a для всіх a (у неабелевому світі їх може бути багато — див. left_zero)."""
+    return [e for e in m.elements if all(m(a, e) == a for a in m.elements)]
+
+
+def solutions(m: Magma, a: Hashable, b: Hashable) -> list[Hashable]:
+    """Усі x з x∘a = b. У групі — рівно один (b∘a⁻¹), у довільній магмі — скільки завгодно."""
+    return [x for x in m.elements if m(x, a) == b]
+
+
+def left_zero(elements: Iterable[Hashable]) -> Magma:
+    """a∘b = a: асоціативна, кожен елемент — правий нейтральний, кожен має лівий «обернений»,
+    але це не група при |M| ≥ 2 (рівняння x∘a = b має |M| або 0 розв'язків)."""
+    return Magma.of(elements, lambda a, b: a)
+
+
+def is_subgroup_of(m: Magma, subset: Iterable[Hashable]) -> bool:
+    """Означення 2 Вінберга: замкнена, з кожним елементом — протилежний, містить нуль."""
+    b = set(subset)
+    inv = m.inverses()
+    e = m.identity()
+    if inv is None or e is None:
+        raise ValueError("m — не група")
+    closed = all(m(x, y) in b for x in b for y in b)
+    return closed and all(inv[x] in b for x in b) and e in b
+
+
+def closed_subsets(m: Magma, nonempty: bool = True) -> list[frozenset]:
+    """Усі підмножини, замкнені щодо операції (перебір 2^n — лише для малих n)."""
+    els = m.elements
+    out = []
+    for r in range(1 if nonempty else 0, len(els) + 1):
+        for c in itertools.combinations(els, r):
+            s = set(c)
+            if all(m(x, y) in s for x in c for y in c):
+                out.append(frozenset(c))
+    return out
+
+
+def subgroups(m: Magma) -> list[frozenset]:
+    """Усі підгрупи скінченної групи — як замкнені непорожні підмножини (перебір 2^n, лише n ≲ 14;
+    для скінченної групи
+    цього досить: задача 1 нотатки al.01.02); результат звіряємо з is_subgroup_of у тестах."""
+    return closed_subsets(m)
+
+
+def generated(m: Magma, gens: Iterable[Hashable]) -> frozenset:
+    """Найменша підгрупа, що містить gens: замикаємо щодо операції й обернених."""
+    inv = m.inverses()
+    e = m.identity()
+    if inv is None:
+        raise ValueError("m — не група")
+    s = {e, *gens}
+    frontier = list(s)
+    while frontier:
+        new = set()
+        for x in frontier:
+            for y in list(s):
+                for z in (m(x, y), m(y, x), inv[x]):
+                    if z not in s:
+                        new.add(z)
+        s |= new
+        frontier = list(new)
+    return frozenset(s)
+
+
+# Узагальнена асоціативність: розстановка дужок = бінарне дерево з n листками.
+# Листок — ціле число (індекс доданка), внутрішній вузол — пара (ліве, праве).
+Tree = Any
+
+
+def bracketings(n: int, start: int = 0) -> list[Tree]:
+    """Усі способи розставити дужки в a_start ∘ … ∘ a_{start+n−1}; їх Catalan(n−1)."""
+    if n == 1:
+        return [start]
+    out = []
+    for k in range(1, n):
+        for left in bracketings(k, start):
+            for right in bracketings(n - k, start + k):
+                out.append((left, right))
+    return out
+
+
+def catalan(n: int) -> int:
+    return math.comb(2 * n, n) // (n + 1)
+
+
+def evaluate(tree: Tree, op: Op, values: Sequence[Any]) -> Any:
+    if isinstance(tree, int):
+        return values[tree]
+    return op(evaluate(tree[0], op, values), evaluate(tree[1], op, values))
+
+
+def show(tree: Tree, names: str = "abcdefghij", outer: bool = False) -> str:
+    """((a b) c) у рядок без знаків операції: '(ab)c'."""
+    if isinstance(tree, int):
+        return names[tree]
+    s = show(tree[0], names, True) + show(tree[1], names, True)
+    return f"({s})" if outer else s
+
+
+def rotations(tree: Tree) -> list[Tree]:
+    """Сусіди за одним застосуванням асоціативності (x∘y)∘z ↔ x∘(y∘z) у будь-якому вузлі."""
+    if isinstance(tree, int):
+        return []
+    left, right = tree
+    out = []
+    if not isinstance(left, int):  # (x y) z → x (y z)
+        out.append((left[0], (left[1], right)))
+    if not isinstance(right, int):  # x (y z) → (x y) z
+        out.append(((left, right[0]), right[1]))
+    out += [(t, right) for t in rotations(left)]
+    out += [(left, t) for t in rotations(right)]
+    return out
+
+
+def rotation_distances(n: int, source: Tree | None = None) -> dict[Tree, int]:
+    """BFS у графі розстановок дужок: скільки кроків асоціативності від source до кожної."""
+    trees = bracketings(n)
+    src = trees[-1] if source is None else source
+    dist = {src: 0}
+    queue = [src]
+    for t in queue:
+        for u in rotations(t):
+            if u not in dist:
+                dist[u] = dist[t] + 1
+                queue.append(u)
+    return dist
+
+
+def rotation_diameter(n: int) -> int:
+    return max(max(rotation_distances(n, t).values()) for t in bracketings(n))
+
+
+def left_comb(n: int) -> Tree:
+    """((…(a₀a₁)a₂)…)a_{n−1} — нормальна форма «дужки зліва»."""
+    t: Tree = 0
+    for k in range(1, n):
+        t = (t, k)
+    return t

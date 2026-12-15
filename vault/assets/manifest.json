@@ -4,7 +4,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "c476d0e96640241e",
+    "hash": "fb8dbd1eb3900cad",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -18,7 +18,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "78dd86c5a792dc6a",
+    "hash": "4efcc185f5913957",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -32,7 +32,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "43086cf551b60dd8",
+    "hash": "2dfa5275517d2448",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -46,7 +46,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "e8842f6abef2f54a",
+    "hash": "5bb21d3414c8b0f3",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -60,7 +60,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "01671d828f9c5dc5",
+    "hash": "7f95dd560bb7c252",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -74,7 +74,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "8ae99e17281d2bc9",
+    "hash": "411df5574aa40e4f",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -88,7 +88,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "ee5f50509fbda055",
+    "hash": "8b1e99f33ff5c086",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -102,7 +102,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "c278c24ff0d148bd",
+    "hash": "9ecb0e7b08e14204",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -116,7 +116,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "f79cbb6e53bdd258",
+    "hash": "032d9afcabe24983",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -130,7 +130,7 @@
     "node": "al.01.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "070bfba3e672e2b1",
+    "hash": "86177b56fb735875",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -144,7 +144,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "4aa7b19fc3b01ba8",
+    "hash": "1ac504ff936dcab5",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -158,7 +158,7 @@
     "node": "al.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "348a44b38b225c7b",
+    "hash": "3ab1e0e3ab451b4d",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
     "versions": {
       "python": "3.12.12",
@@ -172,8 +172,204 @@
     "node": "al.01.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "57eb961c9c6278b0",
+    "hash": "ebc4186219cf4c35",
     "source": "src/mathkit/figures/algebra/al_01_structures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-axiom-counterexamples": {
+    "file": "al.01.02-axiom-counterexamples.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ad7c50c7b83c492d",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-bracketings-pentagon": {
+    "file": "al.01.02-bracketings-pentagon.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "328862f8fbc92fa0",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-examples": {
+    "file": "al.01.02-examples.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7ac9092cc9052fc0",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-one-sided": {
+    "file": "al.01.02-one-sided.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "286586bdfd106e64",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-plane-subgroup": {
+    "file": "al.01.02-plane-subgroup.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bdb9b927b4074f7c",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-problem-1": {
+    "file": "al.01.02-problem-1.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "47ffb6613663db59",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-problem-2": {
+    "file": "al.01.02-problem-2.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ad01d06b90c259eb",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-problem-3": {
+    "file": "al.01.02-problem-3.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b2b26aae29632450",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-problem-4": {
+    "file": "al.01.02-problem-4.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "53ac621057c1e7d3",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-problem-5": {
+    "file": "al.01.02-problem-5.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4c93183f31c3f95f",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-problem-6": {
+    "file": "al.01.02-problem-6.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fda23986865b3f87",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-subgroups-r": {
+    "file": "al.01.02-subgroups-r.webp",
+    "node": "al.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "45602792420e3785",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-subgroups-z": {
+    "file": "al.01.02-subgroups-z.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e1e576953c21ec6c",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.02-subtraction": {
+    "file": "al.01.02-subtraction.svg",
+    "node": "al.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ed1903429fd2c419",
+    "source": "src/mathkit/figures/algebra/al_01_abelian_groups.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
@@ -186,7 +382,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "3d22865a97ffe46a",
+    "hash": "1a66e2e8e529d804",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -200,7 +396,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "0db7bfeb5983cb93",
+    "hash": "5124c2cf3814fd0c",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -214,7 +410,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "2a7830ac72330ae6",
+    "hash": "da569a55d9ab35c3",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -228,7 +424,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "e8c3a904db6e95e7",
+    "hash": "a03d26036df43155",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -242,7 +438,7 @@
     "node": "an.01.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "e9298ad82d8d4b2b",
+    "hash": "3f83993a98c19b43",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -256,7 +452,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d675ed40d1bfa0a8",
+    "hash": "3c3581717e42d33d",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -270,7 +466,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "01366492b1d53075",
+    "hash": "c89ba720b96b6eba",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -284,7 +480,7 @@
     "node": "an.01.02",
     "kind": "webp",
     "seed": 0,
-    "hash": "2cda7e0deedb77ff",
+    "hash": "f98929e59f99687b",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -298,7 +494,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d710992f501232cc",
+    "hash": "86a52f6121c94c96",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -312,7 +508,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "67ba537d3cbf1d6e",
+    "hash": "e90030c0c7b77d4f",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -326,7 +522,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "9f6b4b7a9d3445ce",
+    "hash": "9b67d3236d91e063",
     "source": "src/mathkit/figures/analysis/an_01_set_theory.py",
     "versions": {
       "python": "3.12.12",
@@ -340,7 +536,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d69cedb7a4c014e3",
+    "hash": "44bc60f623eb3af5",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -354,7 +550,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d0f1e43cb82f05fe",
+    "hash": "3955fff8f2ce1913",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -368,7 +564,7 @@
     "node": "an.01.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "fbe86e9e471f007a",
+    "hash": "ae3c5093038933f8",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_apps.py",
     "versions": {
       "python": "3.12.12",
@@ -382,7 +578,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "e80935322ad4b9c0",
+    "hash": "dcf4b139310b8d02",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -396,7 +592,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "bdd60859b4a65db1",
+    "hash": "99abfe34a6fd0dcb",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -410,7 +606,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "1a56188402e6bf9b",
+    "hash": "aaff732f875b3080",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -424,7 +620,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "505ec04b3e3b04a1",
+    "hash": "4340d013a1660325",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -438,7 +634,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "2e127552fb3314eb",
+    "hash": "dd191a9a3e48b7f2",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -452,7 +648,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "a828cd6c95fad8c7",
+    "hash": "ee7b13dd4eb3b207",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -466,7 +662,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "df6d9c32a447e959",
+    "hash": "a5acc23970152f00",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -480,7 +676,7 @@
     "node": "an.01.03",
     "kind": "webp",
     "seed": 0,
-    "hash": "9c1560723665ba5a",
+    "hash": "54175145d097b45e",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -494,7 +690,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "4e1281e9ab1e3834",
+    "hash": "1aa62caaf13be403",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -508,7 +704,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "2111600d26828dea",
+    "hash": "7e4f5d4e58dd19a2",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -522,7 +718,7 @@
     "node": "an.01.03",
     "kind": "webp",
     "seed": 0,
-    "hash": "e932016dec9d6010",
+    "hash": "de5b0bef9d6baeb6",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -536,7 +732,7 @@
     "node": "an.01.03",
     "kind": "webp",
     "seed": 0,
-    "hash": "b38d941ee3e85a3b",
+    "hash": "62c5f1180c4acfbb",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -550,7 +746,7 @@
     "node": "an.01.03",
     "kind": "svg",
     "seed": 0,
-    "hash": "9870961492a2b7d6",
+    "hash": "ea75706fd8a57b3a",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_quotients.py",
     "versions": {
       "python": "3.12.12",
@@ -564,7 +760,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "ab8486b8b36e41eb",
+    "hash": "f6e7f0df0d41d67e",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -578,7 +774,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "389ea7a378c2240f",
+    "hash": "65612678e366f56a",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -592,7 +788,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "aa2202bfbbe3ec5d",
+    "hash": "b88116b4efa39714",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -606,7 +802,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "9f185dc18ca297a7",
+    "hash": "6b4df140cc3090f9",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -620,7 +816,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "a7e5c79219702a56",
+    "hash": "cece039424a1a4e6",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -634,7 +830,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "bbf31c2f5d5587f7",
+    "hash": "c3f874692270cda9",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -648,7 +844,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "dd8b35e85e9b608b",
+    "hash": "c75c8808549b5ad8",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -662,7 +858,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "1f1366b1664678a9",
+    "hash": "70dba1d019ab109f",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -676,7 +872,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "790a9d847c6358d1",
+    "hash": "724d1ac766b86983",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -690,7 +886,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "547016493fba1792",
+    "hash": "053aeaf4982c693e",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -704,7 +900,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "1047ac7d3d680f76",
+    "hash": "656f11264c23193d",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -718,7 +914,7 @@
     "node": "an.01.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "865bdd2887746ff3",
+    "hash": "61a13de0efb8bf49",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -732,7 +928,7 @@
     "node": "an.01.04",
     "kind": "webp",
     "seed": 0,
-    "hash": "f79c2f68cecb836e",
+    "hash": "f4d99b877f6afc27",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
     "versions": {
       "python": "3.12.12",
@@ -746,8 +942,274 @@
     "node": "an.01.04",
     "kind": "webp",
     "seed": 0,
-    "hash": "f6a63e1adc33565d",
+    "hash": "eff3679a48367399",
     "source": "src/mathkit/figures/analysis/an_01_set_theory_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-algebraic": {
+    "file": "an.01.05-algebraic.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cf122934e26af865",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-bernstein-chains": {
+    "file": "an.01.05-bernstein-chains.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "82c5217c513d5ce9",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-calkin-wilf": {
+    "file": "an.01.05-calkin-wilf.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3e81ad44ec1d25ec",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-cantor-matrix": {
+    "file": "an.01.05-cantor-matrix.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e4fdc1cb72fa6de9",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-cantor-set": {
+    "file": "an.01.05-cantor-set.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "93a4597ecb7f9fcf",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-char-cube": {
+    "file": "an.01.05-char-cube.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "464a04b332b73222",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-continuous-on-q": {
+    "file": "an.01.05-continuous-on-q.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b591883df442968d",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-diagonal-anim": {
+    "file": "an.01.05-diagonal-anim.webp",
+    "node": "an.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6f3ac839301bac84",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-hilbert-anim": {
+    "file": "an.01.05-hilbert-anim.webp",
+    "node": "an.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "183e5fb43c488312",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-ladder": {
+    "file": "an.01.05-ladder.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bcb35455b646dc80",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-pairing": {
+    "file": "an.01.05-pairing.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "46538ee8fdb750ce",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-problem-algebraic": {
+    "file": "an.01.05-problem-algebraic.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "85049be105aa10bc",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-problem-bernstein": {
+    "file": "an.01.05-problem-bernstein.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "61dc6b7388275c1b",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-problem-calkin-wilf": {
+    "file": "an.01.05-problem-calkin-wilf.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ee54c8bf24f7a683",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-problem-cantor-sum": {
+    "file": "an.01.05-problem-cantor-sum.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a135181feca5b502",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-problem-jumps": {
+    "file": "an.01.05-problem-jumps.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "70556208faf042e5",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-problem-liouville": {
+    "file": "an.01.05-problem-liouville.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2ca620b38fc5dcc6",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-programs": {
+    "file": "an.01.05-programs.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ff0436cf903c6f2f",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.01.05-space-filling": {
+    "file": "an.01.05-space-filling.svg",
+    "node": "an.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6eda60a32ef3fe04",
+    "source": "src/mathkit/figures/analysis/an_01_set_theory_cardinality.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
@@ -760,7 +1222,7 @@
     "node": "an.02.12",
     "kind": "svg",
     "seed": 0,
-    "hash": "5797efa225e5cc02",
+    "hash": "54d2ad4781580a02",
     "source": "src/mathkit/figures/analysis/an_02_topology.py",
     "versions": {
       "python": "3.12.12",
@@ -774,7 +1236,7 @@
     "node": "an.02.12",
     "kind": "webp",
     "seed": 0,
-    "hash": "7c45733f020e5fae",
+    "hash": "efca3b5a96284b69",
     "source": "src/mathkit/figures/analysis/an_02_topology.py",
     "versions": {
       "python": "3.12.12",
@@ -788,7 +1250,7 @@
     "node": "an.02.12",
     "kind": "manim",
     "seed": 0,
-    "hash": "f6dd9a7207fc9639",
+    "hash": "1abb61c6298479f6",
     "source": "src/mathkit/figures/analysis/an_02_topology_manim.py",
     "versions": {
       "python": "3.12.12",

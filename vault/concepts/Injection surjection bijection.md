@@ -23,3 +23,4 @@ aliases: [Ін'єкція, Сюр'єкція, Бієкція]
 ## Пов'язане
 
 - [[Map]] · [[Left and right inverses]] · [[Image and preimage]] · ML: normalizing flows (бієкції), ReLU (не ін'єкція).
+- Потужність: [[an.01.05 Cardinality. Countable sets#^def-equipotent|рівнопотужність]] — бієкція; дві ін'єкції дають бієкцію ([[Cantor-Bernstein theorem]]); сюр'єкція не збільшує потужність. Див. [[Cardinality]].

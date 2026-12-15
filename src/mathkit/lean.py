@@ -9,7 +9,9 @@ from mathkit import paths, vault
 
 _NS = re.compile(r"^namespace\s+(\S+)")
 _END = re.compile(r"^end\s+(\S+)")
-_DECL = re.compile(r"^(?:noncomputable\s+)?(?:theorem|lemma|def|abbrev|instance)\s+([^\s:(\[{]+)")
+_DECL = re.compile(
+    r"^(?:noncomputable\s+)?(?:theorem|lemma|def|abbrev|instance|structure|class|inductive)\s+([^\s:(\[{]+)"
+)
 _LEAN_BLOCK = re.compile(r"^>\s*\[!lean\]")
 _NAME = re.compile(r"`(Atlas\.[\w.']+)`")
 

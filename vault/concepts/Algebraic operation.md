@@ -23,6 +23,7 @@ aliases: [Алгебраїчна операція, операція, алгеб�
 ## Де зустрічається
 
 - Вінберг, [[al.01.01 Introduction#^def-operation|§01.01]] (с. 9–12): означення, приклади, «довільні» операції.
+- Вінберг, [[al.01.02 Abelian groups#^thm-general-associativity|§01.02]] (с. 15): узагальнена асоціативність (числа Каталана, повороти дерев), однобічні аксіоми й ліва нульова напівгрупа.
 - Шварц, гл. I: $\cup$, $\cap$ на $\mathfrak P(E)$ ([[an.01.01 Sets. Elementary operations|§01.01]]), композиція ([[an.01.02 Maps. Functions#^thm-composition-props|§01.02]]), фактогрупа ([[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group|§01.03]]) — без окремого означення операції.
 
 ## Пов'язане

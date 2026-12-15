@@ -2,7 +2,7 @@ import Mathlib
 
 /-!
 Шварц, т. 1, гл. I §1 — множини, елементарні операції.
-Нотатка: vault/analysis/01-set-theory/01.01-sets/01.01 Sets. Elementary operations.md
+Нотатка: vault/analysis/01-set-theory/01.01-sets/an.01.01 Sets. Elementary operations.md
 
 Множини тут — `Set α`, тобто частини фіксованого «простору» `α`. Це рівно домовленість Шварца:
 доповнення й перетин порожньої сім'ї беруться всередині об'ємлючої множини.

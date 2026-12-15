@@ -16,6 +16,7 @@ aliases: [Множина всіх частин, булеан]
 
 - Шварц, [[an.01.01 Sets. Elementary operations|§01.01]] (с. 9–10): означення, $2^n$ двома способами (біном і рекурсія).
 - Бієкція $\mathfrak P(E)\cong\{0,1\}^E$ через індикатори — [[an.01.01 Sets. Elementary operations|§01.01]], доведення (3); позначення $F^E$ — [[an.01.02 Maps. Functions|§01.02]].
+- Теорема Кантора $\operatorname{card}\mathfrak P(E)>\operatorname{card}E$ і $\mathfrak P(\mathbb N)\cong\mathbb R$ — [[an.01.05 Cardinality. Countable sets#^thm-cantor|§01.05]]; повна ґратка $\mathfrak P(E)$ у доведенні Бернштейна — [[an.01.05 Cardinality. Countable sets#^thm-bernstein|§01.05]].
 
 ## Пов'язане
 

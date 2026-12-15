@@ -2,7 +2,7 @@ import Mathlib
 
 /-!
 Вінберг, «Курс алгебры», гл. 1 §1 — вступ: операції та ізоморфізми.
-Нотатка: vault/algebra/01-structures/01.01-intro/01.01 Introduction.md
+Нотатка: vault/algebra/01-structures/01.01-intro/al.01.01 Introduction.md
 
 Операція на `M` — це `Mul M`, тобто відображення `M → M → M`; замкненість вбудована в тип.
 Ізоморфізм за означенням 1 — бієкція, що зберігає операцію; у mathlib це `MulEquiv` (`M ≃* N`).

@@ -2,7 +2,7 @@ import Mathlib
 
 /-!
 Шварц, т. 1, гл. I §4 — відношення порядку.
-Нотатка: vault/analysis/01-set-theory/01.04-order/01.04 Order relations.md
+Нотатка: vault/analysis/01-set-theory/01.04-order/an.01.04 Order relations.md
 
 У mathlib частковий порядок — клас `PartialOrder` (рефлексивність, транзитивність,
 антисиметричність — рівно (I, 4; 1)); мажоранти — `upperBounds`, максимум — `IsGreatest`,

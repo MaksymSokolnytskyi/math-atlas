@@ -78,6 +78,28 @@ flowchart TB
     an_01_04_prop_extended_complete["твердж.: У ℝ̄ кожна частина має sup і inf"]:::prop
     an_01_04_thm_preorder_quotient["теорема: Передпорядок — порядок на фактормножині"]:::thm
   end
+  subgraph an_01_05["an.01.05 Потужності. Зліченні множини"]
+    an_01_05_def_equipotent["озн.: Рівнопотужність"]:::def
+    an_01_05_thm_bernstein["теорема: Теорема 3"]:::thm
+    an_01_05_cor_trichotomy["наслідок: Наслідок"]:::cor
+    an_01_05_def_cardinal["озн.: Кардинальне число"]:::def
+    an_01_05_prop_surjection_card["твердж.: Сюр'єкція не збільшує потужність"]:::prop
+    an_01_05_def_cardinal_ops["озн.: Арифметика потужностей"]:::def
+    an_01_05_thm_cardinal_arith["теорема: Теорема 4"]:::thm
+    an_01_05_thm_absorption["теорема: Теорема 5"]:::thm
+    an_01_05_thm_cantor["теорема: Теорема 6"]:::thm
+    an_01_05_prop_powerset_2_alpha["твердж.: Частини ↔ характеристичні функції"]:::prop
+    an_01_05_def_countable["озн.: Зліченна множина"]:::def
+    an_01_05_thm_aleph0_least["теорема: Теорема 7"]:::thm
+    an_01_05_thm_n_times_n["теорема: ℕ × ℕ зліченна; теорема 8"]:::thm
+    an_01_05_cor_countable_union["наслідок: Наслідок 1°"]:::cor
+    an_01_05_cor_z_q_algebraic["наслідок: Наслідки 2°–4°"]:::cor
+    an_01_05_thm_reals_uncountable["теорема: Теорема 9"]:::thm
+    an_01_05_cor_transcendental["наслідок: Трансцендентні числа існують"]:::cor
+    an_01_05_def_continuum["озн.: Континуум"]:::def
+    an_01_05_thm_continuum_arith["теорема: Теорема 10"]:::thm
+    an_01_05_cor_continuum_examples["наслідок: Наслідки 1°–5°"]:::cor
+  end
   subgraph al_01_01["al.01.01 Вступ"]
     al_01_01_def_operation["озн.: Операція"]:::def
     al_01_01_def_operation_properties["озн.: Властивості операції"]:::def
@@ -88,6 +110,20 @@ flowchart TB
     al_01_01_prop_translations_isomorphism["твердж.: Вектори — це паралельні перенесення"]:::prop
     al_01_01_thm_isomorphism_equivalence["теорема: Ізоморфність — відношення еквівалентності"]:::thm
     al_01_01_thm_transfer["теорема: Принцип перенесення"]:::thm
+  end
+  subgraph al_01_02["al.01.02 Абелеві групи"]
+    al_01_02_def_abelian_group["озн.: Абелева група"]:::def
+    al_01_02_prop_zero_unique["твердж.: Нуль єдиний"]:::prop
+    al_01_02_prop_neg_unique["твердж.: Протилежний єдиний"]:::prop
+    al_01_02_thm_subtraction["теорема: Віднімання"]:::thm
+    al_01_02_prop_one_sided["твердж.: Однобічні аксіоми"]:::prop
+    al_01_02_thm_general_associativity["теорема: Узагальнена асоціативність"]:::thm
+    al_01_02_def_abelian_group_mult["озн.: Мультиплікативна абелева група"]:::def
+    al_01_02_prop_identities_inherited["твердж.: Тотожності успадковуються"]:::prop
+    al_01_02_def_subgroup["озн.: Підгрупа"]:::def
+    al_01_02_prop_subgroup_criterion["твердж.: Критерій підгрупи"]:::prop
+    al_01_02_thm_subgroups_of_z["теорема: Підгрупи ℤ"]:::thm
+    al_01_02_thm_subgroups_of_r["теорема: Підгрупи ℝ: циклічні або щільні"]:::thm
   end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
@@ -199,6 +235,62 @@ flowchart TB
   an_01_04_def_order --> an_01_04_thm_preorder_quotient
   an_01_03_thm_quotient_universal --> an_01_04_thm_preorder_quotient
   an_01_03_thm_classes_disjoint --> an_01_04_thm_preorder_quotient
+  an_01_02_def_injective --> an_01_05_def_equipotent
+  an_01_02_def_composition --> an_01_05_def_equipotent
+  an_01_05_def_equipotent --> an_01_05_thm_bernstein
+  an_01_02_ax_choice --> an_01_05_thm_bernstein
+  an_01_05_thm_bernstein --> an_01_05_cor_trichotomy
+  an_01_05_def_equipotent --> an_01_05_def_cardinal
+  an_01_03_def_equivalence_class --> an_01_05_def_cardinal
+  an_01_02_thm_one_sided_inverses --> an_01_05_prop_surjection_card
+  an_01_02_ax_choice --> an_01_05_prop_surjection_card
+  an_01_03_def_quotient_set --> an_01_05_prop_surjection_card
+  an_01_05_def_equipotent --> an_01_05_prop_surjection_card
+  an_01_01_def_cartesian_product --> an_01_05_def_cardinal_ops
+  an_01_02_def_function_set --> an_01_05_def_cardinal_ops
+  an_01_05_def_cardinal --> an_01_05_def_cardinal_ops
+  an_01_05_def_cardinal_ops --> an_01_05_thm_cardinal_arith
+  an_01_02_def_restriction --> an_01_05_thm_cardinal_arith
+  an_01_05_thm_cardinal_arith --> an_01_05_thm_absorption
+  an_01_02_ax_choice --> an_01_05_thm_absorption
+  an_01_01_ax_power_set --> an_01_05_thm_cantor
+  an_01_02_def_injective --> an_01_05_thm_cantor
+  an_01_01_ax_separation --> an_01_05_thm_cantor
+  an_01_05_thm_bernstein --> an_01_05_thm_cantor
+  an_01_05_cor_trichotomy --> an_01_05_thm_cantor
+  an_01_05_def_cardinal_ops --> an_01_05_prop_powerset_2_alpha
+  an_01_01_thm_powerset_card --> an_01_05_prop_powerset_2_alpha
+  an_01_01_ax_extensionality --> an_01_05_prop_powerset_2_alpha
+  an_01_05_def_equipotent --> an_01_05_def_countable
+  an_01_05_thm_bernstein --> an_01_05_thm_aleph0_least
+  an_01_02_ax_choice --> an_01_05_thm_aleph0_least
+  an_01_05_def_countable --> an_01_05_thm_n_times_n
+  an_01_05_def_cardinal_ops --> an_01_05_thm_n_times_n
+  an_01_05_thm_cardinal_arith --> an_01_05_thm_n_times_n
+  an_01_05_thm_bernstein --> an_01_05_thm_n_times_n
+  an_01_05_thm_n_times_n --> an_01_05_cor_countable_union
+  an_01_05_prop_surjection_card --> an_01_05_cor_countable_union
+  an_01_02_ax_choice --> an_01_05_cor_countable_union
+  an_01_05_cor_countable_union --> an_01_05_cor_z_q_algebraic
+  an_01_05_thm_n_times_n --> an_01_05_cor_z_q_algebraic
+  an_01_05_prop_surjection_card --> an_01_05_cor_z_q_algebraic
+  an_01_05_def_countable --> an_01_05_thm_reals_uncountable
+  an_01_04_thm_lub_real --> an_01_05_thm_reals_uncountable
+  an_01_05_cor_z_q_algebraic --> an_01_05_cor_transcendental
+  an_01_05_thm_reals_uncountable --> an_01_05_cor_transcendental
+  an_01_05_cor_countable_union --> an_01_05_cor_transcendental
+  an_01_05_thm_bernstein --> an_01_05_def_continuum
+  an_01_05_prop_powerset_2_alpha --> an_01_05_def_continuum
+  an_01_05_thm_cardinal_arith --> an_01_05_def_continuum
+  an_01_05_thm_n_times_n --> an_01_05_def_continuum
+  an_01_05_def_continuum --> an_01_05_thm_continuum_arith
+  an_01_05_thm_cardinal_arith --> an_01_05_thm_continuum_arith
+  an_01_05_thm_n_times_n --> an_01_05_thm_continuum_arith
+  an_01_05_thm_bernstein --> an_01_05_thm_continuum_arith
+  an_01_05_thm_continuum_arith --> an_01_05_cor_continuum_examples
+  an_01_05_thm_cantor --> an_01_05_cor_continuum_examples
+  an_01_05_cor_z_q_algebraic --> an_01_05_cor_continuum_examples
+  an_01_05_thm_bernstein --> an_01_05_cor_continuum_examples
   an_01_02_def_map --> al_01_01_def_operation
   an_01_01_def_cartesian_product --> al_01_01_def_operation
   al_01_01_def_operation --> al_01_01_def_operation_properties
@@ -217,6 +309,31 @@ flowchart TB
   al_01_01_def_isomorphism --> al_01_01_thm_transfer
   al_01_01_def_operation_properties --> al_01_01_thm_transfer
   al_01_01_thm_isomorphism_equivalence --> al_01_01_thm_transfer
+  al_01_01_def_operation --> al_01_02_def_abelian_group
+  al_01_01_def_operation_properties --> al_01_02_def_abelian_group
+  al_01_02_def_abelian_group --> al_01_02_prop_zero_unique
+  al_01_02_prop_one_sided --> al_01_02_prop_zero_unique
+  al_01_02_def_abelian_group --> al_01_02_prop_neg_unique
+  al_01_02_prop_zero_unique --> al_01_02_prop_neg_unique
+  al_01_02_def_abelian_group --> al_01_02_thm_subtraction
+  al_01_01_def_operation --> al_01_02_thm_subtraction
+  al_01_02_def_abelian_group --> al_01_02_prop_one_sided
+  al_01_01_def_operation_properties --> al_01_02_thm_general_associativity
+  al_01_02_def_abelian_group --> al_01_02_def_abelian_group_mult
+  al_01_01_def_operation_properties --> al_01_02_prop_identities_inherited
+  al_01_02_def_abelian_group --> al_01_02_prop_identities_inherited
+  al_01_02_def_abelian_group --> al_01_02_def_subgroup
+  al_01_02_def_abelian_group_mult --> al_01_02_def_subgroup
+  al_01_02_def_subgroup --> al_01_02_prop_subgroup_criterion
+  al_01_02_prop_identities_inherited --> al_01_02_prop_subgroup_criterion
+  al_01_02_thm_subtraction --> al_01_02_prop_subgroup_criterion
+  al_01_02_prop_neg_unique --> al_01_02_prop_subgroup_criterion
+  al_01_02_def_subgroup --> al_01_02_thm_subgroups_of_z
+  al_01_02_prop_subgroup_criterion --> al_01_02_thm_subgroups_of_z
+  al_01_02_def_subgroup --> al_01_02_thm_subgroups_of_r
+  al_01_02_thm_subgroups_of_z --> al_01_02_thm_subgroups_of_r
+  an_01_04_def_supremum --> al_01_02_thm_subgroups_of_r
+  an_01_04_prop_extended_complete --> al_01_02_thm_subgroups_of_r
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -230,33 +347,33 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[an.01.01 Sets. Elementary operations#^def-set\|Множина, частина, множина всіх частин]] | озн. | — | [[an.01.01 Sets. Elementary operations#^thm-powerset-card\|Кількість частин]], [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.03 Equivalence relations. Quotient set#^def-relation\|Бінарне відношення]] |
-| [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | аксіома | — | [[an.01.01 Sets. Elementary operations#^thm-complement-props\|Дві властивості доповнення]], [[an.01.01 Sets. Elementary operations#^thm-de-morgan\|Закони де Моргана]], [[an.01.02 Maps. Functions#^thm-image-ops\|Властивості образу]], [[an.01.02 Maps. Functions#^thm-preimage-ops\|Прообраз зберігає все]], [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]] |
-| [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]] | аксіома | — | [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]] |
-| [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]] | аксіома | — | [[an.01.01 Sets. Elementary operations#^thm-powerset-card\|Кількість частин]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]] |
-| [[an.01.01 Sets. Elementary operations#^thm-powerset-card\|Кількість частин]] | теорема | [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]], [[an.01.01 Sets. Elementary operations#^def-set\|Множина, частина, множина всіх частин]] | — |
+| [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | аксіома | — | [[an.01.01 Sets. Elementary operations#^thm-complement-props\|Дві властивості доповнення]], [[an.01.01 Sets. Elementary operations#^thm-de-morgan\|Закони де Моргана]], [[an.01.02 Maps. Functions#^thm-image-ops\|Властивості образу]], [[an.01.02 Maps. Functions#^thm-preimage-ops\|Прообраз зберігає все]], [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.05 Cardinality. Countable sets#^prop-powerset-2-alpha\|Частини ↔ характеристичні функції]] |
+| [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]] | аксіома | — | [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.05 Cardinality. Countable sets#^thm-cantor\|Теорема 6]] |
+| [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]] | аксіома | — | [[an.01.01 Sets. Elementary operations#^thm-powerset-card\|Кількість частин]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[an.01.05 Cardinality. Countable sets#^thm-cantor\|Теорема 6]] |
+| [[an.01.01 Sets. Elementary operations#^thm-powerset-card\|Кількість частин]] | теорема | [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]], [[an.01.01 Sets. Elementary operations#^def-set\|Множина, частина, множина всіх частин]] | [[an.01.05 Cardinality. Countable sets#^prop-powerset-2-alpha\|Частини ↔ характеристичні функції]] |
 | [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]] | озн. | [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]] | [[an.01.01 Sets. Elementary operations#^thm-complement-props\|Дві властивості доповнення]], [[an.01.01 Sets. Elementary operations#^thm-de-morgan\|Закони де Моргана]], [[an.01.02 Maps. Functions#^thm-preimage-ops\|Прообраз зберігає все]] |
 | [[an.01.01 Sets. Elementary operations#^thm-complement-props\|Дві властивості доповнення]] | теорема | [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | [[an.01.01 Sets. Elementary operations#^thm-de-morgan\|Закони де Моргана]] |
 | [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]] | озн. | [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]] | [[an.01.01 Sets. Elementary operations#^thm-de-morgan\|Закони де Моргана]], [[an.01.02 Maps. Functions#^thm-image-ops\|Властивості образу]], [[an.01.02 Maps. Functions#^thm-preimage-ops\|Прообраз зберігає все]], [[an.01.03 Equivalence relations. Quotient set#^def-partition\|Розбиття]], [[an.01.04 Order relations#^prop-powerset-lattice\|sup і inf у 𝔓]] |
 | [[an.01.01 Sets. Elementary operations#^thm-de-morgan\|Закони де Моргана]] | теорема | [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[an.01.01 Sets. Elementary operations#^thm-complement-props\|Дві властивості доповнення]], [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | [[an.01.04 Order relations#^prop-powerset-lattice\|sup і inf у 𝔓]] |
-| [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]] | озн. | — | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]], [[an.01.03 Equivalence relations. Quotient set#^def-relation\|Бінарне відношення]], [[al.01.01 Introduction#^def-operation\|Операція]] |
+| [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]] | озн. | — | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]], [[an.01.03 Equivalence relations. Quotient set#^def-relation\|Бінарне відношення]], [[an.01.05 Cardinality. Countable sets#^def-cardinal-ops\|Арифметика потужностей]], [[al.01.01 Introduction#^def-operation\|Операція]] |
 
 ## [[an.01.02 Maps. Functions\|an.01.02 Відображення. Функції]]
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | озн. | [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]] | [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]], [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.02 Maps. Functions#^def-function-set\|Множина відображень, сім'ї]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[an.01.04 Order relations#^def-monotone\|Зростаюче відображення]], [[al.01.01 Introduction#^def-operation\|Операція]] |
-| [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | озн. | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | [[an.01.02 Maps. Functions#^thm-image-cap-injective\|Образ перетину: точна умова]], [[an.01.02 Maps. Functions#^thm-image-preimage-exact\|Образ прообразу: точні формули]], [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]], [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-complement-model\|Доповнення — модель фактопростору]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] |
+| [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | озн. | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | [[an.01.02 Maps. Functions#^thm-image-cap-injective\|Образ перетину: точна умова]], [[an.01.02 Maps. Functions#^thm-image-preimage-exact\|Образ прообразу: точні формули]], [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]], [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-complement-model\|Доповнення — модель фактопростору]], [[an.01.05 Cardinality. Countable sets#^def-equipotent\|Рівнопотужність]], [[an.01.05 Cardinality. Countable sets#^thm-cantor\|Теорема 6]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] |
 | [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]] | озн. | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]], [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]], [[an.01.01 Sets. Elementary operations#^def-set\|Множина, частина, множина всіх частин]] | [[an.01.02 Maps. Functions#^thm-image-ops\|Властивості образу]], [[an.01.02 Maps. Functions#^thm-preimage-ops\|Прообраз зберігає все]], [[an.01.02 Maps. Functions#^thm-image-preimage-exact\|Образ прообразу: точні формули]], [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]] |
 | [[an.01.02 Maps. Functions#^thm-image-ops\|Властивості образу]] | теорема | [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | [[an.01.02 Maps. Functions#^thm-image-cap-injective\|Образ перетину: точна умова]] |
 | [[an.01.02 Maps. Functions#^thm-image-cap-injective\|Образ перетину: точна умова]] | теорема | [[an.01.02 Maps. Functions#^thm-image-ops\|Властивості образу]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | — |
 | [[an.01.02 Maps. Functions#^thm-preimage-ops\|Прообраз зберігає все]] | теорема | [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | — |
 | [[an.01.02 Maps. Functions#^thm-image-preimage-exact\|Образ прообразу: точні формули]] | теорема | [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | — |
-| [[an.01.02 Maps. Functions#^def-function-set\|Множина відображень, сім'ї]] | озн. | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | — |
-| [[an.01.02 Maps. Functions#^def-composition\|Композиція]] | озн. | — | [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[an.01.02 Maps. Functions#^def-change-of-variables\|Заміна змінних і заміна функції]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] |
+| [[an.01.02 Maps. Functions#^def-function-set\|Множина відображень, сім'ї]] | озн. | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | [[an.01.05 Cardinality. Countable sets#^def-cardinal-ops\|Арифметика потужностей]] |
+| [[an.01.02 Maps. Functions#^def-composition\|Композиція]] | озн. | — | [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[an.01.02 Maps. Functions#^def-change-of-variables\|Заміна змінних і заміна функції]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.05 Cardinality. Countable sets#^def-equipotent\|Рівнопотужність]], [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] |
 | [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]] | теорема | [[an.01.02 Maps. Functions#^def-composition\|Композиція]], [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]], [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence\|Еквівалентності ⟷ розбиття]], [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]], [[al.01.01 Introduction#^thm-isomorphism-equivalence\|Ізоморфність — відношення еквівалентності]] |
-| [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]] | аксіома | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]], [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]] | [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]], [[an.01.03 Equivalence relations. Quotient set#^thm-complement-exists\|Існування доповнення]] |
-| [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]] | теорема | [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]] | [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]] |
-| [[an.01.02 Maps. Functions#^def-restriction\|Звуження й продовження]] | озн. | — | [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-complement-model\|Доповнення — модель фактопростору]] |
+| [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]] | аксіома | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]], [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]] | [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]], [[an.01.03 Equivalence relations. Quotient set#^thm-complement-exists\|Існування доповнення]], [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]], [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]], [[an.01.05 Cardinality. Countable sets#^thm-absorption\|Теорема 5]], [[an.01.05 Cardinality. Countable sets#^thm-aleph0-least\|Теорема 7]], [[an.01.05 Cardinality. Countable sets#^cor-countable-union\|Наслідок 1°]] |
+| [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]] | теорема | [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]] | [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]] |
+| [[an.01.02 Maps. Functions#^def-restriction\|Звуження й продовження]] | озн. | — | [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-complement-model\|Доповнення — модель фактопростору]], [[an.01.05 Cardinality. Countable sets#^thm-cardinal-arith\|Теорема 4]] |
 | [[an.01.02 Maps. Functions#^def-change-of-variables\|Заміна змінних і заміна функції]] | озн. | [[an.01.02 Maps. Functions#^def-composition\|Композиція]] | — |
 
 ## [[an.01.03 Equivalence relations. Quotient set\|an.01.03 Відношення еквівалентності. Фактормножина]]
@@ -265,12 +382,12 @@ flowchart TB
 |---|---|---|---|
 | [[an.01.03 Equivalence relations. Quotient set#^def-relation\|Бінарне відношення]] | озн. | [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]], [[an.01.01 Sets. Elementary operations#^def-set\|Множина, частина, множина всіх частин]] | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.04 Order relations#^def-order\|Відношення порядку]] |
 | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-relation\|Бінарне відношення]] | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]], [[al.01.01 Introduction#^thm-isomorphism-equivalence\|Ізоморфність — відношення еквівалентності]] |
-| [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]] | [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]] |
+| [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]] | [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[an.01.05 Cardinality. Countable sets#^def-cardinal\|Кардинальне число]] |
 | [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence\|Еквівалентності ⟷ розбиття]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]] |
 | [[an.01.03 Equivalence relations. Quotient set#^def-partition\|Розбиття]] | озн. | [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]] | [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence\|Еквівалентності ⟷ розбиття]] |
 | [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence\|Еквівалентності ⟷ розбиття]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.03 Equivalence relations. Quotient set#^def-partition\|Розбиття]], [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]] | — |
 | [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]] | твердж. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]] |
-| [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]], [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]] |
+| [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]], [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]], [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]] |
 | [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.02 Maps. Functions#^def-composition\|Композиція]], [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]] | [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-space\|Фактопростір]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]] |
 | [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.02 Maps. Functions#^def-restriction\|Звуження й продовження]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | — |
 | [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | твердж. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] |
@@ -289,10 +406,10 @@ flowchart TB
 | [[an.01.04 Order relations#^def-bounds\|Мажоранта, мажорована частина]] | озн. | [[an.01.04 Order relations#^def-order\|Відношення порядку]] | [[an.01.04 Order relations#^def-maximum\|Максимум, мінімум]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]] |
 | [[an.01.04 Order relations#^def-maximum\|Максимум, мінімум]] | озн. | [[an.01.04 Order relations#^def-bounds\|Мажоранта, мажорована частина]] | [[an.01.04 Order relations#^prop-max-unique\|Максимум єдиний]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]], [[an.01.04 Order relations#^prop-sup-max\|sup єдиний; sup ∈ A ⟺ це максимум]] |
 | [[an.01.04 Order relations#^prop-max-unique\|Максимум єдиний]] | твердж. | [[an.01.04 Order relations#^def-maximum\|Максимум, мінімум]], [[an.01.04 Order relations#^def-order\|Відношення порядку]] | [[an.01.04 Order relations#^prop-sup-max\|sup єдиний; sup ∈ A ⟺ це максимум]] |
-| [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]] | озн. | [[an.01.04 Order relations#^def-bounds\|Мажоранта, мажорована частина]], [[an.01.04 Order relations#^def-maximum\|Максимум, мінімум]] | [[an.01.04 Order relations#^prop-sup-max\|sup єдиний; sup ∈ A ⟺ це максимум]], [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]], [[an.01.04 Order relations#^prop-inf-from-sup\|inf як sup мінорант]], [[an.01.04 Order relations#^prop-powerset-lattice\|sup і inf у 𝔓]], [[an.01.04 Order relations#^prop-envelope\|Верхня обвідна]], [[an.01.04 Order relations#^prop-divisibility-lattice\|sup і inf у — НСК і НСД]] |
+| [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]] | озн. | [[an.01.04 Order relations#^def-bounds\|Мажоранта, мажорована частина]], [[an.01.04 Order relations#^def-maximum\|Максимум, мінімум]] | [[an.01.04 Order relations#^prop-sup-max\|sup єдиний; sup ∈ A ⟺ це максимум]], [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]], [[an.01.04 Order relations#^prop-inf-from-sup\|inf як sup мінорант]], [[an.01.04 Order relations#^prop-powerset-lattice\|sup і inf у 𝔓]], [[an.01.04 Order relations#^prop-envelope\|Верхня обвідна]], [[an.01.04 Order relations#^prop-divisibility-lattice\|sup і inf у — НСК і НСД]], [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]] |
 | [[an.01.04 Order relations#^prop-sup-max\|sup єдиний; sup ∈ A ⟺ це максимум]] | твердж. | [[an.01.04 Order relations#^prop-max-unique\|Максимум єдиний]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]], [[an.01.04 Order relations#^def-maximum\|Максимум, мінімум]] | — |
 | [[an.01.04 Order relations#^def-maximal\|Максимальний елемент]] | озн. | [[an.01.04 Order relations#^def-order\|Відношення порядку]] | — |
-| [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]] | теорема | [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]], [[an.01.04 Order relations#^def-total-order\|Повний порядок]] | [[an.01.04 Order relations#^prop-inf-from-sup\|inf як sup мінорант]], [[an.01.04 Order relations#^prop-envelope\|Верхня обвідна]], [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]] |
+| [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]] | теорема | [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]], [[an.01.04 Order relations#^def-total-order\|Повний порядок]] | [[an.01.04 Order relations#^prop-inf-from-sup\|inf як sup мінорант]], [[an.01.04 Order relations#^prop-envelope\|Верхня обвідна]], [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]], [[an.01.05 Cardinality. Countable sets#^thm-reals-uncountable\|Теорема 9]] |
 | [[an.01.04 Order relations#^prop-inf-from-sup\|inf як sup мінорант]] | твердж. | [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]] | — |
 | [[an.01.04 Order relations#^prop-powerset-lattice\|sup і inf у 𝔓]] | твердж. | [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]], [[an.01.01 Sets. Elementary operations#^thm-de-morgan\|Закони де Моргана]] | — |
 | [[an.01.04 Order relations#^prop-envelope\|Верхня обвідна]] | твердж. | [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]] | — |
@@ -301,15 +418,40 @@ flowchart TB
 | [[an.01.04 Order relations#^prop-mono-anti-const\|Зростає і спадає ⇒ стала]] | твердж. | [[an.01.04 Order relations#^def-monotone\|Зростаюче відображення]], [[an.01.04 Order relations#^def-total-order\|Повний порядок]], [[an.01.04 Order relations#^def-order\|Відношення порядку]] | — |
 | [[an.01.04 Order relations#^def-interval\|Інтервали й перерізи]] | озн. | [[an.01.04 Order relations#^def-order\|Відношення порядку]] | — |
 | [[an.01.04 Order relations#^def-extended-line\|Пополнена пряма]] | озн. | [[an.01.04 Order relations#^def-total-order\|Повний порядок]] | [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]] |
-| [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]] | твердж. | [[an.01.04 Order relations#^def-extended-line\|Пополнена пряма]], [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]] | — |
+| [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]] | твердж. | [[an.01.04 Order relations#^def-extended-line\|Пополнена пряма]], [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]] | [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]] |
 | [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[an.01.04 Order relations#^def-order\|Відношення порядку]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]] | — |
+
+## [[an.01.05 Cardinality. Countable sets\|an.01.05 Потужності. Зліченні множини]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[an.01.05 Cardinality. Countable sets#^def-equipotent\|Рівнопотужність]] | озн. | [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]], [[an.01.02 Maps. Functions#^def-composition\|Композиція]] | [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]], [[an.01.05 Cardinality. Countable sets#^def-cardinal\|Кардинальне число]], [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]], [[an.01.05 Cardinality. Countable sets#^def-countable\|Зліченна множина]] |
+| [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]] | теорема | [[an.01.05 Cardinality. Countable sets#^def-equipotent\|Рівнопотужність]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]] | [[an.01.05 Cardinality. Countable sets#^cor-trichotomy\|Наслідок]], [[an.01.05 Cardinality. Countable sets#^thm-cantor\|Теорема 6]], [[an.01.05 Cardinality. Countable sets#^thm-aleph0-least\|Теорема 7]], [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]], [[an.01.05 Cardinality. Countable sets#^def-continuum\|Континуум]], [[an.01.05 Cardinality. Countable sets#^thm-continuum-arith\|Теорема 10]], [[an.01.05 Cardinality. Countable sets#^cor-continuum-examples\|Наслідки 1°–5°]] |
+| [[an.01.05 Cardinality. Countable sets#^cor-trichotomy\|Наслідок]] | наслідок | [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]] | [[an.01.05 Cardinality. Countable sets#^thm-cantor\|Теорема 6]] |
+| [[an.01.05 Cardinality. Countable sets#^def-cardinal\|Кардинальне число]] | озн. | [[an.01.05 Cardinality. Countable sets#^def-equipotent\|Рівнопотужність]], [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]] | [[an.01.05 Cardinality. Countable sets#^def-cardinal-ops\|Арифметика потужностей]] |
+| [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]] | твердж. | [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[an.01.05 Cardinality. Countable sets#^def-equipotent\|Рівнопотужність]] | [[an.01.05 Cardinality. Countable sets#^cor-countable-union\|Наслідок 1°]], [[an.01.05 Cardinality. Countable sets#^cor-z-q-algebraic\|Наслідки 2°–4°]] |
+| [[an.01.05 Cardinality. Countable sets#^def-cardinal-ops\|Арифметика потужностей]] | озн. | [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]], [[an.01.02 Maps. Functions#^def-function-set\|Множина відображень, сім'ї]], [[an.01.05 Cardinality. Countable sets#^def-cardinal\|Кардинальне число]] | [[an.01.05 Cardinality. Countable sets#^thm-cardinal-arith\|Теорема 4]], [[an.01.05 Cardinality. Countable sets#^prop-powerset-2-alpha\|Частини ↔ характеристичні функції]], [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]] |
+| [[an.01.05 Cardinality. Countable sets#^thm-cardinal-arith\|Теорема 4]] | теорема | [[an.01.05 Cardinality. Countable sets#^def-cardinal-ops\|Арифметика потужностей]], [[an.01.02 Maps. Functions#^def-restriction\|Звуження й продовження]] | [[an.01.05 Cardinality. Countable sets#^thm-absorption\|Теорема 5]], [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]], [[an.01.05 Cardinality. Countable sets#^def-continuum\|Континуум]], [[an.01.05 Cardinality. Countable sets#^thm-continuum-arith\|Теорема 10]] |
+| [[an.01.05 Cardinality. Countable sets#^thm-absorption\|Теорема 5]] | теорема | [[an.01.05 Cardinality. Countable sets#^thm-cardinal-arith\|Теорема 4]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]] | — |
+| [[an.01.05 Cardinality. Countable sets#^thm-cantor\|Теорема 6]] | теорема | [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]], [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]], [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]], [[an.01.05 Cardinality. Countable sets#^cor-trichotomy\|Наслідок]] | [[an.01.05 Cardinality. Countable sets#^cor-continuum-examples\|Наслідки 1°–5°]] |
+| [[an.01.05 Cardinality. Countable sets#^prop-powerset-2-alpha\|Частини ↔ характеристичні функції]] | твердж. | [[an.01.05 Cardinality. Countable sets#^def-cardinal-ops\|Арифметика потужностей]], [[an.01.01 Sets. Elementary operations#^thm-powerset-card\|Кількість частин]], [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | [[an.01.05 Cardinality. Countable sets#^def-continuum\|Континуум]] |
+| [[an.01.05 Cardinality. Countable sets#^def-countable\|Зліченна множина]] | озн. | [[an.01.05 Cardinality. Countable sets#^def-equipotent\|Рівнопотужність]] | [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]], [[an.01.05 Cardinality. Countable sets#^thm-reals-uncountable\|Теорема 9]] |
+| [[an.01.05 Cardinality. Countable sets#^thm-aleph0-least\|Теорема 7]] | теорема | [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]] | — |
+| [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]] | теорема | [[an.01.05 Cardinality. Countable sets#^def-countable\|Зліченна множина]], [[an.01.05 Cardinality. Countable sets#^def-cardinal-ops\|Арифметика потужностей]], [[an.01.05 Cardinality. Countable sets#^thm-cardinal-arith\|Теорема 4]], [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]] | [[an.01.05 Cardinality. Countable sets#^cor-countable-union\|Наслідок 1°]], [[an.01.05 Cardinality. Countable sets#^cor-z-q-algebraic\|Наслідки 2°–4°]], [[an.01.05 Cardinality. Countable sets#^def-continuum\|Континуум]], [[an.01.05 Cardinality. Countable sets#^thm-continuum-arith\|Теорема 10]] |
+| [[an.01.05 Cardinality. Countable sets#^cor-countable-union\|Наслідок 1°]] | наслідок | [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]], [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]], [[an.01.02 Maps. Functions#^ax-choice\|Аксіома вибору]] | [[an.01.05 Cardinality. Countable sets#^cor-z-q-algebraic\|Наслідки 2°–4°]], [[an.01.05 Cardinality. Countable sets#^cor-transcendental\|Трансцендентні числа існують]] |
+| [[an.01.05 Cardinality. Countable sets#^cor-z-q-algebraic\|Наслідки 2°–4°]] | наслідок | [[an.01.05 Cardinality. Countable sets#^cor-countable-union\|Наслідок 1°]], [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]], [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]] | [[an.01.05 Cardinality. Countable sets#^cor-transcendental\|Трансцендентні числа існують]], [[an.01.05 Cardinality. Countable sets#^cor-continuum-examples\|Наслідки 1°–5°]] |
+| [[an.01.05 Cardinality. Countable sets#^thm-reals-uncountable\|Теорема 9]] | теорема | [[an.01.05 Cardinality. Countable sets#^def-countable\|Зліченна множина]], [[an.01.04 Order relations#^thm-lub-real\|Теорема 2]] | [[an.01.05 Cardinality. Countable sets#^cor-transcendental\|Трансцендентні числа існують]] |
+| [[an.01.05 Cardinality. Countable sets#^cor-transcendental\|Трансцендентні числа існують]] | наслідок | [[an.01.05 Cardinality. Countable sets#^cor-z-q-algebraic\|Наслідки 2°–4°]], [[an.01.05 Cardinality. Countable sets#^thm-reals-uncountable\|Теорема 9]], [[an.01.05 Cardinality. Countable sets#^cor-countable-union\|Наслідок 1°]] | — |
+| [[an.01.05 Cardinality. Countable sets#^def-continuum\|Континуум]] | озн. | [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]], [[an.01.05 Cardinality. Countable sets#^prop-powerset-2-alpha\|Частини ↔ характеристичні функції]], [[an.01.05 Cardinality. Countable sets#^thm-cardinal-arith\|Теорема 4]], [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]] | [[an.01.05 Cardinality. Countable sets#^thm-continuum-arith\|Теорема 10]] |
+| [[an.01.05 Cardinality. Countable sets#^thm-continuum-arith\|Теорема 10]] | теорема | [[an.01.05 Cardinality. Countable sets#^def-continuum\|Континуум]], [[an.01.05 Cardinality. Countable sets#^thm-cardinal-arith\|Теорема 4]], [[an.01.05 Cardinality. Countable sets#^thm-n-times-n\|ℕ × ℕ зліченна; теорема 8]], [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]] | [[an.01.05 Cardinality. Countable sets#^cor-continuum-examples\|Наслідки 1°–5°]] |
+| [[an.01.05 Cardinality. Countable sets#^cor-continuum-examples\|Наслідки 1°–5°]] | наслідок | [[an.01.05 Cardinality. Countable sets#^thm-continuum-arith\|Теорема 10]], [[an.01.05 Cardinality. Countable sets#^thm-cantor\|Теорема 6]], [[an.01.05 Cardinality. Countable sets#^cor-z-q-algebraic\|Наслідки 2°–4°]], [[an.01.05 Cardinality. Countable sets#^thm-bernstein\|Теорема 3]] | — |
 
 ## [[al.01.01 Introduction\|al.01.01 Вступ]]
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.01 Introduction#^def-operation\|Операція]] | озн. | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]], [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]] | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] |
-| [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | озн. | [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]], [[al.01.01 Introduction#^prop-cross-product\|Векторний добуток не асоціативний]], [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] |
+| [[al.01.01 Introduction#^def-operation\|Операція]] | озн. | [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]], [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]] | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]], [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]] |
+| [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | озн. | [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]], [[al.01.01 Introduction#^prop-cross-product\|Векторний добуток не асоціативний]], [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]], [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]], [[al.01.02 Abelian groups#^prop-identities-inherited\|Тотожності успадковуються]] |
 | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | твердж. | [[an.01.02 Maps. Functions#^def-composition\|Композиція]], [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | [[al.01.01 Introduction#^prop-translations-isomorphism\|Вектори — це паралельні перенесення]] |
 | [[al.01.01 Introduction#^prop-cross-product\|Векторний добуток не асоціативний]] | твердж. | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | — |
 | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | озн. | [[al.01.01 Introduction#^def-operation\|Операція]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | [[al.01.01 Introduction#^prop-exp-isomorphism\|Показникова функція — ізоморфізм]], [[al.01.01 Introduction#^prop-translations-isomorphism\|Вектори — це паралельні перенесення]], [[al.01.01 Introduction#^thm-isomorphism-equivalence\|Ізоморфність — відношення еквівалентності]], [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] |
@@ -317,3 +459,20 @@ flowchart TB
 | [[al.01.01 Introduction#^prop-translations-isomorphism\|Вектори — це паралельні перенесення]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]], [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | — |
 | [[al.01.01 Introduction#^thm-isomorphism-equivalence\|Ізоморфність — відношення еквівалентності]] | теорема | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]], [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]], [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] |
 | [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] | теорема | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]], [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]], [[al.01.01 Introduction#^thm-isomorphism-equivalence\|Ізоморфність — відношення еквівалентності]] | — |
+
+## [[al.01.02 Abelian groups\|al.01.02 Абелеві групи]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | озн. | [[al.01.01 Introduction#^def-operation\|Операція]], [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]], [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]], [[al.01.02 Abelian groups#^prop-one-sided\|Однобічні аксіоми]], [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]], [[al.01.02 Abelian groups#^prop-identities-inherited\|Тотожності успадковуються]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] |
+| [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]] | твердж. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^prop-one-sided\|Однобічні аксіоми]] | [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] |
+| [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | твердж. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] |
+| [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]] | теорема | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] |
+| [[al.01.02 Abelian groups#^prop-one-sided\|Однобічні аксіоми]] | твердж. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]] |
+| [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | теорема | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | — |
+| [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] |
+| [[al.01.02 Abelian groups#^prop-identities-inherited\|Тотожності успадковуються]] | твердж. | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]], [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] |
+| [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]], [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]] |
+| [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] | твердж. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.02 Abelian groups#^prop-identities-inherited\|Тотожності успадковуються]], [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] |
+| [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | теорема | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] | [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]] |
+| [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]] | теорема | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]], [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]] | — |
