@@ -1987,6 +1987,118 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.03.05-bezout-ideal": {
+    "file": "al.03.05-bezout-ideal.svg",
+    "node": "al.03.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "45bc234d106faad8",
+    "source": "src/mathkit/figures/algebra/al_03_euclidean_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.05-euclid-rectangle": {
+    "file": "al.03.05-euclid-rectangle.svg",
+    "node": "al.03.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7d62917ad69be2a4",
+    "source": "src/mathkit/figures/algebra/al_03_euclidean_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.05-gaussian-division": {
+    "file": "al.03.05-gaussian-division.svg",
+    "node": "al.03.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d925eb543af8ba3b",
+    "source": "src/mathkit/figures/algebra/al_03_euclidean_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.05-gaussian-primes": {
+    "file": "al.03.05-gaussian-primes.svg",
+    "node": "al.03.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b578a64c087890bd",
+    "source": "src/mathkit/figures/algebra/al_03_euclidean_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.05-irreducible-count": {
+    "file": "al.03.05-irreducible-count.svg",
+    "node": "al.03.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "faced279acd059c3",
+    "source": "src/mathkit/figures/algebra/al_03_euclidean_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.05-no-gcd": {
+    "file": "al.03.05-no-gcd.svg",
+    "node": "al.03.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a2ad920a4fae8a57",
+    "source": "src/mathkit/figures/algebra/al_03_euclidean_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.05-sqrt-minus5": {
+    "file": "al.03.05-sqrt-minus5.svg",
+    "node": "al.03.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ec45b769b728767a",
+    "source": "src/mathkit/figures/algebra/al_03_euclidean_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.05-squarefree": {
+    "file": "al.03.05-squarefree.svg",
+    "node": "al.03.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f22a0e0a75c45e44",
+    "source": "src/mathkit/figures/algebra/al_03_euclidean_rings.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

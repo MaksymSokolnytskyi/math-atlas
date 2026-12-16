@@ -695,6 +695,17 @@ flowchart TB
     al_03_04_lem_derivative_changes["теорема: Лема 3"]:::thm
     al_03_04_lem_reflect["теорема: Лема 4"]:::thm
   end
+  subgraph al_03_05["al.03.05 Теорія подільності в евклідових кільцях"]
+    al_03_05_def_integral_domain["озн.: Означення 1"]:::def
+    al_03_05_def_associates["озн.: Подільність і асоційованість"]:::def
+    al_03_05_def_euclidean["озн.: Означення 2"]:::def
+    al_03_05_def_gcd["озн.: Означення 3"]:::def
+    al_03_05_thm_euclid["теорема: Теорема 1"]:::thm
+    al_03_05_def_prime["озн.: Означення 4"]:::def
+    al_03_05_lem_euclid["теорема: Лема 1"]:::thm
+    al_03_05_thm_ufd["теорема: Теорема 2"]:::thm
+    al_03_05_cor_divisors["теорема: Наслідок"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -1994,6 +2005,20 @@ flowchart TB
   al_03_04_lem_rolle --> al_03_04_lem_reflect
   al_03_04_lem_derivative_changes --> al_03_04_lem_reflect
   al_03_04_lem_parity --> al_03_04_lem_reflect
+  al_01_03_def_zero_divisor --> al_03_05_def_integral_domain
+  al_03_05_def_integral_domain --> al_03_05_def_associates
+  al_01_03_def_invertible --> al_03_05_def_associates
+  al_03_05_def_integral_domain --> al_03_05_def_euclidean
+  al_03_01_thm_division --> al_03_05_def_euclidean
+  al_03_05_def_associates --> al_03_05_def_gcd
+  al_03_05_def_euclidean --> al_03_05_thm_euclid
+  al_03_05_def_gcd --> al_03_05_thm_euclid
+  al_03_05_def_associates --> al_03_05_def_prime
+  al_03_05_thm_euclid --> al_03_05_lem_euclid
+  al_03_05_def_prime --> al_03_05_lem_euclid
+  al_03_05_lem_euclid --> al_03_05_thm_ufd
+  al_03_05_def_euclidean --> al_03_05_thm_ufd
+  al_03_05_thm_ufd --> al_03_05_cor_divisors
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2637,10 +2662,10 @@ flowchart TB
 | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | твердж. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | [[al.01.03 Rings and fields#^def-field\|Поле]] |
 | [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.01 Introduction#^prop-cross-product\|Векторний добуток не асоціативний]] | — |
 | [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]] |
-| [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] |
+| [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] |
 | [[al.01.03 Rings and fields#^def-field\|Поле]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^def-subfield\|Підполе]], [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]], [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] |
 | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | твердж. | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] |
-| [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.06 Some basic notions of logic#^def-quantifiers\|Квантори]] | [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]] |
+| [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.06 Some basic notions of logic#^def-quantifiers\|Квантори]] | [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]], [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]] |
 | [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]] | теорема | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | — |
 | [[al.01.03 Rings and fields#^def-subring\|Підкільце]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | [[al.01.03 Rings and fields#^def-subfield\|Підполе]] |
 | [[al.01.03 Rings and fields#^def-subfield\|Підполе]] | озн. | [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.03 Rings and fields#^prop-subfield-criterion\|Критерій підполя]], [[al.01.03 Rings and fields#^prop-q-prime\|не має власних підполів]], [[al.01.04 The field of complex numbers#^def-complex-axiomatic\|Означення 1: поле комплексних чисел]] |
@@ -2794,7 +2819,7 @@ flowchart TB
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-power-series\|Зауваження 4]] | озн. | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | — |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | теорема | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | — |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-interpolation\|Задача 1]] | теорема | [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] | — |
-| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]] |
+| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] |
 
 ## [[al.03.02 General properties of polynomial roots\|al.03.02 Загальні властивості коренів многочленів]]
@@ -2835,3 +2860,17 @@ flowchart TB
 | [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
 | [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]] | теорема | [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]], [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
 | [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] | теорема | [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]], [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]], [[al.03.04 Roots of polynomials with real coefficients#^lem-parity\|Лема 1]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]] |
+
+## [[al.03.05 Divisibility in Euclidean rings\|al.03.05 Теорія подільності в евклідових кільцях]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]] | озн. | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] |
+| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]] |
+| [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 227 з 227 пунктів.**
+**Відкрито 230 з 230 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -63,6 +63,7 @@ tags: [moc, generated]
 | [[al.03.02 General properties of polynomial roots#Перевірка\|§03.02]] | чернетка | 3 / 3 | с. 106 |
 | [[al.03.03 Fundamental theorem of algebra#Перевірка\|§03.03]] | чернетка | 4 / 4 | с. 109 |
 | [[al.03.04 Roots of polynomials with real coefficients#Перевірка\|§03.04]] | чернетка | 3 / 3 | с. 115, 116 |
+| [[al.03.05 Divisibility in Euclidean rings#Перевірка\|§03.05]] | чернетка | 3 / 3 | с. 118 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -538,3 +539,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.03.04 Roots of polynomials with real coefficients#^verify-p116-example6|приклад 6]], [[al.03.04 Roots of polynomials with real coefficients#^verify-terms-real-roots|терміни]].
 - ☐ Доведення: [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate|теорема 1]], [[al.03.04 Roots of polynomials with real coefficients#^lem-parity|лема 1]] (парність через знак $a_n$), [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect|лема 4]] (заміна нулів), [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes|теорема 2]].
 - ☐ Наші доповнення: задачі 2–3, вправа 2 (додатні коефіцієнти ≠ стійкість).
+
+## §03.05 Теорія подільності в евклідових кільцях
+
+Сторінки скану: с. 118 · `uv run mathkit review al.03.05 --render`
+
+- ☐ Звірка зі сканом: [[al.03.05 Divisibility in Euclidean rings#^verify-p118-euclidean|означення 2]], [[al.03.05 Divisibility in Euclidean rings#^verify-terms-euclidean|терміни]].
+- ☐ Доведення: [[al.03.05 Divisibility in Euclidean rings#^thm-euclid|теорема 1]] (рух згори вниз і знизу вгору), [[al.03.05 Divisibility in Euclidean rings#^lem-euclid|лема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd|теорема 2]] (мінімальна норма; скорочення в цілісному кільці).
+- ☐ Наші доповнення: [[al.03.05 Divisibility in Euclidean rings#^gap-prime-irreducible|простий vs незвідний]], контрприклад $\mathbb Z[\sqrt{-5}]$, задача 3.
