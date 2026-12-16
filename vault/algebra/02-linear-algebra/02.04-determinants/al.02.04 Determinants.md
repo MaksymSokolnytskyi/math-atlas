@@ -67,7 +67,7 @@ $$\operatorname{vol}=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_
 
 ![[al.02.04-sarrus.svg]]
 
-![[al.02.04-volume.svg]]
+![[al.02.04-volume.webp]]
 
 > [!example] Приклади 1–2 · с. 77
 > $\left|\begin{smallmatrix}\cos\alpha&-\sin\alpha\\\sin\alpha&\cos\alpha\end{smallmatrix}\right|=\cos^2\alpha+\sin^2\alpha=1$: поворот зберігає площу й орієнтацію.

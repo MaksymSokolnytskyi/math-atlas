@@ -15,6 +15,7 @@ from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 from mathkit.core import determinants as D
 from mathkit.core import gauss as G
 from mathkit.figures import figure
+from mathkit.viz.spin import spin
 from mathkit.viz.style import INK, PALETTE
 
 BLUE, RUST, GREEN, PURPLE, GOLD = PALETTE
@@ -192,9 +193,11 @@ def linear_map(rng: np.random.Generator) -> plt.Figure:
 @figure(
     f"{NODE}-volume",
     node=NODE,
-    caption="Орієнтований об'єм паралелепіпеда — визначник 3-го порядку. Зліва: три незалежні вектори, V = |det A| > 0. Справа: a₃ лежить у площині a₁, a₂ — паралелепіпед сплющений, det = 0. Це і є теорема 2 в ℝ³: вектори незалежні ⇔ det ≠ 0.",
+    kind="webp",
+    fps=12,
+    caption="Орієнтований об'єм паралелепіпеда — визначник 3-го порядку. Зліва: три незалежні вектори, V = |det A| > 0. Справа: a₃ лежить у площині a₁, a₂ — паралелепіпед сплющений, det = 0 (при обертанні видно, що він плоский). Це і є теорема 2 в ℝ³: вектори незалежні ⇔ det ≠ 0.",
 )
-def volume(rng: np.random.Generator) -> plt.Figure:
+def volume(rng: np.random.Generator) -> FuncAnimation:
     fig = plt.figure(figsize=(10, 4.6))
     a1, a2 = np.array([1.0, 0.2, 0.0]), np.array([0.3, 1.0, 0.1])
     for k, a3 in enumerate([np.array([0.2, 0.3, 1.0]), 0.6 * a1 + 0.7 * a2]):
@@ -219,7 +222,7 @@ def volume(rng: np.random.Generator) -> plt.Figure:
         ax.set_yticks([])
         ax.set_zticks([])
     fig.tight_layout()
-    return fig
+    return spin(fig, frames=48)
 
 
 @figure(
