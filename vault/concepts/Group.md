@@ -3,7 +3,7 @@ type: def
 uk: "Група"
 ru: "Группа"
 fr: "Groupe"
-nodes: [al.04.01, al.04.02]
+nodes: [al.04.01, al.04.02, al.04.03]
 aliases: [Група, група, група перетворень]
 ---
 
@@ -29,4 +29,4 @@ aliases: [Група, група, група перетворень]
 
 ## Пов'язане
 
-- [[Abelian group]] · [[Subgroup]] · [[Quotient set]] · [[Affine group]]
+- [[Abelian group]] · [[Subgroup]] · [[Quotient set]] · [[Affine group]] · [[Cyclic group]]

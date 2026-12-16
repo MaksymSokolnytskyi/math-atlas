@@ -66,5 +66,6 @@ tags: [moc, generated]
 | [[Supremum and infimum\|Точна верхня (нижня) грань]] | *Supremum and infimum* | Точная верхняя (нижняя) грань | Borne supérieure (inférieure) | def |
 | [[Quotient vector space\|Фактопростір]] | *Quotient vector space* | Факторпространство | Espace vectoriel quotient | def |
 | [[Quotient set\|Фактормножина]] | *Quotient set* | Фактормножество | Ensemble quotient | thm |
+| [[Cyclic group\|Циклічна група]] | *Cyclic group* | Циклическая группа | Groupe cyclique | def |
 | [[Dense set\|Щільна множина]] | *Dense set* | Плотное множество | Partie dense | def |
 | [[Euler-Lagrange equation\|рівняння Ейлера — Лагранжа]] | *Euler-Lagrange equation* | уравнение Эйлера | équation d'Euler-Lagrange | thm |

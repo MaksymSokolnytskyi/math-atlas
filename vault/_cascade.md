@@ -782,6 +782,16 @@ flowchart TB
     al_04_02_def_poincare["озн.: Група Пуанкаре"]:::def
     al_04_02_prop_lorentz_boost["твердж.: Бусти Лоренца"]:::prop
   end
+  subgraph al_04_03["al.04.03 Циклічні групи"]
+    al_04_03_prop_exp_law["твердж.: Формула"]:::prop
+    al_04_03_def_order["озн.: Порядок елемента"]:::def
+    al_04_03_thm_order["теорема: Пропозиція 1"]:::thm
+    al_04_03_thm_order_power["теорема: Пропозиція 2"]:::thm
+    al_04_03_def_cyclic["озн.: Означення 1"]:::def
+    al_04_03_thm_generators["теорема: Пропозиція 3"]:::thm
+    al_04_03_thm_classification["теорема: Теорема 1"]:::thm
+    al_04_03_thm_subgroups["теорема: Теорема 2"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2194,6 +2204,23 @@ flowchart TB
   al_04_02_thm_trans_g --> al_04_02_def_poincare
   an_03_01_def_pseudo --> al_04_02_def_poincare
   al_04_02_def_poincare --> al_04_02_prop_lorentz_boost
+  al_04_01_def_group --> al_04_03_prop_exp_law
+  al_01_02_thm_general_associativity --> al_04_03_prop_exp_law
+  al_04_03_prop_exp_law --> al_04_03_def_order
+  al_04_03_def_order --> al_04_03_thm_order
+  al_04_03_prop_exp_law --> al_04_03_thm_order
+  al_01_05_def_congruence --> al_04_03_thm_order
+  al_04_03_thm_order --> al_04_03_thm_order_power
+  al_03_05_def_gcd --> al_04_03_thm_order_power
+  al_03_05_lem_euclid --> al_04_03_thm_order_power
+  al_04_03_thm_order --> al_04_03_def_cyclic
+  al_04_03_thm_order_power --> al_04_03_thm_generators
+  al_04_03_thm_order --> al_04_03_thm_classification
+  al_04_03_prop_exp_law --> al_04_03_thm_classification
+  al_01_05_thm_zn_ring --> al_04_03_thm_classification
+  al_04_03_thm_order --> al_04_03_thm_subgroups
+  al_04_01_def_subgroup --> al_04_03_thm_subgroups
+  al_01_02_thm_subgroups_of_z --> al_04_03_thm_subgroups
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2839,12 +2866,12 @@ flowchart TB
 | [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | твердж. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] |
 | [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]] | теорема | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] |
 | [[al.01.02 Abelian groups#^prop-one-sided\|Однобічні аксіоми]] | твердж. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]] |
-| [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | теорема | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | — |
+| [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | теорема | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] |
 | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] |
 | [[al.01.02 Abelian groups#^prop-identities-inherited\|Тотожності успадковуються]] | твердж. | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]], [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] |
 | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]], [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]], [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] |
 | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] | твердж. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.02 Abelian groups#^prop-identities-inherited\|Тотожності успадковуються]], [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]], [[al.01.03 Rings and fields#^prop-subfield-criterion\|Критерій підполя]] |
-| [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | теорема | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] | [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]] |
+| [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | теорема | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] | [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] |
 | [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]] | теорема | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]], [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]] | — |
 
 ## [[al.01.03 Rings and fields\|al.01.03 Кільця і поля]]
@@ -2887,8 +2914,8 @@ flowchart TB
 |---|---|---|---|
 | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] |
 | [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]] | твердж. | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] |
-| [[al.01.05 Residue rings#^def-congruence\|Порівнянність і лишки]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | — |
-| [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | теорема | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]], [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]] |
+| [[al.01.05 Residue rings#^def-congruence\|Порівнянність і лишки]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]] |
+| [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | теорема | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]], [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]], [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] |
 | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]] | теорема | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | — |
 | [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | твердж. | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | — |
 | [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]] | озн. | [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]], [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]], [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]] |
@@ -3063,10 +3090,10 @@ flowchart TB
 | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]] | озн. | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] |
-| [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] |
 | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-reduced\|Пропозиція 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.10 The field of rational functions#^def-simple\|Означення 1]] |
-| [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]] |
+| [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] |
 | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^thm-partial\|Теорема 1]] |
 | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |
 
@@ -3129,9 +3156,9 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | озн. | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]] |
-| [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] |
+| [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] |
 | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | теорема | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
-| [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] |
+| [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] |
 | [[al.04.01 Definition and examples#^thm-o2\|Опис]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] |
 
 ## [[al.04.02 Groups in geometry and physics\|al.04.02 Групи в геометрії й фізиці]]
@@ -3149,3 +3176,16 @@ flowchart TB
 | [[al.04.02 Groups in geometry and physics#^def-galilei\|Група Галілея]] | озн. | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] | — |
 | [[al.04.02 Groups in geometry and physics#^def-poincare\|Група Пуанкаре]] | озн. | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[an.03.01 Affine spaces#^def-pseudo\|Узагальнений евклідів простір]] | [[al.04.02 Groups in geometry and physics#^prop-lorentz-boost\|Бусти Лоренца]] |
 | [[al.04.02 Groups in geometry and physics#^prop-lorentz-boost\|Бусти Лоренца]] | твердж. | [[al.04.02 Groups in geometry and physics#^def-poincare\|Група Пуанкаре]] | — |
+
+## [[al.04.03 Cyclic groups\|al.04.03 Циклічні групи]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] | твердж. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]], [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] |
+| [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | озн. | [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]] |
+| [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]] | теорема | [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.01.05 Residue rings#^def-congruence\|Порівнянність і лишки]] | [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]], [[al.04.03 Cyclic groups#^def-cyclic\|Означення 1]], [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] |
+| [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | [[al.04.03 Cyclic groups#^thm-generators\|Пропозиція 3]] |
+| [[al.04.03 Cyclic groups#^def-cyclic\|Означення 1]] | озн. | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]] | — |
+| [[al.04.03 Cyclic groups#^thm-generators\|Пропозиція 3]] | теорема | [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | — |
+| [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | — |
+| [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | — |

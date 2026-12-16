@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 256 з 256 пунктів.**
+**Відкрито 260 з 260 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -72,6 +72,7 @@ tags: [moc, generated]
 | [[al.03.10 The field of rational functions#Перевірка\|§03.10]] | чернетка | 3 / 3 | с. 153 |
 | [[al.04.01 Definition and examples#Перевірка\|§04.01]] | чернетка | 4 / 4 | с. 155, 158, 160 |
 | [[al.04.02 Groups in geometry and physics#Перевірка\|§04.02]] | чернетка | 4 / 4 | с. 162, 163, 164, 165, 166 |
+| [[al.04.03 Cyclic groups#Перевірка\|§04.03]] | чернетка | 4 / 4 | с. 166, 167, 168, 169, 170, 171, 172, 173 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -621,3 +622,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.04.02 Groups in geometry and physics#^proof-figure-equivalence|рівність — еквівалентність]], [[al.04.02 Groups in geometry and physics#^proof-trans-g|пропозиція 1]], [[al.04.02 Groups in geometry and physics#^proof-motions|пропозиція 2]].
 - ☐ Прогалини: [[al.04.02 Groups in geometry and physics#^gap-converse|еквівалентність ⇏ група]], [[al.04.02 Groups in geometry and physics#^gap-trans-g|єдиність розкладу й роль (5)]], [[al.04.02 Groups in geometry and physics#^gap-galilei|чому група Галілея — група]].
 - ☐ Наші доповнення: [[al.04.02 Groups in geometry and physics#^prop-lorentz-boost|бусти й рапідність]], вправи 4–5, задачі 1–3, рисунки орбіт і простору-часу.
+
+## §04.03 Циклічні групи
+
+Сторінки скану: с. 166, 167, 168, 169, 170, 171, 172, 173 · `uv run mathkit review al.04.03 --render`
+
+- ☐ Звірка зі сканом: [[al.04.03 Cyclic groups#^verify-p168-order|(7), пропозиція 1]], [[al.04.03 Cyclic groups#^verify-p169-examples|приклади 2–5]], [[al.04.03 Cyclic groups#^verify-p170-power|(9)]], [[al.04.03 Cyclic groups#^verify-p171-cyclic|циклічні групи]], [[al.04.03 Cyclic groups#^verify-p172-subgroups|теорема 2]], [[al.04.03 Cyclic groups#^verify-terms-cyclic|терміни]].
+- ☐ Доведення: [[al.04.03 Cyclic groups#^proof-exp-law|(7) у всіх випадках]], [[al.04.03 Cyclic groups#^proof-order|пропозиція 1]], [[al.04.03 Cyclic groups#^proof-order-power|(9)]], [[al.04.03 Cyclic groups#^proof-classification|теорема 1]], [[al.04.03 Cyclic groups#^proof-subgroups|теорема 2]].
+- ☐ Прогалини: [[al.04.03 Cyclic groups#^gap-cycles|розклад у цикли й НСК]], [[al.04.03 Cyclic groups#^gap-motions|рухи скінченного порядку]].
+- ☐ Наші доповнення: вправа 2 через гомоморфізм у $\mathbb F_5$, функція Ландау, вправи 3–5, задачі 1–3.

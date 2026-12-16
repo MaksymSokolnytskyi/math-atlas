@@ -1,6 +1,6 @@
 """Скінченні групи: перестановки (фактогрупи, Шварц гл. I §3) і абелеві групи ℤ/n, (ℤ/n)*, ℤ², ℝ
 (Вінберг гл. 1 §2); групи перетворень, підгрупи, O₂, Dₙ (гл. 4 §1);
-рівність фігур і транзитивність (гл. 4 §2).
+рівність фігур і транзитивність (гл. 4 §2); порядки, цикли, циклічні групи (гл. 4 §3).
 
 Перестановка {0,…,n−1} — кортеж p, де p[i] — образ i. Добуток — композиція: (p·q)(i) = p(q(i)),
 тобто спершу q, потім p, як і g∘f у §2.
@@ -349,3 +349,109 @@ def is_transitive(s: Iterable[Perm], n: int) -> bool:
     """Означення 1 §2: для будь-яких x, y є φ ∈ S з φ(x) = y."""
     s = list(s)
     return all(any(p[x] == y for p in s) for x in range(n) for y in range(n))
+
+
+# ── Гл. 4 §3: степені, порядки, циклічні групи ──────────────────────────────
+
+
+def power(g: Hashable, k: int, op, e: Hashable, inverse) -> Hashable:
+    """gᵏ для цілого k: g·…·g, e, g⁻¹·…·g⁻¹ — означення з с. 166."""
+    base = g if k >= 0 else inverse(g)
+    out = e
+    for _ in range(abs(k)):
+        out = op(out, base)
+    return out
+
+
+def element_order(g: Hashable, op, e: Hashable, limit: int = 10_000) -> int | None:
+    """ord g: найменше m ≥ 1 з gᵐ = e; None, якщо такого немає до limit (ord g = ∞)."""
+    x = g
+    for m in range(1, limit + 1):
+        if x == e:
+            return m
+        x = op(x, g)
+    return None
+
+
+def cyclic_subgroup(g: Hashable, op, e: Hashable, limit: int = 10_000) -> list:
+    """⟨g⟩ = [e, g, g², …, gⁿ⁻¹] (8) для елемента скінченного порядку."""
+    out, x = [e], g
+    while x != e:
+        out.append(x)
+        x = op(x, g)
+        if len(out) > limit:
+            raise ValueError("порядок нескінченний або більший за limit")
+    return out
+
+
+def perm_cycles(p: Perm) -> list[tuple[int, ...]]:
+    """Розклад підстановки в незалежні цикли довжини ≥ 2 (нерухомі точки опущено)."""
+    seen, out = set(), []
+    for i in range(len(p)):
+        if i in seen or p[i] == i:
+            continue
+        cyc, j = [], i
+        while j not in seen:
+            seen.add(j)
+            cyc.append(j)
+            j = p[j]
+        out.append(tuple(cyc))
+    return out
+
+
+def cycle_perm(n: int, *cycles: Sequence[int]) -> Perm:
+    """Підстановка {0, …, n−1} — добуток незалежних циклів (i₁ i₂ … i_p)."""
+    p = list(range(n))
+    for c in cycles:
+        for a, b in zip(c, [*c[1:], c[0]], strict=True):
+            p[a] = b
+    return tuple(p)
+
+
+def perm_order(p: Perm) -> int:
+    """ord σ = НСК довжин незалежних циклів."""
+    return math.lcm(*(len(c) for c in perm_cycles(p))) if perm_cycles(p) else 1
+
+
+def partitions(n: int, max_part: int | None = None):
+    """Усі розбиття n на доданки (незростаючі кортежі)."""
+    if max_part is None:
+        max_part = n
+    if n == 0:
+        yield ()
+        return
+    for k in range(min(n, max_part), 0, -1):
+        for rest in partitions(n - k, k):
+            yield (k, *rest)
+
+
+def landau(n: int) -> int:
+    """Функція Ландау g(n) = max ord σ, σ ∈ Sₙ = max НСК розбиття n (задача 1 Вінберга)."""
+    return max(math.lcm(*part) if part else 1 for part in partitions(n))
+
+
+def faro(n: int, out: bool = True) -> Perm:
+    """Ідеальне тасування колоди з n (парне) карт: позиція i ↦ нова позиція.
+
+    out-shuffle: верхня карта лишається зверху; in-shuffle: верхня карта стає другою.
+    """
+    half = n // 2
+    new = [0] * n
+    for i in range(n):
+        top, j = divmod(i, half)  # top = 0 — верхня половина, j — номер у половині
+        if out:
+            new[i] = 2 * j + top
+        else:
+            new[i] = 2 * j + (1 - top)
+    return tuple(new)
+
+
+def int_matrix_order(m, limit: int = 24) -> int | None:
+    """Порядок цілочисельної 2×2 матриці в GL₂(ℤ) (None, якщо > limit або ∞)."""
+    m = np.asarray(m, dtype=np.int64)
+    x = m.copy()
+    for k in range(1, limit + 1):
+        if np.array_equal(x, np.eye(2, dtype=np.int64)):
+            return k
+        x = x @ m
+    return None
