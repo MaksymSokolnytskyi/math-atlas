@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 260 з 260 пунктів.**
+**Відкрито 264 з 264 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -73,6 +73,7 @@ tags: [moc, generated]
 | [[al.04.01 Definition and examples#Перевірка\|§04.01]] | чернетка | 4 / 4 | с. 155, 158, 160 |
 | [[al.04.02 Groups in geometry and physics#Перевірка\|§04.02]] | чернетка | 4 / 4 | с. 162, 163, 164, 165, 166 |
 | [[al.04.03 Cyclic groups#Перевірка\|§04.03]] | чернетка | 4 / 4 | с. 166, 167, 168, 169, 170, 171, 172, 173 |
+| [[al.04.04 Generating sets#Перевірка\|§04.04]] | чернетка | 4 / 4 | с. 173, 174, 175 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -631,3 +632,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.04.03 Cyclic groups#^proof-exp-law|(7) у всіх випадках]], [[al.04.03 Cyclic groups#^proof-order|пропозиція 1]], [[al.04.03 Cyclic groups#^proof-order-power|(9)]], [[al.04.03 Cyclic groups#^proof-classification|теорема 1]], [[al.04.03 Cyclic groups#^proof-subgroups|теорема 2]].
 - ☐ Прогалини: [[al.04.03 Cyclic groups#^gap-cycles|розклад у цикли й НСК]], [[al.04.03 Cyclic groups#^gap-motions|рухи скінченного порядку]].
 - ☐ Наші доповнення: вправа 2 через гомоморфізм у $\mathbb F_5$, функція Ландау, вправи 3–5, задачі 1–3.
+
+## §04.04 Системи твірних
+
+Сторінки скану: с. 173, 174, 175 · `uv run mathkit review al.04.04 --render`
+
+- ☐ Звірка зі сканом: [[al.04.04 Generating sets#^verify-p173-generated|(11) і приклад 1]], [[al.04.04 Generating sets#^verify-p174-thm1|теорема 1 і задача 1]], [[al.04.04 Generating sets#^verify-p174-thm2|теорема 2, задачі 2–3]], [[al.04.04 Generating sets#^verify-terms-generators|терміни]].
+- ☐ Доведення: [[al.04.04 Generating sets#^proof-generated|⟨S⟩ — найменша підгрупа]], [[al.04.04 Generating sets#^proof-dihedral-gen|приклад 1]], [[al.04.04 Generating sets#^proof-transpositions|теорема 1]], [[al.04.04 Generating sets#^proof-elementary|теорема 2]].
+- ☐ Прогалини: [[al.04.04 Generating sets#^gap-transpositions|ліве/праве множення, мінімум n − c(σ)]], [[al.04.04 Generating sets#^gap-elementary|чому невироджена зводиться до E; трансвекції для SLₙ]].
+- ☐ Наші доповнення: вправи 4–5, задачі 1–3, застосування.

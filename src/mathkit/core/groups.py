@@ -1,6 +1,7 @@
 """Скінченні групи: перестановки (фактогрупи, Шварц гл. I §3) і абелеві групи ℤ/n, (ℤ/n)*, ℤ², ℝ
 (Вінберг гл. 1 §2); групи перетворень, підгрупи, O₂, Dₙ (гл. 4 §1);
-рівність фігур і транзитивність (гл. 4 §2); порядки, цикли, циклічні групи (гл. 4 §3).
+рівність фігур і транзитивність (гл. 4 §2); порядки, цикли, циклічні групи (гл. 4 §3);
+системи твірних, граф Келі, SL₂(ℤ) = ⟨S, T⟩ (гл. 4 §4).
 
 Перестановка {0,…,n−1} — кортеж p, де p[i] — образ i. Добуток — композиція: (p·q)(i) = p(q(i)),
 тобто спершу q, потім p, як і g∘f у §2.
@@ -455,3 +456,136 @@ def int_matrix_order(m, limit: int = 24) -> int | None:
             return k
         x = x @ m
     return None
+
+
+# ── Гл. 4 §4: системи твірних ────────────────────────────────────────────────
+
+
+def transposition(n: int, i: int, j: int) -> Perm:
+    return cycle_perm(n, (i, j))
+
+
+def inversions(p: Perm) -> int:
+    """Кількість інверсій у нижньому рядку (12): пари i < j з p[i] > p[j]."""
+    return sum(p[i] > p[j] for i, j in itertools.combinations(range(len(p)), 2))
+
+
+def transposition_word(p: Perm) -> list[tuple[int, int]]:
+    """Теорема 1 (доведення Вінберга): τ₁, …, τₛ з σ = τ₁τ₂⋯τₛ.
+
+    Множення зліва на (ij) міняє місцями i та j у нижньому рядку; ставимо 0 на місце 0, 1 на
+    місце 1 і т. д. Тоді τₛ⋯τ₁σ = id, і σ = τ₁⋯τₛ (транспозиції самообернені).
+    """
+    cur = list(p)
+    word = []
+    for pos in range(len(cur)):
+        if cur[pos] != pos:
+            a, b = cur[pos], pos  # ліве множення на (a b) міняє значення a і b
+            word.append((a, b))
+            cur = [b if x == a else a if x == b else x for x in cur]
+    return word
+
+
+def adjacent_word(p: Perm) -> list[int]:
+    """Задача 1: σ як добуток суміжних транспозицій sᵢ = (i i+1); довжина = кількість інверсій.
+
+    Сортування бульбашкою нижнього рядка: кожен обмін сусідніх значень знищує рівно одну інверсію.
+    Повертає i₁, …, iₖ з σ = s_{i₁}⋯s_{iₖ}.
+    """
+    cur = list(p)
+    word: list[int] = []
+    n = len(cur)
+    changed = True
+    while changed:
+        changed = False
+        for pos in range(n - 1):
+            if cur[pos] > cur[pos + 1]:
+                cur[pos], cur[pos + 1] = cur[pos + 1], cur[pos]  # σ ↦ σ·s_pos (обмін позицій)
+                word.append(pos)
+                changed = True
+    return word[::-1]
+
+
+def word_product(n: int, word: Sequence[int]) -> Perm:
+    out = identity(n)
+    for i in word:
+        out = mul(out, transposition(n, i, i + 1))
+    return out
+
+
+def cayley_edges(elements: Iterable[Hashable], gens: Sequence[Hashable], op) -> list[tuple]:
+    """Ребра графа Келі: x → x·s для s з системи твірних."""
+    return [(x, op(x, s), k) for x in elements for k, s in enumerate(gens)]
+
+
+def word_metric(gens: Sequence[Hashable], op, e: Hashable, inverse) -> dict:
+    """Довжина найкоротшого слова в твірних (і їх обернених) для кожного елемента — BFS."""
+    gs = list(gens) + [inverse(g) for g in gens]
+    dist = {e: 0}
+    frontier = [e]
+    while frontier:
+        nxt = []
+        for x in frontier:
+            for g in gs:
+                y = op(x, g)
+                if y not in dist:
+                    dist[y] = dist[x] + 1
+                    nxt.append(y)
+        frontier = nxt
+    return dist
+
+
+SL2_S = ((0, -1), (1, 0))
+SL2_T = ((1, 1), (0, 1))
+SL2_R = ((0, -1), (1, 1))  # задача 2 Вінберга: R = S·T
+
+
+def mat2_mul(x, y):
+    (a, b), (c, d) = x
+    (e, f), (g, h) = y
+    return ((a * e + b * g, a * f + b * h), (c * e + d * g, c * f + d * h))
+
+
+def mat2_pow(x, k: int):
+    """xᵏ для x ∈ SL₂(ℤ), k ∈ ℤ."""
+    (a, b), (c, d) = x
+    base = x if k >= 0 else ((d, -b), (-c, a))
+    out = ((1, 0), (0, 1))
+    for _ in range(abs(k)):
+        out = mat2_mul(out, base)
+    return out
+
+
+def sl2z_word(m) -> list[tuple[str, int]]:
+    """Розклад m ∈ SL₂(ℤ) у слово в S, T (алгоритм Евкліда на першому стовпці).
+
+    Повертає список (символ, показник) з m = добуток у тому ж порядку. Крок: якщо |c| > 0,
+    віднімаємо від a кратне c (Tᵏ зліва), потім міняємо рядки (S зліва); у кінці c = 0 і m = ±Tᵇ.
+    """
+    (a, b), (c, d) = m
+    if a * d - b * c != 1:
+        raise ValueError("det ≠ 1")
+    left: list[tuple[str, int]] = []  # m = L₁ L₂ ⋯ Lₖ · m_rest
+    cur = m
+    while cur[1][0] != 0:
+        (a, b), (c, d) = cur
+        q = a // c
+        if q:
+            left.append(("T", q))
+            cur = mat2_mul(mat2_pow(SL2_T, -q), cur)
+        left.append(("S", 1))
+        cur = mat2_mul(mat2_pow(SL2_S, -1), cur)
+    (a, b), (c, d) = cur  # c = 0, a = d = ±1, cur = ±Tᵇᵃ
+    if a == -1:
+        left.append(("S", 2))  # S² = −E
+        cur = mat2_mul(mat2_pow(SL2_S, -2), cur)
+    if cur[0][1]:
+        left.append(("T", cur[0][1]))
+    return left
+
+
+def eval_sl2_word(word: Sequence[tuple[str, int]]):
+    out = ((1, 0), (0, 1))
+    for sym, k in word:
+        out = mat2_mul(out, mat2_pow(SL2_S if sym == "S" else SL2_T, k))
+    return out

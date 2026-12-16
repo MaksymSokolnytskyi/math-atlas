@@ -3,7 +3,7 @@ type: def
 uk: "Група"
 ru: "Группа"
 fr: "Groupe"
-nodes: [al.04.01, al.04.02, al.04.03]
+nodes: [al.04.01, al.04.02, al.04.03, al.04.04]
 aliases: [Група, група, група перетворень]
 ---
 
@@ -24,6 +24,7 @@ aliases: [Група, група, група перетворень]
 
 - Вінберг, [[al.04.01 Definition and examples#^def-group|§04.01]] (с. 154–162): групи перетворень, означення групи, підгрупи, $\mathrm O_2$, $D_n$.
 - Вінберг, [[al.04.02 Groups in geometry and physics#^def-figure-equivalence|§04.02]] (с. 162–166): групи перетворень у геометрії (Клейн) і фізиці (Галілей, Пуанкаре), транзитивність.
+- Вінберг, [[al.04.04 Generating sets#^def-generated|§04.04]] (с. 173–175): підгрупа, породжена множиною; $S_n$ породжується транспозиціями, $\mathrm{GL}_n$ — елементарними матрицями, $\mathrm{SL}_2(\mathbb Z)=\langle S,T\rangle$.
 - Вінберг, [[al.01.02 Abelian groups#^def-abelian-group|§01.02]]: абелеві групи — окремий випадок.
 - Шварц, [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group|§01.03]]: фактогрупа за інваріантною підгрупою.
 

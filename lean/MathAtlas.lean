@@ -58,3 +58,4 @@ import MathAtlas.Algebra.Ch03.RationalFunctions
 import MathAtlas.Algebra.Ch04.Groups
 import MathAtlas.Algebra.Ch04.GeometryPhysics
 import MathAtlas.Algebra.Ch04.CyclicGroups
+import MathAtlas.Algebra.Ch04.Generators

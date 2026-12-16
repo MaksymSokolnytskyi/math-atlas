@@ -792,6 +792,12 @@ flowchart TB
     al_04_03_thm_classification["теорема: Теорема 1"]:::thm
     al_04_03_thm_subgroups["теорема: Теорема 2"]:::thm
   end
+  subgraph al_04_04["al.04.04 Системи твірних"]
+    al_04_04_def_generated["озн.: Формула"]:::def
+    al_04_04_prop_generated["твердж.: — найменша підгрупа, що містить"]:::prop
+    al_04_04_thm_transpositions["теорема: Теорема 1"]:::thm
+    al_04_04_thm_elementary["теорема: Теорема 2"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2221,6 +2227,15 @@ flowchart TB
   al_04_03_thm_order --> al_04_03_thm_subgroups
   al_04_01_def_subgroup --> al_04_03_thm_subgroups
   al_01_02_thm_subgroups_of_z --> al_04_03_thm_subgroups
+  al_04_01_def_subgroup --> al_04_04_def_generated
+  al_01_02_thm_general_associativity --> al_04_04_def_generated
+  al_04_04_def_generated --> al_04_04_prop_generated
+  al_04_01_def_subgroup --> al_04_04_prop_generated
+  al_04_01_prop_group_basics --> al_04_04_prop_generated
+  al_04_04_def_generated --> al_04_04_thm_transpositions
+  al_02_01_thm_elementary_matrices --> al_04_04_thm_elementary
+  al_02_01_thm_echelon --> al_04_04_thm_elementary
+  al_02_03_def_nondegenerate --> al_04_04_thm_elementary
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2866,7 +2881,7 @@ flowchart TB
 | [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | твердж. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] |
 | [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]] | теорема | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] |
 | [[al.01.02 Abelian groups#^prop-one-sided\|Однобічні аксіоми]] | твердж. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]] |
-| [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | теорема | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] |
+| [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | теорема | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.04.04 Generating sets#^def-generated\|Формула]] |
 | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] |
 | [[al.01.02 Abelian groups#^prop-identities-inherited\|Тотожності успадковуються]] | твердж. | [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]], [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]] |
 | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.01.02 Abelian groups#^prop-subgroup-criterion\|Критерій підгрупи]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]], [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]], [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] |
@@ -2962,12 +2977,12 @@ flowchart TB
 | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]] | озн. | [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] |
 | [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] |
 | [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | озн. | — | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] |
-| [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] |
+| [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] |
 | [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | озн. | [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] |
 | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | теорема | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]], [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] |
 | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]] | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] |
 | [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] | теорема | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]] |
-| [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] | теорема | [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]] | — |
+| [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] | теорема | [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]] | [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] |
 
 ## [[al.02.02 Basis and dimension of a vector space\|al.02.02 Базис і розмірність векторного простору]]
 
@@ -3000,7 +3015,7 @@ flowchart TB
 | [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] |
 | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]], [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]] |
 | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] |
-| [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | озн. | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] |
+| [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | озн. | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] |
 | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] | теорема | [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] |
 | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] | теорема | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]], [[al.02.05 Some applications of determinants#^thm-adjugate\|Теорема 2]] |
 | [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] | теорема | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | — |
@@ -3157,8 +3172,8 @@ flowchart TB
 |---|---|---|---|
 | [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | озн. | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]] |
 | [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] |
-| [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | теорема | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
-| [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] |
+| [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | теорема | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]] |
+| [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]], [[al.04.04 Generating sets#^def-generated\|Формула]], [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]] |
 | [[al.04.01 Definition and examples#^thm-o2\|Опис]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] |
 
 ## [[al.04.02 Groups in geometry and physics\|al.04.02 Групи в геометрії й фізиці]]
@@ -3189,3 +3204,12 @@ flowchart TB
 | [[al.04.03 Cyclic groups#^thm-generators\|Пропозиція 3]] | теорема | [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | — |
 | [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | — |
 | [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | — |
+
+## [[al.04.04 Generating sets\|al.04.04 Системи твірних]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.04.04 Generating sets#^def-generated\|Формула]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]] |
+| [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]] | твердж. | [[al.04.04 Generating sets#^def-generated\|Формула]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | — |
+| [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]] | теорема | [[al.04.04 Generating sets#^def-generated\|Формула]] | — |
+| [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | — |
