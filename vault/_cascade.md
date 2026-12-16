@@ -685,6 +685,16 @@ flowchart TB
     al_03_03_lem_dalembert["теорема: Лема 6"]:::thm
     al_03_03_cor_splits["теорема: Наслідки 1–2"]:::thm
   end
+  subgraph al_03_04["al.03.04 Корені многочленів з дійсними коефіцієнтами"]
+    al_03_04_thm_conjugate["теорема: Теорема 1"]:::thm
+    al_03_04_cor_real_factorization["теорема: Наслідок"]:::thm
+    al_03_04_def_sign_changes["озн.: Означення"]:::def
+    al_03_04_thm_descartes["теорема: Теорема 2"]:::thm
+    al_03_04_lem_parity["теорема: Лема 1"]:::thm
+    al_03_04_lem_rolle["теорема: Лема 2"]:::thm
+    al_03_04_lem_derivative_changes["теорема: Лема 3"]:::thm
+    al_03_04_lem_reflect["теорема: Лема 4"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -1966,6 +1976,24 @@ flowchart TB
   al_01_04_thm_roots --> al_03_03_lem_dalembert
   al_03_03_thm_fta --> al_03_03_cor_splits
   al_03_02_thm_multiplicity_count --> al_03_03_cor_splits
+  al_01_04_prop_conjugation --> al_03_04_thm_conjugate
+  al_03_02_thm_multiplicity_derivative --> al_03_04_thm_conjugate
+  al_03_04_thm_conjugate --> al_03_04_cor_real_factorization
+  al_03_03_cor_splits --> al_03_04_cor_real_factorization
+  al_03_02_def_multiplicity --> al_03_04_def_sign_changes
+  al_03_04_lem_parity --> al_03_04_thm_descartes
+  al_03_04_lem_rolle --> al_03_04_thm_descartes
+  al_03_04_lem_derivative_changes --> al_03_04_thm_descartes
+  al_03_04_lem_reflect --> al_03_04_thm_descartes
+  al_03_02_thm_multiplicity_derivative --> al_03_04_lem_parity
+  an_03_02_thm_rolle --> al_03_04_lem_rolle
+  al_03_02_thm_multiplicity_derivative --> al_03_04_lem_rolle
+  al_03_04_def_sign_changes --> al_03_04_lem_derivative_changes
+  al_03_02_prop_derivative --> al_03_04_lem_derivative_changes
+  al_03_04_def_sign_changes --> al_03_04_lem_reflect
+  al_03_04_lem_rolle --> al_03_04_lem_reflect
+  al_03_04_lem_derivative_changes --> al_03_04_lem_reflect
+  al_03_04_lem_parity --> al_03_04_lem_reflect
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2398,7 +2426,7 @@ flowchart TB
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-regulated\|Правильна функція]] | озн. | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-regulated\|Теорема 3]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-piecewise\|Кусково]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-derivative\|Похідна, однобічні похідні]] | озн. | [[an.02.05 Sequences. Limits. Convergence#^def-limit-along\|Границя вздовж множини]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-one-sided\|Неперервність справа й зліва]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-piecewise\|Кусково]] | озн. | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-regulated\|Правильна функція]] | — |
-| [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | теорема | [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-derivative\|Похідна, однобічні похідні]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-taylor\|Теорема 6]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-convex\|Теорема 7₂]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-fermat\|Теорема 23]] |
+| [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | теорема | [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-derivative\|Похідна, однобічні похідні]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-taylor\|Теорема 6]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-convex\|Теорема 7₂]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-fermat\|Теорема 23]], [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-monotone\|Теорема 7]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-darboux\|Властивість Дарбу]], [[an.03.05 Mean value inequality#^thm-mvt-real\|Теорема 13A]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-taylor\|Теорема 6]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-lagrange\|Теорема 20A]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-monotone\|Теорема 7]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]] | — |
@@ -2626,7 +2654,7 @@ flowchart TB
 | [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]] | твердж. | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] |
 | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] |
 | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] | теорема | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] |
-| [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | — |
+| [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]] |
 | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | теорема | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] |
 | [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | теорема | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]] |
 | [[al.01.04 The field of complex numbers#^prop-real-rigid\|Зауваження 1: ізоморфізм між моделями єдиний]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | — |
@@ -2775,12 +2803,12 @@ flowchart TB
 |---|---|---|---|
 | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]] | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]], [[al.03.03 Fundamental theorem of algebra#^def-alg-closed\|Означення]] |
 | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] |
-| [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | озн. | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] |
+| [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | озн. | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] |
 | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] |
 | [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | — |
-| [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]] |
+| [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]] |
 | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]] | теорема | [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]], [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]] |
-| [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | теорема | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | — |
+| [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | теорема | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]], [[al.03.04 Roots of polynomials with real coefficients#^lem-parity\|Лема 1]], [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]] |
 
 ## [[al.03.03 Fundamental theorem of algebra\|al.03.03 Основна теорема алгебри комплексних чисел]]
 
@@ -2793,4 +2821,17 @@ flowchart TB
 | [[al.03.03 Fundamental theorem of algebra#^lem-subsequence\|Лема 4]] | теорема | [[an.02.07 Compact spaces. Elementary properties#^thm-bolzano-weierstrass\|Теорема 25]], [[al.03.03 Fundamental theorem of algebra#^lem-limits\|Леми 1–3]] | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] |
 | [[al.03.03 Fundamental theorem of algebra#^lem-growth\|Лема 5]] | теорема | [[al.03.03 Fundamental theorem of algebra#^lem-limits\|Леми 1–3]] | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] |
 | [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]] | теорема | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] |
-| [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | теорема | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] | — |
+| [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | теорема | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] | [[al.03.04 Roots of polynomials with real coefficients#^cor-real-factorization\|Наслідок]] |
+
+## [[al.03.04 Roots of polynomials with real coefficients\|al.03.04 Корені многочленів з дійсними коефіцієнтами]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]] | теорема | [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | [[al.03.04 Roots of polynomials with real coefficients#^cor-real-factorization\|Наслідок]] |
+| [[al.03.04 Roots of polynomials with real coefficients#^cor-real-factorization\|Наслідок]] | теорема | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | — |
+| [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] | озн. | [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
+| [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]] | теорема | [[al.03.04 Roots of polynomials with real coefficients#^lem-parity\|Лема 1]], [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] | — |
+| [[al.03.04 Roots of polynomials with real coefficients#^lem-parity\|Лема 1]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
+| [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
+| [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]] | теорема | [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]], [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
+| [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] | теорема | [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]], [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]], [[al.03.04 Roots of polynomials with real coefficients#^lem-parity\|Лема 1]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]] |

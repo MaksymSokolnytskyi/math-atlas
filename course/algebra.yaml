@@ -50,7 +50,7 @@ chapters:
       - {n: 1, slug: polynomial-algebra, uk: "Побудова й основні властивості алгебри многочленів", en: "Construction and basic properties of the polynomial algebra", src: ["vinberg:3.1"], status: drafted}
       - {n: 2, slug: roots, uk: "Загальні властивості коренів многочленів", en: "General properties of polynomial roots", src: ["vinberg:3.2"], status: drafted}
       - {n: 3, slug: fundamental-theorem, uk: "Основна теорема алгебри комплексних чисел", en: "Fundamental theorem of algebra", src: ["vinberg:3.3"], status: drafted}
-      - {n: 4, slug: real-roots, uk: "Корені многочленів з дійсними коефіцієнтами", en: "Roots of polynomials with real coefficients", src: ["vinberg:3.4"], status: todo}
+      - {n: 4, slug: real-roots, uk: "Корені многочленів з дійсними коефіцієнтами", en: "Roots of polynomials with real coefficients", src: ["vinberg:3.4"], status: drafted}
       - {n: 5, slug: euclidean-rings, uk: "Теорія подільності в евклідових кільцях", en: "Divisibility in Euclidean rings", src: ["vinberg:3.5"], status: todo}
       - {n: 6, slug: rational-polynomials, uk: "Многочлени з раціональними коефіцієнтами", en: "Polynomials with rational coefficients", src: ["vinberg:3.6"], status: todo}
       - {n: 7, slug: multivariate, uk: "Многочлени від кількох змінних", en: "Polynomials in several variables", src: ["vinberg:3.7"], status: todo}

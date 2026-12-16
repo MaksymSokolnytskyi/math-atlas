@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 224 з 224 пунктів.**
+**Відкрито 227 з 227 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -62,6 +62,7 @@ tags: [moc, generated]
 | [[al.03.01 Construction and basic properties of the polynomial algebra#Перевірка\|§03.01]] | чернетка | 3 / 3 | с. 98 |
 | [[al.03.02 General properties of polynomial roots#Перевірка\|§03.02]] | чернетка | 3 / 3 | с. 106 |
 | [[al.03.03 Fundamental theorem of algebra#Перевірка\|§03.03]] | чернетка | 4 / 4 | с. 109 |
+| [[al.03.04 Roots of polynomials with real coefficients#Перевірка\|§03.04]] | чернетка | 3 / 3 | с. 115, 116 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -529,3 +530,11 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.03.03 Fundamental theorem of algebra#^lem-subsequence|лема 4]] (подвійний перехід до підпослідовності), [[al.03.03 Fundamental theorem of algebra#^lem-dalembert|лема 6]] (оцінка $|\varphi|\le(n-p)C$ при $t<1$), [[al.03.03 Fundamental theorem of algebra#^proof-fta|теорема 1]] (чому inf досягається).
 - ☐ Порівняння з [[an.02.08 Continuous functions on compact spaces#^thm-dalembert|теоремою 30 Шварца]]: там мінімум на компакті й обертання кола, тут — підпослідовності й явний крок.
 - ☐ Наші доповнення: [[al.03.03 Fundamental theorem of algebra#^gap-reals|чому не ℝ]], задачі 1–3.
+
+## §03.04 Корені многочленів з дійсними коефіцієнтами
+
+Сторінки скану: с. 115, 116 · `uv run mathkit review al.03.04 --render`
+
+- ☐ Звірка зі сканом: [[al.03.04 Roots of polynomials with real coefficients#^verify-p116-example6|приклад 6]], [[al.03.04 Roots of polynomials with real coefficients#^verify-terms-real-roots|терміни]].
+- ☐ Доведення: [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate|теорема 1]], [[al.03.04 Roots of polynomials with real coefficients#^lem-parity|лема 1]] (парність через знак $a_n$), [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect|лема 4]] (заміна нулів), [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes|теорема 2]].
+- ☐ Наші доповнення: задачі 2–3, вправа 2 (додатні коефіцієнти ≠ стійкість).

@@ -354,3 +354,91 @@ def durand_kerner(f: Sequence, iters: int = 200, tol: float = 1e-14) -> tuple[li
 def rootless_over_fp(p: int) -> Poly:
     """Π_{a∈𝔽ₚ}(x − a) + 1 = xᵖ − x + 1 — без коренів у 𝔽ₚ: скінченне поле не алгебраїчно замкнене."""
     return add(from_roots(range(p), p), [1], p)
+
+
+# ── §4: корені многочленів з дійсними коефіцієнтами ───────────────────────────────────
+
+
+def real_factorization(f: Sequence, tol: float = 1e-8) -> tuple[float, list, list]:
+    """Наслідок теореми 1: f = a·Π(x − c_i)·Π(x² + p_j x + q_j), p_j² − 4q_j < 0 (чисельно).
+    Повертає (старший коефіцієнт, дійсні корені, пари (p, q))."""
+    import numpy as np
+
+    roots = np.roots(np.asarray(f, float)[::-1])
+    real = sorted(float(r.real) for r in roots if abs(r.imag) <= tol)
+    upper = sorted((r for r in roots if r.imag > tol), key=lambda r: (r.real, r.imag))
+    quads = [(-2 * float(r.real), float(abs(r) ** 2)) for r in upper]
+    return float(f[-1]), real, quads
+
+
+def sign_changes(seq: Sequence) -> int:
+    """L — кількість змін знака в послідовності (нулі пропускаються)."""
+    count, last = 0, 0
+    for a in seq:
+        if a == 0:
+            continue
+        s = 1 if a > 0 else -1
+        if last and s != last:
+            count += 1
+        last = s
+    return count
+
+
+def descartes_bound(f: Sequence) -> int:
+    """L(f) — оцінка Декарта зверху для кількості додатних коренів."""
+    return sign_changes(norm(f))
+
+
+def reflect(f: Sequence) -> Poly:
+    """f̄(x) = (−1)ⁿ f(−x): додатні корені f̄ — це від'ємні корені f, узяті з мінусом."""
+    f = norm(f)
+    n = len(f) - 1
+    return [(-1) ** (n + k) * a for k, a in enumerate(f)]
+
+
+def positive_upper_bound(f: Sequence, start: int = 0) -> int:
+    """Найменше ціле c ≥ start, для якого всі коефіцієнти розкладу f за степенями x − c однакового
+    знака (≥ 0 при додатному старшому): тоді всі дійсні корені f менші за c (приклад 6)."""
+    f = norm(f)
+    sgn = 1 if f[-1] > 0 else -1
+    c = start
+    while True:
+        if all(sgn * b >= 0 for b in taylor_shift(f, c)) and evaluate(f, c) != 0:
+            return c
+        c += 1
+
+
+def sturm_sequence(f: Sequence) -> list[Poly]:
+    """Ряд Штурма над ℚ: f₀ = f, f₁ = f′, f_{k+1} = −(f_{k−1} mod f_k)."""
+    seq = [norm(f), derivative(f)]
+    while seq[-1]:
+        _, r = divmod_poly(seq[-2], seq[-1])
+        seq.append(neg(r))
+    return seq[:-1]
+
+
+def _sturm_signs_at(seq: list[Poly], x) -> int:
+    if x == float("inf"):
+        return sign_changes([g[-1] for g in seq])
+    if x == float("-inf"):
+        return sign_changes([g[-1] * (-1) ** (len(g) - 1) for g in seq])
+    return sign_changes([evaluate(g, Fraction(x)) for g in seq])
+
+
+def sturm_count(f: Sequence, a=float("-inf"), b=float("inf")) -> int:
+    """Теорема Штурма: кількість **різних** дійсних коренів f у (a, b] = V(a) − V(b)."""
+    seq = sturm_sequence(f)
+    return _sturm_signs_at(seq, a) - _sturm_signs_at(seq, b)
+
+
+def decimal_search(f: Sequence, a, b, digits: int) -> tuple[Fraction, Fraction]:
+    """Приклад 7: корінь на (a, b) зі зміною знака уточнюємо десятковими кроками до 10^{−digits}."""
+    a, b = Fraction(a), Fraction(b)
+    sa = evaluate(f, a) > 0
+    for d in range(1, digits + 1):
+        h = Fraction(1, 10**d)
+        x = a
+        while x + h <= b and (evaluate(f, x + h) > 0) == sa:
+            x += h
+        a, b = x, x + h
+    return a, b
