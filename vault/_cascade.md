@@ -594,6 +594,17 @@ flowchart TB
     al_01_08_prop_matrix_models["твердж.: Задачі 3–4 Вінберга: і як алгебри матриць"]:::prop
     al_01_08_thm_transpose["теорема: Транспонування добутку"]:::thm
   end
+  subgraph al_02_01["al.02.01 Системи лінійних рівнянь"]
+    al_02_01_def_elementary["озн.: Означення 1, 1′"]:::def
+    al_02_01_prop_equivalent["теорема: Елементарні перетворення дають еквівалентну систему"]:::thm
+    al_02_01_def_echelon["озн.: Означення 2"]:::def
+    al_02_01_thm_echelon["теорема: Теорема 1"]:::thm
+    al_02_01_def_triangular["озн.: Означення 3 і термінологія"]:::def
+    al_02_01_thm_three_cases["теорема: Три випадки"]:::thm
+    al_02_01_thm_homogeneous["теорема: Теорема 2"]:::thm
+    al_02_01_thm_structure["теорема: Теорема 3"]:::thm
+    al_02_01_thm_elementary_matrices["теорема: Елементарні матриці"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -1722,6 +1733,24 @@ flowchart TB
   al_01_07_def_quaternions --> al_01_08_prop_matrix_models
   al_01_07_thm_structure_constants --> al_01_08_prop_matrix_models
   al_01_08_def_matrix_product --> al_01_08_thm_transpose
+  al_01_03_def_field --> al_02_01_def_elementary
+  al_02_01_def_elementary --> al_02_01_prop_equivalent
+  al_01_03_def_field --> al_02_01_prop_equivalent
+  al_02_01_def_elementary --> al_02_01_thm_echelon
+  al_02_01_def_echelon --> al_02_01_thm_echelon
+  al_01_03_def_field --> al_02_01_thm_echelon
+  al_02_01_def_echelon --> al_02_01_def_triangular
+  al_02_01_thm_echelon --> al_02_01_thm_three_cases
+  al_02_01_prop_equivalent --> al_02_01_thm_three_cases
+  al_02_01_def_triangular --> al_02_01_thm_three_cases
+  al_02_01_thm_three_cases --> al_02_01_thm_homogeneous
+  al_02_01_thm_echelon --> al_02_01_thm_homogeneous
+  al_02_01_prop_equivalent --> al_02_01_thm_homogeneous
+  al_01_06_def_subspace --> al_02_01_thm_structure
+  al_01_08_def_matrix_product --> al_02_01_thm_structure
+  al_01_08_prop_matrix_units --> al_02_01_thm_elementary_matrices
+  al_01_08_thm_associativity --> al_02_01_thm_elementary_matrices
+  al_02_01_def_elementary --> al_02_01_thm_elementary_matrices
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2366,7 +2395,7 @@ flowchart TB
 | [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.01 Introduction#^prop-cross-product\|Векторний добуток не асоціативний]] | — |
 | [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]] |
 | [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] |
-| [[al.01.03 Rings and fields#^def-field\|Поле]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^def-subfield\|Підполе]], [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]] |
+| [[al.01.03 Rings and fields#^def-field\|Поле]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^def-subfield\|Підполе]], [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]], [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]] |
 | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | твердж. | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]] |
 | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.06 Some basic notions of logic#^def-quantifiers\|Квантори]] | [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]] |
 | [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]] | теорема | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | — |
@@ -2410,7 +2439,7 @@ flowchart TB
 |---|---|---|---|
 | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] |
 | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] | твердж. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
-| [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]] |
+| [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] |
 | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | озн. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] |
 | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] |
 | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | теорема | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | — |
@@ -2429,9 +2458,23 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] |
-| [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]] |
+| [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] |
+| [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]], [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] |
 | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | — |
-| [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]] | твердж. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |
+| [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]] | твердж. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] |
 | [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]] | твердж. | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | — |
 | [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |
+
+## [[al.02.01 Systems of linear equations\|al.02.01 Системи лінійних рівнянь]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]] | озн. | [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] |
+| [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] |
+| [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | озн. | — | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] |
+| [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] |
+| [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | озн. | [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] |
+| [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | теорема | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] |
+| [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]] | — |
+| [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] | теорема | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |
+| [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] | теорема | [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]] | — |

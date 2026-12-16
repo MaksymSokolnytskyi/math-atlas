@@ -39,3 +39,4 @@ import MathAtlas.Algebra.Ch01.ResidueRings
 import MathAtlas.Algebra.Ch01.VectorSpaces
 import MathAtlas.Algebra.Ch01.Algebras
 import MathAtlas.Algebra.Ch01.MatrixAlgebra
+import MathAtlas.Algebra.Ch02.LinearSystems

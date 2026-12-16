@@ -36,7 +36,7 @@ chapters:
     uk: Початки лінійної алгебри
     en: Foundations of linear algebra
     sections:
-      - {n: 1, slug: linear-systems, uk: "Системи лінійних рівнянь", en: "Systems of linear equations", src: ["vinberg:2.1"], status: todo}
+      - {n: 1, slug: linear-systems, uk: "Системи лінійних рівнянь", en: "Systems of linear equations", src: ["vinberg:2.1"], status: drafted}
       - {n: 2, slug: basis-dimension, uk: "Базис і розмірність векторного простору", en: "Basis and dimension of a vector space", src: ["vinberg:2.2"], status: todo}
       - {n: 3, slug: rank, uk: "Ранг матриці", en: "Rank of a matrix", src: ["vinberg:2.3"], status: todo}
       - {n: 4, slug: determinants, uk: "Визначники", en: "Determinants", src: ["vinberg:2.4"], status: todo}

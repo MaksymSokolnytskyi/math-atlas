@@ -1105,6 +1105,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.02.01-affine-solutions": {
+    "file": "al.02.01-affine-solutions.svg",
+    "node": "al.02.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fdbe12da86d6e9d3",
+    "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.01-elementary": {
+    "file": "al.02.01-elementary.svg",
+    "node": "al.02.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "54a82c35ad387b35",
+    "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.01-gauss-steps": {
+    "file": "al.02.01-gauss-steps.webp",
+    "node": "al.02.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b64400842593992a",
+    "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.01-lights-out": {
+    "file": "al.02.01-lights-out.svg",
+    "node": "al.02.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ed293757de3b563f",
+    "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.01-pivoting": {
+    "file": "al.02.01-pivoting.svg",
+    "node": "al.02.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7f4787b4ad2c33c4",
+    "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.01-staircase": {
+    "file": "al.02.01-staircase.svg",
+    "node": "al.02.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d17dd6f73c2cda24",
+    "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.01-three-cases": {
+    "file": "al.02.01-three-cases.svg",
+    "node": "al.02.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4b4a9b479999164b",
+    "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
