@@ -5627,5 +5627,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.03.10-box-ellipse": {
+    "file": "an.03.10-box-ellipse.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "89760302bbde0cfd",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-degenerate": {
+    "file": "an.03.10-degenerate.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6d16d1eee2080d7a",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-lasso-ridge": {
+    "file": "an.03.10-lasso-ridge.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "90afa2a7a622c583",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-level-anim": {
+    "file": "an.03.10-level-anim.webp",
+    "node": "an.03.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5987a4b1d4f3268a",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-maxent": {
+    "file": "an.03.10-maxent.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ae464e3c74472884",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-normals-ellipse": {
+    "file": "an.03.10-normals-ellipse.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "192a241bf6c96563",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-p-balls": {
+    "file": "an.03.10-p-balls.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1b4e378974725be0",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-power-means": {
+    "file": "an.03.10-power-means.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "889355c49dded3af",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-rayleigh": {
+    "file": "an.03.10-rayleigh.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6671b26231fd46ca",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.10-tangency": {
+    "file": "an.03.10-tangency.svg",
+    "node": "an.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a4259102e183be5e",
+    "source": "src/mathkit/figures/analysis/an_03_differential_constrained.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

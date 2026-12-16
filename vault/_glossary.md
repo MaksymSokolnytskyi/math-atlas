@@ -24,6 +24,7 @@ tags: [moc, generated]
 | [[Map\|Відображення]] | *Map* | Отображение | Application | def |
 | [[Homeomorphism\|Гомеоморфізм]] | *Homeomorphism* | Гомеоморфизм | Homéomorphisme | def |
 | [[Cartesian product\|Декартів добуток]] | *Cartesian product* | Произведение множеств | Produit cartésien | def |
+| [[Differentiable manifold\|Диференційовний многовид]] | *Differentiable manifold* | Дифференцируемое многообразие | Variété différentiable | def |
 | [[Zero divisor\|Дільник нуля]] | *Zero divisor* | Делитель нуля | Diviseur de zéro | def |
 | [[Equivalent norms\|Еквівалентні норми]] | *Equivalent norms* | Эквивалентные нормы | Normes équivalentes | thm |
 | [[De Morgan laws\|Закони де Моргана]] | *De Morgan laws* | Законы де Моргана | Lois de De Morgan | thm |
@@ -38,6 +39,7 @@ tags: [moc, generated]
 | [[Left and right inverses\|Ліве й праве обернене]] | *Left and right inverses* | Левое и правое обратное | Inverse à gauche et à droite | thm |
 | [[Metric space\|Метричний простір]] | *Metric space* | Метрическое пространство | Espace métrique | def |
 | [[Power set\|Множина всіх частин]] | *Power set* | Множество всех частей | Ensemble des parties | def |
+| [[Lagrange multipliers\|Множники Лагранжа]] | *Lagrange multipliers* | Множители Лагранжа | Multiplicateurs de Lagrange | thm |
 | [[Continuous map\|Неперервне відображення]] | *Continuous map* | Непрерывное отображение | Application continue | def |
 | [[Cauchy-Schwarz inequality\|Нерівність Коші — Буняковського — Шварца]] | *Cauchy-Schwarz inequality* | Неравенство Коши — Буняковского — Шварца | Inégalité de Cauchy–Schwarz | thm |
 | [[Infinite product\|Нескінченний добуток]] | *Infinite product* | Бесконечное произведение | Produit infini | def |
