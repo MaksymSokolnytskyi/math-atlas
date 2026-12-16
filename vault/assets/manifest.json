@@ -5305,5 +5305,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.03.07-extrema-cases": {
+    "file": "an.03.07-extrema-cases.svg",
+    "node": "an.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "23534c8040cfaf28",
+    "source": "src/mathkit/figures/analysis/an_03_differential_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.07-laplace-approx": {
+    "file": "an.03.07-laplace-approx.svg",
+    "node": "an.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9c1798cd3623f0fc",
+    "source": "src/mathkit/figures/analysis/an_03_differential_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.07-quartic-pair": {
+    "file": "an.03.07-quartic-pair.svg",
+    "node": "an.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "52d7ee097cd289db",
+    "source": "src/mathkit/figures/analysis/an_03_differential_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.07-remainder-orders": {
+    "file": "an.03.07-remainder-orders.svg",
+    "node": "an.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7c5eb95c7fef8f48",
+    "source": "src/mathkit/figures/analysis/an_03_differential_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.07-saddle-regions": {
+    "file": "an.03.07-saddle-regions.svg",
+    "node": "an.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "09225d7e12492921",
+    "source": "src/mathkit/figures/analysis/an_03_differential_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.07-taylor-anim": {
+    "file": "an.03.07-taylor-anim.webp",
+    "node": "an.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e9c5174baf54ff9c",
+    "source": "src/mathkit/figures/analysis/an_03_differential_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.07-wild-example": {
+    "file": "an.03.07-wild-example.svg",
+    "node": "an.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "02ddaea0726cab63",
+    "source": "src/mathkit/figures/analysis/an_03_differential_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

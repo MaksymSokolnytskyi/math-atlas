@@ -26,6 +26,7 @@ import MathAtlas.Analysis.Ch03.Derivative
 import MathAtlas.Analysis.Ch03.ChainRule
 import MathAtlas.Analysis.Ch03.MeanValue
 import MathAtlas.Analysis.Ch03.HigherDerivatives
+import MathAtlas.Analysis.Ch03.Taylor
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields

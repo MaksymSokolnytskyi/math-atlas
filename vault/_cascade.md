@@ -425,6 +425,19 @@ flowchart TB
     an_03_06_thm_leibniz["теорема: Теорема 18"]:::thm
     an_03_06_thm_comp_cm["теорема: Теорема 19"]:::thm
   end
+  subgraph an_03_07["an.03.07 Формула Тейлора. Максимум і мінімум"]
+    an_03_07_thm_taylor_lagrange["теорема: Теорема 20A"]:::thm
+    an_03_07_thm_taylor_bound["теорема: Теорема 20"]:::thm
+    an_03_07_thm_taylor_peano["теорема: Теорема 21"]:::thm
+    an_03_07_thm_taylor_unique["теорема: Теорема 21₂"]:::thm
+    an_03_07_lemma_polarization["теорема: Лема"]:::thm
+    an_03_07_thm_faa_di_bruno["теорема: Теорема 21₃"]:::thm
+    an_03_07_thm_taylor_multi["теорема: Теорема 21₄"]:::thm
+    an_03_07_thm_polynomial["теорема: Теорема 22"]:::thm
+    an_03_07_def_extremum["озн.: Відносний максимум, екстремум, стаціонарна точка"]:::def
+    an_03_07_thm_fermat["теорема: Теорема 23"]:::thm
+    an_03_07_thm_extremum_test["теорема: Теорема 24"]:::thm
+  end
   subgraph al_01_01["al.01.01 Вступ"]
     al_01_01_def_operation["озн.: Операція"]:::def
     al_01_01_def_operation_properties["озн.: Властивості операції"]:::def
@@ -1328,6 +1341,28 @@ flowchart TB
   an_03_04_thm_chain --> an_03_06_thm_comp_cm
   an_03_04_cor_c1 --> an_03_06_thm_comp_cm
   an_03_06_thm_leibniz --> an_03_06_thm_comp_cm
+  an_03_02_thm_taylor --> an_03_07_thm_taylor_lagrange
+  an_03_06_def_second --> an_03_07_thm_taylor_lagrange
+  an_03_04_thm_chain --> an_03_07_thm_taylor_lagrange
+  an_03_05_thm_mvt --> an_03_07_thm_taylor_bound
+  an_03_05_lemma_curve --> an_03_07_thm_taylor_bound
+  an_03_06_thm_schwarz_m --> an_03_07_thm_taylor_bound
+  an_03_05_thm_mvt --> an_03_07_thm_taylor_peano
+  an_03_06_thm_schwarz_m --> an_03_07_thm_taylor_peano
+  an_03_07_thm_taylor_peano --> an_03_07_thm_taylor_unique
+  an_03_07_lemma_polarization --> an_03_07_thm_taylor_unique
+  an_03_06_thm_schwarz_m --> an_03_07_lemma_polarization
+  an_03_07_thm_taylor_unique --> an_03_07_thm_faa_di_bruno
+  an_03_06_thm_comp_cm --> an_03_07_thm_faa_di_bruno
+  an_03_06_def_multiindex --> an_03_07_thm_taylor_multi
+  an_03_06_thm_schwarz_m --> an_03_07_thm_taylor_multi
+  an_03_07_thm_taylor_bound --> an_03_07_thm_polynomial
+  an_03_05_thm_mvt --> an_03_07_thm_polynomial
+  an_03_02_thm_rolle --> an_03_07_thm_fermat
+  an_03_07_def_extremum --> an_03_07_thm_fermat
+  an_03_07_thm_taylor_peano --> an_03_07_thm_extremum_test
+  an_03_07_lemma_polarization --> an_03_07_thm_extremum_test
+  an_02_08_thm_extreme_value --> an_03_07_thm_extremum_test
   an_01_02_def_map --> al_01_01_def_operation
   an_01_01_def_cartesian_product --> al_01_01_def_operation
   al_01_01_def_operation --> al_01_01_def_operation_properties
@@ -1726,7 +1761,7 @@ flowchart TB
 |---|---|---|---|
 | [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]] | теорема | [[an.02.07 Compact spaces. Elementary properties#^def-compact\|Компактний простір]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-open\|Теорема 7]] | [[an.02.08 Continuous functions on compact spaces#^cor-homeo\|Неперервна бієкція компакта]], [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]] |
 | [[an.02.08 Continuous functions on compact spaces#^cor-homeo\|Неперервна бієкція компакта]] | наслідок | [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]], [[an.02.07 Compact spaces. Elementary properties#^thm-closed-in-compact\|Теорема 22]], [[an.02.07 Compact spaces. Elementary properties#^thm-compact-closed\|Теорема 21]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-homeomorphism\|Теорема 11]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-closed\|Теорема 8]] | — |
-| [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]] | теорема | [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]], [[an.02.07 Compact spaces. Elementary properties#^thm-compact-closed\|Теорема 21]], [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]], [[an.02.07 Compact spaces. Elementary properties#^cor-nested\|Наслідки 1 і 2]], [[an.02.07 Compact spaces. Elementary properties#^thm-bolzano-weierstrass\|Теорема 25]] | [[an.02.08 Continuous functions on compact spaces#^cor-bounded\|Наслідки 1 і 2]], [[an.02.08 Continuous functions on compact spaces#^prop-nearest-point\|Найближча точка]], [[an.02.08 Continuous functions on compact spaces#^prop-set-distance\|Відстань між множинами]], [[an.02.08 Continuous functions on compact spaces#^thm-dalembert\|Теорема 30]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^cor-bc-banach\|Наслідки 1–3]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] |
+| [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]] | теорема | [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]], [[an.02.07 Compact spaces. Elementary properties#^thm-compact-closed\|Теорема 21]], [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]], [[an.02.07 Compact spaces. Elementary properties#^cor-nested\|Наслідки 1 і 2]], [[an.02.07 Compact spaces. Elementary properties#^thm-bolzano-weierstrass\|Теорема 25]] | [[an.02.08 Continuous functions on compact spaces#^cor-bounded\|Наслідки 1 і 2]], [[an.02.08 Continuous functions on compact spaces#^prop-nearest-point\|Найближча точка]], [[an.02.08 Continuous functions on compact spaces#^prop-set-distance\|Відстань між множинами]], [[an.02.08 Continuous functions on compact spaces#^thm-dalembert\|Теорема 30]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^cor-bc-banach\|Наслідки 1–3]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-extremum-test\|Теорема 24]] |
 | [[an.02.08 Continuous functions on compact spaces#^cor-bounded\|Наслідки 1 і 2]] | наслідок | [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-open\|Теорема 7]] | — |
 | [[an.02.08 Continuous functions on compact spaces#^prop-distance-lipschitz\|Відстань до множини 1-ліпшицева]] | твердж. | [[an.02.01 Metric spaces. Elementary examples#^def-metric\|Метричний простір]], [[an.01.04 Order relations#^def-supremum\|Точна верхня грань]] | [[an.02.08 Continuous functions on compact spaces#^prop-nearest-point\|Найближча точка]], [[an.02.08 Continuous functions on compact spaces#^prop-set-distance\|Відстань між множинами]] |
 | [[an.02.08 Continuous functions on compact spaces#^prop-nearest-point\|Найближча точка]] | твердж. | [[an.02.08 Continuous functions on compact spaces#^prop-distance-lipschitz\|Відстань до множини 1-ліпшицева]], [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.02.07 Compact spaces. Elementary properties#^thm-closed-in-compact\|Теорема 22]], [[an.02.07 Compact spaces. Elementary properties#^thm-finite-dim-compact\|Теорема 23]], [[an.02.06 Product topology#^thm-distance-continuous\|Теорема 17₂]] | [[an.02.08 Continuous functions on compact spaces#^prop-set-distance\|Відстань між множинами]] |
@@ -1902,9 +1937,9 @@ flowchart TB
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-regulated\|Правильна функція]] | озн. | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-regulated\|Теорема 3]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-piecewise\|Кусково]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-derivative\|Похідна, однобічні похідні]] | озн. | [[an.02.05 Sequences. Limits. Convergence#^def-limit-along\|Границя вздовж множини]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-one-sided\|Неперервність справа й зліва]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-piecewise\|Кусково]] | озн. | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-regulated\|Правильна функція]] | — |
-| [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | теорема | [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-derivative\|Похідна, однобічні похідні]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-taylor\|Теорема 6]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-convex\|Теорема 7₂]] |
+| [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | теорема | [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-derivative\|Похідна, однобічні похідні]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-taylor\|Теорема 6]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-convex\|Теорема 7₂]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-fermat\|Теорема 23]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-monotone\|Теорема 7]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-darboux\|Властивість Дарбу]], [[an.03.05 Mean value inequality#^thm-mvt-real\|Теорема 13A]] |
-| [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-taylor\|Теорема 6]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | — |
+| [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-taylor\|Теорема 6]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]] | [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-lagrange\|Теорема 20A]] |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-monotone\|Теорема 7]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]] | — |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-darboux\|Властивість Дарбу]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]] | — |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#^def-convex-function\|Опукла функція]] | озн. | [[an.03.01 Affine spaces#^def-convex\|Опукла множина]] | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-convex\|Теорема 7₂]] |
@@ -1937,7 +1972,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | теорема | [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]], [[an.03.03 Derivative of a map between affine spaces#^thm-total\|Теорема 8]] | [[an.03.04 Chain rule#^cor-linear\|Наслідок 1]], [[an.03.04 Chain rule#^cor-jacobian\|Наслідок 2]], [[an.03.04 Chain rule#^cor-inverse\|Наслідок 4]], [[an.03.04 Chain rule#^cor-c1\|Наслідок 5]], [[an.03.04 Chain rule#^thm-bilinear-comp\|Теорема 12]], [[an.03.04 Chain rule#^thm-radial-laplacian\|Лапласіан радіальної функції в]], [[an.03.05 Mean value inequality#^thm-mvt-real\|Теорема 13A]], [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]], [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]], [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]] |
+| [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | теорема | [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]], [[an.03.03 Derivative of a map between affine spaces#^thm-total\|Теорема 8]] | [[an.03.04 Chain rule#^cor-linear\|Наслідок 1]], [[an.03.04 Chain rule#^cor-jacobian\|Наслідок 2]], [[an.03.04 Chain rule#^cor-inverse\|Наслідок 4]], [[an.03.04 Chain rule#^cor-c1\|Наслідок 5]], [[an.03.04 Chain rule#^thm-bilinear-comp\|Теорема 12]], [[an.03.04 Chain rule#^thm-radial-laplacian\|Лапласіан радіальної функції в]], [[an.03.05 Mean value inequality#^thm-mvt-real\|Теорема 13A]], [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]], [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]], [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-lagrange\|Теорема 20A]] |
 | [[an.03.04 Chain rule#^cor-linear\|Наслідок 1]] | теорема | [[an.03.04 Chain rule#^thm-chain\|Теорема 11]], [[an.03.03 Derivative of a map between affine spaces#^thm-affine-deriv\|Теорема 8₂]] | [[an.03.06 Higher-order derivatives#^def-second\|Друга похідна]], [[an.03.06 Higher-order derivatives#^thm-leibniz\|Теорема 18]] |
 | [[an.03.04 Chain rule#^cor-jacobian\|Наслідок 2]] | теорема | [[an.03.04 Chain rule#^thm-chain\|Теорема 11]], [[an.03.03 Derivative of a map between affine spaces#^def-jacobian\|Частинні похідні, матриця Якобі, якобіан]] | [[an.03.04 Chain rule#^cor-jacobian-det\|Наслідок 3]], [[an.03.04 Chain rule#^thm-polar-laplacian\|Лапласіан у полярних координатах]] |
 | [[an.03.04 Chain rule#^cor-jacobian-det\|Наслідок 3]] | теорема | [[an.03.04 Chain rule#^cor-jacobian\|Наслідок 2]] | — |
@@ -1953,8 +1988,8 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[an.03.05 Mean value inequality#^thm-mvt-real\|Теорема 13A]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-mean-value\|Теорема 5]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | — |
-| [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]] | теорема | [[an.03.05 Mean value inequality#^lemma-curve\|Лема]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | [[an.03.05 Mean value inequality#^cor-linear\|Наслідок 1]], [[an.03.05 Mean value inequality#^cor-lipschitz\|Наслідок 2]] |
-| [[an.03.05 Mean value inequality#^lemma-curve\|Лема]] | теорема | [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]] | [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]] |
+| [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]] | теорема | [[an.03.05 Mean value inequality#^lemma-curve\|Лема]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | [[an.03.05 Mean value inequality#^cor-linear\|Наслідок 1]], [[an.03.05 Mean value inequality#^cor-lipschitz\|Наслідок 2]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-bound\|Теорема 20]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-peano\|Теорема 21]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-polynomial\|Теорема 22]] |
+| [[an.03.05 Mean value inequality#^lemma-curve\|Лема]] | теорема | [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]] | [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-bound\|Теорема 20]] |
 | [[an.03.05 Mean value inequality#^cor-linear\|Наслідок 1]] | теорема | [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]] | [[an.03.05 Mean value inequality#^cor-uniform\|Наслідок 3]], [[an.03.05 Mean value inequality#^thm-limit-derivative\|Теорема 14]], [[an.03.05 Mean value inequality#^thm-c1-partials\|Теорема 15]], [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]] |
 | [[an.03.05 Mean value inequality#^cor-lipschitz\|Наслідок 2]] | теорема | [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]], [[an.03.01 Affine spaces#^def-convex\|Опукла множина]], [[an.02.08 Continuous functions on compact spaces#^def-uniform-continuity\|Рівномірна неперервність]] | — |
 | [[an.03.05 Mean value inequality#^cor-uniform\|Наслідок 3]] | теорема | [[an.03.05 Mean value inequality#^cor-linear\|Наслідок 1]], [[an.02.08 Continuous functions on compact spaces#^def-uniform-continuity\|Рівномірна неперервність]] | — |
@@ -1966,15 +2001,31 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[an.03.06 Higher-order derivatives#^def-second\|Друга похідна]] | озн. | [[an.02.13 Normed vector spaces and Banach spaces#^thm-currying\|Ізоморфізм]], [[an.03.03 Derivative of a map between affine spaces#^def-directional\|Похідна вздовж вектора]], [[an.03.04 Chain rule#^cor-linear\|Наслідок 1]] | [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]] |
+| [[an.03.06 Higher-order derivatives#^def-second\|Друга похідна]] | озн. | [[an.02.13 Normed vector spaces and Banach spaces#^thm-currying\|Ізоморфізм]], [[an.03.03 Derivative of a map between affine spaces#^def-directional\|Похідна вздовж вектора]], [[an.03.04 Chain rule#^cor-linear\|Наслідок 1]] | [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-lagrange\|Теорема 20A]] |
 | [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]] | теорема | [[an.03.06 Higher-order derivatives#^def-second\|Друга похідна]], [[an.03.05 Mean value inequality#^cor-linear\|Наслідок 1]], [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] |
-| [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] | теорема | [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]] | [[an.03.06 Higher-order derivatives#^def-multiindex\|Мультиіндекси]] |
-| [[an.03.06 Higher-order derivatives#^def-multiindex\|Мультиіндекси]] | озн. | [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] | [[an.03.06 Higher-order derivatives#^thm-leibniz\|Теорема 18]] |
+| [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] | теорема | [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]] | [[an.03.06 Higher-order derivatives#^def-multiindex\|Мультиіндекси]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-bound\|Теорема 20]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-peano\|Теорема 21]], [[an.03.07 Taylor's formula. Maxima and minima#^lemma-polarization\|Лема]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-multi\|Теорема 21₄]] |
+| [[an.03.06 Higher-order derivatives#^def-multiindex\|Мультиіндекси]] | озн. | [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] | [[an.03.06 Higher-order derivatives#^thm-leibniz\|Теорема 18]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-multi\|Теорема 21₄]] |
 | [[an.03.06 Higher-order derivatives#^def-cm\|Клас]] | озн. | [[an.03.03 Derivative of a map between affine spaces#^def-c1\|Диференційовна, неперервно диференційовна]], [[an.03.03 Derivative of a map between affine spaces#^thm-diff-continuous\|Теорема 10₂]] | [[an.03.06 Higher-order derivatives#^thm-diff-contraction\|Теорема 17₂]] |
 | [[an.03.06 Higher-order derivatives#^thm-cm-partials\|Теорема 17]] | теорема | [[an.03.05 Mean value inequality#^thm-c1-partials\|Теорема 15]], [[an.03.03 Derivative of a map between affine spaces#^thm-product-target\|Теорема 8₄]], [[an.02.04 Metric spaces and topological spaces#^thm-norm-equivalence\|Теорема 12]] | — |
 | [[an.03.06 Higher-order derivatives#^thm-diff-contraction\|Теорема 17₂]] | теорема | [[an.03.06 Higher-order derivatives#^def-cm\|Клас]] | — |
 | [[an.03.06 Higher-order derivatives#^thm-leibniz\|Теорема 18]] | теорема | [[an.03.03 Derivative of a map between affine spaces#^thm-bilinear\|Теорема 9₂]], [[an.03.04 Chain rule#^cor-linear\|Наслідок 1]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-evaluation\|Теорема 54]], [[an.03.06 Higher-order derivatives#^def-multiindex\|Мультиіндекси]] | [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]] |
-| [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]] | теорема | [[an.03.04 Chain rule#^thm-chain\|Теорема 11]], [[an.03.04 Chain rule#^cor-c1\|Наслідок 5]], [[an.03.06 Higher-order derivatives#^thm-leibniz\|Теорема 18]] | — |
+| [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]] | теорема | [[an.03.04 Chain rule#^thm-chain\|Теорема 11]], [[an.03.04 Chain rule#^cor-c1\|Наслідок 5]], [[an.03.06 Higher-order derivatives#^thm-leibniz\|Теорема 18]] | [[an.03.07 Taylor's formula. Maxima and minima#^thm-faa-di-bruno\|Теорема 21₃]] |
+
+## [[an.03.07 Taylor's formula. Maxima and minima\|an.03.07 Формула Тейлора. Максимум і мінімум]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-lagrange\|Теорема 20A]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-taylor\|Теорема 6]], [[an.03.06 Higher-order derivatives#^def-second\|Друга похідна]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | — |
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-bound\|Теорема 20]] | теорема | [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]], [[an.03.05 Mean value inequality#^lemma-curve\|Лема]], [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] | [[an.03.07 Taylor's formula. Maxima and minima#^thm-polynomial\|Теорема 22]] |
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-peano\|Теорема 21]] | теорема | [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]], [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] | [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-unique\|Теорема 21₂]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-extremum-test\|Теорема 24]] |
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-unique\|Теорема 21₂]] | теорема | [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-peano\|Теорема 21]], [[an.03.07 Taylor's formula. Maxima and minima#^lemma-polarization\|Лема]] | [[an.03.07 Taylor's formula. Maxima and minima#^thm-faa-di-bruno\|Теорема 21₃]] |
+| [[an.03.07 Taylor's formula. Maxima and minima#^lemma-polarization\|Лема]] | теорема | [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] | [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-unique\|Теорема 21₂]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-extremum-test\|Теорема 24]] |
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-faa-di-bruno\|Теорема 21₃]] | теорема | [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-unique\|Теорема 21₂]], [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]] | — |
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-multi\|Теорема 21₄]] | теорема | [[an.03.06 Higher-order derivatives#^def-multiindex\|Мультиіндекси]], [[an.03.06 Higher-order derivatives#^thm-schwarz-m\|Теорема 16₂]] | — |
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-polynomial\|Теорема 22]] | теорема | [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-bound\|Теорема 20]], [[an.03.05 Mean value inequality#^thm-mvt\|Теорема 13]] | — |
+| [[an.03.07 Taylor's formula. Maxima and minima#^def-extremum\|Відносний максимум, екстремум, стаціонарна точка]] | озн. | — | [[an.03.07 Taylor's formula. Maxima and minima#^thm-fermat\|Теорема 23]] |
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-fermat\|Теорема 23]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]], [[an.03.07 Taylor's formula. Maxima and minima#^def-extremum\|Відносний максимум, екстремум, стаціонарна точка]] | — |
+| [[an.03.07 Taylor's formula. Maxima and minima#^thm-extremum-test\|Теорема 24]] | теорема | [[an.03.07 Taylor's formula. Maxima and minima#^thm-taylor-peano\|Теорема 21]], [[an.03.07 Taylor's formula. Maxima and minima#^lemma-polarization\|Лема]], [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]] | — |
 
 ## [[al.01.01 Introduction\|al.01.01 Вступ]]
 
