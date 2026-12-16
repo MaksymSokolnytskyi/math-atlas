@@ -256,3 +256,101 @@ def elementary_symmetric(roots: Sequence, k: int):
 def vieta_coefficients(roots: Sequence) -> list:
     """Формули Вієта: коефіцієнти a₁, …, aₙ нормованого xⁿ + a₁xⁿ⁻¹ + … + aₙ, aₖ = (−1)ᵏ σₖ."""
     return [(-1) ** k * elementary_symmetric(roots, k) for k in range(1, len(roots) + 1)]
+
+
+# ── §3: основна теорема алгебри (комплексні коефіцієнти, числа з плаваючою комою) ──────────
+
+
+def c_eval(f: Sequence, z: complex) -> complex:
+    """Значення многочлена з комплексними коефіцієнтами (Горнер)."""
+    acc = 0j
+    for a in reversed(f):
+        acc = acc * z + a
+    return acc
+
+
+def c_taylor(f: Sequence, z0: complex) -> list[complex]:
+    """Коефіцієнти розкладу f = Σ b_k (z − z0)^k повторним Горнером (як ``taylor_shift``, над ℂ)."""
+    g = [complex(a) for a in f]
+    out = []
+    while g:
+        q = [0j] * (len(g) - 1)
+        acc = 0j
+        for i in range(len(g) - 1, -1, -1):
+            acc = acc * z0 + g[i]
+            if i:
+                q[i - 1] = acc
+        out.append(acc)
+        g = q
+    return out
+
+
+def dalembert_step(f: Sequence, z0: complex, tol: float = 1e-12) -> dict:
+    """Лема 6 (Д'Аламбер) у формі Вінберга. f(z)/f(z0) = 1 + c_p(z−z0)^p + … + c_n(z−z0)^n;
+    z1 — корінь c_p z1^p = −1; C — максимум модулів коефіцієнтів φ(t) = Σ_{j>p} c_j z1^j t^{j−p−1},
+    A = (n − p)·C; беремо t = min(1/2, 1/(2A)) < 1/A і z = z0 + t·z1. Тоді гарантовано
+    |f(z)/f(z0)| ≤ 1 − t^p(1 − A t) < 1."""
+    b = c_taylor(f, z0)
+    if abs(b[0]) <= tol:
+        raise ValueError("z0 — корінь: спускатися нікуди")
+    c = [x / b[0] for x in b]
+    n = len(c) - 1
+    p = next(j for j in range(1, n + 1) if abs(c[j]) > tol)
+    z1 = (-1 / c[p]) ** (1 / p)  # одне з p значень кореня
+    coeffs_phi = [c[j] * z1**j for j in range(p + 1, n + 1)]
+    big_c = max((abs(x) for x in coeffs_phi), default=0.0)
+    big_a = (n - p) * big_c
+    t = 0.5 if big_a == 0 else min(0.5, 1 / (2 * big_a))
+    z = z0 + t * z1
+    return {
+        "z": z,
+        "p": p,
+        "z1": z1,
+        "A": big_a,
+        "t": t,
+        "ratio": abs(c_eval(f, z) / b[0]),
+        "bound": 1 - t**p * (1 - big_a * t),
+    }
+
+
+def cauchy_bound(f: Sequence) -> float:
+    """Усі корені f = a0 + … + an zⁿ лежать у крузі |z| < 1 + max_{i<n} |a_i/a_n| (задача 1)."""
+    return 1 + max(abs(a) for a in f[:-1]) / abs(f[-1])
+
+
+def winding_number(f: Sequence, radius: float, center: complex = 0j, m: int = 4096) -> int:
+    """Скільки разів крива f(center + r e^{iθ}) обходить 0 (= кількість коренів у крузі, задача 3)."""
+    import numpy as np
+
+    th = np.linspace(0, 2 * np.pi, m + 1)
+    w = np.polynomial.polynomial.polyval(center + radius * np.exp(1j * th), np.asarray(f, complex))
+    d = np.diff(np.unwrap(np.angle(w)))
+    return round(float(d.sum()) / (2 * np.pi))
+
+
+def durand_kerner(f: Sequence, iters: int = 200, tol: float = 1e-14) -> tuple[list, list]:
+    """Метод Вейєрштрасса — Дюрана — Кернера: усі n коренів одночасно,
+    z_i ← z_i − f(z_i)/(a_n Π_{j≠i}(z_i − z_j)). Повертає (корені, історію ітерацій)."""
+    n = len(f) - 1
+    a_n = complex(f[-1])
+    z = [(0.4 + 0.9j) ** k for k in range(n)]
+    hist = [list(z)]
+    for _ in range(iters):
+        new = []
+        for i, zi in enumerate(z):
+            den = a_n
+            for j, zj in enumerate(z):
+                if j != i:
+                    den *= zi - zj
+            new.append(zi - c_eval(f, zi) / den)
+        shift = max(abs(a - b) for a, b in zip(new, z, strict=True))
+        z = new
+        hist.append(list(z))
+        if shift < tol:
+            break
+    return z, hist
+
+
+def rootless_over_fp(p: int) -> Poly:
+    """Π_{a∈𝔽ₚ}(x − a) + 1 = xᵖ − x + 1 — без коренів у 𝔽ₚ: скінченне поле не алгебраїчно замкнене."""
+    return add(from_roots(range(p), p), [1], p)

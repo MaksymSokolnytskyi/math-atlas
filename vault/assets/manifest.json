@@ -1600,7 +1600,7 @@
     "node": "al.03.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "e6efbba534d80d77",
+    "hash": "0dd1b14ef9b5d758",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1614,7 +1614,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "1bb389fb3690b933",
+    "hash": "91c73fa8f79c563b",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1628,7 +1628,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "3fd831127ec512c9",
+    "hash": "e85c649f3f1a2a87",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1642,7 +1642,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "e349551a90fe02d0",
+    "hash": "097fa3b29457a8a9",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1656,7 +1656,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "3d59228fb01b42c9",
+    "hash": "49e17c61ee3be893",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1670,7 +1670,7 @@
     "node": "al.03.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "ff0d447fde459f6c",
+    "hash": "a864f90d0b6e8757",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1684,7 +1684,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "1d9c5c05e4033778",
+    "hash": "d504244a144a1e46",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1698,7 +1698,7 @@
     "node": "al.03.02",
     "kind": "webp",
     "seed": 0,
-    "hash": "19b5b3d87dd7dbbd",
+    "hash": "850200a27acb6b7d",
     "source": "src/mathkit/figures/algebra/al_03_roots.py",
     "versions": {
       "python": "3.12.12",
@@ -1712,7 +1712,7 @@
     "node": "al.03.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "90184a68df45550a",
+    "hash": "d8dd2dc87846dc53",
     "source": "src/mathkit/figures/algebra/al_03_roots.py",
     "versions": {
       "python": "3.12.12",
@@ -1726,7 +1726,7 @@
     "node": "al.03.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "6e11837ec831c9a1",
+    "hash": "49afd81c8cba6ddf",
     "source": "src/mathkit/figures/algebra/al_03_roots.py",
     "versions": {
       "python": "3.12.12",
@@ -1740,7 +1740,7 @@
     "node": "al.03.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "c5ab18c8d3db3c0d",
+    "hash": "f4af81061bf5c506",
     "source": "src/mathkit/figures/algebra/al_03_roots.py",
     "versions": {
       "python": "3.12.12",
@@ -1754,7 +1754,7 @@
     "node": "al.03.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d3b70f426c965567",
+    "hash": "fbd0e8d084f45261",
     "source": "src/mathkit/figures/algebra/al_03_roots.py",
     "versions": {
       "python": "3.12.12",
@@ -1768,7 +1768,7 @@
     "node": "al.03.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "461af1091f253a2c",
+    "hash": "b0c127d616fd7327",
     "source": "src/mathkit/figures/algebra/al_03_roots.py",
     "versions": {
       "python": "3.12.12",
@@ -1782,8 +1782,106 @@
     "node": "al.03.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "c3deecb19475f299",
+    "hash": "192794f90ea8a361",
     "source": "src/mathkit/figures/algebra/al_03_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.03-cauchy-bound": {
+    "file": "al.03.03-cauchy-bound.svg",
+    "node": "al.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6e6bc01813f13493",
+    "source": "src/mathkit/figures/algebra/al_03_fundamental_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.03-counterexamples": {
+    "file": "al.03.03-counterexamples.svg",
+    "node": "al.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a647353330a99f85",
+    "source": "src/mathkit/figures/algebra/al_03_fundamental_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.03-dalembert-step": {
+    "file": "al.03.03-dalembert-step.svg",
+    "node": "al.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "300a2a9528f62591",
+    "source": "src/mathkit/figures/algebra/al_03_fundamental_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.03-durand-kerner": {
+    "file": "al.03.03-durand-kerner.svg",
+    "node": "al.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cc121b45470cbe54",
+    "source": "src/mathkit/figures/algebra/al_03_fundamental_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.03-minimizing-sequence": {
+    "file": "al.03.03-minimizing-sequence.svg",
+    "node": "al.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3bb1104d4403d315",
+    "source": "src/mathkit/figures/algebra/al_03_fundamental_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.03-modulus-surface": {
+    "file": "al.03.03-modulus-surface.webp",
+    "node": "al.03.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b95d4673da9f8386",
+    "source": "src/mathkit/figures/algebra/al_03_fundamental_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.03-winding": {
+    "file": "al.03.03-winding.webp",
+    "node": "al.03.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f0d1ea17661cb015",
+    "source": "src/mathkit/figures/algebra/al_03_fundamental_theorem.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",

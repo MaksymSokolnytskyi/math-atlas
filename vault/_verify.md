@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 220 з 220 пунктів.**
+**Відкрито 224 з 224 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -61,6 +61,7 @@ tags: [moc, generated]
 | [[al.02.05 Some applications of determinants#Перевірка\|§02.05]] | чернетка | 3 / 3 | с. 90 |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#Перевірка\|§03.01]] | чернетка | 3 / 3 | с. 98 |
 | [[al.03.02 General properties of polynomial roots#Перевірка\|§03.02]] | чернетка | 3 / 3 | с. 106 |
+| [[al.03.03 Fundamental theorem of algebra#Перевірка\|§03.03]] | чернетка | 4 / 4 | с. 109 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -519,3 +520,12 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.03.02 General properties of polynomial roots#^verify-p106-example3|приклад 3]], [[al.03.02 General properties of polynomial roots#^verify-terms-roots|терміни]].
 - ☐ Доведення: [[al.03.02 General properties of polynomial roots#^thm-root-count|теорема 2]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count|теорема 3]], [[al.03.02 General properties of polynomial roots#^prop-derivative|пропозиція 1]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative|теорема 4]].
 - ☐ Наші доповнення: [[al.03.02 General properties of polynomial roots#^gap-derivation|похідна без аналізу]], задачі 2–3, дискримінантна поверхня.
+
+## §03.03 Основна теорема алгебри комплексних чисел
+
+Сторінки скану: с. 109 · `uv run mathkit review al.03.03 --render`
+
+- ☐ Звірка зі сканом: [[al.03.03 Fundamental theorem of algebra#^verify-p109-dalembert|лема 6]], [[al.03.03 Fundamental theorem of algebra#^verify-terms-fta|терміни]].
+- ☐ Доведення: [[al.03.03 Fundamental theorem of algebra#^lem-subsequence|лема 4]] (подвійний перехід до підпослідовності), [[al.03.03 Fundamental theorem of algebra#^lem-dalembert|лема 6]] (оцінка $|\varphi|\le(n-p)C$ при $t<1$), [[al.03.03 Fundamental theorem of algebra#^proof-fta|теорема 1]] (чому inf досягається).
+- ☐ Порівняння з [[an.02.08 Continuous functions on compact spaces#^thm-dalembert|теоремою 30 Шварца]]: там мінімум на компакті й обертання кола, тут — підпослідовності й явний крок.
+- ☐ Наші доповнення: [[al.03.03 Fundamental theorem of algebra#^gap-reals|чому не ℝ]], задачі 1–3.
