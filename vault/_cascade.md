@@ -635,6 +635,22 @@ flowchart TB
     al_02_03_thm_invertible["теорема: Теорема 7"]:::thm
     al_02_03_rem_one_sided["теорема: Зауваження 2"]:::thm
   end
+  subgraph al_02_04["al.02.04 Визначники"]
+    al_02_04_def_multilinear["озн.: Означення 1–2"]:::def
+    al_02_04_rem_char2["теорема: Зауваження 1"]:::thm
+    al_02_04_prop_transposition["теорема: Пропозиція 1"]:::thm
+    al_02_04_def_determinant["озн.: Означення 3"]:::def
+    al_02_04_thm_characterisation["теорема: Теорема 1"]:::thm
+    al_02_04_prop_type1["теорема: Пропозиція 2"]:::thm
+    al_02_04_prop_triangular["теорема: Пропозиція 3"]:::thm
+    al_02_04_thm_nondegenerate["теорема: Теорема 2"]:::thm
+    al_02_04_lem_sign["теорема: Лема 1"]:::thm
+    al_02_04_thm_transpose["теорема: Теорема 3"]:::thm
+    al_02_04_thm_block["теорема: Теорема 4"]:::thm
+    al_02_04_lem_cofactor["теорема: Лема 2"]:::thm
+    al_02_04_thm_laplace["теорема: Теорема 5"]:::thm
+    al_02_04_thm_product["теорема: Теорема 6"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -1837,6 +1853,33 @@ flowchart TB
   al_02_03_thm_row_column --> al_02_03_thm_invertible
   al_02_03_thm_invertible --> al_02_03_rem_one_sided
   al_02_03_thm_product --> al_02_03_rem_one_sided
+  al_01_06_def_vector_space --> al_02_04_def_multilinear
+  al_02_04_def_multilinear --> al_02_04_rem_char2
+  al_02_04_prop_transposition --> al_02_04_def_determinant
+  al_02_04_def_determinant --> al_02_04_thm_characterisation
+  al_02_04_def_multilinear --> al_02_04_thm_characterisation
+  al_02_04_prop_transposition --> al_02_04_thm_characterisation
+  al_02_04_rem_char2 --> al_02_04_thm_characterisation
+  al_02_04_thm_characterisation --> al_02_04_prop_type1
+  al_02_04_def_determinant --> al_02_04_prop_triangular
+  al_02_04_prop_type1 --> al_02_04_thm_nondegenerate
+  al_02_04_prop_triangular --> al_02_04_thm_nondegenerate
+  al_02_03_def_nondegenerate --> al_02_04_thm_nondegenerate
+  al_02_03_prop_rank_echelon --> al_02_04_thm_nondegenerate
+  al_02_04_prop_transposition --> al_02_04_lem_sign
+  al_02_04_def_determinant --> al_02_04_lem_sign
+  al_02_04_lem_sign --> al_02_04_thm_transpose
+  al_01_08_thm_transpose --> al_02_04_thm_transpose
+  al_02_04_thm_characterisation --> al_02_04_thm_block
+  al_02_04_thm_transpose --> al_02_04_thm_block
+  al_02_04_prop_triangular --> al_02_04_thm_block
+  al_02_04_thm_block --> al_02_04_lem_cofactor
+  al_02_04_thm_characterisation --> al_02_04_lem_cofactor
+  al_02_04_lem_cofactor --> al_02_04_thm_laplace
+  al_02_04_thm_characterisation --> al_02_04_thm_laplace
+  al_02_04_thm_transpose --> al_02_04_thm_laplace
+  al_02_04_thm_characterisation --> al_02_04_thm_product
+  al_01_08_def_matrix_product --> al_02_04_thm_product
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2523,7 +2566,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] |
+| [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] |
 | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] | твердж. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
 | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] |
 | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | озн. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]] |
@@ -2544,12 +2587,12 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] |
+| [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] |
 | [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]], [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] |
 | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | — |
 | [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]] | твердж. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] |
 | [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]] | твердж. | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | — |
-| [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |
+| [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] |
 
 ## [[al.02.01 Systems of linear equations\|al.02.01 Системи лінійних рівнянь]]
 
@@ -2588,7 +2631,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]] | озн. | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] |
-| [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] | теорема | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]], [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] |
+| [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] | теорема | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]], [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] |
 | [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] |
 | [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] |
 | [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | — |
@@ -2596,7 +2639,26 @@ flowchart TB
 | [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] |
 | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]], [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] |
 | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] |
-| [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | озн. | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | — |
+| [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | озн. | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] |
 | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] | теорема | [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] |
 | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] | теорема | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] |
 | [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] | теорема | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | — |
+
+## [[al.02.04 Determinants\|al.02.04 Визначники]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] |
+| [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | теорема | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] |
+| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]] |
+| [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]] |
+| [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] |
+| [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] |
+| [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]] |
+| [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] | теорема | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] | — |
+| [[al.02.04 Determinants#^lem-sign\|Лема 1]] | теорема | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] |
+| [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | теорема | [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
+| [[al.02.04 Determinants#^thm-block\|Теорема 4]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] |
+| [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] | теорема | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
+| [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | теорема | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | — |
+| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |

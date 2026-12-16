@@ -42,3 +42,4 @@ import MathAtlas.Algebra.Ch01.MatrixAlgebra
 import MathAtlas.Algebra.Ch02.LinearSystems
 import MathAtlas.Algebra.Ch02.BasisDimension
 import MathAtlas.Algebra.Ch02.Rank
+import MathAtlas.Algebra.Ch02.Determinants

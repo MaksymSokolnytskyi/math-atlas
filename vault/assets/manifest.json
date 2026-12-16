@@ -1385,6 +1385,160 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.02.04-area": {
+    "file": "al.02.04-area.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "91df2425d4a9428e",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-constant-offdiag": {
+    "file": "al.02.04-constant-offdiag.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "29f7fb5c0b794625",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-cost": {
+    "file": "al.02.04-cost.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d5fc4f6d1f2d14f9",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-inversions": {
+    "file": "al.02.04-inversions.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "307e735989e0b23d",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-linear-map": {
+    "file": "al.02.04-linear-map.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4d8904a5c1df70a1",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-lu": {
+    "file": "al.02.04-lu.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e82ac7ccb5c9ab54",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-sarrus": {
+    "file": "al.02.04-sarrus.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "05f2360e58117726",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-shear": {
+    "file": "al.02.04-shear.webp",
+    "node": "al.02.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5d736f77d01e618c",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-shoelace": {
+    "file": "al.02.04-shoelace.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "30ca26bd34fc64ac",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-vandermonde": {
+    "file": "al.02.04-vandermonde.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3c36694021711b7d",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.04-volume": {
+    "file": "al.02.04-volume.svg",
+    "node": "al.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "51af980e6e5352c6",
+    "source": "src/mathkit/figures/algebra/al_02_determinants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

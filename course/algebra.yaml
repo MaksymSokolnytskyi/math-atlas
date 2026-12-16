@@ -39,7 +39,7 @@ chapters:
       - {n: 1, slug: linear-systems, uk: "Системи лінійних рівнянь", en: "Systems of linear equations", src: ["vinberg:2.1"], status: drafted}
       - {n: 2, slug: basis-dimension, uk: "Базис і розмірність векторного простору", en: "Basis and dimension of a vector space", src: ["vinberg:2.2"], status: drafted}
       - {n: 3, slug: rank, uk: "Ранг матриці", en: "Rank of a matrix", src: ["vinberg:2.3"], status: drafted}
-      - {n: 4, slug: determinants, uk: "Визначники", en: "Determinants", src: ["vinberg:2.4"], status: todo}
+      - {n: 4, slug: determinants, uk: "Визначники", en: "Determinants", src: ["vinberg:2.4"], status: drafted}
       - {n: 5, slug: determinant-applications, uk: "Деякі застосування визначників", en: "Some applications of determinants", src: ["vinberg:2.5"], status: todo}
 
   - n: 3
