@@ -418,6 +418,14 @@ flowchart TB
     al_01_07_def_quaternions["озн.: Приклад 6: алгебра кватерніонів"]:::def
     al_01_07_prop_gf4["твердж.: Задача 2 Вінберга: поле з 4 елементів"]:::prop
   end
+  subgraph al_01_08["al.01.08 Алгебра матриць"]
+    al_01_08_def_matrix_product["озн.: Добуток матриць"]:::def
+    al_01_08_thm_associativity["теорема: Асоціативність"]:::thm
+    al_01_08_thm_matrix_algebra["теорема: Алгебра"]:::thm
+    al_01_08_prop_matrix_units["твердж.: Задачі 1–2 Вінберга: матричні одиниці і центр"]:::prop
+    al_01_08_prop_matrix_models["твердж.: Задачі 3–4 Вінберга: і як алгебри матриць"]:::prop
+    al_01_08_thm_transpose["теорема: Транспонування добутку"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -1219,6 +1227,15 @@ flowchart TB
   al_01_07_thm_structure_constants --> al_01_07_def_quaternions
   al_01_07_thm_structure_constants --> al_01_07_prop_gf4
   al_01_03_def_field --> al_01_07_prop_gf4
+  al_01_06_def_vector_space --> al_01_08_def_matrix_product
+  al_01_08_def_matrix_product --> al_01_08_thm_associativity
+  al_01_07_def_algebra --> al_01_08_thm_matrix_algebra
+  al_01_08_thm_associativity --> al_01_08_thm_matrix_algebra
+  al_01_07_thm_structure_constants --> al_01_08_prop_matrix_units
+  al_01_08_def_matrix_product --> al_01_08_prop_matrix_units
+  al_01_07_def_quaternions --> al_01_08_prop_matrix_models
+  al_01_07_thm_structure_constants --> al_01_08_prop_matrix_models
+  al_01_08_def_matrix_product --> al_01_08_thm_transpose
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -1704,7 +1721,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] |
+| [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] |
 | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] | твердж. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
 | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | — |
 | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | озн. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] |
@@ -1715,8 +1732,19 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] |
+| [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]] |
 | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]] | твердж. | [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | — |
-| [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]] |
-| [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]] | озн. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | — |
+| [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]] |
+| [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]] | озн. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]] |
 | [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]] | твердж. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.03 Rings and fields#^def-field\|Поле]] | — |
+
+## [[al.01.08 The matrix algebra\|al.01.08 Алгебра матриць]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] |
+| [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]] |
+| [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | — |
+| [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]] | твердж. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |
+| [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]] | твердж. | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | — |
+| [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |

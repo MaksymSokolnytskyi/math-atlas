@@ -1021,6 +1021,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.01.08-attention": {
+    "file": "al.01.08-attention.svg",
+    "node": "al.01.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "14757f6c85edf960",
+    "source": "src/mathkit/figures/algebra/al_01_matrix_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.08-composition-anim": {
+    "file": "al.01.08-composition-anim.webp",
+    "node": "al.01.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "47bacff709094e00",
+    "source": "src/mathkit/figures/algebra/al_01_matrix_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.08-fibonacci": {
+    "file": "al.01.08-fibonacci.svg",
+    "node": "al.01.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "eb05274dc1dd59c7",
+    "source": "src/mathkit/figures/algebra/al_01_matrix_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.08-negative": {
+    "file": "al.01.08-negative.svg",
+    "node": "al.01.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "dbf84636dc8ffebf",
+    "source": "src/mathkit/figures/algebra/al_01_matrix_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.08-row-column": {
+    "file": "al.01.08-row-column.svg",
+    "node": "al.01.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7514f2bfbd56eecc",
+    "source": "src/mathkit/figures/algebra/al_01_matrix_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.08-transformations": {
+    "file": "al.01.08-transformations.svg",
+    "node": "al.01.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "69c0b98cd2ad0a73",
+    "source": "src/mathkit/figures/algebra/al_01_matrix_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

@@ -29,7 +29,7 @@ chapters:
       - {n: 5, slug: residue-rings, uk: "Кільця лишків", en: "Residue rings", src: ["vinberg:1.5"], status: drafted}
       - {n: 6, slug: vector-spaces, uk: "Векторні простори", en: "Vector spaces", src: ["vinberg:1.6"], status: drafted}
       - {n: 7, slug: algebras, uk: "Алгебри", en: "Algebras", src: ["vinberg:1.7"], status: drafted}
-      - {n: 8, slug: matrix-algebra, uk: "Алгебра матриць", en: "The matrix algebra", src: ["vinberg:1.8"], status: todo}
+      - {n: 8, slug: matrix-algebra, uk: "Алгебра матриць", en: "The matrix algebra", src: ["vinberg:1.8"], status: drafted}
 
   - n: 2
     slug: linear-algebra

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 155 з 155 пунктів.**
+**Відкрито 157 з 157 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -42,6 +42,7 @@ tags: [moc, generated]
 | [[al.01.05 Residue rings#Перевірка\|§01.05]] | чернетка | 3 / 3 | с. 28, 29, 30, 31, 32, 33, 34 |
 | [[al.01.06 Vector spaces#Перевірка\|§01.06]] | чернетка | 3 / 3 | с. 34, 35, 36, 37, 38 |
 | [[al.01.07 Algebras#Перевірка\|§01.07]] | чернетка | 2 / 2 | с. 38, 39, 40, 41 |
+| [[al.01.08 The matrix algebra#Перевірка\|§01.08]] | чернетка | 2 / 2 | с. 41, 42, 43, 44, 45, 46, 47 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -340,3 +341,10 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[al.01.07 Algebras#^verify-p38-algebras|означення, приклади 1–5, задача 1]], [[al.01.07 Algebras#^verify-p41-quaternions|кватерніони, задача 2]], [[al.01.07 Algebras#^verify-terms-algebras|терміни]].
 - ☐ [[al.01.07 Algebras#^gap-multilinear-check|Принцип полілінійної перевірки]] і [[al.01.07 Algebras#^gap-quaternion-inverse|ділення в $\mathbb H$]].
+
+## §01.08 Алгебра матриць
+
+Сторінки скану: с. 41, 42, 43, 44, 45, 46, 47 · `uv run mathkit review al.01.08 --render`
+
+- ☐ Звірка зі сканом: [[al.01.08 The matrix algebra#^verify-p42-product|добуток, приклади]], [[al.01.08 The matrix algebra#^verify-p43-properties|(9)–(12) і негативні властивості]], [[al.01.08 The matrix algebra#^verify-p45-transpose|задачі 1–4, транспонування]], [[al.01.08 The matrix algebra#^verify-terms-matrices|терміни]].
+- ☐ Доведення [[al.01.08 The matrix algebra#^counterex-negative|необоротності]] і [[al.01.08 The matrix algebra#^prop-matrix-units|центру]].
