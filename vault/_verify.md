@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 242 з 242 пунктів.**
+**Відкрито 245 з 245 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -68,6 +68,7 @@ tags: [moc, generated]
 | [[al.03.07 Polynomials in several variables#Перевірка\|§03.07]] | чернетка | 3 / 3 | с. 131 |
 | [[al.03.08 Symmetric polynomials#Перевірка\|§03.08]] | чернетка | 3 / 3 | с. 138, 139 |
 | [[al.03.09 Cubic equations#Перевірка\|§03.09]] | чернетка | 3 / 3 | с. 144, 147 |
+| [[al.03.10 The field of rational functions#Перевірка\|§03.10]] | чернетка | 3 / 3 | с. 153 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -583,3 +584,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.03.09 Cubic equations#^verify-p144-table|таблиця (28)]], [[al.03.09 Cubic equations#^verify-p144-example1|приклад 1]], [[al.03.09 Cubic equations#^verify-p147-example2|приклад 2]], [[al.03.09 Cubic equations#^verify-terms-cubic|терміни]].
 - ☐ Доведення: [[al.03.09 Cubic equations#^thm-eq28|(28)]], [[al.03.09 Cubic equations#^thm-lagrange|резольвенти Лагранжа]], [[al.03.09 Cubic equations#^proof-cardano|формула Кардано]] (крок 4: чому всі три корені).
 - ☐ Наші доповнення: [[al.03.09 Cubic equations#^gap-resultant|результант]], [[al.03.09 Cubic equations#^gap-casus|casus irreducibilis]], задачі 2–3.
+
+## §03.10 Поле раціональних дробів
+
+Сторінки скану: с. 153 · `uv run mathkit review al.03.10 --render`
+
+- ☐ Звірка зі сканом: [[al.03.10 The field of rational functions#^verify-p153-example2|приклад 2]], [[al.03.10 The field of rational functions#^verify-terms-ratfunc|терміни]].
+- ☐ Доведення: [[al.03.10 The field of rational functions#^proof-quot|поле відношень]] (транзитивність через цілісність), [[al.03.10 The field of rational functions#^prop-reduced|пропозиція 1]], [[al.03.10 The field of rational functions#^prop-integer-part|пропозиція 2]], [[al.03.10 The field of rational functions#^prop-coprime|пропозиція 3]], [[al.03.10 The field of rational functions#^proof-partial|теорема 1]], [[al.03.10 The field of rational functions#^ex-36|(36)]].
+- ☐ Наші доповнення: контрприклад $\mathbb Z_6$, вправи 4–5, задача 3 (інтеграл).

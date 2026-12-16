@@ -737,6 +737,14 @@ flowchart TB
     al_03_09_thm_eq28["теорема: Формула"]:::thm
     al_03_09_thm_lagrange["теорема: Резольвенти Лагранжа"]:::thm
   end
+  subgraph al_03_10["al.03.10 Поле раціональних дробів"]
+    al_03_10_def_quot["озн.: Поле відношень"]:::def
+    al_03_10_prop_reduced["теорема: Пропозиція 1"]:::thm
+    al_03_10_prop_integer_part["теорема: Пропозиція 2"]:::thm
+    al_03_10_prop_coprime["теорема: Пропозиція 3"]:::thm
+    al_03_10_def_simple["озн.: Означення 1"]:::def
+    al_03_10_thm_partial["теорема: Теорема 1"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2082,6 +2090,17 @@ flowchart TB
   al_03_08_lem_2 --> al_03_09_thm_eq28
   al_03_08_thm_fundamental --> al_03_09_thm_lagrange
   al_01_04_thm_roots --> al_03_09_thm_lagrange
+  an_01_03_def_quotient_set --> al_03_10_def_quot
+  al_03_05_def_integral_domain --> al_03_10_def_quot
+  al_03_05_thm_euclid --> al_03_10_prop_reduced
+  al_03_10_def_quot --> al_03_10_prop_reduced
+  al_03_01_thm_division --> al_03_10_prop_integer_part
+  al_03_05_thm_euclid --> al_03_10_prop_coprime
+  al_03_10_prop_integer_part --> al_03_10_prop_coprime
+  al_03_05_lem_euclid --> al_03_10_prop_coprime
+  al_03_05_def_prime --> al_03_10_def_simple
+  al_03_10_prop_coprime --> al_03_10_thm_partial
+  al_03_05_thm_ufd --> al_03_10_thm_partial
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2135,7 +2154,7 @@ flowchart TB
 | [[an.01.03 Equivalence relations. Quotient set#^def-partition\|Розбиття]] | озн. | [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]] | [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence\|Еквівалентності ⟷ розбиття]] |
 | [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence\|Еквівалентності ⟷ розбиття]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.03 Equivalence relations. Quotient set#^def-partition\|Розбиття]], [[an.01.02 Maps. Functions#^thm-composition-props\|Властивості композиції]] | [[an.02.10 Supplement general topology of connected spaces#^def-component\|Компонента зв'язності]] |
 | [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]] | твердж. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.02 Maps. Functions#^def-image-preimage\|Образ і прообраз]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]] |
-| [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]], [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]], [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] |
+| [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-power-set\|Множина частин]], [[an.01.02 Maps. Functions#^def-map\|Відображення, функція, оператор]] | [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]], [[an.01.05 Cardinality. Countable sets#^prop-surjection-card\|Сюр'єкція не збільшує потужність]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] |
 | [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.02 Maps. Functions#^def-composition\|Композиція]], [[an.01.02 Maps. Functions#^thm-one-sided-inverses\|Односторонні обернені]] | [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-space\|Фактопростір]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]] |
 | [[an.01.03 Equivalence relations. Quotient set#^thm-canonical-factorization\|Канонічний розклад відображення]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.02 Maps. Functions#^def-restriction\|Звуження й продовження]], [[an.01.02 Maps. Functions#^def-injective\|Ін'єкція, сюр'єкція, бієкція]] | — |
 | [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | твердж. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] |
@@ -2882,7 +2901,7 @@ flowchart TB
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-power-series\|Зауваження 4]] | озн. | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | — |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | теорема | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-interpolation\|Задача 1]] | теорема | [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] | [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] |
-| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] |
+| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.10 The field of rational functions#^prop-integer-part\|Пропозиція 2]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] |
 
 ## [[al.03.02 General properties of polynomial roots\|al.03.02 Загальні властивості коренів многочленів]]
@@ -2928,14 +2947,14 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]] | озн. | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]] | озн. | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] |
-| [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] |
-| [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] |
-| [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] |
-| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-reduced\|Пропозиція 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.10 The field of rational functions#^def-simple\|Означення 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]] |
+| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^thm-partial\|Теорема 1]] |
 | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |
 
 ## [[al.03.06 Polynomials with rational coefficients\|al.03.06 Многочлени з раціональними коефіцієнтами]]
@@ -2980,3 +2999,14 @@ flowchart TB
 | [[al.03.09 Cubic equations#^cor-multiple\|Наслідок]] | теорема | [[al.03.09 Cubic equations#^def-discriminant\|Означення]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | — |
 | [[al.03.09 Cubic equations#^thm-eq28\|Формула]] | теорема | [[al.03.09 Cubic equations#^def-discriminant\|Означення]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] | — |
 | [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]] | теорема | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | — |
+
+## [[al.03.10 The field of rational functions\|al.03.10 Поле раціональних дробів]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]] | [[al.03.10 The field of rational functions#^prop-reduced\|Пропозиція 1]] |
+| [[al.03.10 The field of rational functions#^prop-reduced\|Пропозиція 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] | — |
+| [[al.03.10 The field of rational functions#^prop-integer-part\|Пропозиція 2]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]] |
+| [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-integer-part\|Пропозиція 2]], [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | [[al.03.10 The field of rational functions#^thm-partial\|Теорема 1]] |
+| [[al.03.10 The field of rational functions#^def-simple\|Означення 1]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | — |
+| [[al.03.10 The field of rational functions#^thm-partial\|Теорема 1]] | теорема | [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |

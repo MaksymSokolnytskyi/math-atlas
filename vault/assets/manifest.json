@@ -2435,6 +2435,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.03.10-example2": {
+    "file": "al.03.10-example2.svg",
+    "node": "al.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "30d0a857f62f785e",
+    "source": "src/mathkit/figures/algebra/al_03_rational_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.10-fp": {
+    "file": "al.03.10-fp.svg",
+    "node": "al.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "34d91a60af49cc96",
+    "source": "src/mathkit/figures/algebra/al_03_rational_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.10-integer-part": {
+    "file": "al.03.10-integer-part.svg",
+    "node": "al.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a0cb776f28b671a5",
+    "source": "src/mathkit/figures/algebra/al_03_rational_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.10-integral": {
+    "file": "al.03.10-integral.svg",
+    "node": "al.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "55c5f215545a1ac1",
+    "source": "src/mathkit/figures/algebra/al_03_rational_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.10-poles": {
+    "file": "al.03.10-poles.webp",
+    "node": "al.03.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2a808f28fdb5a8af",
+    "source": "src/mathkit/figures/algebra/al_03_rational_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.10-quot": {
+    "file": "al.03.10-quot.svg",
+    "node": "al.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0723f17e77411aca",
+    "source": "src/mathkit/figures/algebra/al_03_rational_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.10-residues": {
+    "file": "al.03.10-residues.svg",
+    "node": "al.03.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d1140742f3a36c3f",
+    "source": "src/mathkit/figures/algebra/al_03_rational_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
