@@ -4647,5 +4647,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.03.01-barycenters": {
+    "file": "an.03.01-barycenters.svg",
+    "node": "an.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6bd4fe6c84c61919",
+    "source": "src/mathkit/figures/analysis/an_03_differential_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.01-cauchy-schwarz": {
+    "file": "an.03.01-cauchy-schwarz.svg",
+    "node": "an.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8fc4c769b134121a",
+    "source": "src/mathkit/figures/analysis/an_03_differential_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.01-dense-hyperplane": {
+    "file": "an.03.01-dense-hyperplane.svg",
+    "node": "an.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f4657c0e851693da",
+    "source": "src/mathkit/figures/analysis/an_03_differential_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.01-gram-schmidt-anim": {
+    "file": "an.03.01-gram-schmidt-anim.webp",
+    "node": "an.03.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "be9e4982bb81a713",
+    "source": "src/mathkit/figures/analysis/an_03_differential_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.01-light-cone": {
+    "file": "an.03.01-light-cone.svg",
+    "node": "an.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "291db4b3234bcf04",
+    "source": "src/mathkit/figures/analysis/an_03_differential_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.01-points-vectors": {
+    "file": "an.03.01-points-vectors.svg",
+    "node": "an.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "90f08dec8f775143",
+    "source": "src/mathkit/figures/analysis/an_03_differential_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.01-riesz-gradient": {
+    "file": "an.03.01-riesz-gradient.svg",
+    "node": "an.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6b7b3e44f925bd1a",
+    "source": "src/mathkit/figures/analysis/an_03_differential_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.01-subspaces": {
+    "file": "an.03.01-subspaces.svg",
+    "node": "an.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4c9a13fda86d845c",
+    "source": "src/mathkit/figures/analysis/an_03_differential_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

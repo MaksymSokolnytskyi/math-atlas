@@ -20,6 +20,7 @@ import MathAtlas.Analysis.Ch02.NormedBanach
 import MathAtlas.Analysis.Ch02.SeriesNormed
 import MathAtlas.Analysis.Ch02.FunctionSpaces
 import MathAtlas.Analysis.Ch02.InfiniteProducts
+import MathAtlas.Analysis.Ch03.AffineSpaces
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields
