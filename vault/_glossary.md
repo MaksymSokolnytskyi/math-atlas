@@ -64,3 +64,4 @@ tags: [moc, generated]
 | [[Quotient vector space\|Фактопростір]] | *Quotient vector space* | Факторпространство | Espace vectoriel quotient | def |
 | [[Quotient set\|Фактормножина]] | *Quotient set* | Фактормножество | Ensemble quotient | thm |
 | [[Dense set\|Щільна множина]] | *Dense set* | Плотное множество | Partie dense | def |
+| [[Euler-Lagrange equation\|рівняння Ейлера — Лагранжа]] | *Euler-Lagrange equation* | уравнение Эйлера | équation d'Euler-Lagrange | thm |

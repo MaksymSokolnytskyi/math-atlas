@@ -5767,5 +5767,201 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.03.11-brachistochrone-race": {
+    "file": "an.03.11-brachistochrone-race.webp",
+    "node": "an.03.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fd3f702e5f04bbba",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-catenoid": {
+    "file": "an.03.11-catenoid.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7651fa0d122a55d7",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-clairaut": {
+    "file": "an.03.11-clairaut.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "dcd164e57795dc23",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-cycloid-family": {
+    "file": "an.03.11-cycloid-family.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1d7d7235858db79b",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-cylinder-geodesics": {
+    "file": "an.03.11-cylinder-geodesics.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "afd8845a85559ce4",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-dirichlet": {
+    "file": "an.03.11-dirichlet.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b802758facb7d0a9",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-haar-bump": {
+    "file": "an.03.11-haar-bump.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "48cdd00b6c133391",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-hamilton-phase": {
+    "file": "an.03.11-hamilton-phase.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8d3d8f1554696292",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-isoperimetric": {
+    "file": "an.03.11-isoperimetric.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e79fe9527f6aa72c",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-minimal-surfaces": {
+    "file": "an.03.11-minimal-surfaces.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "10080c7bbfce52b2",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-obstacle": {
+    "file": "an.03.11-obstacle.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c588334321513067",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-ritz": {
+    "file": "an.03.11-ritz.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fdeb8c490faf6d7e",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-transversality": {
+    "file": "an.03.11-transversality.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b8cd85d0d42e0e18",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.11-variation-curve": {
+    "file": "an.03.11-variation-curve.svg",
+    "node": "an.03.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "54e52f5a70c764e5",
+    "source": "src/mathkit/figures/analysis/an_03_differential_variations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

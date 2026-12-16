@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 196 з 196 пунктів.**
+**Відкрито 199 з 199 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -45,6 +45,7 @@ tags: [moc, generated]
 | [[an.03.08 Implicit function theorem#Перевірка\|§03.08]] | чернетка | 5 / 5 | с. 296, 297, 301, 307, 316, 317 |
 | [[an.03.09 Differentiable manifolds#Перевірка\|§03.09]] | чернетка | 4 / 4 | с. 329, 331 |
 | [[an.03.10 Constrained extrema#Перевірка\|§03.10]] | чернетка | 4 / 4 | с. 360, 364, 368 |
+| [[an.03.11 Calculus of variations#Перевірка\|§03.11]] | чернетка | 3 / 3 | с. 384, 393, 399, 413 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -374,6 +375,14 @@ tags: [moc, generated]
 - ☐ [[an.03.10 Constrained extrema#^gap-minkowski-ratios|Крок 6 теореми 35]] — наше розгортання.
 - ☐ [[an.03.10 Constrained extrema#^gap-lagrange|Сенс множника і форма Фрітца Джона]] — наші доповнення.
 - ☐ Задача 3: висновок про існування власного вектора.
+
+## §03.11 Варіаційне числення
+
+Сторінки скану: с. 384, 393, 399, 413 · `uv run mathkit review an.03.11 --render`
+
+- ☐ Звірка зі сканом: [[an.03.11 Calculus of variations#^verify-p384-cycloid|брахістохрона]], [[an.03.11 Calculus of variations#^verify-p393-iff|«необхідно і достатньо»]], [[an.03.11 Calculus of variations#^verify-p399-sign|знак у (III, 11; 68)]], [[an.03.11 Calculus of variations#^verify-p413-mean|$R_1+R_2=0$]], [[an.03.11 Calculus of variations#^verify-terms-variations|терміни]].
+- ☐ Наші доповнення: [[an.03.11 Calculus of variations#^gap-uniform-continuity|посилена Гейне — Кантора]], [[an.03.11 Calculus of variations#^gap-subinterval|наслідок про підінтервал]], [[an.03.11 Calculus of variations#^gap-nemytskii|втрата похідної]], [[an.03.11 Calculus of variations#^gap-legendre|умова Лежандра]], [[an.03.11 Calculus of variations#^gap-direct-method|прямий метод]].
+- ☐ Задача 1: критичне $h/R=0.6627$ і поріг Гольдшмідта $0.528$.
 
 ## §01.01 Вступ
 

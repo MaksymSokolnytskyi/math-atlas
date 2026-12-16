@@ -30,6 +30,7 @@ import MathAtlas.Analysis.Ch03.Taylor
 import MathAtlas.Analysis.Ch03.ImplicitFunction
 import MathAtlas.Analysis.Ch03.Manifolds
 import MathAtlas.Analysis.Ch03.ConstrainedExtrema
+import MathAtlas.Analysis.Ch03.CalculusOfVariations
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields
