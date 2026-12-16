@@ -56,7 +56,7 @@ chapters:
     en: Differential calculus
     sections:
       - {n: 1, slug: affine-spaces, uk: "Афінні простори", en: "Affine spaces", src: ["schwartz-1:3.1"], status: drafted}
-      - {n: 2, slug: real-functions, uk: "Дійсні функції дійсної змінної. Однобічна неперервність", en: "Real functions of a real variable. One-sided continuity", src: ["schwartz-1:3.2"], status: todo}
+      - {n: 2, slug: real-functions, uk: "Дійсні функції дійсної змінної. Однобічна неперервність", en: "Real functions of a real variable. One-sided continuity", src: ["schwartz-1:3.2"], status: drafted}
       - {n: 3, slug: derivative, uk: "Похідна відображення афінних просторів", en: "Derivative of a map between affine spaces", src: ["schwartz-1:3.3"], status: todo}
       - {n: 4, slug: chain-rule, uk: "Теорема про складену функцію", en: "Chain rule", src: ["schwartz-1:3.4"], status: todo}
       - {n: 5, slug: mean-value, uk: "Формула скінченних приростів", en: "Mean value inequality", src: ["schwartz-1:3.5"], status: todo}

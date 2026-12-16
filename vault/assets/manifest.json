@@ -4759,5 +4759,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.03.02-convex": {
+    "file": "an.03.02-convex.svg",
+    "node": "an.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3f6612060cc62d53",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.02-darboux": {
+    "file": "an.03.02-darboux.svg",
+    "node": "an.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a7b14d898dfcb4bc",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.02-first-kind": {
+    "file": "an.03.02-first-kind.svg",
+    "node": "an.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6433573c80b39f89",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.02-jensen-elbo": {
+    "file": "an.03.02-jensen-elbo.svg",
+    "node": "an.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "22ba66496a04d3fb",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.02-relu-net": {
+    "file": "an.03.02-relu-net.svg",
+    "node": "an.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "62b298002b72dcad",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.02-rolle-mvt": {
+    "file": "an.03.02-rolle-mvt.svg",
+    "node": "an.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7e47f15655aa938c",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.02-staircase": {
+    "file": "an.03.02-staircase.svg",
+    "node": "an.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "11ebe780fbdf9d58",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.02-taylor-anim": {
+    "file": "an.03.02-taylor-anim.webp",
+    "node": "an.03.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "95a77ffcc32841e8",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.02-theorem3-anim": {
+    "file": "an.03.02-theorem3-anim.webp",
+    "node": "an.03.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8c30f641a76c0fd7",
+    "source": "src/mathkit/figures/analysis/an_03_differential_real.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

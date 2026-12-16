@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 161 з 161 пунктів.**
+**Відкрито 164 з 164 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -36,6 +36,7 @@ tags: [moc, generated]
 | [[an.02.15 Common function spaces. Pointwise and uniform convergence#Перевірка\|§02.15]] | чернетка | 4 / 4 | с. 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162 |
 | [[an.02.16 Infinite products of numbers and functions#Перевірка\|§02.16]] | чернетка | 4 / 4 | с. 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173 |
 | [[an.03.01 Affine spaces#Перевірка\|§03.01]] | чернетка | 4 / 4 | с. 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195 |
+| [[an.03.02 Real functions of a real variable. One-sided continuity#Перевірка\|§03.02]] | чернетка | 3 / 3 | с. 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -285,6 +286,14 @@ tags: [moc, generated]
 - ☐ [[an.03.01 Affine spaces#^counterex-skew|Формула для мимобіжних многовидів]] — наше доповнення.
 - ☐ [[an.03.01 Affine spaces#^gap-riesz-infinite|Ріс у нескінченній розмірності]] — обидва контрприклади.
 - ☐ Вправа 2, крок 2 (⇐) — ескіз, чи достатньо деталей?
+
+## §03.02 Дійсні функції дійсної змінної. Однобічна неперервність
+
+Сторінки скану: с. 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207 · `uv run mathkit review an.03.02 --render`
+
+- ☐ Звірка зі сканом: [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p195-regulated|розриви, теорема 3]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p198-derivative|похідна]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p200-rolle|теореми 4–6]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p202-monotone|монотонні, Дарбу]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p204-convex|опуклі]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-terms-real|терміни]].
+- ☐ Крок 2 доведення Тейлора (телескопування) — розписано нами.
+- ☐ [[an.03.02 Real functions of a real variable. One-sided continuity#^gap-no-jumps|Похідна не має стрибків]] — наш наслідок з Дарбу.
 
 ## §01.01 Вступ
 
