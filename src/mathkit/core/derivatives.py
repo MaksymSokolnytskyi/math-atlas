@@ -232,3 +232,43 @@ def mixed_xi_eta(u: Callable, x: float, t: float, v: float, h: float = 1e-3) -> 
         )
         / (4 * h**2)
     )
+
+
+# ── Формула скінченних приростів (an.03.05) ──────────────────────────────────────
+
+
+def mvt_ratio(f: Map, df: Callable, x, h, n: int = 2001) -> float:
+    """‖f(x+h) − f(x)‖ / (M‖h‖), M = sup_{]x, x+h[} ‖f'‖ — за теоремою 13 це ≤ 1.
+
+    df(p) повертає матрицю f'(p); норма — операторна (спектральна).
+    """
+    x, h = np.asarray(x, dtype=float), np.asarray(h, dtype=float)
+    ts = np.linspace(0, 1, n)[1:-1]
+    m = max(np.linalg.norm(np.atleast_2d(df(x + t * h)), 2) for t in ts)
+    inc = np.linalg.norm(np.atleast_1d(np.asarray(f(x + h)) - np.asarray(f(x))))
+    return float(inc / (m * np.linalg.norm(h)))
+
+
+def mvt_thetas(f: Callable, df: Callable, x, h, n: int = 20001) -> np.ndarray:
+    """Усі θ ∈ ]0, 1[ (на сітці) з f(x+h) − f(x) = f'(x+θh)·h для дійсної f (теорема 13A)."""
+    x, h = np.asarray(x, dtype=float), np.asarray(h, dtype=float)
+    target = float(f(x + h) - f(x))
+    ts = np.linspace(0, 1, n)[1:-1]
+    vals = np.array([float(np.asarray(df(x + t * h)) @ h) for t in ts]) - target
+    idx = np.nonzero(np.sign(vals[:-1]) != np.sign(vals[1:]))[0]
+    return ts[idx]
+
+
+def lemma_set(fnorm_inc: np.ndarray, g: np.ndarray, x: np.ndarray, eps: float) -> np.ndarray:
+    """A_ε з доведення леми (III, 5; 4): точки, де ‖f(x) − f(0)‖ ≤ g(x) − g(0) + εx + ε."""
+    return fnorm_inc <= g - g[0] + eps * x + eps
+
+
+def slit_angle(x, y):
+    """Кут φ ∈ ]−π, π[ на площині з розрізом уздовж від'ємної півосі: ‖φ'‖ = 1/r, а φ не ліпшицева."""
+    return np.arctan2(y, x)
+
+
+def uniform_remainder(f: Callable, df: Callable, xs: np.ndarray, h: float) -> float:
+    """sup_x |f(x+h) − f(x) − f'(x)h| / |h| на сітці xs (наслідок 3)."""
+    return float(np.max(np.abs(f(xs + h) - f(xs) - df(xs) * h)) / abs(h))
