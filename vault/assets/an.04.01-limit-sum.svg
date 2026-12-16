@@ -1,0 +1,1312 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="783.267344pt" height="278.64pt" viewBox="0 0 783.267344 278.64" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 278.64 
+L 783.267344 278.64 
+L 783.267344 0 
+L 0 0 
+L 0 278.64 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.667344 239.03082 
+L 382.767344 239.03082 
+L 382.767344 7.2 
+L 30.667344 7.2 
+L 30.667344 239.03082 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 46.671889 239.03082 
+L 86.683253 239.03082 
+L 86.683253 27.675087 
+L 46.671889 27.675087 
+z
+" clip-path="url(#pf28a4fa1c4)" style="fill: #2f5d8a; opacity: 0.25; stroke: #2f5d8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 86.683253 239.03082 
+L 126.694616 239.03082 
+L 126.694616 36.999604 
+L 86.683253 36.999604 
+z
+" clip-path="url(#pf28a4fa1c4)" style="fill: #2f5d8a; opacity: 0.25; stroke: #2f5d8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 126.694616 239.03082 
+L 166.70598 239.03082 
+L 166.70598 50.837359 
+L 126.694616 50.837359 
+z
+" clip-path="url(#pf28a4fa1c4)" style="fill: #2f5d8a; opacity: 0.25; stroke: #2f5d8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 166.70598 239.03082 
+L 206.717344 239.03082 
+L 206.717344 67.304287 
+L 166.70598 67.304287 
+z
+" clip-path="url(#pf28a4fa1c4)" style="fill: #2f5d8a; opacity: 0.25; stroke: #2f5d8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 206.717344 239.03082 
+L 246.728707 239.03082 
+L 246.728707 84.669891 
+L 206.717344 84.669891 
+z
+" clip-path="url(#pf28a4fa1c4)" style="fill: #2f5d8a; opacity: 0.25; stroke: #2f5d8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 246.728707 239.03082 
+L 286.740071 239.03082 
+L 286.740071 101.649593 
+L 246.728707 101.649593 
+z
+" clip-path="url(#pf28a4fa1c4)" style="fill: #2f5d8a; opacity: 0.25; stroke: #2f5d8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 286.740071 239.03082 
+L 326.751435 239.03082 
+L 326.751435 117.454513 
+L 286.740071 117.454513 
+z
+" clip-path="url(#pf28a4fa1c4)" style="fill: #2f5d8a; opacity: 0.25; stroke: #2f5d8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 326.751435 239.03082 
+L 366.762798 239.03082 
+L 366.762798 131.701737 
+L 326.751435 131.701737 
+z
+" clip-path="url(#pf28a4fa1c4)" style="fill: #2f5d8a; opacity: 0.25; stroke: #2f5d8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mc15ff980c3" d="M 0 0 
+L 0 3.5 
+" style="stroke: #2b2b2b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc15ff980c3" x="46.671889" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 0.0 -->
+      <g style="fill: #2b2b2b" transform="translate(38.438217 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-13" d="M 3209 2919 
+Q 3409 2678 3507 2354 
+Q 3606 2031 3606 1678 
+Q 3606 1253 3484 917 
+Q 3363 581 3150 359 
+Q 2931 131 2631 15 
+Q 2331 -100 1963 -100 
+Q 1559 -100 1243 34 
+Q 928 169 731 403 
+Q 525 647 423 973 
+Q 322 1300 322 1678 
+Q 322 2050 420 2362 
+Q 519 2675 728 2928 
+Q 928 3172 1243 3312 
+Q 1559 3453 1966 3453 
+Q 2394 3453 2700 3309 
+Q 3006 3166 3209 2919 
+z
+M 2916 1678 
+Q 2916 2422 2661 2831 
+Q 2406 3241 1969 3241 
+Q 1525 3241 1269 2831 
+Q 1013 2422 1013 1678 
+Q 1013 972 1258 542 
+Q 1503 113 1963 113 
+Q 2422 113 2669 542 
+Q 2916 972 2916 1678 
+z
+" transform="scale(0.015625)"/>
+        <path id="Georgia-11" d="M 1297 359 
+Q 1297 184 1170 60 
+Q 1044 -63 869 -63 
+Q 694 -63 567 60 
+Q 441 184 441 359 
+Q 441 534 567 661 
+Q 694 788 869 788 
+Q 1044 788 1170 661 
+Q 1297 534 1297 359 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-13" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="110.690071" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 0.2 -->
+      <g style="fill: #2b2b2b" transform="translate(102.759759 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-15" d="M 3272 0 
+L 344 0 
+L 344 425 
+Q 428 522 578 642 
+Q 728 763 934 903 
+Q 1059 988 1234 1088 
+Q 1409 1188 1631 1306 
+Q 1878 1438 2011 1538 
+Q 2144 1638 2253 1784 
+Q 2325 1881 2369 2026 
+Q 2413 2172 2413 2441 
+Q 2413 2831 2203 3014 
+Q 1994 3197 1666 3197 
+Q 1463 3197 1281 3117 
+Q 1100 3038 1009 2897 
+Q 1031 2797 1064 2659 
+Q 1097 2522 1097 2391 
+Q 1097 2272 998 2180 
+Q 900 2088 706 2088 
+Q 550 2088 465 2195 
+Q 381 2303 381 2484 
+Q 381 2653 475 2823 
+Q 569 2994 744 3138 
+Q 916 3278 1169 3365 
+Q 1422 3453 1716 3453 
+Q 2356 3453 2732 3167 
+Q 3109 2881 3109 2403 
+Q 3109 2175 3042 1987 
+Q 2975 1800 2825 1656 
+Q 2659 1497 2437 1383 
+Q 2216 1269 1759 1066 
+Q 1488 944 1253 811 
+Q 1019 678 869 553 
+L 3272 553 
+L 3272 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-15" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="174.708253" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 0.4 -->
+      <g style="fill: #2b2b2b" transform="translate(166.742706 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-17" d="M 3388 281 
+L 2753 281 
+L 2753 -1141 
+L 2153 -1141 
+L 2153 281 
+L 153 281 
+L 153 763 
+L 2344 3434 
+L 2753 3434 
+L 2753 691 
+L 3388 691 
+L 3388 281 
+z
+M 2153 691 
+L 2153 2738 
+L 466 691 
+L 2153 691 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-17" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="238.726435" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 0.6 -->
+      <g style="fill: #2b2b2b" transform="translate(230.755732 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-19" d="M 3359 1441 
+Q 3359 1116 3242 831 
+Q 3125 547 2928 347 
+Q 2700 119 2423 9 
+Q 2147 -100 1847 -100 
+Q 1500 -100 1219 28 
+Q 938 156 741 391 
+Q 541 628 431 972 
+Q 322 1316 322 1744 
+Q 322 2859 986 3625 
+Q 1650 4391 2766 4544 
+L 2822 4263 
+L 2541 4213 
+Q 1863 3994 1492 3531 
+Q 1122 3069 1013 2409 
+Q 1281 2644 1543 2741 
+Q 1806 2838 2097 2838 
+Q 2619 2838 2989 2438 
+Q 3359 2038 3359 1441 
+z
+M 2681 1356 
+Q 2681 1863 2448 2169 
+Q 2216 2475 1825 2475 
+Q 1591 2475 1389 2387 
+Q 1188 2300 1000 2094 
+Q 997 2056 990 1920 
+Q 984 1784 984 1706 
+Q 984 975 1223 561 
+Q 1463 147 1853 147 
+Q 2225 147 2453 470 
+Q 2681 794 2681 1356 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-19" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="302.744616" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 0.8 -->
+      <g style="fill: #2b2b2b" transform="translate(294.607195 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-1b" d="M 3491 1175 
+Q 3491 650 3037 272 
+Q 2584 -106 1847 -106 
+Q 1156 -106 740 241 
+Q 325 588 325 1134 
+Q 325 1538 570 1808 
+Q 816 2078 1297 2266 
+Q 900 2488 703 2753 
+Q 506 3019 506 3353 
+Q 506 3863 939 4206 
+Q 1372 4550 1975 4550 
+Q 2578 4550 2951 4225 
+Q 3325 3900 3325 3409 
+Q 3325 3094 3119 2811 
+Q 2913 2528 2513 2347 
+Q 3031 2125 3261 1856 
+Q 3491 1588 3491 1175 
+z
+M 2734 3444 
+Q 2734 3825 2507 4064 
+Q 2281 4303 1928 4303 
+Q 1575 4303 1350 4073 
+Q 1125 3844 1125 3503 
+Q 1125 3175 1381 2947 
+Q 1638 2719 2294 2459 
+Q 2528 2609 2631 2856 
+Q 2734 3103 2734 3444 
+z
+M 2866 1028 
+Q 2866 1225 2781 1373 
+Q 2697 1522 2538 1644 
+Q 2384 1763 2111 1892 
+Q 1838 2022 1519 2156 
+Q 1219 1994 1078 1742 
+Q 938 1491 938 1169 
+Q 938 709 1208 426 
+Q 1478 144 1928 144 
+Q 2359 144 2612 394 
+Q 2866 644 2866 1028 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-1b" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="366.762798" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 1.0 -->
+      <g style="fill: #2b2b2b" transform="translate(359.54147 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-14" d="M 2528 0 
+L 422 0 
+L 422 222 
+Q 516 228 714 248 
+Q 913 269 988 291 
+Q 1084 322 1136 392 
+Q 1188 463 1188 603 
+L 1188 2797 
+L 409 2797 
+L 409 3059 
+L 581 3059 
+Q 919 3059 1186 3184 
+Q 1453 3309 1569 3453 
+L 1828 3453 
+Q 1819 3250 1809 2978 
+Q 1800 2706 1800 2491 
+L 1800 638 
+Q 1800 528 1848 442 
+Q 1897 356 1988 316 
+Q 2069 281 2253 253 
+Q 2438 225 2528 222 
+L 2528 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-14"/>
+       <use xlink:href="#Georgia-11" transform="translate(42.96875 0)"/>
+       <use xlink:href="#Georgia-13" transform="translate(69.921875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_7">
+     <!-- x -->
+     <g style="fill: #2b2b2b" transform="translate(203.940703 269.055234) scale(0.11 -0.11)">
+      <defs>
+       <path id="Georgia-5b" d="M 3194 0 
+L 1781 0 
+L 1781 206 
+Q 1922 222 2020 237 
+Q 2119 253 2119 319 
+Q 2119 347 2087 406 
+Q 2056 466 2025 516 
+Q 1947 638 1811 842 
+Q 1675 1047 1478 1331 
+Q 1316 1128 1178 936 
+Q 1041 744 891 528 
+Q 869 497 845 450 
+Q 822 403 822 375 
+Q 822 306 911 261 
+Q 1000 216 1178 200 
+L 1178 0 
+L 38 0 
+L 38 194 
+Q 250 256 379 345 
+Q 509 434 619 566 
+Q 716 691 889 909 
+Q 1063 1128 1338 1503 
+Q 1178 1731 948 2061 
+Q 719 2391 569 2609 
+Q 488 2728 383 2801 
+Q 278 2875 88 2875 
+L 88 3081 
+L 1428 3081 
+L 1428 2875 
+Q 1328 2875 1231 2862 
+Q 1134 2850 1134 2806 
+Q 1134 2778 1153 2743 
+Q 1172 2709 1200 2669 
+Q 1269 2563 1414 2341 
+Q 1559 2119 1728 1872 
+Q 1838 2022 1983 2222 
+Q 2128 2422 2250 2603 
+Q 2263 2625 2275 2658 
+Q 2288 2691 2288 2722 
+Q 2288 2788 2180 2827 
+Q 2072 2866 1975 2881 
+L 1975 3081 
+L 3113 3081 
+L 3113 2888 
+Q 2872 2825 2737 2739 
+Q 2603 2653 2509 2541 
+Q 2406 2413 2264 2225 
+Q 2122 2038 1866 1700 
+Q 2150 1300 2328 1044 
+Q 2506 788 2688 516 
+Q 2778 378 2889 298 
+Q 3000 219 3194 206 
+L 3194 0 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Georgia-5b"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="m99a3590402" d="M 0 0 
+L -3.5 0 
+" style="stroke: #2b2b2b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m99a3590402" x="30.667344" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 0.0 -->
+      <g style="fill: #2b2b2b" transform="translate(7.2 243.190732) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-13" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m99a3590402" x="30.667344" y="196.099187" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 0.2 -->
+      <g style="fill: #2b2b2b" transform="translate(7.806719 200.259099) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-15" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m99a3590402" x="30.667344" y="153.167554" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 0.4 -->
+      <g style="fill: #2b2b2b" transform="translate(7.73625 157.327466) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-17" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m99a3590402" x="30.667344" y="110.23592" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <!-- 0.6 -->
+      <g style="fill: #2b2b2b" transform="translate(7.725938 114.395832) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-19" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m99a3590402" x="30.667344" y="67.304287" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- 0.8 -->
+      <g style="fill: #2b2b2b" transform="translate(7.3925 71.464199) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-1b" transform="translate(88.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m99a3590402" x="30.667344" y="24.372653" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <!-- 1.0 -->
+      <g style="fill: #2b2b2b" transform="translate(9.224687 28.532565) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-14"/>
+       <use xlink:href="#Georgia-11" transform="translate(42.96875 0)"/>
+       <use xlink:href="#Georgia-13" transform="translate(69.921875 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 46.671889 24.372653 
+L 54.165656 24.490241 
+L 61.659423 24.842234 
+L 69.153191 25.426328 
+L 76.646958 26.238729 
+L 84.140725 27.274208 
+L 91.634492 28.526188 
+L 99.128259 29.986848 
+L 107.692564 31.90017 
+L 116.256869 34.059394 
+L 124.821175 36.448167 
+L 134.456018 39.388118 
+L 144.090862 42.570318 
+L 154.796243 46.357432 
+L 166.572163 50.785641 
+L 179.418621 55.873689 
+L 194.406155 62.068722 
+L 213.675842 70.302484 
+L 278.978669 98.429642 
+L 297.177818 105.907526 
+L 313.23589 112.27784 
+L 329.293963 118.408465 
+L 344.281497 123.899556 
+L 359.269031 129.159611 
+L 366.762798 131.701737 
+L 366.762798 131.701737 
+" clip-path="url(#pf28a4fa1c4)" style="fill: none; stroke: #2b2b2b; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 30.667344 239.03082 
+L 30.667344 7.2 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 30.667344 239.03082 
+L 382.767344 239.03082 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_13">
+    <path d="M 423.967344 239.03082 
+L 776.067344 239.03082 
+L 776.067344 7.2 
+L 423.967344 7.2 
+L 423.967344 239.03082 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="435.920106" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <!-- 0 -->
+      <g style="fill: #2b2b2b" transform="translate(432.544481 254.350645) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="476.437942" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <!-- 10 -->
+      <g style="fill: #2b2b2b" transform="translate(470.699036 254.350645) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-14"/>
+       <use xlink:href="#Georgia-13" transform="translate(42.96875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="516.955779" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <!-- 20 -->
+      <g style="fill: #2b2b2b" transform="translate(510.507888 254.350645) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-15"/>
+       <use xlink:href="#Georgia-13" transform="translate(55.859375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="557.473615" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <!-- 30 -->
+      <g style="fill: #2b2b2b" transform="translate(551.063537 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-16" d="M 1522 -1141 
+Q 1228 -1141 984 -1067 
+Q 741 -994 566 -869 
+Q 391 -744 295 -581 
+Q 200 -419 200 -247 
+Q 200 -94 275 29 
+Q 350 153 516 153 
+Q 703 153 801 61 
+Q 900 -31 900 -150 
+Q 900 -250 867 -403 
+Q 834 -556 816 -622 
+Q 838 -650 895 -697 
+Q 953 -744 1038 -781 
+Q 1138 -828 1247 -856 
+Q 1356 -884 1556 -884 
+Q 1744 -884 1917 -821 
+Q 2091 -759 2222 -622 
+Q 2359 -478 2436 -286 
+Q 2513 -94 2513 219 
+Q 2513 388 2477 553 
+Q 2441 719 2344 841 
+Q 2247 963 2080 1030 
+Q 1913 1097 1656 1097 
+L 1247 1097 
+L 1247 1456 
+L 1519 1456 
+Q 1950 1456 2140 1693 
+Q 2331 1931 2331 2409 
+Q 2331 2800 2147 2998 
+Q 1963 3197 1625 3197 
+Q 1463 3197 1358 3158 
+Q 1253 3119 1188 3081 
+Q 1109 3038 1059 2984 
+Q 1009 2931 984 2906 
+Q 1006 2806 1037 2661 
+Q 1069 2516 1069 2384 
+Q 1069 2269 970 2176 
+Q 872 2084 681 2084 
+Q 516 2084 439 2203 
+Q 363 2322 363 2478 
+Q 363 2641 453 2809 
+Q 544 2978 722 3125 
+Q 900 3272 1156 3362 
+Q 1413 3453 1747 3453 
+Q 2131 3453 2382 3339 
+Q 2634 3225 2778 3063 
+Q 2919 2903 2972 2728 
+Q 3025 2553 3025 2428 
+Q 3025 2272 2981 2114 
+Q 2938 1956 2838 1822 
+Q 2728 1675 2548 1554 
+Q 2369 1434 2097 1359 
+L 2097 1309 
+Q 2272 1294 2470 1231 
+Q 2669 1169 2828 1047 
+Q 2994 919 3100 717 
+Q 3206 516 3206 206 
+Q 3206 -394 2725 -767 
+Q 2244 -1141 1522 -1141 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-16"/>
+       <use xlink:href="#Georgia-13" transform="translate(55.171875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="597.991452" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <!-- 40 -->
+      <g style="fill: #2b2b2b" transform="translate(591.508327 254.350645) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-17"/>
+       <use xlink:href="#Georgia-13" transform="translate(56.5 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="638.509289" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <!-- 50 -->
+      <g style="fill: #2b2b2b" transform="translate(632.228117 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-18" d="M 2634 1466 
+Q 2841 1303 2977 1047 
+Q 3113 791 3113 406 
+Q 3113 -266 2653 -703 
+Q 2194 -1141 1488 -1141 
+Q 941 -1141 562 -881 
+Q 184 -622 184 -278 
+Q 184 -119 262 0 
+Q 341 119 503 119 
+Q 691 119 789 20 
+Q 888 -78 888 -194 
+Q 888 -294 853 -444 
+Q 819 -594 800 -666 
+Q 825 -688 881 -725 
+Q 938 -763 1016 -797 
+Q 1097 -831 1214 -857 
+Q 1331 -884 1488 -884 
+Q 1688 -884 1866 -803 
+Q 2044 -722 2166 -563 
+Q 2300 -388 2367 -164 
+Q 2434 59 2434 403 
+Q 2434 844 2189 1133 
+Q 1944 1422 1544 1422 
+Q 1294 1422 1076 1328 
+Q 859 1234 688 1016 
+L 478 1097 
+L 744 3353 
+L 2981 3353 
+L 2981 2797 
+L 997 2797 
+L 834 1472 
+Q 975 1572 1204 1670 
+Q 1434 1769 1709 1769 
+Q 1938 1769 2183 1698 
+Q 2428 1628 2634 1466 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-18"/>
+       <use xlink:href="#Georgia-13" transform="translate(52.828125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="679.027125" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <!-- 60 -->
+      <g style="fill: #2b2b2b" transform="translate(672.538844 254.350645) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-19"/>
+       <use xlink:href="#Georgia-13" transform="translate(56.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="719.544962" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <!-- 70 -->
+      <g style="fill: #2b2b2b" transform="translate(713.405587 254.350645) scale(0.11 -0.11)">
+       <defs>
+        <path id="Georgia-1a" d="M 3216 3150 
+L 988 -1141 
+L 597 -1141 
+L 2694 2828 
+L 1466 2828 
+Q 1194 2828 1041 2822 
+Q 888 2816 759 2763 
+Q 663 2722 586 2555 
+Q 509 2388 469 2128 
+L 278 2128 
+L 278 3353 
+L 3216 3353 
+L 3216 3150 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Georgia-1a"/>
+       <use xlink:href="#Georgia-13" transform="translate(50.25 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mc15ff980c3" x="760.062798" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <!-- 80 -->
+      <g style="fill: #2b2b2b" transform="translate(753.407798 254.350645) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-1b"/>
+       <use xlink:href="#Georgia-13" transform="translate(59.625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_23">
+     <!-- n -->
+     <g style="fill: #2b2b2b" transform="translate(596.768047 269.055234) scale(0.11 -0.11)">
+      <defs>
+       <path id="Georgia-51" d="M 3628 0 
+L 2119 0 
+L 2119 206 
+Q 2191 213 2277 219 
+Q 2363 225 2419 244 
+Q 2506 272 2548 342 
+Q 2591 413 2591 525 
+L 2591 2109 
+Q 2591 2438 2436 2616 
+Q 2281 2794 2059 2794 
+Q 1894 2794 1756 2742 
+Q 1619 2691 1513 2616 
+Q 1409 2544 1348 2461 
+Q 1288 2378 1259 2328 
+L 1259 556 
+Q 1259 450 1303 381 
+Q 1347 313 1434 275 
+Q 1500 244 1576 228 
+Q 1653 213 1734 206 
+L 1734 0 
+L 225 0 
+L 225 206 
+Q 297 213 373 219 
+Q 450 225 506 244 
+Q 594 272 636 342 
+Q 678 413 678 525 
+L 678 2428 
+Q 678 2534 633 2623 
+Q 588 2713 506 2769 
+Q 447 2806 365 2823 
+Q 284 2841 191 2847 
+L 191 3050 
+L 1216 3119 
+L 1259 3075 
+L 1259 2641 
+L 1275 2641 
+Q 1350 2716 1462 2820 
+Q 1575 2925 1675 2991 
+Q 1791 3066 1950 3116 
+Q 2109 3166 2309 3166 
+Q 2753 3166 2967 2889 
+Q 3181 2613 3181 2153 
+L 3181 550 
+Q 3181 441 3218 373 
+Q 3256 306 3347 269 
+Q 3422 238 3476 225 
+Q 3531 213 3628 206 
+L 3628 0 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Georgia-51"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m99a3590402" x="423.967344" y="239.03082" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <!-- 0.50 -->
+      <g style="fill: #2b2b2b" transform="translate(394.688906 243.190732) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-18" transform="translate(88.328125 0)"/>
+       <use xlink:href="#Georgia-13" transform="translate(141.15625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m99a3590402" x="423.967344" y="202.807255" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <!-- 0.55 -->
+      <g style="fill: #2b2b2b" transform="translate(395.629062 206.967167) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-18" transform="translate(88.328125 0)"/>
+       <use xlink:href="#Georgia-18" transform="translate(141.15625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m99a3590402" x="423.967344" y="166.583689" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <!-- 0.60 -->
+      <g style="fill: #2b2b2b" transform="translate(394.274688 170.743601) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-19" transform="translate(88.328125 0)"/>
+       <use xlink:href="#Georgia-13" transform="translate(144.921875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m99a3590402" x="423.967344" y="130.360123" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <!-- 0.65 -->
+      <g style="fill: #2b2b2b" transform="translate(395.214844 134.520035) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-19" transform="translate(88.328125 0)"/>
+       <use xlink:href="#Georgia-18" transform="translate(144.921875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m99a3590402" x="423.967344" y="94.136558" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <!-- 0.70 -->
+      <g style="fill: #2b2b2b" transform="translate(394.9725 98.29647) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-1a" transform="translate(88.328125 0)"/>
+       <use xlink:href="#Georgia-13" transform="translate(138.578125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m99a3590402" x="423.967344" y="57.912992" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <!-- 0.75 -->
+      <g style="fill: #2b2b2b" transform="translate(395.912656 62.072904) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-1a" transform="translate(88.328125 0)"/>
+       <use xlink:href="#Georgia-18" transform="translate(138.578125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m99a3590402" x="423.967344" y="21.689426" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <!-- 0.80 -->
+      <g style="fill: #2b2b2b" transform="translate(393.94125 25.849338) scale(0.11 -0.11)">
+       <use xlink:href="#Georgia-13"/>
+       <use xlink:href="#Georgia-11" transform="translate(61.375 0)"/>
+       <use xlink:href="#Georgia-1b" transform="translate(88.328125 0)"/>
+       <use xlink:href="#Georgia-13" transform="translate(147.953125 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_30">
+    <defs>
+     <path id="mf4e59aee3f" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+" style="stroke: #2f5d8a"/>
+    </defs>
+    <g clip-path="url(#p3a9a573d77)">
+     <use xlink:href="#mf4e59aee3f" x="439.971889" y="239.03082" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="444.023673" y="130.360123" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="448.075457" y="95.994176" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="452.12724" y="79.434052" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="456.179024" y="69.699033" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="460.230808" y="63.292844" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="464.282591" y="58.758057" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="468.334375" y="55.379426" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="472.386158" y="52.764911" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="476.437942" y="50.681684" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="480.489726" y="48.982769" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="484.541509" y="47.570817" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="488.593293" y="46.378796" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="492.645077" y="45.359037" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="496.69686" y="44.476721" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="500.748644" y="43.705818" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="504.800428" y="43.026479" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="508.852211" y="42.423307" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="512.903995" y="41.884174" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="516.955779" y="41.399395" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="521.007562" y="40.961146" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="525.059346" y="40.563035" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="529.11113" y="40.199789" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="533.162913" y="39.867021" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="537.214697" y="39.561049" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="541.266481" y="39.278763" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="545.318264" y="39.017514" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="549.370048" y="38.775035" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="553.421832" y="38.549374" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="557.473615" y="38.338839" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="561.525399" y="38.14196" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="565.577183" y="37.957449" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="569.628966" y="37.784176" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="573.68075" y="37.621146" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="577.732534" y="37.467475" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="581.784317" y="37.322381" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="585.836101" y="37.185164" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="589.887885" y="37.055201" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="593.939668" y="36.931931" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="597.991452" y="36.81485" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="602.043236" y="36.703503" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="606.095019" y="36.59748" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="610.146803" y="36.496406" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="614.198587" y="36.399944" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="618.25037" y="36.307785" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="622.302154" y="36.219648" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="626.353938" y="36.135274" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="630.405721" y="36.054428" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="634.457505" y="35.976893" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="638.509289" y="35.902469" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="642.561072" y="35.830974" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="646.612856" y="35.762237" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="650.664639" y="35.696102" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="654.716423" y="35.632424" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="658.768207" y="35.571068" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="662.81999" y="35.511911" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="666.871774" y="35.454835" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="670.923558" y="35.399733" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="674.975341" y="35.346503" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="679.027125" y="35.295054" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="683.078909" y="35.245295" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="687.130692" y="35.197146" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="691.182476" y="35.15053" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="695.23426" y="35.105374" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="699.286043" y="35.061611" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="703.337827" y="35.019177" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="707.389611" y="34.978014" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="711.441394" y="34.938064" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="715.493178" y="34.899274" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="719.544962" y="34.861596" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="723.596745" y="34.824981" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="727.648529" y="34.789386" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="731.700313" y="34.754769" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="735.752096" y="34.721089" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="739.80388" y="34.688309" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="743.855664" y="34.656393" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="747.907447" y="34.625309" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="751.959231" y="34.595023" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="756.011015" y="34.565506" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+     <use xlink:href="#mf4e59aee3f" x="760.062798" y="34.536727" style="fill: #2f5d8a; stroke: #2f5d8a"/>
+    </g>
+   </g>
+   <g id="line2d_31">
+    <path d="M 439.971889 213.385866 
+L 444.023673 122.826952 
+L 448.075457 92.640647 
+L 452.12724 77.547495 
+L 456.179024 68.491604 
+L 460.230808 62.454343 
+L 464.282591 58.142013 
+L 468.334375 54.907767 
+L 472.386158 52.392241 
+L 476.437942 50.379821 
+L 480.489726 48.733295 
+L 484.541509 47.36119 
+L 488.593293 46.200179 
+L 492.645077 45.205026 
+L 496.69686 44.34256 
+L 500.748644 43.587902 
+L 504.800428 42.922028 
+L 508.852211 42.33014 
+L 512.903995 41.800555 
+L 516.955779 41.323929 
+L 521.007562 40.892697 
+L 525.059346 40.500667 
+L 529.11113 40.142726 
+L 533.162913 39.814614 
+L 537.214697 39.512751 
+L 541.266481 39.234108 
+L 545.318264 38.976106 
+L 549.370048 38.736532 
+L 553.421832 38.51348 
+L 557.473615 38.305299 
+L 561.525399 38.110549 
+L 565.577183 37.92797 
+L 569.628966 37.756457 
+L 573.68075 37.595033 
+L 577.732534 37.442833 
+L 581.784317 37.299089 
+L 585.836101 37.163114 
+L 589.887885 37.034297 
+L 593.939668 36.912085 
+L 597.991452 36.795984 
+L 602.043236 36.685546 
+L 606.095019 36.580367 
+L 610.146803 36.480081 
+L 614.198587 36.384352 
+L 618.25037 36.292879 
+L 622.302154 36.205382 
+L 626.353938 36.121609 
+L 630.405721 36.041326 
+L 634.457505 35.96432 
+L 638.509289 35.890395 
+L 642.561072 35.819368 
+L 646.612856 35.751073 
+L 650.664639 35.685356 
+L 654.716423 35.622072 
+L 658.768207 35.561089 
+L 662.81999 35.502285 
+L 666.871774 35.445544 
+L 670.923558 35.390759 
+L 674.975341 35.337832 
+L 679.027125 35.286668 
+L 683.078909 35.237183 
+L 687.130692 35.189293 
+L 691.182476 35.142924 
+L 695.23426 35.098004 
+L 699.286043 35.054466 
+L 703.337827 35.012248 
+L 707.389611 34.971289 
+L 711.441394 34.931535 
+L 715.493178 34.892934 
+L 719.544962 34.855436 
+L 723.596745 34.818993 
+L 727.648529 34.783563 
+L 731.700313 34.749104 
+L 735.752096 34.715576 
+L 739.80388 34.682942 
+L 743.855664 34.651167 
+L 747.907447 34.620218 
+L 751.959231 34.590061 
+L 756.011015 34.560669 
+L 760.062798 34.532011 
+" clip-path="url(#p3a9a573d77)" style="fill: none; stroke: #999999; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 423.967344 32.268038 
+L 776.067344 32.268038 
+" clip-path="url(#p3a9a573d77)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #a0522d; stroke-width: 1.6"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 423.967344 239.03082 
+L 423.967344 7.2 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 423.967344 239.03082 
+L 776.067344 239.03082 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_33">
+     <path d="M 717.384062 21.569824 
+L 728.384062 21.569824 
+L 739.384062 21.569824 
+" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #a0522d; stroke-width: 1.6"/>
+    </g>
+    <g id="text_31">
+     <!-- π/4 -->
+     <g style="fill: #2b2b2b" transform="translate(748.184062 25.419824) scale(0.11 -0.11)">
+      <defs>
+       <path id="Georgia-23a" d="M 931 547 
+Q 1084 863 1175 1316 
+Q 1266 1769 1266 2275 
+Q 1266 2369 1262 2491 
+Q 1259 2613 1253 2697 
+L 1059 2697 
+Q 894 2697 794 2640 
+Q 694 2584 628 2494 
+Q 575 2422 545 2309 
+Q 516 2197 503 2066 
+L 306 2066 
+Q 297 2153 290 2239 
+Q 284 2325 284 2434 
+Q 284 2541 325 2647 
+Q 366 2753 459 2856 
+Q 541 2950 681 3014 
+Q 822 3078 994 3078 
+L 3672 3078 
+L 3672 2697 
+L 2969 2697 
+L 2969 653 
+Q 2969 466 3086 355 
+Q 3203 244 3422 244 
+Q 3466 244 3527 247 
+Q 3588 250 3634 253 
+L 3634 53 
+Q 3488 3 3341 -31 
+Q 3194 -66 2975 -66 
+Q 2678 -66 2529 115 
+Q 2381 297 2381 609 
+L 2381 2697 
+L 1559 2697 
+Q 1563 2616 1566 2498 
+Q 1569 2381 1569 2247 
+Q 1569 1859 1498 1400 
+Q 1428 941 1291 609 
+Q 1156 284 984 107 
+Q 813 -69 584 -69 
+Q 397 -69 309 51 
+Q 222 172 222 303 
+Q 222 416 305 523 
+Q 388 631 550 631 
+Q 650 631 758 598 
+Q 866 566 931 547 
+z
+" transform="scale(0.015625)"/>
+       <path id="Georgia-12" d="M 2719 4759 
+L 559 -1325 
+L 153 -1325 
+L 2306 4759 
+L 2719 4759 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Georgia-23a"/>
+      <use xlink:href="#Georgia-12" transform="translate(60.109375 0)"/>
+      <use xlink:href="#Georgia-17" transform="translate(106.984375 0)"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf28a4fa1c4">
+   <rect x="30.667344" y="7.2" width="352.1" height="231.83082"/>
+  </clipPath>
+  <clipPath id="p3a9a573d77">
+   <rect x="423.967344" y="7.2" width="352.1" height="231.83082"/>
+  </clipPath>
+ </defs>
+</svg>

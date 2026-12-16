@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 245 з 245 пунктів.**
+**Відкрито 248 з 248 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -46,6 +46,7 @@ tags: [moc, generated]
 | [[an.03.09 Differentiable manifolds#Перевірка\|§03.09]] | чернетка | 4 / 4 | с. 329, 331 |
 | [[an.03.10 Constrained extrema#Перевірка\|§03.10]] | чернетка | 4 / 4 | с. 360, 364, 368 |
 | [[an.03.11 Calculus of variations#Перевірка\|§03.11]] | чернетка | 3 / 3 | с. 384, 393, 399, 413 |
+| [[an.04.01 Riemann integral on the line#Перевірка\|§04.01]] | чернетка | 3 / 3 | с. 425, 426, 436, 437, 438 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -398,6 +399,14 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[an.03.11 Calculus of variations#^verify-p384-cycloid|брахістохрона]], [[an.03.11 Calculus of variations#^verify-p393-iff|«необхідно і достатньо»]], [[an.03.11 Calculus of variations#^verify-p399-sign|знак у (III, 11; 68)]], [[an.03.11 Calculus of variations#^verify-p413-mean|$R_1+R_2=0$]], [[an.03.11 Calculus of variations#^verify-terms-variations|терміни]].
 - ☐ Наші доповнення: [[an.03.11 Calculus of variations#^gap-uniform-continuity|посилена Гейне — Кантора]], [[an.03.11 Calculus of variations#^gap-subinterval|наслідок про підінтервал]], [[an.03.11 Calculus of variations#^gap-nemytskii|втрата похідної]], [[an.03.11 Calculus of variations#^gap-legendre|умова Лежандра]], [[an.03.11 Calculus of variations#^gap-direct-method|прямий метод]].
 - ☐ Задача 1: критичне $h/R=0.6627$ і поріг Гольдшмідта $0.528$.
+
+## §04.01 Інтеграл Рімана на прямій
+
+Сторінки скану: с. 425, 426, 436, 437, 438 · `uv run mathkit review an.04.01 --render`
+
+- ☐ Звірка зі сканом: [[an.04.01 Riemann integral on the line#^verify-p425-eq13|(IV, 1; 13)]], [[an.04.01 Riemann integral on the line#^verify-p436-thm10|сталі теореми 10]], [[an.04.01 Riemann integral on the line#^verify-terms-riemann|терміни]].
+- ☐ Доведення: [[an.04.01 Riemann integral on the line#^proof-integral|теорема 3]] (де повнота), [[an.04.01 Riemann integral on the line#^proof-bilinear|теорема 7]] (крок 1 з $3|||\vec g|||$), [[an.04.01 Riemann integral on the line#^proof-regulated|теорема 8]], [[an.04.01 Riemann integral on the line#^proof-sums|теорема 10]].
+- ☐ Наші доповнення: [[an.04.01 Riemann integral on the line#^gap-equivalent|рівносильність означень]], [[an.04.01 Riemann integral on the line#^gap-lebesgue-criterion|критерій Лебега й функція Тома]], контрприклад до повноти в таблиці, вправи 4–5, задачі 2–3.
 
 ## §01.01 Вступ
 

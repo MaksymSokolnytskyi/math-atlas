@@ -7391,5 +7391,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.01-dirichlet": {
+    "file": "an.04.01-dirichlet.svg",
+    "node": "an.04.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e35b6e7c7e5459f4",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-helix": {
+    "file": "an.04.01-helix.webp",
+    "node": "an.04.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3c83e1eadf0c02fc",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-limit-sum": {
+    "file": "an.04.01-limit-sum.svg",
+    "node": "an.04.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "968a5cb29bbe9646",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-mean": {
+    "file": "an.04.01-mean.svg",
+    "node": "an.04.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e846f751fca50cc0",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-regulated": {
+    "file": "an.04.01-regulated.svg",
+    "node": "an.04.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c3d7ae60659428e1",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-sin-inv": {
+    "file": "an.04.01-sin-inv.svg",
+    "node": "an.04.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2b49ca28c6e16931",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-steps": {
+    "file": "an.04.01-steps.svg",
+    "node": "an.04.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0899d2f069461598",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-sums": {
+    "file": "an.04.01-sums.svg",
+    "node": "an.04.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7add2251b8519eb6",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-upper": {
+    "file": "an.04.01-upper.webp",
+    "node": "an.04.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cfeeeb4e0390fb48",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.01-vector": {
+    "file": "an.04.01-vector.svg",
+    "node": "an.04.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3c88a56542fd22a9",
+    "source": "src/mathkit/figures/analysis/an_04_integral_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
