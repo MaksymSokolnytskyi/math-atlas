@@ -272,3 +272,89 @@ def slit_angle(x, y):
 def uniform_remainder(f: Callable, df: Callable, xs: np.ndarray, h: float) -> float:
     """sup_x |f(x+h) − f(x) − f'(x)h| / |h| на сітці xs (наслідок 3)."""
     return float(np.max(np.abs(f(xs + h) - f(xs) - df(xs) * h)) / abs(h))
+
+
+# ── Похідні вищих порядків (an.03.06) ───────────────────────────────────────────
+
+
+def peano_example(x, y):
+    """f = xy(x² − y²)/(x² + y²), f(0) = 0: ∂_y(∂_x f)(0) = −1, але ∂_x(∂_y f)(0) = 1."""
+    x, y = np.asarray(x, dtype=float), np.asarray(y, dtype=float)
+    r2 = x**2 + y**2
+    with np.errstate(invalid="ignore", divide="ignore"):
+        return np.where(r2 == 0, 0.0, x * y * (x**2 - y**2) / np.where(r2 == 0, 1.0, r2))
+
+
+def peano_partials(x, y):
+    """Точні (∂f/∂x, ∂f/∂y) прикладу Пеано; у нулі обидві дорівнюють 0."""
+    x, y = np.asarray(x, dtype=float), np.asarray(y, dtype=float)
+    r2 = x**2 + y**2
+    safe = np.where(r2 == 0, 1.0, r2)
+    fx = y * (x**4 + 4 * x**2 * y**2 - y**4) / safe**2
+    fy = x * (x**4 - 4 * x**2 * y**2 - y**4) / safe**2
+    return np.where(r2 == 0, 0.0, fx), np.where(r2 == 0, 0.0, fy)
+
+
+def hessian(f: Callable, a, h: float = 1e-4) -> np.ndarray:
+    """Гессіан дійсної f у точці a центральними різницями (симетричний, якщо f ∈ C²)."""
+    a = np.asarray(a, dtype=float)
+    n = a.size
+    e = np.eye(n) * h
+    hess = np.empty((n, n))
+    for i in range(n):
+        for j in range(n):
+            hess[i, j] = (
+                f(a + e[i] + e[j]) - f(a + e[i] - e[j]) - f(a - e[i] + e[j]) + f(a - e[i] - e[j])
+            ) / (4 * h * h)
+    return hess
+
+
+def second_difference(f: Callable, a, x, y, t: float):
+    """A/t² з доведення теореми 16 (III, 6; 5₂): симетричне за X, Y і → f''(a)(X, Y)."""
+    a, x, y = (np.asarray(v, dtype=float) for v in (a, x, y))
+    return (f(a + t * (x + y)) - f(a + t * x) - f(a + t * y) + f(a)) / t**2
+
+
+def multilinear_eval(tensor: np.ndarray, *vectors) -> np.ndarray:
+    """f^{(m)}(a)(X₁, …, X_m) = Σ ∂^m f/∂x_{j₁}…∂x_{j_m} · X_{1,j₁}…X_{m,j_m} (III, 6; 25)."""
+    out = np.asarray(tensor, dtype=float)
+    for v in vectors:
+        out = np.tensordot(out, np.asarray(v, dtype=float), axes=([0], [0]))
+    return out
+
+
+def symmetrize(tensor: np.ndarray) -> np.ndarray:
+    """Симетризація m-лінійної форми: середнє по всіх перестановках осей (III, 6; 21)."""
+    from itertools import permutations
+
+    t = np.asarray(tensor, dtype=float)
+    perms = list(permutations(range(t.ndim)))
+    return sum(np.transpose(t, p) for p in perms) / len(perms)
+
+
+def monomial_derivative(tensor: np.ndarray, x, k: int) -> np.ndarray:
+    """k-та похідна «одночлена» x ↦ L xᵐ для симетричного L (III, 6; 22₂):
+    m(m−1)…(m−k+1)·L_{m−k} x^{m−k} ∈ L_k — тензор порядку k."""
+    t = symmetrize(tensor)
+    m = t.ndim
+    coef = float(np.prod(np.arange(m - k + 1, m + 1))) if k > 0 else 1.0
+    out = t
+    for _ in range(m - k):
+        out = np.tensordot(out, np.asarray(x, dtype=float), axes=([0], [0]))
+    return coef * out
+
+
+def comp_second(dg, d2g, df, d2f, xv, yv):
+    """h''(x)(X, Y) = g''(f(x))(f'X, f'Y) + g'(f(x))(f''(x)(X, Y)) (III, 6; 38).
+
+    Аргументи — значення в потрібних точках: dg (k×m), d2g (k×m×m), df (m×n), d2f (m×n×n).
+    """
+    fx, fy = df @ xv, df @ yv
+    return multilinear_eval(d2g.transpose(1, 2, 0), fx, fy) + dg @ multilinear_eval(
+        d2f.transpose(1, 2, 0), xv, yv
+    )
+
+
+def cm_norm(derivs: list[np.ndarray]) -> float:
+    """|||f|||_m = sup_{x, k ≤ m} ‖f^{(k)}(x)‖ (III, 6; 27₂) за вибірками похідних 0..m."""
+    return float(max(np.max(np.abs(d)) for d in derivs))

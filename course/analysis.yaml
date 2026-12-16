@@ -60,7 +60,7 @@ chapters:
       - {n: 3, slug: derivative, uk: "Похідна відображення афінних просторів", en: "Derivative of a map between affine spaces", src: ["schwartz-1:3.3"], status: drafted}
       - {n: 4, slug: chain-rule, uk: "Теорема про складену функцію", en: "Chain rule", src: ["schwartz-1:3.4"], status: drafted}
       - {n: 5, slug: mean-value, uk: "Формула скінченних приростів", en: "Mean value inequality", src: ["schwartz-1:3.5"], status: drafted}
-      - {n: 6, slug: higher-derivatives, uk: "Похідні вищих порядків", en: "Higher-order derivatives", src: ["schwartz-1:3.6"], status: todo}
+      - {n: 6, slug: higher-derivatives, uk: "Похідні вищих порядків", en: "Higher-order derivatives", src: ["schwartz-1:3.6"], status: drafted}
       - {n: 7, slug: taylor-extrema, uk: "Формула Тейлора. Максимум і мінімум", en: "Taylor's formula. Maxima and minima", src: ["schwartz-1:3.7"], status: todo}
       - {n: 8, slug: implicit-function, uk: "Теорема про неявну функцію", en: "Implicit function theorem", src: ["schwartz-1:3.8"], status: todo}
       - {n: 9, slug: manifolds, uk: "Диференційовні многовиди", en: "Differentiable manifolds", src: ["schwartz-1:3.9"], status: todo}
