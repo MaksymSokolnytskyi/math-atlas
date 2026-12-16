@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 202 з 202 пунктів.**
+**Відкрито 205 з 205 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -55,6 +55,7 @@ tags: [moc, generated]
 | [[al.01.07 Algebras#Перевірка\|§01.07]] | чернетка | 2 / 2 | с. 38, 39, 40, 41 |
 | [[al.01.08 The matrix algebra#Перевірка\|§01.08]] | чернетка | 2 / 2 | с. 41, 42, 43, 44, 45, 46, 47 |
 | [[al.02.01 Systems of linear equations#Перевірка\|§02.01]] | чернетка | 3 / 3 | с. 52, 54, 55 |
+| [[al.02.02 Basis and dimension of a vector space#Перевірка\|§02.02]] | чернетка | 3 / 3 | с. 66 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -465,3 +466,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.02.01 Systems of linear equations#^verify-p52-strict|«строго трикутна»]], [[al.02.01 Systems of linear equations#^verify-p54-example|приклад 2]], [[al.02.01 Systems of linear equations#^verify-terms-linear-systems|терміни]].
 - ☐ Доведення: [[al.02.01 Systems of linear equations#^prop-equivalent|еквівалентність]], [[al.02.01 Systems of linear equations#^thm-echelon|теорема 1]], [[al.02.01 Systems of linear equations#^thm-homogeneous|теорема 2]], [[al.02.01 Systems of linear equations#^thm-structure|теорема 3]].
 - ☐ Наші доповнення: [[al.02.01 Systems of linear equations#^gap-lu|LU-розклад]], [[al.02.01 Systems of linear equations#^gap-pivoting|вибір ведучого]].
+
+## §02.02 Базис і розмірність векторного простору
+
+Сторінки скану: с. 66 · `uv run mathkit review al.02.02 --render`
+
+- ☐ Звірка зі сканом: [[al.02.02 Basis and dimension of a vector space#^verify-p66-transition|індекси в (7)–(10)]], [[al.02.02 Basis and dimension of a vector space#^verify-terms-bases|терміни]].
+- ☐ Доведення: [[al.02.02 Basis and dimension of a vector space#^lem-1|лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2|лема 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma|основна лема]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension|теорема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone|теорема 4]].
+- ☐ Наші доповнення: [[al.02.02 Basis and dimension of a vector space#^gap-maximal-exists|існування максимальної системи]], [[al.02.02 Basis and dimension of a vector space#^gap-canonical|канонічність]], [[al.02.02 Basis and dimension of a vector space#^gap-hamel|базис Гамеля vs Шаудера]].

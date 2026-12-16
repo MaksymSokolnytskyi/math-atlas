@@ -1203,6 +1203,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.02.02-bernstein": {
+    "file": "al.02.02-bernstein.svg",
+    "node": "al.02.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "05796c53d279bbfa",
+    "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.02-change-of-basis": {
+    "file": "al.02.02-change-of-basis.svg",
+    "node": "al.02.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d6d25d90c603d856",
+    "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.02-coplanar": {
+    "file": "al.02.02-coplanar.svg",
+    "node": "al.02.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7dfe6575ed2b3a7c",
+    "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.02-delta-basis": {
+    "file": "al.02.02-delta-basis.svg",
+    "node": "al.02.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d2dcba58863fde6e",
+    "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.02-fano": {
+    "file": "al.02.02-fano.svg",
+    "node": "al.02.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3b198828aa48e0d7",
+    "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.02-finite-fields": {
+    "file": "al.02.02-finite-fields.svg",
+    "node": "al.02.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "98bf1edb06a3da30",
+    "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.02-main-lemma": {
+    "file": "al.02.02-main-lemma.svg",
+    "node": "al.02.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ccbc8394079acc5d",
+    "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
