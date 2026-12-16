@@ -1,5 +1,5 @@
 """Скінченні групи: перестановки (фактогрупи, Шварц гл. I §3) і абелеві групи ℤ/n, (ℤ/n)*, ℤ², ℝ
-(Вінберг гл. 1 §2).
+(Вінберг гл. 1 §2); групи перетворень, підгрупи, O₂, Dₙ (гл. 4 §1).
 
 Перестановка {0,…,n−1} — кортеж p, де p[i] — образ i. Добуток — композиція: (p·q)(i) = p(q(i)),
 тобто спершу q, потім p, як і g∘f у §2.
@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import itertools
 import math
-from collections.abc import Iterable, Sequence
+from collections.abc import Hashable, Iterable, Sequence
 
 import numpy as np
 
@@ -177,3 +177,128 @@ def max_gap(points: np.ndarray) -> float:
     """Найбільший проміжок між сусідніми точками на колі довжини 1 (міра «щільності»)."""
     p = np.sort(np.mod(points, 1.0))
     return float(np.max(np.diff(np.concatenate([p, [p[0] + 1.0]]))))
+
+
+# ── групи перетворень і підгрупи (Вінберг, гл. 4 §1) ─────────────────────────
+
+
+def two_row(top: Sequence[int], bottom: Sequence[int]) -> Perm:
+    """Підстановка з двохрядкового запису (1-базового): top[k] ↦ bottom[k]. Порядок стовпчиків
+    не важливий — тому кожна σ ∈ Sₙ має n! записів."""
+    out = [0] * len(top)
+    for i, j in zip(top, bottom, strict=True):
+        out[i - 1] = j - 1
+    return tuple(out)
+
+
+def two_row_of(p: Perm) -> tuple[tuple[int, ...], tuple[int, ...]]:
+    """Стандартний двохрядковий запис (верхній рядок 1, …, n)."""
+    return tuple(range(1, len(p) + 1)), tuple(x + 1 for x in p)
+
+
+def generate(gens: Iterable[Hashable], op, e: Hashable) -> frozenset:
+    """Підгрупа, породжена gens у скінченній групі: замикання {e} ∪ gens щодо множення.
+
+    Для скінченної групи обернені додавати не треба: a⁻¹ = a^{m−1}, де m — порядок a.
+    """
+    gens = list(gens)
+    seen = {e}
+    frontier = [e]
+    while frontier:
+        nxt = []
+        for x in frontier:
+            for g in gens:
+                y = op(x, g)
+                if y not in seen:
+                    seen.add(y)
+                    nxt.append(y)
+        frontier = nxt
+    return frozenset(seen)
+
+
+def poly_stabilizer(f, n: int) -> list[Perm]:
+    """Sym f = {σ ∈ Sₙ : f(x_σ(1), …, x_σ(n)) = f} (приклад 8); f — словник з `mvpoly`."""
+    from mathkit.core.mvpoly import mv_norm, permute
+
+    g = mv_norm(f)
+    return [s for s in symmetric_group(n) if mv_norm(permute(g, s)) == g]
+
+
+def dihedral(n: int) -> frozenset[Perm]:
+    """Dₙ як підстановки вершин 0, …, n−1 правильного n-кутника: поворот i ↦ i+1 і відбиття
+    i ↦ −i (mod n) породжують 2n елементів (приклад 11)."""
+    r = tuple((i + 1) % n for i in range(n))
+    s = tuple((-i) % n for i in range(n))
+    return generate([r, s], mul, identity(n))
+
+
+def o2(alpha: float, det: int = 1) -> np.ndarray:
+    """Елемент O₂: (3) поворот на α при det = 1, (4) відбиття відносно прямої під кутом α/2 при
+    det = −1."""
+    c, s = math.cos(alpha), math.sin(alpha)
+    if det == 1:
+        return np.array([[c, -s], [s, c]])
+    return np.array([[c, s], [s, -c]])
+
+
+def o2_params(m: np.ndarray, tol: float = 1e-9) -> tuple[float, int]:
+    """Обернене до `o2`: (α, det) для ортогональної 2×2 матриці (виведення (2) ⇒ (3)/(4))."""
+    m = np.asarray(m, dtype=float)
+    if not np.allclose(m.T @ m, np.eye(2), atol=tol):
+        raise ValueError("матриця не ортогональна")
+    alpha = math.atan2(m[1, 0], m[0, 0])
+    return alpha, round(np.linalg.det(m))
+
+
+def is_orthogonal(m: np.ndarray, tol: float = 1e-9) -> bool:
+    m = np.asarray(m, dtype=float)
+    return bool(np.allclose(m.T @ m, np.eye(len(m)), atol=tol))
+
+
+def gl2_mod(p: int) -> list[tuple[int, int, int, int]]:
+    """GL₂(𝔽_p) як четвірки (a, b, c, d) з ad − bc ≢ 0; їх (p² − 1)(p² − p)."""
+    return [m for m in itertools.product(range(p), repeat=4) if (m[0] * m[3] - m[1] * m[2]) % p]
+
+
+def mat2_mul_mod(x, y, p: int) -> tuple[int, int, int, int]:
+    a, b, c, d = x
+    e, f, g, h = y
+    return ((a * e + b * g) % p, (a * f + b * h) % p, (c * e + d * g) % p, (c * f + d * h) % p)
+
+
+# Задача 2 Вінберга (с. 158): таблиця множення на {А, Б, В, Г, Д, Е}; рядок — лівий множник.
+PROBLEM2_ELEMENTS = "АБВГДЕ"
+PROBLEM2_ROWS = ("ЕДГВБА", "ВГДЕАБ", "БАЕДГВ", "ДЕАБВГ", "ГВБАЕД", "АБВГДЕ")
+
+
+def problem2_table() -> dict[tuple[str, str], str]:
+    els = PROBLEM2_ELEMENTS
+    return {(a, b): PROBLEM2_ROWS[i][j] for i, a in enumerate(els) for j, b in enumerate(els)}
+
+
+def right_identity_and_inverses(elements: Sequence[Hashable], op) -> tuple | None:
+    """Задача 3: пара (e, {a: a⁻¹}) з a·e = a і a·a⁻¹ = e для всіх a, якщо така є."""
+    for e in elements:
+        if all(op(a, e) == a for a in elements):
+            inv_map = {}
+            for a in elements:
+                b = next((b for b in elements if op(a, b) == e), None)
+                if b is None:
+                    break
+                inv_map[a] = b
+            else:
+                return e, inv_map
+    return None
+
+
+# ── група гомеоморфізмів відрізка (задача 1 Вінберга) ──────────────────────
+
+
+def monotone_inverse(values: np.ndarray, grid: np.ndarray) -> np.ndarray:
+    """f⁻¹ на сітці для строго зростаючої f, заданої значеннями на тій самій сітці."""
+    return np.interp(grid, values, grid)
+
+
+def compose_on_grid(f_vals: np.ndarray, g_vals: np.ndarray, grid: np.ndarray) -> np.ndarray:
+    """(f∘g) на сітці: f задана значеннями, g — теж."""
+    return np.interp(g_vals, grid, f_vals)

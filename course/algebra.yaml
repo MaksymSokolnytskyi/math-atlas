@@ -63,7 +63,7 @@ chapters:
     uk: Початки теорії груп
     en: Foundations of group theory
     sections:
-      - {n: 1, slug: definition-examples, uk: "Означення й приклади", en: "Definition and examples", src: ["vinberg:4.1"], status: todo}
+      - {n: 1, slug: definition-examples, uk: "Означення й приклади", en: "Definition and examples", src: ["vinberg:4.1"], status: drafted}
       - {n: 2, slug: groups-geometry-physics, uk: "Групи в геометрії й фізиці", en: "Groups in geometry and physics", src: ["vinberg:4.2"], status: todo}
       - {n: 3, slug: cyclic-groups, uk: "Циклічні групи", en: "Cyclic groups", src: ["vinberg:4.3"], status: todo}
       - {n: 4, slug: generators, uk: "Системи твірних", en: "Generating sets", src: ["vinberg:4.4"], status: todo}

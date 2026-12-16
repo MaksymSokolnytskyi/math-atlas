@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 248 з 248 пунктів.**
+**Відкрито 252 з 252 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -70,6 +70,7 @@ tags: [moc, generated]
 | [[al.03.08 Symmetric polynomials#Перевірка\|§03.08]] | чернетка | 3 / 3 | с. 138, 139 |
 | [[al.03.09 Cubic equations#Перевірка\|§03.09]] | чернетка | 3 / 3 | с. 144, 147 |
 | [[al.03.10 The field of rational functions#Перевірка\|§03.10]] | чернетка | 3 / 3 | с. 153 |
+| [[al.04.01 Definition and examples#Перевірка\|§04.01]] | чернетка | 4 / 4 | с. 155, 158, 160 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -601,3 +602,12 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.03.10 The field of rational functions#^verify-p153-example2|приклад 2]], [[al.03.10 The field of rational functions#^verify-terms-ratfunc|терміни]].
 - ☐ Доведення: [[al.03.10 The field of rational functions#^proof-quot|поле відношень]] (транзитивність через цілісність), [[al.03.10 The field of rational functions#^prop-reduced|пропозиція 1]], [[al.03.10 The field of rational functions#^prop-integer-part|пропозиція 2]], [[al.03.10 The field of rational functions#^prop-coprime|пропозиція 3]], [[al.03.10 The field of rational functions#^proof-partial|теорема 1]], [[al.03.10 The field of rational functions#^ex-36|(36)]].
 - ☐ Наші доповнення: контрприклад $\mathbb Z_6$, вправи 4–5, задача 3 (інтеграл).
+
+## §04.01 Означення й приклади
+
+Сторінки скану: с. 155, 158, 160 · `uv run mathkit review al.04.01 --render`
+
+- ☐ Звірка зі сканом: [[al.04.01 Definition and examples#^verify-p155-product|приклад 1]], [[al.04.01 Definition and examples#^verify-p160-o2|(2)–(4)]], [[al.04.01 Definition and examples#^verify-p158-table|таблиця задачі 2]], [[al.04.01 Definition and examples#^verify-terms-groups|терміни]].
+- ☐ Доведення: [[al.04.01 Definition and examples#^proof-group-basics|наслідки аксіом]], [[al.04.01 Definition and examples#^proof-subgroup|зауваження 4]], [[al.04.01 Definition and examples#^proof-sym-f|Sym f]], [[al.04.01 Definition and examples#^proof-o2|опис O₂]].
+- ☐ Прогалини: [[al.04.01 Definition and examples#^gap-isometry-linear|рух з нерухомою точкою лінійний]], [[al.04.01 Definition and examples#^gap-triangular|«строго трикутна»]].
+- ☐ Наші доповнення: [[al.04.01 Definition and examples#^rem-one-sided|мішані аксіоми]], вправи 4–5, задачі 2–3, рисунок $\mathrm O_2\subset\mathbb R^4$.

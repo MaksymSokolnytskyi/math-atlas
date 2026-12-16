@@ -24,6 +24,7 @@ tags: [moc, generated]
 | [[Partial order\|Відношення порядку (частковий порядок)]] | *Partial order* | Отношение порядка | Relation d'ordre | def |
 | [[Map\|Відображення]] | *Map* | Отображение | Application | def |
 | [[Homeomorphism\|Гомеоморфізм]] | *Homeomorphism* | Гомеоморфизм | Homéomorphisme | def |
+| [[Group\|Група]] | *Group* | Группа | Groupe | def |
 | [[Cartesian product\|Декартів добуток]] | *Cartesian product* | Произведение множеств | Produit cartésien | def |
 | [[Differentiable manifold\|Диференційовний многовид]] | *Differentiable manifold* | Дифференцируемое многообразие | Variété différentiable | def |
 | [[Zero divisor\|Дільник нуля]] | *Zero divisor* | Делитель нуля | Diviseur de zéro | def |

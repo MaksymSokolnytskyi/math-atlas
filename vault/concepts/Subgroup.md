@@ -3,7 +3,7 @@ type: def
 uk: "Підгрупа"
 ru: "Подгруппа"
 fr: "Sous-groupe"
-nodes: [al.01.02]
+nodes: [al.01.02, al.04.01]
 aliases: [Підгрупа, підгрупа]
 ---
 
@@ -22,6 +22,7 @@ aliases: [Підгрупа, підгрупа]
 ## Де зустрічається
 
 - Вінберг, [[al.01.02 Abelian groups#^def-subgroup|§01.02]] (с. 16–17): означення 2, зауваження 1, задача 1 (підгрупи $\mathbb Z$).
+- Вінберг, [[al.04.01 Definition and examples#^def-subgroup|§04.01]] (с. 159–162): підгрупи неабелевих груп — $\operatorname{Sym}f$, $\mathrm O_2$, $D_n$, $\mathrm{SL}_n$, трикутні матриці.
 - Шварц, [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup|§01.03]]: інваріантна підгрупа, суміжні класи, фактогрупа.
 
 ## Пов'язане
