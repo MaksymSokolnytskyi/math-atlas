@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 230 з 230 пунктів.**
+**Відкрито 233 з 233 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -64,6 +64,7 @@ tags: [moc, generated]
 | [[al.03.03 Fundamental theorem of algebra#Перевірка\|§03.03]] | чернетка | 4 / 4 | с. 109 |
 | [[al.03.04 Roots of polynomials with real coefficients#Перевірка\|§03.04]] | чернетка | 3 / 3 | с. 115, 116 |
 | [[al.03.05 Divisibility in Euclidean rings#Перевірка\|§03.05]] | чернетка | 3 / 3 | с. 118 |
+| [[al.03.06 Polynomials with rational coefficients#Перевірка\|§03.06]] | чернетка | 3 / 3 | с. 124 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -547,3 +548,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.03.05 Divisibility in Euclidean rings#^verify-p118-euclidean|означення 2]], [[al.03.05 Divisibility in Euclidean rings#^verify-terms-euclidean|терміни]].
 - ☐ Доведення: [[al.03.05 Divisibility in Euclidean rings#^thm-euclid|теорема 1]] (рух згори вниз і знизу вгору), [[al.03.05 Divisibility in Euclidean rings#^lem-euclid|лема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd|теорема 2]] (мінімальна норма; скорочення в цілісному кільці).
 - ☐ Наші доповнення: [[al.03.05 Divisibility in Euclidean rings#^gap-prime-irreducible|простий vs незвідний]], контрприклад $\mathbb Z[\sqrt{-5}]$, задача 3.
+
+## §03.06 Многочлени з раціональними коефіцієнтами
+
+Сторінки скану: с. 124 · `uv run mathkit review al.03.06 --render`
+
+- ☐ Звірка зі сканом: [[al.03.06 Polynomials with rational coefficients#^verify-p124-example1|приклад 1]], [[al.03.06 Polynomials with rational coefficients#^verify-terms-rational|терміни]].
+- ☐ Доведення: [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots|теорема 1]], [[al.03.06 Polynomials with rational coefficients#^proof-gauss|теорема 2]] (чому $[g_1]_p\ne0$), [[al.03.06 Polynomials with rational coefficients#^ex-cyclotomic|приклад 2]] (крок 3 — степені не падають при редукції).
+- ☐ Наші доповнення: задачі 1–3, метод Кронекера в коді.

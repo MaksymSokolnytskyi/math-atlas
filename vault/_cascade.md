@@ -706,6 +706,14 @@ flowchart TB
     al_03_05_thm_ufd["теорема: Теорема 2"]:::thm
     al_03_05_cor_divisors["теорема: Наслідок"]:::thm
   end
+  subgraph al_03_06["al.03.06 Многочлени з раціональними коефіцієнтами"]
+    al_03_06_thm_rational_roots["теорема: Теорема 1"]:::thm
+    al_03_06_cor_monic["теорема: Наслідок"]:::thm
+    al_03_06_def_primitive["озн.: Означення"]:::def
+    al_03_06_thm_gauss["теорема: Теорема 2"]:::thm
+    al_03_06_cor_gauss["теорема: Наслідок"]:::thm
+    al_03_06_thm_kronecker["теорема: Метод Кронекера"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2019,6 +2027,16 @@ flowchart TB
   al_03_05_lem_euclid --> al_03_05_thm_ufd
   al_03_05_def_euclidean --> al_03_05_thm_ufd
   al_03_05_thm_ufd --> al_03_05_cor_divisors
+  al_03_05_thm_euclid --> al_03_06_thm_rational_roots
+  al_03_05_thm_ufd --> al_03_06_thm_rational_roots
+  al_03_05_lem_euclid --> al_03_06_thm_rational_roots
+  al_03_06_thm_rational_roots --> al_03_06_cor_monic
+  al_01_05_thm_zn_ring --> al_03_06_def_primitive
+  al_03_06_def_primitive --> al_03_06_thm_gauss
+  al_03_01_thm_degree --> al_03_06_thm_gauss
+  al_03_06_thm_gauss --> al_03_06_cor_gauss
+  al_03_06_cor_gauss --> al_03_06_thm_kronecker
+  al_03_01_thm_interpolation --> al_03_06_thm_kronecker
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2693,7 +2711,7 @@ flowchart TB
 | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] |
 | [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]] | твердж. | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] |
 | [[al.01.05 Residue rings#^def-congruence\|Порівнянність і лишки]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | — |
-| [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | теорема | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] |
+| [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | теорема | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]], [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]] |
 | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]] | теорема | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | — |
 | [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | твердж. | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | — |
 | [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]] | озн. | [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]], [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]], [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]] |
@@ -2815,10 +2833,10 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | озн. | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-power-series\|Зауваження 4]], [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]], [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]] |
-| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] |
+| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-power-series\|Зауваження 4]] | озн. | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | — |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | теорема | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | — |
-| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-interpolation\|Задача 1]] | теорема | [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] | — |
+| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-interpolation\|Задача 1]] | теорема | [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] | [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] |
 
@@ -2869,8 +2887,19 @@ flowchart TB
 | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] |
-| [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] |
-| [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] |
-| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]] |
+| [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] |
 | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |
+
+## [[al.03.06 Polynomials with rational coefficients\|al.03.06 Многочлени з раціональними коефіцієнтами]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | [[al.03.06 Polynomials with rational coefficients#^cor-monic\|Наслідок]] |
+| [[al.03.06 Polynomials with rational coefficients#^cor-monic\|Наслідок]] | теорема | [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] | — |
+| [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]] | озн. | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] |
+| [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] | теорема | [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]] |
+| [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]] | теорема | [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] | [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] |
+| [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] | теорема | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-interpolation\|Задача 1]] | — |

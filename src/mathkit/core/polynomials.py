@@ -442,3 +442,111 @@ def decimal_search(f: Sequence, a, b, digits: int) -> tuple[Fraction, Fraction]:
             x += h
         a, b = x, x + h
     return a, b
+
+
+# ── §6: многочлени з раціональними (цілими) коефіцієнтами ─────────────────────────────
+
+
+def _divisors(n: int) -> list[int]:
+    n = abs(n)
+    small = [d for d in range(1, int(n**0.5) + 1) if n % d == 0]
+    return sorted(set(small + [n // d for d in small]))
+
+
+def rational_root_candidates(f: Sequence) -> list[Fraction]:
+    """Теорема 1: u/v з u | aₙ (вільний член), v | a₀ (старший). Нульовий корінь — окремо."""
+    f = [int(c) for c in f]
+    k = next(i for i, c in enumerate(f) if c)  # f = x^k · g, g(0) ≠ 0
+    g = f[k:]
+    cands = {Fraction(s * u, v) for u in _divisors(g[0]) for v in _divisors(g[-1]) for s in (1, -1)}
+    if k:
+        cands.add(Fraction(0))
+    return sorted(cands)
+
+
+def rational_roots(f: Sequence) -> list[Fraction]:
+    """Усі раціональні корені (без кратностей) перебором кандидатів теореми 1."""
+    return [c for c in rational_root_candidates(f) if evaluate(f, c) == 0]
+
+
+def content(f: Sequence) -> int:
+    """Зміст — НСД коефіцієнтів цілочислового многочлена (зі знаком старшого)."""
+    import math
+
+    g = 0
+    for c in f:
+        g = math.gcd(g, int(c))
+    return g if f[-1] > 0 else -g
+
+
+def primitive_part(f: Sequence) -> list[int]:
+    """Примітивний многочлен, пропорційний f ∈ ℚ[x] (зі старшим коефіцієнтом > 0)."""
+    import math
+
+    fr = [Fraction(c) for c in f]
+    den = 1
+    for c in fr:
+        den = den * c.denominator // math.gcd(den, c.denominator)
+    ints = [int(c * den) for c in fr]
+    cont = content(ints)
+    return [c // cont for c in ints]
+
+
+def reduce_mod(f: Sequence, p: int) -> Poly:
+    """Редукція [f]ₚ ∈ ℤₚ[x] — гомоморфізм ℤ[x] → ℤₚ[x]."""
+    return norm([int(c) % p for c in f], p)
+
+
+def gauss_rescale(g: Sequence, h: Sequence) -> tuple[list[int], list[int]]:
+    """Теорема 2: якщо gh ∈ ℤ[x], є λ ∈ ℚ* з λg, λ⁻¹h ∈ ℤ[x]. Беремо λg = ±prim(g)."""
+    gi = primitive_part(g)
+    lam = Fraction(gi[-1]) / Fraction(g[-1])
+    hi = [c / lam for c in map(Fraction, h)]
+    assert all(c.denominator == 1 for c in hi), "gh не цілочисловий"
+    return gi, [int(c) for c in hi]
+
+
+def is_eisenstein(f: Sequence, p: int) -> bool:
+    """Критерій Ейзенштейна: p ∤ a₀ (старший), p | решти, p² ∤ вільного члена."""
+    f = [int(c) for c in f]
+    return f[-1] % p != 0 and all(c % p == 0 for c in f[:-1]) and f[0] % (p * p) != 0
+
+
+def shift(f: Sequence, c) -> Poly:
+    """Многочлен x ↦ f(x + c): його коефіцієнти — це розклад f за степенями (x − c), §2 (7)."""
+    return taylor_shift(f, c)
+
+
+def cyclotomic_prime(p: int) -> list[int]:
+    """xᵖ⁻¹ + … + x + 1 = (xᵖ − 1)/(x − 1) — «многочлен ділення кола на p частин»."""
+    return [1] * p
+
+
+def kronecker_factor(f: Sequence) -> list[int] | None:
+    """Метод Кронекера: дільник g ∈ ℤ[x] степеня 1..⌊n/2⌋, або None (f незвідний над ℚ).
+    g(x_i) | f(x_i) для x_i = 0, ±1, ±2, …; g відновлюємо інтерполяцією за наборами дільників."""
+    f = primitive_part(f)
+    n = len(f) - 1
+    xs: list[int] = []
+    k = 0
+    while len(xs) < n // 2 + 1:
+        for x in (k, -k) if k else (0,):
+            if len(xs) < n // 2 + 1:
+                xs.append(x)
+        k += 1
+    vals = [evaluate(f, x) for x in xs]
+    if any(v == 0 for v in vals):  # цілий корінь — лінійний множник
+        c = xs[vals.index(0)]
+        return [-c, 1]
+    for m in range(1, n // 2 + 1):
+        pts = xs[: m + 1]
+        divs = [[s * d for d in _divisors(v) for s in (1, -1)] for v in vals[: m + 1]]
+        for choice in itertools.product(*divs):
+            g = lagrange(pts, list(choice))
+            if len(g) - 1 != m or any(Fraction(c).denominator != 1 for c in g):
+                continue
+            _, r = divmod_poly(f, g)
+            if not r:
+                gi = [int(c) for c in g]
+                return gi if gi[-1] > 0 else [-c for c in gi]
+    return None
