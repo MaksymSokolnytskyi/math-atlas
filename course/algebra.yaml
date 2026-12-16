@@ -55,7 +55,7 @@ chapters:
       - {n: 6, slug: rational-polynomials, uk: "Многочлени з раціональними коефіцієнтами", en: "Polynomials with rational coefficients", src: ["vinberg:3.6"], status: drafted}
       - {n: 7, slug: multivariate, uk: "Многочлени від кількох змінних", en: "Polynomials in several variables", src: ["vinberg:3.7"], status: drafted}
       - {n: 8, slug: symmetric-polynomials, uk: "Симетричні многочлени", en: "Symmetric polynomials", src: ["vinberg:3.8"], status: drafted}
-      - {n: 9, slug: cubic-equations, uk: "Кубічні рівняння", en: "Cubic equations", src: ["vinberg:3.9"], status: todo}
+      - {n: 9, slug: cubic-equations, uk: "Кубічні рівняння", en: "Cubic equations", src: ["vinberg:3.9"], status: drafted}
       - {n: 10, slug: rational-functions, uk: "Поле раціональних дробів", en: "The field of rational functions", src: ["vinberg:3.10"], status: todo}
 
   - n: 4

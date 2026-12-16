@@ -52,3 +52,4 @@ import MathAtlas.Algebra.Ch03.EuclideanRings
 import MathAtlas.Algebra.Ch03.RationalPolynomials
 import MathAtlas.Algebra.Ch03.Multivariate
 import MathAtlas.Algebra.Ch03.SymmetricPolynomials
+import MathAtlas.Algebra.Ch03.CubicEquations

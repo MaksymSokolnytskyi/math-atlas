@@ -731,6 +731,12 @@ flowchart TB
     al_03_08_lem_2["теорема: Лема 2"]:::thm
     al_03_08_thm_roots["теорема: Формула"]:::thm
   end
+  subgraph al_03_09["al.03.09 Кубічні рівняння"]
+    al_03_09_def_discriminant["озн.: Означення"]:::def
+    al_03_09_cor_multiple["теорема: Наслідок"]:::thm
+    al_03_09_thm_eq28["теорема: Формула"]:::thm
+    al_03_09_thm_lagrange["теорема: Резольвенти Лагранжа"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2069,6 +2075,13 @@ flowchart TB
   al_03_07_prop_leading --> al_03_08_lem_2
   al_03_08_thm_fundamental --> al_03_08_thm_roots
   al_03_02_thm_vieta --> al_03_08_thm_roots
+  al_03_08_thm_roots --> al_03_09_def_discriminant
+  al_03_09_def_discriminant --> al_03_09_cor_multiple
+  al_03_03_cor_splits --> al_03_09_cor_multiple
+  al_03_09_def_discriminant --> al_03_09_thm_eq28
+  al_03_08_lem_2 --> al_03_09_thm_eq28
+  al_03_08_thm_fundamental --> al_03_09_thm_lagrange
+  al_01_04_thm_roots --> al_03_09_thm_lagrange
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2731,7 +2744,7 @@ flowchart TB
 | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] | теорема | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] |
 | [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]] |
 | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | теорема | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] |
-| [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | теорема | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]] |
+| [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | теорема | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]], [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]] |
 | [[al.01.04 The field of complex numbers#^prop-real-rigid\|Зауваження 1: ізоморфізм між моделями єдиний]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | — |
 | [[al.01.04 The field of complex numbers#^def-complex-axiomatic\|Означення 1: поле комплексних чисел]] | озн. | [[al.01.03 Rings and fields#^def-subfield\|Підполе]] | [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] |
 | [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] | теорема | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.04 The field of complex numbers#^def-complex-axiomatic\|Означення 1: поле комплексних чисел]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]], [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]] | — |
@@ -2896,7 +2909,7 @@ flowchart TB
 | [[al.03.03 Fundamental theorem of algebra#^lem-subsequence\|Лема 4]] | теорема | [[an.02.07 Compact spaces. Elementary properties#^thm-bolzano-weierstrass\|Теорема 25]], [[al.03.03 Fundamental theorem of algebra#^lem-limits\|Леми 1–3]] | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] |
 | [[al.03.03 Fundamental theorem of algebra#^lem-growth\|Лема 5]] | теорема | [[al.03.03 Fundamental theorem of algebra#^lem-limits\|Леми 1–3]] | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] |
 | [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]] | теорема | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] |
-| [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | теорема | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] | [[al.03.04 Roots of polynomials with real coefficients#^cor-real-factorization\|Наслідок]] |
+| [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | теорема | [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] | [[al.03.04 Roots of polynomials with real coefficients#^cor-real-factorization\|Наслідок]], [[al.03.09 Cubic equations#^cor-multiple\|Наслідок]] |
 
 ## [[al.03.04 Roots of polynomials with real coefficients\|al.03.04 Корені многочленів з дійсними коефіцієнтами]]
 
@@ -2954,7 +2967,16 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.03.08 Symmetric polynomials#^def-symmetric\|Означення 1]] | озн. | — | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]] |
-| [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] | теорема | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]], [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] |
+| [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] | теорема | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]], [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]], [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]] |
 | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]] | теорема | [[al.03.08 Symmetric polynomials#^def-symmetric\|Означення 1]], [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] |
-| [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] | теорема | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] |
-| [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] | теорема | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | — |
+| [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] | теорема | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.03.09 Cubic equations#^thm-eq28\|Формула]] |
+| [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] | теорема | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | [[al.03.09 Cubic equations#^def-discriminant\|Означення]] |
+
+## [[al.03.09 Cubic equations\|al.03.09 Кубічні рівняння]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.03.09 Cubic equations#^def-discriminant\|Означення]] | озн. | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] | [[al.03.09 Cubic equations#^cor-multiple\|Наслідок]], [[al.03.09 Cubic equations#^thm-eq28\|Формула]] |
+| [[al.03.09 Cubic equations#^cor-multiple\|Наслідок]] | теорема | [[al.03.09 Cubic equations#^def-discriminant\|Означення]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | — |
+| [[al.03.09 Cubic equations#^thm-eq28\|Формула]] | теорема | [[al.03.09 Cubic equations#^def-discriminant\|Означення]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] | — |
+| [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]] | теорема | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | — |

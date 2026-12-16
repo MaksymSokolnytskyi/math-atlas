@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 239 з 239 пунктів.**
+**Відкрито 242 з 242 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -67,6 +67,7 @@ tags: [moc, generated]
 | [[al.03.06 Polynomials with rational coefficients#Перевірка\|§03.06]] | чернетка | 3 / 3 | с. 124 |
 | [[al.03.07 Polynomials in several variables#Перевірка\|§03.07]] | чернетка | 3 / 3 | с. 131 |
 | [[al.03.08 Symmetric polynomials#Перевірка\|§03.08]] | чернетка | 3 / 3 | с. 138, 139 |
+| [[al.03.09 Cubic equations#Перевірка\|§03.09]] | чернетка | 3 / 3 | с. 144, 147 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -574,3 +575,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.03.08 Symmetric polynomials#^verify-p138-example7|приклад 7]], [[al.03.08 Symmetric polynomials#^verify-p139-resolvent|приклад 8]], [[al.03.08 Symmetric polynomials#^verify-terms-symmetric|терміни]].
 - ☐ Доведення: [[al.03.08 Symmetric polynomials#^lem-1|лема 1]], [[al.03.08 Symmetric polynomials#^lem-2|лема 2]], [[al.03.08 Symmetric polynomials#^proof-fundamental|теорема 1]] (обрив і єдиність), [[al.03.08 Symmetric polynomials#^ex-resolvent|приклад 8]].
 - ☐ Наші доповнення: [[al.03.08 Symmetric polynomials#^gap-over-ring|зауваження 3]], діаграми Юнга, задача 3.
+
+## §03.09 Кубічні рівняння
+
+Сторінки скану: с. 144, 147 · `uv run mathkit review al.03.09 --render`
+
+- ☐ Звірка зі сканом: [[al.03.09 Cubic equations#^verify-p144-table|таблиця (28)]], [[al.03.09 Cubic equations#^verify-p144-example1|приклад 1]], [[al.03.09 Cubic equations#^verify-p147-example2|приклад 2]], [[al.03.09 Cubic equations#^verify-terms-cubic|терміни]].
+- ☐ Доведення: [[al.03.09 Cubic equations#^thm-eq28|(28)]], [[al.03.09 Cubic equations#^thm-lagrange|резольвенти Лагранжа]], [[al.03.09 Cubic equations#^proof-cardano|формула Кардано]] (крок 4: чому всі три корені).
+- ☐ Наші доповнення: [[al.03.09 Cubic equations#^gap-resultant|результант]], [[al.03.09 Cubic equations#^gap-casus|casus irreducibilis]], задачі 2–3.

@@ -550,3 +550,104 @@ def kronecker_factor(f: Sequence) -> list[int] | None:
                 gi = [int(c) for c in g]
                 return gi if gi[-1] > 0 else [-c for c in gi]
     return None
+
+
+# ── §9: дискримінант і кубічні рівняння ─────────────────────────────────────────
+
+
+def _det(m: list[list]) -> object:
+    """Визначник точною арифметикою (Гаусс з Fraction)."""
+    a = [[Fraction(x) if not isinstance(x, complex | float) else x for x in row] for row in m]
+    n, det = len(a), Fraction(1)
+    for c in range(n):
+        piv = next((r for r in range(c, n) if a[r][c] != 0), None)
+        if piv is None:
+            return 0
+        if piv != c:
+            a[c], a[piv] = a[piv], a[c]
+            det = -det
+        det *= a[c][c]
+        for r in range(c + 1, n):
+            f = a[r][c] / a[c][c]
+            a[r] = [x - f * y for x, y in zip(a[r], a[c], strict=True)]
+    return det
+
+
+def resultant(f: Sequence, g: Sequence):
+    """Результант Res(f, g) — визначник матриці Сильвестра (коефіцієнти за зростанням)."""
+    m, n = len(f) - 1, len(g) - 1
+    fd, gd = list(reversed(f)), list(reversed(g))
+    rows = [[0] * i + fd + [0] * (n - 1 - i) for i in range(n)]
+    rows += [[0] * i + gd + [0] * (m - 1 - i) for i in range(m)]
+    return _det(rows)
+
+
+def discriminant(f: Sequence):
+    """(25): D(φ) = a₀^{2n−2} Π_{i>j}(c_i − c_j)² = (−1)^{n(n−1)/2} Res(φ, φ′)/a₀."""
+    n = len(f) - 1
+    if n == 1:
+        return 1
+    return (-1) ** (n * (n - 1) // 2) * resultant(f, derivative(f)) / Fraction(f[-1])
+
+
+def discriminant_from_roots(roots: Sequence, a0=1):
+    """Означення (24)."""
+    out = a0 ** (2 * len(roots) - 2)
+    for ci, cj in itertools.combinations(roots, 2):
+        out *= (ci - cj) ** 2
+    return out
+
+
+def cubic_discriminant(a0, a1, a2, a3):
+    """Зауваження 3: a₁²a₂² − 4a₁³a₃ − 4a₀a₂³ + 18a₀a₁a₂a₃ − 27a₀²a₃²."""
+    return (
+        a1**2 * a2**2
+        - 4 * a1**3 * a3
+        - 4 * a0 * a2**3
+        + 18 * a0 * a1 * a2 * a3
+        - 27 * a0**2 * a3**2
+    )
+
+
+def depress(f: Sequence) -> Poly:
+    """Неповний многочлен: нормуємо й підставляємо x = y − a₁/n (char K ∤ n)."""
+    n = len(f) - 1
+    g = [Fraction(c) / Fraction(f[-1]) for c in f]
+    return taylor_shift(g, -g[n - 1] / n)
+
+
+def cardano(p, q) -> list[complex]:
+    """Формула Кардано для x³ + px + q: c = (d₁ + d₂)/3, d₁³, d₂³ — корені x² + 27qx − 27p³ (30)–(31),
+    кубічні корені узгоджено умовою d₁d₂ = −3p (32)."""
+    import cmath
+
+    disc = complex(p**3 / 27 + q**2 / 4)
+    u3 = -q / 2 + cmath.sqrt(disc)
+    if abs(u3) < 1e-300:
+        u3 = -q / 2 - cmath.sqrt(disc)
+    w = cmath.exp(2j * cmath.pi / 3)
+    u = u3 ** (1 / 3) if u3 != 0 else 0
+    out = []
+    for k in range(3):
+        uk = u * w**k
+        vk = -p / (3 * uk) if uk != 0 else 0  # (32): d₁d₂ = −3p ⇔ uv = −p/3
+        out.append(uk + vk)
+    return out
+
+
+def viete_trig(p: float, q: float) -> list[float]:
+    """Тригонометрична формула (casus irreducibilis, D > 0, p < 0):
+    c_k = 2√(−p/3) cos(θ/3 − 2πk/3), cos θ = (3q/2p)√(−3/p)."""
+    import math
+
+    r = 2 * math.sqrt(-p / 3)
+    theta = math.acos(max(-1.0, min(1.0, 3 * q / (2 * p) * math.sqrt(-3 / p))))
+    return [r * math.cos(theta / 3 - 2 * math.pi * k / 3) for k in range(3)]
+
+
+def real_root_pairs(f: Sequence, tol: float = 1e-9) -> int:
+    """t — кількість пар комплексно спряжених невещественних коренів (задача 1)."""
+    import numpy as np
+
+    r = np.roots([complex(c) for c in reversed(f)])
+    return int(sum(abs(z.imag) > tol for z in r) // 2)
