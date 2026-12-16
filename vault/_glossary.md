@@ -16,6 +16,7 @@ tags: [moc, generated]
 | [[Riemann integral\|Інтеграл Рімана]] | *Riemann integral* | Интеграл Римана | Intégrale de Riemann | def |
 | [[Abelian group\|Абелева група]] | *Abelian group* | Абелева группа | Groupe abélien | def |
 | [[Algebraic operation\|Алгебраїчна операція]] | *Algebraic operation* | Алгебраическая операция | Loi de composition interne | def |
+| [[Affine group\|Афінна група]] | *Affine group* | Аффинная группа | Groupe affine | def |
 | [[Banach space\|Банахів простір]] | *Banach space* | Банахово пространство | Espace de Banach | def |
 | [[Unconditional convergence\|Безумовна збіжність]] | *Unconditional convergence* | Безусловная сходимость | Convergence commutative | def |
 | [[Vector space\|Векторний простір]] | *Vector space* | Векторное (линейное) пространство | Espace vectoriel | def |

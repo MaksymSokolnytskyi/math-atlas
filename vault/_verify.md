@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 252 з 252 пунктів.**
+**Відкрито 256 з 256 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -71,6 +71,7 @@ tags: [moc, generated]
 | [[al.03.09 Cubic equations#Перевірка\|§03.09]] | чернетка | 3 / 3 | с. 144, 147 |
 | [[al.03.10 The field of rational functions#Перевірка\|§03.10]] | чернетка | 3 / 3 | с. 153 |
 | [[al.04.01 Definition and examples#Перевірка\|§04.01]] | чернетка | 4 / 4 | с. 155, 158, 160 |
+| [[al.04.02 Groups in geometry and physics#Перевірка\|§04.02]] | чернетка | 4 / 4 | с. 162, 163, 164, 165, 166 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -611,3 +612,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.04.01 Definition and examples#^proof-group-basics|наслідки аксіом]], [[al.04.01 Definition and examples#^proof-subgroup|зауваження 4]], [[al.04.01 Definition and examples#^proof-sym-f|Sym f]], [[al.04.01 Definition and examples#^proof-o2|опис O₂]].
 - ☐ Прогалини: [[al.04.01 Definition and examples#^gap-isometry-linear|рух з нерухомою точкою лінійний]], [[al.04.01 Definition and examples#^gap-triangular|«строго трикутна»]].
 - ☐ Наші доповнення: [[al.04.01 Definition and examples#^rem-one-sided|мішані аксіоми]], вправи 4–5, задачі 2–3, рисунок $\mathrm O_2\subset\mathbb R^4$.
+
+## §04.02 Групи в геометрії й фізиці
+
+Сторінки скану: с. 162, 163, 164, 165, 166 · `uv run mathkit review al.04.02 --render`
+
+- ☐ Звірка зі сканом: [[al.04.02 Groups in geometry and physics#^verify-p162-equivalence|рівність фігур]], [[al.04.02 Groups in geometry and physics#^verify-p163-5|формула (5)]], [[al.04.02 Groups in geometry and physics#^verify-p164-prop1|пропозиція 1, (6)]], [[al.04.02 Groups in geometry and physics#^verify-p164-motions|пропозиція 2]], [[al.04.02 Groups in geometry and physics#^verify-p165-physics|Галілей і Лоренц]], [[al.04.02 Groups in geometry and physics#^verify-terms-geometry|терміни]].
+- ☐ Доведення: [[al.04.02 Groups in geometry and physics#^proof-figure-equivalence|рівність — еквівалентність]], [[al.04.02 Groups in geometry and physics#^proof-trans-g|пропозиція 1]], [[al.04.02 Groups in geometry and physics#^proof-motions|пропозиція 2]].
+- ☐ Прогалини: [[al.04.02 Groups in geometry and physics#^gap-converse|еквівалентність ⇏ група]], [[al.04.02 Groups in geometry and physics#^gap-trans-g|єдиність розкладу й роль (5)]], [[al.04.02 Groups in geometry and physics#^gap-galilei|чому група Галілея — група]].
+- ☐ Наші доповнення: [[al.04.02 Groups in geometry and physics#^prop-lorentz-boost|бусти й рапідність]], вправи 4–5, задачі 1–3, рисунки орбіт і простору-часу.

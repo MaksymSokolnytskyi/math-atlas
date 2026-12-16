@@ -1,5 +1,6 @@
 """Афінні й евклідові (ермітові) простори: барицентри, афінні відображення, гіперплощини,
-Грам — Шмідт, Ріс, псевдоевклідові форми й закон інерції (Шварц, гл. III §1)."""
+Грам — Шмідт, Ріс, псевдоевклідові форми й закон інерції (Шварц, гл. III §1);
+афінна група GAₙ, групи Галілея й Лоренца (Вінберг, гл. 4 §2)."""
 
 from __future__ import annotations
 
@@ -173,3 +174,108 @@ def boost(v: float) -> np.ndarray:
     """Перетворення Лоренца вздовж x (c = 1) у координатах (x, t): зберігає x² − t²."""
     gam = 1 / np.sqrt(1 - v * v)
     return np.array([[gam, -gam * v], [-gam * v, gam]])
+
+
+# ── Афінна група GAₙ = Trans · GLₙ і групи простору-часу (Вінберг, гл. 4 §2) ─
+
+
+def affine_hom(a_lin, shift) -> np.ndarray:
+    """t_a φ : x ↦ φx + a як матриця (n+1)×(n+1) [[φ, a], [0, 1]] (однорідні координати)."""
+    a_lin = np.atleast_2d(np.asarray(a_lin, dtype=float))
+    n = a_lin.shape[0]
+    m = np.eye(n + 1)
+    m[:n, :n] = a_lin
+    m[:n, n] = np.asarray(shift, dtype=float)
+    return m
+
+
+def affine_split(m) -> tuple[np.ndarray, np.ndarray]:
+    """Єдиний розклад f = t_a φ: (φ, a) з однорідної матриці."""
+    m = np.asarray(m, dtype=float)
+    n = m.shape[0] - 1
+    return m[:n, :n].copy(), m[:n, n].copy()
+
+
+def translation_hom(shift) -> np.ndarray:
+    shift = np.asarray(shift, dtype=float)
+    return affine_hom(np.eye(len(shift)), shift)
+
+
+def apply_hom(m, points) -> np.ndarray:
+    """Застосувати афінне перетворення до точок (рядки масиву)."""
+    lin, shift = affine_split(m)
+    return np.asarray(points, dtype=float) @ lin.T + shift
+
+
+def affine_through(src, dst) -> np.ndarray:
+    """Єдине афінне f з f(srcᵢ) = dstᵢ для n+1 афінно незалежних точок srcᵢ ∈ ℝⁿ (задача 1).
+
+    φ = D_dst · D_src⁻¹, де стовпці D — вектори pᵢ − p₀; a = dst₀ − φ·src₀.
+    """
+    src = np.asarray(src, dtype=float)
+    dst = np.asarray(dst, dtype=float)
+    d_src = (src[1:] - src[0]).T
+    d_dst = (dst[1:] - dst[0]).T
+    if abs(np.linalg.det(d_src)) < 1e-12:
+        raise ValueError("точки src афінно залежні: перетворення не визначене однозначно")
+    lin = d_dst @ np.linalg.inv(d_src)
+    return affine_hom(lin, dst[0] - lin @ src[0])
+
+
+def division_ratio(a, b, c) -> float:
+    """λ з c − a = λ(b − c): відношення, в якому c ділить відрізок ab (точки колінеарні)."""
+    a, b, c = (np.asarray(x, dtype=float) for x in (a, b, c))
+    u, w = c - a, b - c
+    k = int(np.argmax(np.abs(w)))
+    lam = u[k] / w[k]
+    if not np.allclose(u, lam * w, atol=1e-9):
+        raise ValueError("точки не колінеарні")
+    return float(lam)
+
+
+def signed_area(p, q, r) -> float:
+    """Орієнтована площа трикутника pqr на площині."""
+    (x1, y1), (x2, y2), (x3, y3) = p, q, r
+    return 0.5 * ((x2 - x1) * (y3 - y1) - (x3 - x1) * (y2 - y1))
+
+
+# Простір-час у порядку (x, y, z, t), c = 1; форма x² + y² + z² − t² — це MINKOWSKI вище.
+
+
+def galilean_boost(v) -> np.ndarray:
+    """Перетворення з H: (x, y, z, t) ↦ (x + at, y + bt, z + ct, t), v = (a, b, c)."""
+    m = np.eye(4)
+    m[:3, 3] = np.asarray(v, dtype=float)
+    return m
+
+
+def spatial(r) -> np.ndarray:
+    """R ∈ O₃, що діє лише на просторові координати."""
+    m = np.eye(4)
+    m[:3, :3] = np.asarray(r, dtype=float)
+    return m
+
+
+def lorentz_z(a: float) -> np.ndarray:
+    """Перетворення Лоренца з с. 166: (x, y, z, t) ↦ (x, y, z ch a + t sh a, z sh a + t ch a)."""
+    ch, sh = np.cosh(a), np.sinh(a)
+    m = np.eye(4)
+    m[2:, 2:] = [[ch, sh], [sh, ch]]
+    return m
+
+
+def is_lorentz(m, tol: float = 1e-9) -> bool:
+    """m ∈ O₃,₁ ⟺ mᵀ η m = η, η = diag(1, 1, 1, −1)."""
+    m = np.asarray(m, dtype=float)
+    return bool(np.allclose(m.T @ MINKOWSKI @ m, MINKOWSKI, atol=tol))
+
+
+def interval(event) -> float:
+    """x² + y² + z² − t² (квадрат інтервалу від початку)."""
+    e = np.asarray(event, dtype=float)
+    return float(e @ MINKOWSKI @ e)
+
+
+def add_velocities(u: float, v: float) -> float:
+    """Релятивістське додавання швидкостей (c = 1): th(α + β) з u = th α, v = th β."""
+    return (u + v) / (1 + u * v)

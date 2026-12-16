@@ -3,7 +3,7 @@ type: def
 uk: "Група"
 ru: "Группа"
 fr: "Groupe"
-nodes: [al.04.01]
+nodes: [al.04.01, al.04.02]
 aliases: [Група, група, група перетворень]
 ---
 
@@ -23,9 +23,10 @@ aliases: [Група, група, група перетворень]
 ## Де зустрічається
 
 - Вінберг, [[al.04.01 Definition and examples#^def-group|§04.01]] (с. 154–162): групи перетворень, означення групи, підгрупи, $\mathrm O_2$, $D_n$.
+- Вінберг, [[al.04.02 Groups in geometry and physics#^def-figure-equivalence|§04.02]] (с. 162–166): групи перетворень у геометрії (Клейн) і фізиці (Галілей, Пуанкаре), транзитивність.
 - Вінберг, [[al.01.02 Abelian groups#^def-abelian-group|§01.02]]: абелеві групи — окремий випадок.
 - Шварц, [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group|§01.03]]: фактогрупа за інваріантною підгрупою.
 
 ## Пов'язане
 
-- [[Abelian group]] · [[Subgroup]] · [[Quotient set]]
+- [[Abelian group]] · [[Subgroup]] · [[Quotient set]] · [[Affine group]]

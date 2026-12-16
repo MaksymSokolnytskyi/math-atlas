@@ -769,6 +769,19 @@ flowchart TB
     al_04_01_def_subgroup["озн.: Означення 3"]:::def
     al_04_01_thm_o2["теорема: Опис"]:::thm
   end
+  subgraph al_04_02["al.04.02 Групи в геометрії й фізиці"]
+    al_04_02_def_figure_equivalence["озн.: Рівність фігур щодо групи"]:::def
+    al_04_02_prop_figure_equivalence["твердж.: Рівність фігур — еквівалентність"]:::prop
+    al_04_02_def_transitive["озн.: Означення 1"]:::def
+    al_04_02_prop_conj["твердж.: Формула"]:::prop
+    al_04_02_thm_trans_g["теорема: Пропозиція 1"]:::thm
+    al_04_02_def_affine_group["озн.: Повна афінна група"]:::def
+    al_04_02_thm_motions["теорема: Пропозиція 2"]:::thm
+    al_04_02_cor_euclid_affine["наслідок: Наслідок"]:::cor
+    al_04_02_def_galilei["озн.: Група Галілея"]:::def
+    al_04_02_def_poincare["озн.: Група Пуанкаре"]:::def
+    al_04_02_prop_lorentz_boost["твердж.: Бусти Лоренца"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2164,6 +2177,23 @@ flowchart TB
   al_01_02_def_subgroup --> al_04_01_def_subgroup
   al_04_01_def_group --> al_04_01_def_subgroup
   al_02_04_def_determinant --> al_04_01_thm_o2
+  al_04_01_def_transformation_group --> al_04_02_def_figure_equivalence
+  al_04_02_def_figure_equivalence --> al_04_02_prop_figure_equivalence
+  an_01_03_def_equivalence --> al_04_02_prop_figure_equivalence
+  al_04_01_def_transformation_group --> al_04_02_prop_figure_equivalence
+  al_04_02_def_figure_equivalence --> al_04_02_def_transitive
+  al_04_02_prop_conj --> al_04_02_thm_trans_g
+  al_04_01_def_subgroup --> al_04_02_thm_trans_g
+  al_04_02_thm_trans_g --> al_04_02_def_affine_group
+  an_03_01_def_affine_map --> al_04_02_def_affine_group
+  al_04_02_thm_trans_g --> al_04_02_thm_motions
+  al_04_01_thm_o2 --> al_04_02_thm_motions
+  al_04_02_thm_motions --> al_04_02_cor_euclid_affine
+  al_04_02_def_figure_equivalence --> al_04_02_cor_euclid_affine
+  al_04_02_thm_trans_g --> al_04_02_def_galilei
+  al_04_02_thm_trans_g --> al_04_02_def_poincare
+  an_03_01_def_pseudo --> al_04_02_def_poincare
+  al_04_02_def_poincare --> al_04_02_prop_lorentz_boost
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2211,7 +2241,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[an.01.03 Equivalence relations. Quotient set#^def-relation\|Бінарне відношення]] | озн. | [[an.01.01 Sets. Elementary operations#^def-cartesian-product\|Декартів добуток]], [[an.01.01 Sets. Elementary operations#^def-set\|Множина, частина, множина всіх частин]] | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.04 Order relations#^def-order\|Відношення порядку]] |
-| [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-relation\|Бінарне відношення]] | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]], [[an.02.10 Supplement general topology of connected spaces#^thm-linked-equivalence\|Теорема 36₄]], [[al.01.01 Introduction#^thm-isomorphism-equivalence\|Ізоморфність — відношення еквівалентності]], [[al.01.05 Residue rings#^def-congruence\|Порівнянність і лишки]] |
+| [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-relation\|Бінарне відношення]] | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.03 Equivalence relations. Quotient set#^prop-kernel\|Ядро відображення]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]], [[an.02.10 Supplement general topology of connected spaces#^thm-linked-equivalence\|Теорема 36₄]], [[al.01.01 Introduction#^thm-isomorphism-equivalence\|Ізоморфність — відношення еквівалентності]], [[al.01.05 Residue rings#^def-congruence\|Порівнянність і лишки]], [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]] |
 | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-separation\|Виділення]] | [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]], [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[an.01.05 Cardinality. Countable sets#^def-cardinal\|Кардинальне число]] |
 | [[an.01.03 Equivalence relations. Quotient set#^thm-classes-disjoint\|Класи або збігаються, або не перетинаються]] | теорема | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence-class\|Клас еквівалентності]], [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.01.01 Sets. Elementary operations#^ax-extensionality\|Об'ємність]] | [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence\|Еквівалентності ⟷ розбиття]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-universal\|Універсальна властивість фактормножини]], [[an.01.04 Order relations#^thm-preorder-quotient\|Передпорядок — порядок на фактормножині]] |
 | [[an.01.03 Equivalence relations. Quotient set#^def-partition\|Розбиття]] | озн. | [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]] | [[an.01.03 Equivalence relations. Quotient set#^thm-partition-equivalence\|Еквівалентності ⟷ розбиття]] |
@@ -2571,7 +2601,7 @@ flowchart TB
 |---|---|---|---|
 | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]], [[an.03.01 Affine spaces#^def-convex\|Опукла множина]], [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-first-kind\|Розрив першого роду, коливання, стрибок]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]] |
 | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[an.03.01 Affine spaces#^thm-affine-normed\|Теорема 1]] |
-| [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[an.03.01 Affine spaces#^thm-hyperplane\|Теорема 2]], [[an.03.03 Derivative of a map between affine spaces#^thm-affine-deriv\|Теорема 8₂]] |
+| [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[an.03.01 Affine spaces#^thm-hyperplane\|Теорема 2]], [[an.03.03 Derivative of a map between affine spaces#^thm-affine-deriv\|Теорема 8₂]], [[al.04.02 Groups in geometry and physics#^def-affine-group\|Повна афінна група]] |
 | [[an.03.01 Affine spaces#^thm-affine-normed\|Теорема 1]] | теорема | [[an.02.11 Complete metric spaces#^def-complete\|Повний метричний простір]], [[an.02.03 Continuous maps. Homeomorphisms#^def-homeomorphism\|Гомеоморфізм]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-bounded\|Теорема 47]], [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[an.02.11 Complete metric spaces#^thm-complete-closed\|Теорема 42]] | — |
 | [[an.03.01 Affine spaces#^thm-hyperplane\|Теорема 2]] | теорема | [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-bounded\|Теорема 47]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^def-dense-separable\|Щільна множина, сепарабельний простір]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-closed\|Теорема 8]] | [[an.03.01 Affine spaces#^thm-onb\|Теорема 2₅]] |
 | [[an.03.01 Affine spaces#^def-convex\|Опукла множина]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[an.03.01 Affine spaces#^prop-convex-barycenter\|Опуклість через барицентри]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-convex-function\|Опукла функція]], [[an.03.05 Mean value inequality#^cor-lipschitz\|Наслідок 2]] |
@@ -2583,7 +2613,7 @@ flowchart TB
 | [[an.03.01 Affine spaces#^thm-hermitian-cs\|Теорема 2₃]] | теорема | [[an.03.01 Affine spaces#^thm-cauchy-schwarz\|Теорема 2₂]], [[an.03.01 Affine spaces#^def-hermitian\|Напівлінійність, півторалінійність, ермітів добуток]] | — |
 | [[an.03.01 Affine spaces#^thm-riesz\|Теорема 2₄]] | теорема | [[an.03.01 Affine spaces#^def-hermitian\|Напівлінійність, півторалінійність, ермітів добуток]] | [[an.03.01 Affine spaces#^thm-onb\|Теорема 2₅]], [[an.03.03 Derivative of a map between affine spaces#^def-gradient\|Градієнт]] |
 | [[an.03.01 Affine spaces#^thm-onb\|Теорема 2₅]] | теорема | [[an.03.01 Affine spaces#^thm-riesz\|Теорема 2₄]], [[an.03.01 Affine spaces#^thm-hyperplane\|Теорема 2]] | — |
-| [[an.03.01 Affine spaces#^def-pseudo\|Узагальнений евклідів простір]] | озн. | [[an.03.01 Affine spaces#^def-hermitian\|Напівлінійність, півторалінійність, ермітів добуток]] | [[an.03.01 Affine spaces#^thm-inertia\|Теорема 2₆]] |
+| [[an.03.01 Affine spaces#^def-pseudo\|Узагальнений евклідів простір]] | озн. | [[an.03.01 Affine spaces#^def-hermitian\|Напівлінійність, півторалінійність, ермітів добуток]] | [[an.03.01 Affine spaces#^thm-inertia\|Теорема 2₆]], [[al.04.02 Groups in geometry and physics#^def-poincare\|Група Пуанкаре]] |
 | [[an.03.01 Affine spaces#^thm-inertia\|Теорема 2₆]] | теорема | [[an.03.01 Affine spaces#^def-pseudo\|Узагальнений евклідів простір]] | — |
 
 ## [[an.03.02 Real functions of a real variable. One-sided continuity\|an.03.02 Дійсні функції дійсної змінної. Однобічна неперервність]]
@@ -3098,8 +3128,24 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | озн. | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | — |
+| [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | озн. | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]] |
 | [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] |
 | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | теорема | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
-| [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | — |
-| [[al.04.01 Definition and examples#^thm-o2\|Опис]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | — |
+| [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] |
+| [[al.04.01 Definition and examples#^thm-o2\|Опис]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] |
+
+## [[al.04.02 Groups in geometry and physics\|al.04.02 Групи в геометрії й фізиці]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]] | озн. | [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]], [[al.04.02 Groups in geometry and physics#^cor-euclid-affine\|Наслідок]] |
+| [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]] | твердж. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | — |
+| [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]] | — |
+| [[al.04.02 Groups in geometry and physics#^prop-conj\|Формула]] | твердж. | — | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] |
+| [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] | теорема | [[al.04.02 Groups in geometry and physics#^prop-conj\|Формула]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.02 Groups in geometry and physics#^def-affine-group\|Повна афінна група]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]], [[al.04.02 Groups in geometry and physics#^def-galilei\|Група Галілея]], [[al.04.02 Groups in geometry and physics#^def-poincare\|Група Пуанкаре]] |
+| [[al.04.02 Groups in geometry and physics#^def-affine-group\|Повна афінна група]] | озн. | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]] | — |
+| [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | теорема | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]] | [[al.04.02 Groups in geometry and physics#^cor-euclid-affine\|Наслідок]] |
+| [[al.04.02 Groups in geometry and physics#^cor-euclid-affine\|Наслідок]] | наслідок | [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]], [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]] | — |
+| [[al.04.02 Groups in geometry and physics#^def-galilei\|Група Галілея]] | озн. | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] | — |
+| [[al.04.02 Groups in geometry and physics#^def-poincare\|Група Пуанкаре]] | озн. | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[an.03.01 Affine spaces#^def-pseudo\|Узагальнений евклідів простір]] | [[al.04.02 Groups in geometry and physics#^prop-lorentz-boost\|Бусти Лоренца]] |
+| [[al.04.02 Groups in geometry and physics#^prop-lorentz-boost\|Бусти Лоренца]] | твердж. | [[al.04.02 Groups in geometry and physics#^def-poincare\|Група Пуанкаре]] | — |

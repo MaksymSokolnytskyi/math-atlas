@@ -56,3 +56,4 @@ import MathAtlas.Algebra.Ch03.SymmetricPolynomials
 import MathAtlas.Algebra.Ch03.CubicEquations
 import MathAtlas.Algebra.Ch03.RationalFunctions
 import MathAtlas.Algebra.Ch04.Groups
+import MathAtlas.Algebra.Ch04.GeometryPhysics

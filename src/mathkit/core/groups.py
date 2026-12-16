@@ -1,5 +1,6 @@
 """Скінченні групи: перестановки (фактогрупи, Шварц гл. I §3) і абелеві групи ℤ/n, (ℤ/n)*, ℤ², ℝ
-(Вінберг гл. 1 §2); групи перетворень, підгрупи, O₂, Dₙ (гл. 4 §1).
+(Вінберг гл. 1 §2); групи перетворень, підгрупи, O₂, Dₙ (гл. 4 §1);
+рівність фігур і транзитивність (гл. 4 §2).
 
 Перестановка {0,…,n−1} — кортеж p, де p[i] — образ i. Добуток — композиція: (p·q)(i) = p(q(i)),
 тобто спершу q, потім p, як і g∘f у §2.
@@ -302,3 +303,49 @@ def monotone_inverse(values: np.ndarray, grid: np.ndarray) -> np.ndarray:
 def compose_on_grid(f_vals: np.ndarray, g_vals: np.ndarray, grid: np.ndarray) -> np.ndarray:
     """(f∘g) на сітці: f задана значеннями, g — теж."""
     return np.interp(g_vals, grid, f_vals)
+
+
+# ── Гл. 4 §2: рівність фігур щодо множини перетворень, транзитивність ───────
+
+
+def image(p: Perm, figure: Iterable[int]) -> frozenset[int]:
+    """φ(F) для підстановки φ і фігури F ⊂ {0, …, n−1}."""
+    return frozenset(p[i] for i in figure)
+
+
+def figure_relation(s: Iterable[Perm], n: int) -> set[tuple[frozenset, frozenset]]:
+    """Відношення F₁ ~ F₂ ⟺ ∃φ ∈ S: φ(F₁) = F₂ на всіх фігурах F ⊂ {0, …, n−1}."""
+    figs = [frozenset(c) for k in range(n + 1) for c in itertools.combinations(range(n), k)]
+    return {(f, image(p, f)) for p in s for f in figs}
+
+
+def relation_axioms(rel: set[tuple], n: int) -> dict[str, bool]:
+    """Які з аксіом еквівалентності (рефлексивність, симетричність, транзитивність) виконано."""
+    figs = [frozenset(c) for k in range(n + 1) for c in itertools.combinations(range(n), k)]
+    succ: dict[frozenset, set[frozenset]] = {f: set() for f in figs}
+    for a, b in rel:
+        succ[a].add(b)
+    return {
+        "reflexive": all((f, f) in rel for f in figs),
+        "symmetric": all((b, a) in rel for a, b in rel),
+        "transitive": all((a, c) in rel for a, b in rel for c in succ[b]),
+    }
+
+
+def orbits(s: Iterable[Perm], n: int) -> list[frozenset[int]]:
+    """Орбіти групи підстановок на {0, …, n−1} (для групи — класи «рівних точок»)."""
+    s = list(s)
+    left = set(range(n))
+    out = []
+    while left:
+        x = min(left)
+        orb = {p[x] for p in s} | {x}
+        out.append(frozenset(orb))
+        left -= orb
+    return out
+
+
+def is_transitive(s: Iterable[Perm], n: int) -> bool:
+    """Означення 1 §2: для будь-яких x, y є φ ∈ S з φ(x) = y."""
+    s = list(s)
+    return all(any(p[x] == y for p in s) for x in range(n) for y in range(n))
