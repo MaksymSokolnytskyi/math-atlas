@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 233 з 233 пунктів.**
+**Відкрито 236 з 236 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -65,6 +65,7 @@ tags: [moc, generated]
 | [[al.03.04 Roots of polynomials with real coefficients#Перевірка\|§03.04]] | чернетка | 3 / 3 | с. 115, 116 |
 | [[al.03.05 Divisibility in Euclidean rings#Перевірка\|§03.05]] | чернетка | 3 / 3 | с. 118 |
 | [[al.03.06 Polynomials with rational coefficients#Перевірка\|§03.06]] | чернетка | 3 / 3 | с. 124 |
+| [[al.03.07 Polynomials in several variables#Перевірка\|§03.07]] | чернетка | 3 / 3 | с. 131 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -556,3 +557,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.03.06 Polynomials with rational coefficients#^verify-p124-example1|приклад 1]], [[al.03.06 Polynomials with rational coefficients#^verify-terms-rational|терміни]].
 - ☐ Доведення: [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots|теорема 1]], [[al.03.06 Polynomials with rational coefficients#^proof-gauss|теорема 2]] (чому $[g_1]_p\ne0$), [[al.03.06 Polynomials with rational coefficients#^ex-cyclotomic|приклад 2]] (крок 3 — степені не падають при редукції).
 - ☐ Наші доповнення: задачі 1–3, метод Кронекера в коді.
+
+## §03.07 Многочлени від кількох змінних
+
+Сторінки скану: с. 131 · `uv run mathkit review al.03.07 --render`
+
+- ☐ Звірка зі сканом: [[al.03.07 Polynomials in several variables#^verify-p131-example1|приклад 1]], [[al.03.07 Polynomials in several variables#^verify-terms-mv|терміни]].
+- ☐ Доведення: [[al.03.07 Polynomials in several variables#^prop-domain|пропозиція 1]], [[al.03.07 Polynomials in several variables#^proof-eq12|(12)]], [[al.03.07 Polynomials in several variables#^thm-functions|теорема 1]] (крок 3: фіксуємо $x_2,\dots,x_n$), [[al.03.07 Polynomials in several variables#^cor-dense|наслідок]], [[al.03.07 Polynomials in several variables#^prop-leading|пропозиція 3]].
+- ☐ Наші доповнення: [[al.03.07 Polynomials in several variables#^gap-finite|зауваження 2]], задача 3 (Шварц — Зіппель), цілковита впорядкованість лекс-порядку.

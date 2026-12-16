@@ -50,3 +50,4 @@ import MathAtlas.Algebra.Ch03.FundamentalTheorem
 import MathAtlas.Algebra.Ch03.RealRoots
 import MathAtlas.Algebra.Ch03.EuclideanRings
 import MathAtlas.Algebra.Ch03.RationalPolynomials
+import MathAtlas.Algebra.Ch03.Multivariate

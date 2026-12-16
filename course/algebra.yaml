@@ -53,7 +53,7 @@ chapters:
       - {n: 4, slug: real-roots, uk: "Корені многочленів з дійсними коефіцієнтами", en: "Roots of polynomials with real coefficients", src: ["vinberg:3.4"], status: drafted}
       - {n: 5, slug: euclidean-rings, uk: "Теорія подільності в евклідових кільцях", en: "Divisibility in Euclidean rings", src: ["vinberg:3.5"], status: drafted}
       - {n: 6, slug: rational-polynomials, uk: "Многочлени з раціональними коефіцієнтами", en: "Polynomials with rational coefficients", src: ["vinberg:3.6"], status: drafted}
-      - {n: 7, slug: multivariate, uk: "Многочлени від кількох змінних", en: "Polynomials in several variables", src: ["vinberg:3.7"], status: todo}
+      - {n: 7, slug: multivariate, uk: "Многочлени від кількох змінних", en: "Polynomials in several variables", src: ["vinberg:3.7"], status: drafted}
       - {n: 8, slug: symmetric-polynomials, uk: "Симетричні многочлени", en: "Symmetric polynomials", src: ["vinberg:3.8"], status: todo}
       - {n: 9, slug: cubic-equations, uk: "Кубічні рівняння", en: "Cubic equations", src: ["vinberg:3.9"], status: todo}
       - {n: 10, slug: rational-functions, uk: "Поле раціональних дробів", en: "The field of rational functions", src: ["vinberg:3.10"], status: todo}

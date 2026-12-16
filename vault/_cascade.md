@@ -714,6 +714,16 @@ flowchart TB
     al_03_06_cor_gauss["теорема: Наслідок"]:::thm
     al_03_06_thm_kronecker["теорема: Метод Кронекера"]:::thm
   end
+  subgraph al_03_07["al.03.07 Многочлени від кількох змінних"]
+    al_03_07_def_mv_algebra["озн.: Означення"]:::def
+    al_03_07_def_homogeneous["озн.: Однорідність і степінь"]:::def
+    al_03_07_prop_domain["теорема: Пропозиція 1"]:::thm
+    al_03_07_thm_functions["теорема: Теорема 1"]:::thm
+    al_03_07_cor_dense["теорема: Наслідок"]:::thm
+    al_03_07_def_lex["озн.: Лексикографічний порядок"]:::def
+    al_03_07_prop_lex["теорема: Пропозиція 2"]:::thm
+    al_03_07_prop_leading["теорема: Пропозиція 3"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2037,6 +2047,13 @@ flowchart TB
   al_03_06_thm_gauss --> al_03_06_cor_gauss
   al_03_06_cor_gauss --> al_03_06_thm_kronecker
   al_03_01_thm_interpolation --> al_03_06_thm_kronecker
+  al_03_07_def_mv_algebra --> al_03_07_def_homogeneous
+  al_03_01_thm_degree --> al_03_07_prop_domain
+  al_03_01_thm_infinite_field --> al_03_07_thm_functions
+  al_03_07_thm_functions --> al_03_07_cor_dense
+  al_03_07_prop_domain --> al_03_07_cor_dense
+  al_03_07_def_lex --> al_03_07_prop_lex
+  al_03_07_prop_lex --> al_03_07_prop_leading
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2833,9 +2850,9 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | озн. | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-power-series\|Зауваження 4]], [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]], [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]] |
-| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] |
+| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]], [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-power-series\|Зауваження 4]] | озн. | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | — |
-| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | теорема | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | — |
+| [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | теорема | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-interpolation\|Задача 1]] | теорема | [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] | [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] |
 | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] |
@@ -2903,3 +2920,16 @@ flowchart TB
 | [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] | теорема | [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]] |
 | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]] | теорема | [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] | [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] |
 | [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] | теорема | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-interpolation\|Задача 1]] | — |
+
+## [[al.03.07 Polynomials in several variables\|al.03.07 Многочлени від кількох змінних]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | озн. | — | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] |
+| [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] | озн. | [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | — |
+| [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
+| [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
+| [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] | теорема | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]], [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | — |
+| [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | озн. | — | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] |
+| [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] | теорема | [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] |
+| [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | теорема | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] | — |

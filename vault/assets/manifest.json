@@ -2169,6 +2169,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.03.07-corollary": {
+    "file": "al.03.07-corollary.webp",
+    "node": "al.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7b2d8938edf9e81d",
+    "source": "src/mathkit/figures/algebra/al_03_multivariate.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.07-finite-field": {
+    "file": "al.03.07-finite-field.svg",
+    "node": "al.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5e3aa1b78dc79270",
+    "source": "src/mathkit/figures/algebra/al_03_multivariate.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.07-leading-term": {
+    "file": "al.03.07-leading-term.svg",
+    "node": "al.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "129a2f7ad1640c15",
+    "source": "src/mathkit/figures/algebra/al_03_multivariate.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.07-lex-order": {
+    "file": "al.03.07-lex-order.svg",
+    "node": "al.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5dee2745283b3797",
+    "source": "src/mathkit/figures/algebra/al_03_multivariate.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.07-monomials": {
+    "file": "al.03.07-monomials.webp",
+    "node": "al.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4de9ced0c1169dd4",
+    "source": "src/mathkit/figures/algebra/al_03_multivariate.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.07-schwartz-zippel": {
+    "file": "al.03.07-schwartz-zippel.svg",
+    "node": "al.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e7ab0a11eb5a98a2",
+    "source": "src/mathkit/figures/algebra/al_03_multivariate.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
