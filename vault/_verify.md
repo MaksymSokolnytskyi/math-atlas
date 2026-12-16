@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 164 з 164 пунктів.**
+**Відкрито 171 з 171 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -37,6 +37,8 @@ tags: [moc, generated]
 | [[an.02.16 Infinite products of numbers and functions#Перевірка\|§02.16]] | чернетка | 4 / 4 | с. 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173 |
 | [[an.03.01 Affine spaces#Перевірка\|§03.01]] | чернетка | 4 / 4 | с. 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195 |
 | [[an.03.02 Real functions of a real variable. One-sided continuity#Перевірка\|§03.02]] | чернетка | 3 / 3 | с. 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207 |
+| [[an.03.03 Derivative of a map between affine spaces#Перевірка\|§03.03]] | чернетка | 4 / 4 | с. 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 |
+| [[an.03.04 Chain rule#Перевірка\|§03.04]] | чернетка | 3 / 3 | с. 230, 231, 232, 233, 234, 235, 237, 239, 240, 241, 242, 243, 244, 245, 246, 247 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -294,6 +296,23 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p195-regulated|розриви, теорема 3]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p198-derivative|похідна]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p200-rolle|теореми 4–6]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p202-monotone|монотонні, Дарбу]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-p204-convex|опуклі]], [[an.03.02 Real functions of a real variable. One-sided continuity#^verify-terms-real|терміни]].
 - ☐ Крок 2 доведення Тейлора (телескопування) — розписано нами.
 - ☐ [[an.03.02 Real functions of a real variable. One-sided continuity#^gap-no-jumps|Похідна не має стрибків]] — наш наслідок з Дарбу.
+
+## §03.03 Похідна відображення афінних просторів
+
+Сторінки скану: с. 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 · `uv run mathkit review an.03.03 --render`
+
+- ☐ Звірка зі сканом: [[an.03.03 Derivative of a map between affine spaces#^verify-p208-directional|напрямлені похідні]], [[an.03.03 Derivative of a map between affine spaces#^verify-p213-total|повна похідна]], [[an.03.03 Derivative of a map between affine spaces#^verify-p218-contingent|контингенція]], [[an.03.03 Derivative of a map between affine spaces#^verify-p221-gradient|градієнт]], [[an.03.03 Derivative of a map between affine spaces#^verify-p222-rules|правила]], [[an.03.03 Derivative of a map between affine spaces#^verify-p227-c1|$C^1$]], [[an.03.03 Derivative of a map between affine spaces#^verify-terms-derivative|терміни]].
+- ☐ [[an.03.03 Derivative of a map between affine spaces#^gap-no-total|Пряма перевірка відсутності похідної в (III, 3; 9)]] — наш аргумент.
+- ☐ [[an.03.03 Derivative of a map between affine spaces#^gap-c1-infinite|Чому в теоремі 10 «⇐» потрібна скінченна вимірність]] — наше пояснення.
+- ☐ Вправа 3 ($\det'(I)=\operatorname{tr}$) — аргумент про перестановки.
+
+## §03.04 Теорема про складену функцію
+
+Сторінки скану: с. 230, 231, 232, 233, 234, 235, 237, 239, 240, 241, 242, 243, 244, 245, 246, 247 · `uv run mathkit review an.03.04 --render`
+
+- ☐ Звірка зі сканом: [[an.03.04 Chain rule#^verify-p230-chain|теорема 11]], [[an.03.04 Chain rule#^verify-p232-corollaries|наслідки]], [[an.03.04 Chain rule#^verify-p237-numbering|стрибок нумерації]], [[an.03.04 Chain rule#^verify-p239-wave|струна]], [[an.03.04 Chain rule#^verify-p242-polar|полярні]], [[an.03.04 Chain rule#^verify-terms-chain|терміни]].
+- ☐ [[an.03.04 Chain rule#^gap-beta-zero|$\vec\beta(\vec0)=\vec0$]] — наша деталь у доведенні.
+- ☐ [[an.03.04 Chain rule#^gap-arbitrary|«Довільні» функції]] і [[an.03.04 Chain rule#^counterex-chain-directional|ланцюгове правило з напрямленими похідними]] — наші доповнення.
 
 ## §01.01 Вступ
 

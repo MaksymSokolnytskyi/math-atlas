@@ -4885,5 +4885,229 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.03.03-bilinear-product": {
+    "file": "an.03.03-bilinear-product.svg",
+    "node": "an.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "22e340391ddf7a24",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.03-c1-norm": {
+    "file": "an.03.03-c1-norm.svg",
+    "node": "an.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e2cf4065b345961c",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.03-complex-circles": {
+    "file": "an.03.03-complex-circles.svg",
+    "node": "an.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ee10ad3c1d67ae2d",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.03-contingent": {
+    "file": "an.03.03-contingent.svg",
+    "node": "an.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c85dc7bfb8012826",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.03-delta-method": {
+    "file": "an.03.03-delta-method.svg",
+    "node": "an.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a1a4ad0777609f4a",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.03-directional-trap": {
+    "file": "an.03.03-directional-trap.svg",
+    "node": "an.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9cfdcae9f9f91f1f",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.03-jacobian-grid": {
+    "file": "an.03.03-jacobian-grid.svg",
+    "node": "an.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d47a2358fce83cee",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.03-tangent-plane": {
+    "file": "an.03.03-tangent-plane.svg",
+    "node": "an.03.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "22bc2fcfac9ceaab",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.03-zoom-anim": {
+    "file": "an.03.03-zoom-anim.webp",
+    "node": "an.03.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d6cabaaf981abfe1",
+    "source": "src/mathkit/figures/analysis/an_03_differential_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.04-autodiff-cost": {
+    "file": "an.03.04-autodiff-cost.svg",
+    "node": "an.03.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a3829e976cc96986",
+    "source": "src/mathkit/figures/analysis/an_03_differential_chain.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.04-chain-pushforward": {
+    "file": "an.03.04-chain-pushforward.svg",
+    "node": "an.03.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7e7264801577d742",
+    "source": "src/mathkit/figures/analysis/an_03_differential_chain.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.04-characteristics": {
+    "file": "an.03.04-characteristics.svg",
+    "node": "an.03.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ffd60bdf106f6300",
+    "source": "src/mathkit/figures/analysis/an_03_differential_chain.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.04-inverse-derivative": {
+    "file": "an.03.04-inverse-derivative.svg",
+    "node": "an.03.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "af5593aacb5f473c",
+    "source": "src/mathkit/figures/analysis/an_03_differential_chain.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.04-polar-frame": {
+    "file": "an.03.04-polar-frame.svg",
+    "node": "an.03.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ba1d1b1425c83539",
+    "source": "src/mathkit/figures/analysis/an_03_differential_chain.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.04-radial-laplacian": {
+    "file": "an.03.04-radial-laplacian.svg",
+    "node": "an.03.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "050166b9604625f9",
+    "source": "src/mathkit/figures/analysis/an_03_differential_chain.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.04-wave-anim": {
+    "file": "an.03.04-wave-anim.webp",
+    "node": "an.03.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "11e60d93684281f0",
+    "source": "src/mathkit/figures/analysis/an_03_differential_chain.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
