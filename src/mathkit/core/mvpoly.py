@@ -268,3 +268,120 @@ def identity_test(f: MvPoly, g: MvPoly, n: int, S: Sequence, trials: int, rng) -
         if mv_eval(h, x) != 0:
             return False
     return True
+
+
+# ── основна теорема про симетричні многочлени (§8) ─────────────────────────────
+
+
+def lemma2_exponents(k: Sequence[int]) -> Mono:
+    """(17): l_i = k_i − k_{i+1}, l_n = k_n — показники σ₁^l₁…σₙ^lₙ зі старшим членом x^k."""
+    k = tuple(k)
+    return (*(a - b for a, b in itertools.pairwise(k)), k[-1])
+
+
+def sigma_power(ls: Sequence[int], n: int) -> MvPoly:
+    """σ₁^l₁ σ₂^l₂ … σₙ^lₙ як многочлен від x."""
+    out = const(1, n)
+    for i, li in enumerate(ls):
+        out = mv_mul(out, mv_pow(elementary(n, i + 1), li, n))
+    return out
+
+
+def from_elementary(F: MvPoly, n: int) -> MvPoly:
+    """F(σ₁, …, σₙ) ∈ K[x₁, …, xₙ]."""
+    out: MvPoly = {}
+    for ls, c in F.items():
+        out = mv_add(out, mv_scale(sigma_power(ls, n), c))
+    return out
+
+
+def to_elementary(f: MvPoly, n: int, trace: list | None = None) -> MvPoly:
+    """Теорема 1 §8: F з F(σ₁, …, σₙ) = f. Алгоритм доведення: віднімаємо c·σ^l зі старшим
+    членом, що дорівнює старшому члену залишку, поки залишок не стане нулем.
+    У `trace` (якщо передано) — кроки (u_m, l, c)."""
+    if not is_symmetric(f, n) and f:
+        raise ValueError("многочлен не симетричний")
+    F: MvPoly = {}
+    rest = dict(f)
+    while rest:
+        k, c = leading_term(rest)
+        assert all(a >= b for a, b in itertools.pairwise(k)), "лема 1"
+        ls = lemma2_exponents(k)
+        F[ls] = F.get(ls, 0) + c
+        if trace is not None:
+            trace.append((k, ls, c))
+        rest = mv_sub(rest, mv_scale(sigma_power(ls, n), c))
+    return mv_norm(F)
+
+
+def candidate_exponents(top: Mono, degree: int) -> list[Mono]:
+    """Приклад 7: усі незростаючі набори показників суми `degree`, не старші за `top`."""
+    n = len(top)
+    out = [
+        k
+        for k in itertools.product(range(top[0], -1, -1), repeat=n)
+        if sum(k) == degree and all(a >= b for a, b in itertools.pairwise(k)) and k <= top
+    ]
+    return sorted(out, reverse=True)
+
+
+def eval_elementary_at_coefficients(F: MvPoly, coeffs_desc: Sequence):
+    """(20): f(c₁, …, cₙ) = F(−a₁/a₀, a₂/a₀, …, (−1)ⁿaₙ/a₀) для a₀xⁿ + a₁xⁿ⁻¹ + … + aₙ."""
+    from fractions import Fraction
+
+    a0 = coeffs_desc[0]
+    sig = [
+        (-1) ** k * Fraction(coeffs_desc[k]) / a0
+        if isinstance(a0, int)
+        else (-1) ** k * coeffs_desc[k] / a0
+        for k in range(1, len(coeffs_desc))
+    ]
+    return mv_eval(F, sig)
+
+
+def newton_power_sums(e: Sequence, m: int) -> list:
+    """Тотожності Ньютона: s₁, …, s_m з σ₁, …, σₙ (σ_k = 0 при k > n).
+    s_k = Σ_{i=1}^{k−1} (−1)^{i−1} σ_i s_{k−i} + (−1)^{k−1} k σ_k."""
+    e = list(e)
+    sig = lambda i: e[i - 1] if i <= len(e) else 0  # noqa: E731
+    s: list = []
+    for k in range(1, m + 1):
+        v = sum((-1) ** (i - 1) * sig(i) * s[k - i - 1] for i in range(1, k)) + (-1) ** (
+            k - 1
+        ) * k * sig(k)
+        s.append(v)
+    return s
+
+
+def newton_elementary(s: Sequence, n: int) -> list:
+    """Обернено: σ₁, …, σₙ зі степеневих сум s₁, …, sₙ (потрібне ділення на k: char K = 0 або > n)."""
+    from fractions import Fraction
+
+    e: list = []
+    for k in range(1, n + 1):
+        # k σ_k = Σ_{i=0}^{k−1} (−1)^{i} σ_i s_{k−i} · (−1)^{k−1}  (σ₀ = 1) — та сама рекурсія Ньютона
+        acc = sum((-1) ** i * (e[i - 1] if i else 1) * s[k - i - 1] for i in range(k))
+        e.append(
+            (-1) ** (k - 1) * Fraction(acc) / k
+            if isinstance(acc, int)
+            else (-1) ** (k - 1) * acc / k
+        )
+    return e
+
+
+def cubic_resolvent(p, q, r) -> list:
+    """(22): y³ − p y² − 4r y + (4pr − q²) для x⁴ + p x² + q x + r; коефіцієнти за зростанням."""
+    return [4 * p * r - q * q, -4 * r, -p, 1]
+
+
+def solve_quartic(p: complex, q: complex, r: complex) -> list[complex]:
+    """Корені x⁴ + px² + qx + r через кубічну резольвенту (приклад 8, задача 2):
+    c = ½(±√(d₁ − p) ± √(d₂ − p) ± √(d₃ − p)) з парною кількістю мінусів, добуток коренів = −q."""
+    import numpy as np
+
+    d = np.roots([1, -p, -4 * r, 4 * p * r - q * q])
+    w = [complex(np.sqrt(complex(di - p))) for di in d]
+    if abs(w[0] * w[1] * w[2] + q) > abs(-w[0] * w[1] * w[2] + q):  # (23): w₁w₂w₃ = −q
+        w[2] = -w[2]
+    signs = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]
+    return [0.5 * (a * w[0] + b * w[1] + c * w[2]) for a, b, c in signs]

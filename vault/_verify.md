@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 236 з 236 пунктів.**
+**Відкрито 239 з 239 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -66,6 +66,7 @@ tags: [moc, generated]
 | [[al.03.05 Divisibility in Euclidean rings#Перевірка\|§03.05]] | чернетка | 3 / 3 | с. 118 |
 | [[al.03.06 Polynomials with rational coefficients#Перевірка\|§03.06]] | чернетка | 3 / 3 | с. 124 |
 | [[al.03.07 Polynomials in several variables#Перевірка\|§03.07]] | чернетка | 3 / 3 | с. 131 |
+| [[al.03.08 Symmetric polynomials#Перевірка\|§03.08]] | чернетка | 3 / 3 | с. 138, 139 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -565,3 +566,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.03.07 Polynomials in several variables#^verify-p131-example1|приклад 1]], [[al.03.07 Polynomials in several variables#^verify-terms-mv|терміни]].
 - ☐ Доведення: [[al.03.07 Polynomials in several variables#^prop-domain|пропозиція 1]], [[al.03.07 Polynomials in several variables#^proof-eq12|(12)]], [[al.03.07 Polynomials in several variables#^thm-functions|теорема 1]] (крок 3: фіксуємо $x_2,\dots,x_n$), [[al.03.07 Polynomials in several variables#^cor-dense|наслідок]], [[al.03.07 Polynomials in several variables#^prop-leading|пропозиція 3]].
 - ☐ Наші доповнення: [[al.03.07 Polynomials in several variables#^gap-finite|зауваження 2]], задача 3 (Шварц — Зіппель), цілковита впорядкованість лекс-порядку.
+
+## §03.08 Симетричні многочлени
+
+Сторінки скану: с. 138, 139 · `uv run mathkit review al.03.08 --render`
+
+- ☐ Звірка зі сканом: [[al.03.08 Symmetric polynomials#^verify-p138-example7|приклад 7]], [[al.03.08 Symmetric polynomials#^verify-p139-resolvent|приклад 8]], [[al.03.08 Symmetric polynomials#^verify-terms-symmetric|терміни]].
+- ☐ Доведення: [[al.03.08 Symmetric polynomials#^lem-1|лема 1]], [[al.03.08 Symmetric polynomials#^lem-2|лема 2]], [[al.03.08 Symmetric polynomials#^proof-fundamental|теорема 1]] (обрив і єдиність), [[al.03.08 Symmetric polynomials#^ex-resolvent|приклад 8]].
+- ☐ Наші доповнення: [[al.03.08 Symmetric polynomials#^gap-over-ring|зауваження 3]], діаграми Юнга, задача 3.

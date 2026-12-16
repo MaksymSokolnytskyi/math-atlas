@@ -724,6 +724,13 @@ flowchart TB
     al_03_07_prop_lex["теорема: Пропозиція 2"]:::thm
     al_03_07_prop_leading["теорема: Пропозиція 3"]:::thm
   end
+  subgraph al_03_08["al.03.08 Симетричні многочлени"]
+    al_03_08_def_symmetric["озн.: Означення 1"]:::def
+    al_03_08_thm_fundamental["теорема: Теорема 1"]:::thm
+    al_03_08_lem_1["теорема: Лема 1"]:::thm
+    al_03_08_lem_2["теорема: Лема 2"]:::thm
+    al_03_08_thm_roots["теорема: Формула"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2054,6 +2061,14 @@ flowchart TB
   al_03_07_prop_domain --> al_03_07_cor_dense
   al_03_07_def_lex --> al_03_07_prop_lex
   al_03_07_prop_lex --> al_03_07_prop_leading
+  al_03_08_lem_1 --> al_03_08_thm_fundamental
+  al_03_08_lem_2 --> al_03_08_thm_fundamental
+  al_03_07_prop_leading --> al_03_08_thm_fundamental
+  al_03_08_def_symmetric --> al_03_08_lem_1
+  al_03_07_def_lex --> al_03_08_lem_1
+  al_03_07_prop_leading --> al_03_08_lem_2
+  al_03_08_thm_fundamental --> al_03_08_thm_roots
+  al_03_02_thm_vieta --> al_03_08_thm_roots
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2865,7 +2880,7 @@ flowchart TB
 | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] |
 | [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | озн. | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] |
 | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] |
-| [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | — |
+| [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] |
 | [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]] |
 | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]] | теорема | [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]], [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]] |
 | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | теорема | [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]], [[al.03.04 Roots of polynomials with real coefficients#^lem-parity\|Лема 1]], [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]] |
@@ -2930,6 +2945,16 @@ flowchart TB
 | [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
 | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
 | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] | теорема | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]], [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | — |
-| [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | озн. | — | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] |
+| [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | озн. | — | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]], [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]] |
 | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] | теорема | [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] |
-| [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | теорема | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] | — |
+| [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | теорема | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] |
+
+## [[al.03.08 Symmetric polynomials\|al.03.08 Симетричні многочлени]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.03.08 Symmetric polynomials#^def-symmetric\|Означення 1]] | озн. | — | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]] |
+| [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] | теорема | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]], [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] |
+| [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]] | теорема | [[al.03.08 Symmetric polynomials#^def-symmetric\|Означення 1]], [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] |
+| [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] | теорема | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] |
+| [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] | теорема | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | — |
