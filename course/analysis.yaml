@@ -63,7 +63,7 @@ chapters:
       - {n: 6, slug: higher-derivatives, uk: "Похідні вищих порядків", en: "Higher-order derivatives", src: ["schwartz-1:3.6"], status: drafted}
       - {n: 7, slug: taylor-extrema, uk: "Формула Тейлора. Максимум і мінімум", en: "Taylor's formula. Maxima and minima", src: ["schwartz-1:3.7"], status: drafted}
       - {n: 8, slug: implicit-function, uk: "Теорема про неявну функцію", en: "Implicit function theorem", src: ["schwartz-1:3.8"], status: drafted}
-      - {n: 9, slug: manifolds, uk: "Диференційовні многовиди", en: "Differentiable manifolds", src: ["schwartz-1:3.9"], status: todo}
+      - {n: 9, slug: manifolds, uk: "Диференційовні многовиди", en: "Differentiable manifolds", src: ["schwartz-1:3.9"], status: drafted}
       - {n: 10, slug: constrained-extrema, uk: "Умовні екстремуми", en: "Constrained extrema", src: ["schwartz-1:3.10"], status: todo}
       - {n: 11, slug: calculus-of-variations, uk: "Варіаційне числення", en: "Calculus of variations", src: ["schwartz-1:3.11"], status: todo}
 

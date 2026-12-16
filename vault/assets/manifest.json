@@ -5515,5 +5515,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.03.09-constant-rank": {
+    "file": "an.03.09-constant-rank.svg",
+    "node": "an.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fdf3ebd293c54bc3",
+    "source": "src/mathkit/figures/analysis/an_03_differential_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.09-gimbal-lock": {
+    "file": "an.03.09-gimbal-lock.svg",
+    "node": "an.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7e9706f0cbc81e41",
+    "source": "src/mathkit/figures/analysis/an_03_differential_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.09-lemniscate-cone": {
+    "file": "an.03.09-lemniscate-cone.svg",
+    "node": "an.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "436299abacb2e304",
+    "source": "src/mathkit/figures/analysis/an_03_differential_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.09-sphere-atlas": {
+    "file": "an.03.09-sphere-atlas.svg",
+    "node": "an.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "14fd6cb517ea139a",
+    "source": "src/mathkit/figures/analysis/an_03_differential_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.09-straighten-anim": {
+    "file": "an.03.09-straighten-anim.webp",
+    "node": "an.03.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4ab72ff0541b359a",
+    "source": "src/mathkit/figures/analysis/an_03_differential_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.09-tangent-torus": {
+    "file": "an.03.09-tangent-torus.svg",
+    "node": "an.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2a86adce129fd28f",
+    "source": "src/mathkit/figures/analysis/an_03_differential_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.09-transition": {
+    "file": "an.03.09-transition.svg",
+    "node": "an.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a0b237128efdfeb1",
+    "source": "src/mathkit/figures/analysis/an_03_differential_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.03.09-viviani": {
+    "file": "an.03.09-viviani.svg",
+    "node": "an.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c6e986f135ba255c",
+    "source": "src/mathkit/figures/analysis/an_03_differential_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
