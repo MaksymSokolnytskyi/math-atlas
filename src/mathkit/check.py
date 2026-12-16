@@ -111,6 +111,30 @@ def _notes() -> list[Problem]:
     return out
 
 
+_LINK = re.compile(r"(?<!!)\[\[([^\]|#]*)")
+_CODE_OR_MATH = re.compile(r"`[^`\n]*`|\$\$.*?\$\$|\$[^$\n]*\$", re.DOTALL)
+
+
+def _links() -> list[Problem]:
+    """Посилання [[Нотатка]] / [[Нотатка|текст]] на нотатку, якої немає (з міткою #^… їх ловить
+    _refs). Посилання на ще не написаний вузол курсу ([[an.04.04 …]]) — свідоме, не помилка."""
+    out: list[Problem] = []
+    all_notes = list(vault.notes())
+    names = {n.name for n in all_notes} | {p.stem for p in paths.VAULT.rglob("*.md")}
+    future = {nid for nid, node in course.all_nodes().items() if not node.note.exists()}
+    for note in all_notes:
+        if note.name.startswith("_"):  # похідні сторінки
+            continue
+        body = _CODE_OR_MATH.sub("", note.body)
+        for m in _LINK.finditer(body):
+            target = m[1].strip().rstrip("\\")
+            if not target or target in names or target.split(" ", 1)[0] in future:
+                continue
+            line = note.body.count("\n", 0, note.body.find(m[0])) + 1
+            out.append(Problem("error", note.name, f"р. {line}: немає нотатки '{target}'"))
+    return out
+
+
 def _refs() -> list[Problem]:
     out: list[Problem] = []
     g = refs.graph()
@@ -206,4 +230,5 @@ def _git() -> list[Problem]:
 
 
 def run() -> list[Problem]:
-    return _library() + _course() + _figures() + _notes() + _refs() + _review() + _lean() + _git()
+    checks = (_library, _course, _figures, _notes, _links, _refs, _review, _lean, _git)
+    return [p for c in checks for p in c()]

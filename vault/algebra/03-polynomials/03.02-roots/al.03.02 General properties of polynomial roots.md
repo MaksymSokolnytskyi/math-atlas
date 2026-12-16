@@ -116,7 +116,7 @@ Lean: `Atlas.Al0302.card_roots_eq_iff`, `Atlas.Al0302.multiplicity_iff`. Мно�
 > Корені $x^5-1$ — $\varepsilon_k=\cos\frac{2\pi k}5+i\sin\frac{2\pi k}5$. За першою формулою Вієта їхня сума дорівнює $0$ (коефіцієнт при $x^4$ нульовий). Дійсні частини: $1+2\cos\frac{2\pi}5+2\cos\frac{4\pi}5=0$. З $x=\cos\frac{2\pi}5$ і $\cos\frac{4\pi}5=2x^2-1$ маємо $4x^2+2x-1=0$, тобто
 > $$\cos\frac{2\pi}5=\frac{\sqrt5-1}4,\qquad\cos\frac{4\pi}5=-\frac{\sqrt5+1}4.$$
 >
-> *Спирається на:* [[#^thm-vieta|Вієт]] · [[al.01.04 Complex numbers|корені з одиниці]]
+> *Спирається на:* [[#^thm-vieta|Вієт]] · [[al.01.04 The field of complex numbers#^thm-roots|корені з одиниці]]
 
 ^ex-cos
 
