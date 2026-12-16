@@ -26,3 +26,4 @@ import MathAtlas.Algebra.Ch01.RingsFields
 import MathAtlas.Algebra.Ch01.ComplexNumbers
 import MathAtlas.Algebra.Ch01.ResidueRings
 import MathAtlas.Algebra.Ch01.VectorSpaces
+import MathAtlas.Algebra.Ch01.Algebras

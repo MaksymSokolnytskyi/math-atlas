@@ -951,6 +951,76 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.01.07-cross-nonassoc": {
+    "file": "al.01.07-cross-nonassoc.svg",
+    "node": "al.01.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "186e029c56658d08",
+    "source": "src/mathkit/figures/algebra/al_01_algebras.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.07-double-cover": {
+    "file": "al.01.07-double-cover.svg",
+    "node": "al.01.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "12281f894487053e",
+    "source": "src/mathkit/figures/algebra/al_01_algebras.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.07-noncommutative": {
+    "file": "al.01.07-noncommutative.svg",
+    "node": "al.01.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c804cfa957130154",
+    "source": "src/mathkit/figures/algebra/al_01_algebras.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.07-slerp-anim": {
+    "file": "al.01.07-slerp-anim.webp",
+    "node": "al.01.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "462d2c97d5566c80",
+    "source": "src/mathkit/figures/algebra/al_01_algebras.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.01.07-tables": {
+    "file": "al.01.07-tables.svg",
+    "node": "al.01.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7d3df24ae5d0be2b",
+    "source": "src/mathkit/figures/algebra/al_01_algebras.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

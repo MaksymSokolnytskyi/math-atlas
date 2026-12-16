@@ -411,6 +411,13 @@ flowchart TB
     al_01_06_def_basis["озн.: Означення 4: базис і координати"]:::def
     al_01_06_thm_coordinates_iso["теорема: Пропозиція 1"]:::thm
   end
+  subgraph al_01_07["al.01.07 Алгебри"]
+    al_01_07_def_algebra["озн.: Означення 1: алгебра"]:::def
+    al_01_07_prop_power_set_algebra["твердж.: Задача 1 Вінберга: — алгебра над"]:::prop
+    al_01_07_thm_structure_constants["теорема: Таблиця множення базису"]:::thm
+    al_01_07_def_quaternions["озн.: Приклад 6: алгебра кватерніонів"]:::def
+    al_01_07_prop_gf4["твердж.: Задача 2 Вінберга: поле з 4 елементів"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -1203,6 +1210,15 @@ flowchart TB
   al_01_06_def_vector_space --> al_01_06_def_basis
   al_01_06_def_basis --> al_01_06_thm_coordinates_iso
   al_01_06_def_isomorphism_vs --> al_01_06_thm_coordinates_iso
+  al_01_06_def_vector_space --> al_01_07_def_algebra
+  al_01_03_def_ring --> al_01_07_def_algebra
+  al_01_03_prop_boolean_ring --> al_01_07_prop_power_set_algebra
+  al_01_07_def_algebra --> al_01_07_prop_power_set_algebra
+  al_01_07_def_algebra --> al_01_07_thm_structure_constants
+  al_01_06_def_basis --> al_01_07_thm_structure_constants
+  al_01_07_thm_structure_constants --> al_01_07_def_quaternions
+  al_01_07_thm_structure_constants --> al_01_07_prop_gf4
+  al_01_03_def_field --> al_01_07_prop_gf4
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -1639,14 +1655,14 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.03 Rings and fields#^def-ring\|Кільце]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[an.02.13 Normed vector spaces and Banach spaces#^def-normed-algebra\|Алгебра, нормована алгебра]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]], [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] |
+| [[al.01.03 Rings and fields#^def-ring\|Кільце]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[an.02.13 Normed vector spaces and Banach spaces#^def-normed-algebra\|Алгебра, нормована алгебра]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]], [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] |
 | [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] |
 | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^def-field\|Поле]] |
 | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | твердж. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | [[al.01.03 Rings and fields#^def-field\|Поле]] |
 | [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.01 Introduction#^prop-cross-product\|Векторний добуток не асоціативний]] | — |
-| [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] | — |
+| [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]] |
 | [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] |
-| [[al.01.03 Rings and fields#^def-field\|Поле]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^def-subfield\|Підполе]], [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] |
+| [[al.01.03 Rings and fields#^def-field\|Поле]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^def-subfield\|Підполе]], [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]] |
 | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | твердж. | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]] |
 | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.06 Some basic notions of logic#^def-quantifiers\|Квантори]] | [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]] |
 | [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]] | теорема | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | — |
@@ -1688,9 +1704,19 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] |
+| [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] |
 | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] | твердж. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
 | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | — |
 | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | озн. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] |
-| [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] |
+| [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] |
 | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | теорема | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | — |
+
+## [[al.01.07 Algebras\|al.01.07 Алгебри]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] |
+| [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]] | твердж. | [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | — |
+| [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]] |
+| [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]] | озн. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | — |
+| [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]] | твердж. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.03 Rings and fields#^def-field\|Поле]] | — |
