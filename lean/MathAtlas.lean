@@ -44,3 +44,4 @@ import MathAtlas.Algebra.Ch02.BasisDimension
 import MathAtlas.Algebra.Ch02.Rank
 import MathAtlas.Algebra.Ch02.Determinants
 import MathAtlas.Algebra.Ch02.DeterminantApplications
+import MathAtlas.Algebra.Ch03.PolynomialAlgebra

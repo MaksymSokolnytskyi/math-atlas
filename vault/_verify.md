@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 214 з 214 пунктів.**
+**Відкрито 217 з 217 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -59,6 +59,7 @@ tags: [moc, generated]
 | [[al.02.03 Rank of a matrix#Перевірка\|§02.03]] | чернетка | 3 / 3 | с. 74 |
 | [[al.02.04 Determinants#Перевірка\|§02.04]] | чернетка | 3 / 3 | с. 79, 84, 88 |
 | [[al.02.05 Some applications of determinants#Перевірка\|§02.05]] | чернетка | 3 / 3 | с. 90 |
+| [[al.03.01 Construction and basic properties of the polynomial algebra#Перевірка\|§03.01]] | чернетка | 3 / 3 | с. 98 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -501,3 +502,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.02.05 Some applications of determinants#^verify-p90-adjugate|формула теореми 2]], [[al.02.05 Some applications of determinants#^verify-terms-det-applications|терміни]].
 - ☐ Доведення: [[al.02.05 Some applications of determinants#^thm-cramer|теорема 1]] (крок 2), [[al.02.05 Some applications of determinants#^thm-adjugate|теорема 2]], [[al.02.05 Some applications of determinants#^thm-minor-rank|теорема 3]].
 - ☐ Наші доповнення: [[al.02.05 Some applications of determinants#^gap-cramer-degenerate|Крамер при det = 0]], тотожність $A\operatorname{adj}A=\det A\cdot E$ для вироджених, задачі 1(б) і 3.
+
+## §03.01 Побудова й основні властивості алгебри многочленів
+
+Сторінки скану: с. 98 · `uv run mathkit review al.03.01 --render`
+
+- ☐ Звірка зі сканом: [[al.03.01 Construction and basic properties of the polynomial algebra#^verify-p98-horner|приклад 1 (Горнер)]], [[al.03.01 Construction and basic properties of the polynomial algebra#^verify-terms-polynomials|терміни]].
+- ☐ Доведення: [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree|(2) і наслідки]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field|теорема 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division|теорема 2]].
+- ☐ Наші доповнення: [[al.03.01 Construction and basic properties of the polynomial algebra#^gap-formal|формальні ряди без збіжності]], вправи 1–2 ($K[[x]]$), задачі 2–3.

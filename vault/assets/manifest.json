@@ -1595,6 +1595,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.03.01-coefficient-space": {
+    "file": "al.03.01-coefficient-space.webp",
+    "node": "al.03.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "77a6e9ed4c0ce930",
+    "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.01-convolution": {
+    "file": "al.03.01-convolution.svg",
+    "node": "al.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "085be7b340ac0816",
+    "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.01-fp-functions": {
+    "file": "al.03.01-fp-functions.svg",
+    "node": "al.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "06824ee0b26db40e",
+    "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.01-horner": {
+    "file": "al.03.01-horner.svg",
+    "node": "al.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8e93339c79fbf631",
+    "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.01-interpolation": {
+    "file": "al.03.01-interpolation.svg",
+    "node": "al.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "25bfb9d67273008a",
+    "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.01-long-division": {
+    "file": "al.03.01-long-division.webp",
+    "node": "al.03.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2c5bcf5c611c371c",
+    "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.01-tangent-remainder": {
+    "file": "al.03.01-tangent-remainder.svg",
+    "node": "al.03.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "09a479a7de3a44f8",
+    "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
