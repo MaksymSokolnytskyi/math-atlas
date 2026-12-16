@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 205 з 205 пунктів.**
+**Відкрито 208 з 208 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -56,6 +56,7 @@ tags: [moc, generated]
 | [[al.01.08 The matrix algebra#Перевірка\|§01.08]] | чернетка | 2 / 2 | с. 41, 42, 43, 44, 45, 46, 47 |
 | [[al.02.01 Systems of linear equations#Перевірка\|§02.01]] | чернетка | 3 / 3 | с. 52, 54, 55 |
 | [[al.02.02 Basis and dimension of a vector space#Перевірка\|§02.02]] | чернетка | 3 / 3 | с. 66 |
+| [[al.02.03 Rank of a matrix#Перевірка\|§02.03]] | чернетка | 3 / 3 | с. 74 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -474,3 +475,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.02.02 Basis and dimension of a vector space#^verify-p66-transition|індекси в (7)–(10)]], [[al.02.02 Basis and dimension of a vector space#^verify-terms-bases|терміни]].
 - ☐ Доведення: [[al.02.02 Basis and dimension of a vector space#^lem-1|лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2|лема 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma|основна лема]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension|теорема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone|теорема 4]].
 - ☐ Наші доповнення: [[al.02.02 Basis and dimension of a vector space#^gap-maximal-exists|існування максимальної системи]], [[al.02.02 Basis and dimension of a vector space#^gap-canonical|канонічність]], [[al.02.02 Basis and dimension of a vector space#^gap-hamel|базис Гамеля vs Шаудера]].
+
+## §02.03 Ранг матриці
+
+Сторінки скану: с. 74 · `uv run mathkit review al.02.03 --render`
+
+- ☐ Звірка зі сканом: [[al.02.03 Rank of a matrix#^verify-p74-example|приклад 1]], [[al.02.03 Rank of a matrix#^verify-terms-rank|терміни]].
+- ☐ Доведення: [[al.02.03 Rank of a matrix#^prop-rank-echelon|пропозиція 1]], [[al.02.03 Rank of a matrix#^thm-nullity|теорема 3]], [[al.02.03 Rank of a matrix#^prop-echelon-columns|пропозиція 3]], [[al.02.03 Rank of a matrix#^thm-invertible|теорема 7]].
+- ☐ Наші доповнення: [[al.02.03 Rank of a matrix#^gap-duality|двоїстість і теорема 4]], нерівність Сильвестра, нормальна форма $UAV$.

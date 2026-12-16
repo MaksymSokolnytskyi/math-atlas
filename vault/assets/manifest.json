@@ -1110,7 +1110,7 @@
     "node": "al.02.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "fdbe12da86d6e9d3",
+    "hash": "17238b573fc42c7a",
     "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
     "versions": {
       "python": "3.12.12",
@@ -1124,7 +1124,7 @@
     "node": "al.02.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "54a82c35ad387b35",
+    "hash": "b1c825f056fe4735",
     "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
     "versions": {
       "python": "3.12.12",
@@ -1138,7 +1138,7 @@
     "node": "al.02.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "b64400842593992a",
+    "hash": "66bf8064aefdb59d",
     "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
     "versions": {
       "python": "3.12.12",
@@ -1152,7 +1152,7 @@
     "node": "al.02.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "ed293757de3b563f",
+    "hash": "986b7b98a673def7",
     "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
     "versions": {
       "python": "3.12.12",
@@ -1166,7 +1166,7 @@
     "node": "al.02.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "7f4787b4ad2c33c4",
+    "hash": "71a2ab18bf9165f9",
     "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
     "versions": {
       "python": "3.12.12",
@@ -1180,7 +1180,7 @@
     "node": "al.02.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "d17dd6f73c2cda24",
+    "hash": "a887ea296c143370",
     "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
     "versions": {
       "python": "3.12.12",
@@ -1194,7 +1194,7 @@
     "node": "al.02.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "4b4a9b479999164b",
+    "hash": "2041634c2d9ee1de",
     "source": "src/mathkit/figures/algebra/al_02_linear_systems.py",
     "versions": {
       "python": "3.12.12",
@@ -1208,7 +1208,7 @@
     "node": "al.02.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "05796c53d279bbfa",
+    "hash": "54e2e7ab6441cc5f",
     "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
     "versions": {
       "python": "3.12.12",
@@ -1222,7 +1222,7 @@
     "node": "al.02.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d6d25d90c603d856",
+    "hash": "2acf73472237338b",
     "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
     "versions": {
       "python": "3.12.12",
@@ -1236,7 +1236,7 @@
     "node": "al.02.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "7dfe6575ed2b3a7c",
+    "hash": "1694d8a4e7832b69",
     "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
     "versions": {
       "python": "3.12.12",
@@ -1250,7 +1250,7 @@
     "node": "al.02.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d2dcba58863fde6e",
+    "hash": "1f31bdaefd52832d",
     "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
     "versions": {
       "python": "3.12.12",
@@ -1264,7 +1264,7 @@
     "node": "al.02.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "3b198828aa48e0d7",
+    "hash": "a0e6ad1a2d8462b8",
     "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
     "versions": {
       "python": "3.12.12",
@@ -1278,7 +1278,7 @@
     "node": "al.02.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "98bf1edb06a3da30",
+    "hash": "8335020544c8cfc5",
     "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
     "versions": {
       "python": "3.12.12",
@@ -1292,8 +1292,92 @@
     "node": "al.02.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "ccbc8394079acc5d",
+    "hash": "7d3e634e24d3d2e3",
     "source": "src/mathkit/figures/algebra/al_02_basis_dimension.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.03-gauss-jordan": {
+    "file": "al.02.03-gauss-jordan.webp",
+    "node": "al.02.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "775e85b50fa3a43a",
+    "source": "src/mathkit/figures/algebra/al_02_rank.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.03-kronecker-capelli": {
+    "file": "al.02.03-kronecker-capelli.svg",
+    "node": "al.02.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5fea3ba5e616dea8",
+    "source": "src/mathkit/figures/algebra/al_02_rank.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.03-low-rank": {
+    "file": "al.02.03-low-rank.svg",
+    "node": "al.02.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4860650033f9528c",
+    "source": "src/mathkit/figures/algebra/al_02_rank.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.03-parameter": {
+    "file": "al.02.03-parameter.svg",
+    "node": "al.02.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d37ece23fa13ea59",
+    "source": "src/mathkit/figures/algebra/al_02_rank.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.03-rank-nullity": {
+    "file": "al.02.03-rank-nullity.svg",
+    "node": "al.02.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "67fa13c4505330f5",
+    "source": "src/mathkit/figures/algebra/al_02_rank.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.02.03-row-column": {
+    "file": "al.02.03-row-column.svg",
+    "node": "al.02.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d53f2c2b641e534e",
+    "source": "src/mathkit/figures/algebra/al_02_rank.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",

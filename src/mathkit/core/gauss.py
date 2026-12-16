@@ -358,3 +358,47 @@ def balance_reaction(composition: Sequence[Sequence[int]], n_reactants: int) -> 
         ints = [-x for x in ints]
     g = reduce(gcd, ints)
     return [x // g for x in ints]
+
+
+# ── Ранг і обернена матриця (§2.3) ──────────────────────────────────────────────
+
+
+def transpose(a: Sequence[Sequence]) -> Matrix:
+    return [list(c) for c in zip(*a, strict=True)]
+
+
+def rank(a: Sequence[Sequence], p: int | None = None) -> int:
+    """Ранг = кількість ненульових рядків ступінчастого вигляду (пропозиція 1)."""
+    return row_echelon(a, p).rank if a and a[0] else 0
+
+
+def column_basis(a: Sequence[Sequence], p: int | None = None) -> list[int]:
+    """Номери стовпців **вихідної** матриці, що проходять через ведучі елементи ступінчастого вигляду —
+    максимальна лінійно незалежна система стовпців (після теореми 4)."""
+    return row_echelon(a, p).pivots
+
+
+def inverse(a: Sequence[Sequence], p: int | None = None) -> Matrix | None:
+    """Метод Гаусса — Жордана для [A | E] (теорема 7, приклад 1); None, якщо A вироджена."""
+    n = len(a)
+    ext = [[*row, *(int(i == j) for j in range(n))] for i, row in enumerate(a)]
+    e = rref(ext, p)
+    if e.pivots[:n] != list(range(n)):
+        return None
+    return [row[n:] for row in e.matrix[:n]]
+
+
+def is_nondegenerate(a: Sequence[Sequence], p: int | None = None) -> bool:
+    return len(a) == len(a[0]) and rank(a, p) == len(a)
+
+
+def numerical_rank(a: np.ndarray, rtol: float = 1e-10) -> int:
+    """Чисельний ранг: кількість сингулярних чисел > rtol · σ_max (у float точний ранг нестійкий)."""
+    s = np.linalg.svd(np.asarray(a, float), compute_uv=False)
+    return int(np.sum(s > rtol * s[0])) if s.size and s[0] > 0 else 0
+
+
+def best_rank_k(a: np.ndarray, k: int) -> np.ndarray:
+    """Найкраще наближення рангу k (Еккарт — Янг): обрізаний SVD."""
+    u, s, vt = np.linalg.svd(np.asarray(a, float), full_matrices=False)
+    return (u[:, :k] * s[:k]) @ vt[:k]

@@ -620,6 +620,21 @@ flowchart TB
     al_02_02_thm_classification["теорема: Теорема 5"]:::thm
     al_02_02_thm_change_coordinates["теорема: Формула заміни координат"]:::thm
   end
+  subgraph al_02_03["al.02.03 Ранг матриці"]
+    al_02_03_def_rank["озн.: Означення 1"]:::def
+    al_02_03_prop_rank_echelon["теорема: Пропозиція 1"]:::thm
+    al_02_03_thm_kronecker_capelli["теорема: Теорема 1"]:::thm
+    al_02_03_thm_determinate["теорема: Теорема 2"]:::thm
+    al_02_03_thm_nullity["теорема: Теорема 3"]:::thm
+    al_02_03_prop_columns["теорема: Пропозиція 2 і наслідок"]:::thm
+    al_02_03_prop_echelon_columns["теорема: Пропозиція 3"]:::thm
+    al_02_03_thm_row_column["теорема: Теорема 4"]:::thm
+    al_02_03_thm_product["теорема: Теорема 5"]:::thm
+    al_02_03_def_nondegenerate["озн.: Означення 2"]:::def
+    al_02_03_thm_square_system["теорема: Теорема 6"]:::thm
+    al_02_03_thm_invertible["теорема: Теорема 7"]:::thm
+    al_02_03_rem_one_sided["теорема: Зауваження 2"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -1790,6 +1805,38 @@ flowchart TB
   al_01_06_def_isomorphism_vs --> al_02_02_thm_classification
   al_02_02_lem_3 --> al_02_02_thm_change_coordinates
   al_01_08_thm_associativity --> al_02_02_thm_change_coordinates
+  al_02_02_thm_dimension --> al_02_03_def_rank
+  al_02_03_def_rank --> al_02_03_prop_rank_echelon
+  al_02_01_thm_echelon --> al_02_03_prop_rank_echelon
+  al_02_01_def_echelon --> al_02_03_prop_rank_echelon
+  al_02_03_prop_rank_echelon --> al_02_03_thm_kronecker_capelli
+  al_02_01_thm_three_cases --> al_02_03_thm_kronecker_capelli
+  al_02_03_prop_rank_echelon --> al_02_03_thm_determinate
+  al_02_01_thm_three_cases --> al_02_03_thm_determinate
+  al_02_03_prop_rank_echelon --> al_02_03_thm_nullity
+  al_02_01_thm_structure --> al_02_03_thm_nullity
+  al_02_02_def_basis --> al_02_03_thm_nullity
+  al_02_01_prop_equivalent --> al_02_03_prop_columns
+  al_02_02_prop_maximal --> al_02_03_prop_columns
+  al_02_02_thm_monotone --> al_02_03_prop_echelon_columns
+  al_02_01_thm_three_cases --> al_02_03_prop_echelon_columns
+  al_02_03_prop_rank_echelon --> al_02_03_thm_row_column
+  al_02_03_prop_columns --> al_02_03_thm_row_column
+  al_02_03_prop_echelon_columns --> al_02_03_thm_row_column
+  al_01_08_def_matrix_product --> al_02_03_thm_product
+  al_02_03_thm_row_column --> al_02_03_thm_product
+  al_02_02_thm_monotone --> al_02_03_thm_product
+  al_02_03_def_rank --> al_02_03_def_nondegenerate
+  al_02_03_thm_row_column --> al_02_03_def_nondegenerate
+  al_02_03_thm_determinate --> al_02_03_thm_square_system
+  al_02_03_thm_kronecker_capelli --> al_02_03_thm_square_system
+  al_02_03_thm_product --> al_02_03_thm_invertible
+  al_02_03_thm_square_system --> al_02_03_thm_invertible
+  al_01_08_thm_associativity --> al_02_03_thm_invertible
+  al_01_03_def_invertible --> al_02_03_thm_invertible
+  al_02_03_thm_row_column --> al_02_03_thm_invertible
+  al_02_03_thm_invertible --> al_02_03_rem_one_sided
+  al_02_03_thm_product --> al_02_03_rem_one_sided
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -2433,7 +2480,7 @@ flowchart TB
 | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | твердж. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | [[al.01.03 Rings and fields#^def-field\|Поле]] |
 | [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.01 Introduction#^prop-cross-product\|Векторний добуток не асоціативний]] | — |
 | [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.01 Sets. Elementary operations#^def-union-intersection\|Об'єднання, перетин, сім'я]], [[an.01.01 Sets. Elementary operations#^def-complement\|Включення і доповнення]], [[al.01.01 Introduction#^thm-transfer\|Принцип перенесення]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]] |
-| [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] |
+| [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] |
 | [[al.01.03 Rings and fields#^def-field\|Поле]] | озн. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^def-subfield\|Підполе]], [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]], [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]] |
 | [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | твердж. | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]] |
 | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[an.01.06 Some basic notions of logic#^def-quantifiers\|Квантори]] | [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]] |
@@ -2497,8 +2544,8 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] |
-| [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]], [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] |
+| [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] |
+| [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]], [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] |
 | [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | — |
 | [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]] | твердж. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] |
 | [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]] | твердж. | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | — |
@@ -2509,13 +2556,13 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]] | озн. | [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] |
-| [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] |
-| [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | озн. | — | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] |
-| [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] |
+| [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]] |
+| [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | озн. | — | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] |
+| [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]] | теорема | [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] |
 | [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | озн. | [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] |
-| [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | теорема | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] |
+| [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | теорема | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]], [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] |
 | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]] | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] |
-| [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] | теорема | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |
+| [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] | теорема | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]] |
 | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] | теорема | [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]] | — |
 
 ## [[al.02.02 Basis and dimension of a vector space\|al.02.02 Базис і розмірність векторного простору]]
@@ -2527,11 +2574,29 @@ flowchart TB
 | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] |
 | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | теорема | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] |
-| [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | озн. | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] |
+| [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | озн. | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | — |
-| [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | — |
-| [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] |
+| [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]] |
+| [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] |
-| [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | — |
+| [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]] | теорема | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | — |
 | [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | — |
+
+## [[al.02.03 Rank of a matrix\|al.02.03 Ранг матриці]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]] | озн. | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] |
+| [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] | теорема | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]], [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] |
+| [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] |
+| [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] |
+| [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | — |
+| [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]] | теорема | [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] |
+| [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] |
+| [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]], [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] |
+| [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] |
+| [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | озн. | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | — |
+| [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] | теорема | [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] |
+| [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] | теорема | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] |
+| [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] | теорема | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | — |
