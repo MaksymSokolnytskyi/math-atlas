@@ -54,6 +54,7 @@ tags: [moc, generated]
 | [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
 | [[Cantor's theorem\|Теорема Кантора]] | *Cantor's theorem* | Теорема Кантора | Théorème de Cantor | thm |
 | [[Cantor-Bernstein theorem\|Теорема Кантора–Бернштейна]] | *Cantor-Bernstein theorem* | Теорема Кантора–Бернштейна | Théorème de Cantor–Bernstein | thm |
+| [[Implicit function theorem\|Теорема про неявну функцію]] | *Implicit function theorem* | Теорема о неявной функции | Théorème des fonctions implicites | thm |
 | [[Topological vector space\|Топологічний векторний простір]] | *Topological vector space* | Топологическое векторное пространство | Espace vectoriel topologique | def |
 | [[Topological space\|Топологічний простір]] | *Topological space* | Топологическое пространство | Espace topologique | def |
 | [[Product topology\|Топологія добутку]] | *Product topology* | Топологическое произведение | Topologie produit | def |
