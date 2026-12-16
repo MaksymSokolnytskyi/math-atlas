@@ -196,3 +196,63 @@ def series_inverse(a: Sequence, n: int, p: int | None = None) -> list:
 def order(a: Sequence) -> float:
     """Порядок ряду — номер першого ненульового коефіцієнта (∞ для нуля)."""
     return next((k for k, c in enumerate(a) if c != 0), float("inf"))
+
+
+# ── §2: корені, кратність, Вієт, похідна, Тейлор ───────────────────────────────
+
+
+def derivative(f: Sequence, p: int | None = None) -> Poly:
+    """Формальна похідна: D xⁿ = n xⁿ⁻¹ (пропозиція 1 §2) — над будь-яким полем."""
+    return norm([k * f[k] for k in range(1, len(f))], p)
+
+
+def roots_fp(f: Sequence, p: int) -> list[int]:
+    """Усі корені в 𝔽ₚ перебором."""
+    return [c for c in range(p) if evaluate(f, c, p) == 0]
+
+
+def multiplicity(f: Sequence, c, p: int | None = None) -> int:
+    """Кратність кореня c: найбільше k з (x − c)ᵏ | f (0, якщо не корінь)."""
+    f = norm(f, p)
+    if not f:
+        raise ValueError("кратність кореня нульового многочлена не означена")
+    k = 0
+    while True:
+        q, r = horner(f, c, p)
+        if r != 0:
+            return k
+        f, k = q, k + 1
+
+
+def taylor_shift(f: Sequence, c, p: int | None = None) -> Poly:
+    """Коефіцієнти розкладу (7) f = Σ b_k (x − c)^k — послідовні ділення Горнером (приклад 3)."""
+    f = norm(f, p)
+    b = []
+    while f:
+        f, r = horner(f, c, p)
+        b.append(r)
+    return b
+
+
+def from_roots(roots: Sequence, p: int | None = None) -> Poly:
+    """Нормований многочлен Π (x − cᵢ)."""
+    out: Poly = [1]
+    for c in roots:
+        out = mul(out, [-c, 1], p)
+    return norm(out, p)
+
+
+def elementary_symmetric(roots: Sequence, k: int):
+    """σ_k = Σ_{i₁<…<i_k} c_{i₁}⋯c_{i_k}."""
+    total = 0
+    for combo in itertools.combinations(roots, k):
+        prod = 1
+        for c in combo:
+            prod *= c
+        total += prod
+    return total
+
+
+def vieta_coefficients(roots: Sequence) -> list:
+    """Формули Вієта: коефіцієнти a₁, …, aₙ нормованого xⁿ + a₁xⁿ⁻¹ + … + aₙ, aₖ = (−1)ᵏ σₖ."""
+    return [(-1) ** k * elementary_symmetric(roots, k) for k in range(1, len(roots) + 1)]

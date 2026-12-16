@@ -1600,7 +1600,7 @@
     "node": "al.03.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "77a6e9ed4c0ce930",
+    "hash": "e6efbba534d80d77",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1614,7 +1614,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "085be7b340ac0816",
+    "hash": "1bb389fb3690b933",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1628,7 +1628,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "06824ee0b26db40e",
+    "hash": "3fd831127ec512c9",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1642,7 +1642,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "8e93339c79fbf631",
+    "hash": "e349551a90fe02d0",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1656,7 +1656,7 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "25bfb9d67273008a",
+    "hash": "3d59228fb01b42c9",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1670,7 +1670,7 @@
     "node": "al.03.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "2c5bcf5c611c371c",
+    "hash": "ff0d447fde459f6c",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
     "versions": {
       "python": "3.12.12",
@@ -1684,8 +1684,106 @@
     "node": "al.03.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "09a479a7de3a44f8",
+    "hash": "1d9c5c05e4033778",
     "source": "src/mathkit/figures/algebra/al_03_polynomial_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.02-discriminant-surface": {
+    "file": "al.03.02-discriminant-surface.webp",
+    "node": "al.03.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "19b5b3d87dd7dbbd",
+    "source": "src/mathkit/figures/algebra/al_03_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.02-ill-conditioned": {
+    "file": "al.03.02-ill-conditioned.svg",
+    "node": "al.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "90184a68df45550a",
+    "source": "src/mathkit/figures/algebra/al_03_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.02-multiple-root-family": {
+    "file": "al.03.02-multiple-root-family.svg",
+    "node": "al.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6e11837ec831c9a1",
+    "source": "src/mathkit/figures/algebra/al_03_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.02-multiplicity": {
+    "file": "al.03.02-multiplicity.svg",
+    "node": "al.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c5ab18c8d3db3c0d",
+    "source": "src/mathkit/figures/algebra/al_03_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.02-roots-of-unity": {
+    "file": "al.03.02-roots-of-unity.svg",
+    "node": "al.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d3b70f426c965567",
+    "source": "src/mathkit/figures/algebra/al_03_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.02-taylor-shift": {
+    "file": "al.03.02-taylor-shift.svg",
+    "node": "al.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "461af1091f253a2c",
+    "source": "src/mathkit/figures/algebra/al_03_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.03.02-wilson": {
+    "file": "al.03.02-wilson.svg",
+    "node": "al.03.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c3deecb19475f299",
+    "source": "src/mathkit/figures/algebra/al_03_roots.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
