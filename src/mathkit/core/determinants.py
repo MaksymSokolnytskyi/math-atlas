@@ -206,3 +206,75 @@ def constant_offdiag(n: int, x, a) -> Matrix:
 def constant_offdiag_det(n: int, x, a):
     """(x + (n − 1)a)(x − a)^{n−1}."""
     return (x + (n - 1) * a) * (x - a) ** (n - 1)
+
+
+# ── §5: застосування ────────────────────────────────────────────────────────────
+
+
+def replace_column(a: Sequence[Sequence], i: int, b: Sequence) -> Matrix:
+    """Aᵢ: i-й стовпець замінено стовпцем b."""
+    return [[b[r] if c == i else x for c, x in enumerate(row)] for r, row in enumerate(a)]
+
+
+def cramer(a: Sequence[Sequence], b: Sequence, p: int | None = None) -> list | None:
+    """Теорема 1 §5: xᵢ = det Aᵢ / det A; None, якщо det A = 0."""
+    d = det_gauss(a, p)
+    if d == 0:
+        return None
+    inv = G._inv(d, p)
+    return [G._norm(det_gauss(replace_column(a, i, b), p) * inv, p) for i in range(len(a))]
+
+
+def adjugate(a: Sequence[Sequence], p: int | None = None) -> Matrix:
+    """Приєднана матриця: (adj A)_{ij} = A_{ji} (транспонована матриця алгебраїчних доповнень)."""
+    n = len(a)
+    return [[cofactor(a, j, i, p) for j in range(n)] for i in range(n)]
+
+
+def inverse_adjugate(a: Sequence[Sequence], p: int | None = None) -> Matrix | None:
+    """Теорема 2 §5: A⁻¹ = adj A / det A."""
+    d = det_gauss(a, p)
+    if d == 0:
+        return None
+    inv = G._inv(d, p)
+    return [[G._norm(x * inv, p) for x in row] for row in adjugate(a, p)]
+
+
+def minors_of_order(a: Sequence[Sequence], k: int):
+    """Усі мінори порядку k: (рядки, стовпці, значення)."""
+    m, n = len(a), len(a[0])
+    for rows in itertools.combinations(range(m), k):
+        for cols in itertools.combinations(range(n), k):
+            yield rows, cols, det_gauss([[a[r][c] for c in cols] for r in rows])
+
+
+def minor_rank(a: Sequence[Sequence]) -> int:
+    """Теорема 3 §5: найбільший порядок ненульового мінору (перебір)."""
+    m, n = len(a), len(a[0]) if a else 0
+    for k in range(min(m, n), 0, -1):
+        if any(v != 0 for _, _, v in minors_of_order(a, k)):
+            return k
+    return 0
+
+
+def bordering_rank(a: Sequence[Sequence]) -> tuple[int, list[tuple[tuple, tuple]]]:
+    """Задача 4 §5: метод окаймляючих мінорів. Повертає ранг і ланцюжок базисних мінорів."""
+    m, n = len(a), len(a[0]) if a else 0
+    start = next(((i, j) for i in range(m) for j in range(n) if a[i][j] != 0), None)
+    if start is None:
+        return 0, []
+    rows, cols = [start[0]], [start[1]]
+    chain = [(tuple(rows), tuple(cols))]
+    while True:
+        found = False
+        for i in (r for r in range(m) if r not in rows):
+            for j in (c for c in range(n) if c not in cols):
+                rr, cc = sorted([*rows, i]), sorted([*cols, j])
+                if det_gauss([[a[r][c] for c in cc] for r in rr]) != 0:
+                    rows, cols, found = rr, cc, True
+                    break
+            if found:
+                break
+        if not found:
+            return len(rows), chain
+        chain.append((tuple(rows), tuple(cols)))

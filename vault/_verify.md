@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 211 з 211 пунктів.**
+**Відкрито 214 з 214 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -58,6 +58,7 @@ tags: [moc, generated]
 | [[al.02.02 Basis and dimension of a vector space#Перевірка\|§02.02]] | чернетка | 3 / 3 | с. 66 |
 | [[al.02.03 Rank of a matrix#Перевірка\|§02.03]] | чернетка | 3 / 3 | с. 74 |
 | [[al.02.04 Determinants#Перевірка\|§02.04]] | чернетка | 3 / 3 | с. 79, 84, 88 |
+| [[al.02.05 Some applications of determinants#Перевірка\|§02.05]] | чернетка | 3 / 3 | с. 90 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -492,3 +493,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.02.04 Determinants#^verify-p79-sign|знак оберненої перестановки]], [[al.02.04 Determinants#^verify-p84-vandermonde|Вандермонд (13)]], [[al.02.04 Determinants#^verify-p88-volume|об'єм через кути]], [[al.02.04 Determinants#^verify-terms-determinants|терміни]].
 - ☐ Доведення: [[al.02.04 Determinants#^prop-transposition|пропозиція 1]], [[al.02.04 Determinants#^thm-characterisation|теорема 1]] (особливо крок 6), [[al.02.04 Determinants#^thm-block|теорема 4]], [[al.02.04 Determinants#^lem-cofactor|лема 2]], [[al.02.04 Determinants#^thm-product|теорема 6]].
 - ☐ Наші доповнення: [[al.02.04 Determinants#^gap-sign-hom|знак як гомоморфізм]], [[al.02.04 Determinants#^gap-commutative|роль комутативності]], задача 3.
+
+## §02.05 Деякі застосування визначників
+
+Сторінки скану: с. 90 · `uv run mathkit review al.02.05 --render`
+
+- ☐ Звірка зі сканом: [[al.02.05 Some applications of determinants#^verify-p90-adjugate|формула теореми 2]], [[al.02.05 Some applications of determinants#^verify-terms-det-applications|терміни]].
+- ☐ Доведення: [[al.02.05 Some applications of determinants#^thm-cramer|теорема 1]] (крок 2), [[al.02.05 Some applications of determinants#^thm-adjugate|теорема 2]], [[al.02.05 Some applications of determinants#^thm-minor-rank|теорема 3]].
+- ☐ Наші доповнення: [[al.02.05 Some applications of determinants#^gap-cramer-degenerate|Крамер при det = 0]], тотожність $A\operatorname{adj}A=\det A\cdot E$ для вироджених, задачі 1(б) і 3.
