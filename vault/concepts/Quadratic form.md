@@ -32,4 +32,4 @@ aliases: [Квадратична форма, квадратична функці
 
 ## Пов'язане
 
-- [[Vector space]] · [[Cauchy-Schwarz inequality]] · [[Norm]]
+- [[Vector space]] · [[Cauchy-Schwarz inequality]] · [[Norm]] · [[Euclidean space]]

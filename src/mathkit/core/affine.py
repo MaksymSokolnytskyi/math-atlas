@@ -1,8 +1,12 @@
 """Афінні й евклідові (ермітові) простори: барицентри, афінні відображення, гіперплощини,
 Грам — Шмідт, Ріс, псевдоевклідові форми й закон інерції (Шварц, гл. III §1);
-афінна група GAₙ, групи Галілея й Лоренца (Вінберг, гл. 4 §2)."""
+афінна група GAₙ, групи Галілея й Лоренца (Вінберг, гл. 4 §2); евклідів простір — Коші — Буняковський,
+матриця Грама, проєкції, відстань до підпростору, об'єми паралелепіпедів, QR (Вінберг, гл. 5 §5)."""
 
 from __future__ import annotations
+
+from collections.abc import Sequence
+from fractions import Fraction
 
 import numpy as np
 
@@ -279,3 +283,134 @@ def interval(event) -> float:
 def add_velocities(u: float, v: float) -> float:
     """Релятивістське додавання швидкостей (c = 1): th(α + β) з u = th α, v = th β."""
     return (u + v) / (1 + u * v)
+
+
+# ── Евклідів простір (Вінберг, гл. 5 §5) ──────────────────────────────────────
+
+
+def cauchy_bunyakovsky_gap(x, y, g=None) -> float:
+    """|x|²|y|² − (x, y)² = det G(x, y) ≥ 0 (22): рівність ⇔ x, y пропорційні."""
+    return float(np.linalg.det(gram([x, y], g).real))
+
+
+def angle(x, y, g=None) -> float:
+    """cos x̂y = (x, y)/(|x||y|) — коректно завдяки (22)."""
+    gr = gram([x, y], g).real
+    c = gr[0, 1] / np.sqrt(gr[0, 0] * gr[1, 1])
+    return float(np.arccos(np.clip(c, -1.0, 1.0)))
+
+
+def gram_det(vectors, g=None) -> float:
+    """det G(a₁, …, a_k) ≥ 0, = 0 ⇔ a₁, …, a_k лінійно залежні (теорема 1)."""
+    return float(np.linalg.det(gram(vectors, g).real))
+
+
+def is_orthogonal_matrix(c, tol: float = 1e-9) -> bool:
+    """CᵀC = E (25) ⇔ CCᵀ = E (26); тоді det C = ±1."""
+    c = np.asarray(c, float)
+    return bool(np.allclose(c.T @ c, np.eye(c.shape[1]), atol=tol))
+
+
+def projection(x, basis, g=None) -> np.ndarray:
+    """pr_U x для U = ⟨basis⟩ (довільний базис): розв'язуємо G λ = ((x, eᵢ)) і беремо Σ λᵢeᵢ.
+    Для ортогонального базису це (29), для ортонормованого — (28)."""
+    b = np.asarray(basis, float)
+    gm = gram(b, g).real
+    rhs = np.array([form(np.eye(b.shape[1]) if g is None else g, x, e).real for e in b])
+    return np.linalg.solve(gm, rhs) @ b
+
+
+def orth_part(x, basis, g=None) -> np.ndarray:
+    """ort_U x = x − pr_U x ∈ U^⊥ (27)."""
+    return np.asarray(x, float) - projection(x, basis, g)
+
+
+def distance_to_subspace(x, basis, g=None) -> float:
+    """ρ(x, U) = |ort_U x| (теорема 2)."""
+    z = orth_part(x, basis, g)
+    gg = np.eye(len(z)) if g is None else np.asarray(g)
+    return float(np.sqrt(max(form(gg, z, z).real, 0.0)))
+
+
+def distance_gram_formula(x, basis, g=None) -> float:
+    """Теорема 3: ρ(x, U)² = det G(e₁, …, e_k, x) / det G(e₁, …, e_k)."""
+    return float(np.sqrt(max(gram_det([*basis, x], g) / gram_det(basis, g), 0.0)))
+
+
+def volume_inductive(vectors, g=None) -> float:
+    """Означення 5: vol P(a₁, …, aₙ) = vol P(a₁, …, aₙ₋₁) · |ort_{⟨a₁…aₙ₋₁⟩} aₙ|, vol P(a) = |a|."""
+    v = np.asarray(vectors, float)
+    gg = np.eye(v.shape[1]) if g is None else np.asarray(g)
+    vol = float(np.sqrt(form(gg, v[0], v[0]).real))
+    for k in range(1, len(v)):
+        vol *= distance_to_subspace(v[k], v[:k], g)
+    return vol
+
+
+def qr_gram_schmidt(a) -> tuple[np.ndarray, np.ndarray]:
+    """Задача 2: A ∈ GLₙ(ℝ) ⇒ A = O·B, O ортогональна, B верхньотрикутна з додатною діагоналлю.
+    Стовпці O — ортонормування стовпців A процесом (30); B = OᵀA."""
+    a = np.asarray(a, float)
+    o = gram_schmidt(a.T).T
+    return o, np.triu(o.T @ a)
+
+
+# точна арифметика: многочлени зі скалярним добутком (21) на [0, 1]
+
+
+def poly_inner_01(p: Sequence, q: Sequence):
+    """(p, q) = ∫₀¹ p q dx для многочленів-коефіцієнтів (p[i] при xⁱ): Σ pᵢqⱼ/(i + j + 1)."""
+    return sum(
+        Fraction(a) * Fraction(b) / (i + j + 1) for i, a in enumerate(p) for j, b in enumerate(q)
+    )
+
+
+def poly_gram_schmidt_01(n: int) -> list[list]:
+    """Приклад 5: ортогоналізація 1, x, …, x^(n−1) за (21) — зсунуті многочлени Лежандра
+    (зі старшим коефіцієнтом 1). Формула (30): f_k = e_k − Σ (e_k, f_i)/(f_i, f_i) f_i."""
+    out: list[list] = []
+    for k in range(n):
+        e = [Fraction(0)] * k + [Fraction(1)]
+        f = list(e)
+        for fi in out:
+            c = poly_inner_01(e, fi) / poly_inner_01(fi, fi)
+            fi_ext = fi + [Fraction(0)] * (len(f) - len(fi))
+            f = [a - c * b for a, b in zip(f, fi_ext, strict=True)]
+        out.append(f)
+    return out
+
+
+def hilbert_gram(n: int) -> list[list]:
+    """Матриця Грама базису 1, x, …, x^(n−1) у C₂[0, 1]: (eᵢ, eⱼ) = 1/(i + j − 1) (матриця Гільберта)."""
+    return [[Fraction(1, i + j - 1) for j in range(1, n + 1)] for i in range(1, n + 1)]
+
+
+# задача 1: двогранні кути тетраедра через матрицю Грама нормалей
+
+
+def face_normals(vertices) -> tuple[np.ndarray, np.ndarray]:
+    """Одиничні зовнішні нормалі nᵢ граней тетраедра (грань i — навпроти вершини i) і площі Sᵢ.
+    Σ Sᵢnᵢ = 0 (сума векторних площ замкненої поверхні)."""
+    v = np.asarray(vertices, float)
+    normals, areas = [], []
+    for i in range(4):
+        a, b, c = (v[j] for j in range(4) if j != i)
+        n = np.cross(b - a, c - a)
+        if n @ (v[i] - a) > 0:
+            n = -n
+        areas.append(np.linalg.norm(n) / 2)
+        normals.append(n / np.linalg.norm(n))
+    return np.array(normals), np.array(areas)
+
+
+def dihedral_angles(vertices) -> np.ndarray:
+    """φᵢⱼ — двогранний кут при ребрі, спільному для граней i, j: cos φᵢⱼ = −(nᵢ, nⱼ)."""
+    n, _ = face_normals(vertices)
+    return np.arccos(np.clip(-(n @ n.T), -1.0, 1.0))
+
+
+def normals_gram_det(vertices) -> float:
+    """Чотири нормалі в ℝ³ залежні ⇒ det G(n₁, …, n₄) = 0 (теорема 1): зв'язок між шістьма
+    двогранними кутами, де G має 1 на діагоналі і −cos φᵢⱼ поза нею."""
+    n, _ = face_normals(vertices)
+    return float(np.linalg.det(n @ n.T))

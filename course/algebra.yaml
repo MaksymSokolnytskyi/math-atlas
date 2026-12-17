@@ -79,7 +79,7 @@ chapters:
       - {n: 2, slug: linear-maps, uk: "Лінійні відображення", en: "Linear maps", src: ["vinberg:5.2"], status: drafted}
       - {n: 3, slug: dual-space, uk: "Спряжений простір", en: "The dual space", src: ["vinberg:5.3"], status: drafted}
       - {n: 4, slug: bilinear-quadratic, uk: "Білінійні й квадратичні функції", en: "Bilinear and quadratic functions", src: ["vinberg:5.4"], status: drafted}
-      - {n: 5, slug: euclidean-space, uk: "Евклідів простір", en: "Euclidean space", src: ["vinberg:5.5"], status: todo}
+      - {n: 5, slug: euclidean-space, uk: "Евклідів простір", en: "Euclidean space", src: ["vinberg:5.5"], status: drafted}
       - {n: 6, slug: hermitian-spaces, uk: "Ермітові простори", en: "Hermitian spaces", src: ["vinberg:5.6"], status: todo}
 
   - n: 6

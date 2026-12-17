@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 326 з 326 пунктів.**
+**Відкрито 330 з 330 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -83,6 +83,7 @@ tags: [moc, generated]
 | [[al.05.02 Linear maps#Перевірка\|§05.02]] | чернетка | 3 / 3 | с. 197, 198, 199, 200, 201, 202, 203, 204, 205 |
 | [[al.05.03 The dual space#Перевірка\|§05.03]] | чернетка | 4 / 4 | с. 205, 206, 207, 208, 209 |
 | [[al.05.04 Bilinear and quadratic functions#Перевірка\|§05.04]] | чернетка | 4 / 4 | с. 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221 |
+| [[al.05.05 Euclidean space#Перевірка\|§05.05]] | чернетка | 4 / 4 | с. 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -757,3 +758,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.05.04 Bilinear and quadratic functions#^proof-matrix|формула (10)]], [[al.05.04 Bilinear and quadratic functions#^proof-kernel|формула (11)]], [[al.05.04 Bilinear and quadratic functions#^proof-quadratic|поляризація]], [[al.05.04 Bilinear and quadratic functions#^proof-prop-1|пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^proof-prop-2|пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^proof-1|теорема 1]], [[al.05.04 Bilinear and quadratic functions#^proof-2|теорема 2]], [[al.05.04 Bilinear and quadratic functions#^proof-3|теорема 3]], [[al.05.04 Bilinear and quadratic functions#^proof-4|теорема 4]], [[al.05.04 Bilinear and quadratic functions#^proof-lemma-1|лема 1]], [[al.05.04 Bilinear and quadratic functions#^proof-5|теорема 5]], [[al.05.04 Bilinear and quadratic functions#^proof-6|теорема 6]].
 - ☐ Прогалини: [[al.05.04 Bilinear and quadratic functions#^gap-jacobi-zeros|зауваження 1 (нульові мінори)]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 2–5, задачі 1 і 3, застосування; кількість точок «кола» над $\mathbb F_p$ (задача 3) — поза Вінбергом.
+
+## §05.05 Евклідів простір
+
+Сторінки скану: с. 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 · `uv run mathkit review al.05.05 --render`
+
+- ☐ Звірка: [[al.05.05 Euclidean space#^verify-p221-euclid|с. 221–228]], [[al.05.05 Euclidean space#^verify-p229-iso|с. 229–230]], [[al.05.05 Euclidean space#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.05.05 Euclidean space#^proof-prop-1|пропозиція 1]], [[al.05.05 Euclidean space#^proof-1|теорема 1]], [[al.05.05 Euclidean space#^proof-projection|формули (28)–(29)]], [[al.05.05 Euclidean space#^proof-qr|задача 2 (QR)]], [[al.05.05 Euclidean space#^proof-2|теорема 2]], [[al.05.05 Euclidean space#^proof-3|теорема 3]], [[al.05.05 Euclidean space#^proof-4-5|теореми 4–5]], [[al.05.05 Euclidean space#^proof-6|теорема 6]].
+- ☐ Прогалини й доповнення: [[al.05.05 Euclidean space#^gap-binet-cauchy|Біне — Коші]].
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 3–4 (МНК, симплекс), застосування.

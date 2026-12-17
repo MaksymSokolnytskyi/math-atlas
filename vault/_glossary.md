@@ -32,6 +32,7 @@ tags: [moc, generated]
 | [[Differentiable manifold\|Диференційовний многовид]] | *Differentiable manifold* | Дифференцируемое многообразие | Variété différentiable | def |
 | [[Zero divisor\|Дільник нуля]] | *Zero divisor* | Делитель нуля | Diviseur de zéro | def |
 | [[Group action\|Дія групи]] | *Group action* | Действие группы | Action de groupe | def |
+| [[Euclidean space\|Евклідів простір]] | *Euclidean space* | Евклидово пространство | Espace euclidien | def |
 | [[Equivalent norms\|Еквівалентні норми]] | *Equivalent norms* | Эквивалентные нормы | Normes équivalentes | thm |
 | [[De Morgan laws\|Закони де Моргана]] | *De Morgan laws* | Законы де Моргана | Lois de De Morgan | thm |
 | [[Closure and interior\|Замикання і внутрішність]] | *Closure and interior* | Замыкание и внутренность | Adhérence et intérieur | def |
