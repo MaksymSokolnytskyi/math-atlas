@@ -211,3 +211,153 @@ def borel_finite(points: Iterable[Hashable], opens: Iterable[Iterable[Hashable]]
 def finite_measure_of(weights: dict, s: Iterable[Hashable]) -> float:
     """Атомарна міра Σ cᵥ δ_(aᵥ) на скінченній X: усі множини вимірні, μ(A) = Σ_{aᵥ∈A} cᵥ (IV, 3; 10)."""
     return float(sum(weights.get(a, 0.0) for a in s))
+
+
+# ── продовження без додатності (гл. IV §4, с. 578–590) ────────────────────────
+
+
+def monotone_closure(
+    universe: Iterable[Hashable], family: Iterable[Iterable[Hashable]]
+) -> set[frozenset]:
+    """Найменша сім'я частин скінченної X, що містить family і стійка відносно різниці вкладених
+    (B ⊂ A ⇒ A − B), об'єднання зростаючих і перетину спадних послідовностей (лема 1, с. 580).
+    На скінченній X монотонні границі стабілізуються, тож лишається тільки різниця вкладених."""
+    _ = frozenset(universe)
+    sets = {frozenset(s) for s in family}
+    while True:
+        new = {a - b for a in sets for b in sets if b <= a}
+        if new <= sets:
+            return sets
+        sets |= new
+
+
+def is_pi_system(family: Iterable[Iterable[Hashable]]) -> bool:
+    """Сім'я стійка відносно перетину двох множин (як відкриті множини топології)."""
+    s = {frozenset(a) for a in family}
+    return all(a & b in s for a in s for b in s)
+
+
+def finite_topology(
+    universe: Iterable[Hashable], base: Iterable[Iterable[Hashable]]
+) -> set[frozenset]:
+    """Топологія на скінченній X, породжена передбазою: скінченні перетини, потім об'єднання."""
+    x = frozenset(universe)
+    sets = {frozenset(b) for b in base} | {x}
+    while True:
+        new = {a & b for a in sets for b in sets}
+        if new <= sets:
+            break
+        sets |= new
+    while True:
+        new = {a | b for a in sets for b in sets}
+        if new <= sets:
+            break
+        sets |= new
+    return sets | {frozenset()}
+
+
+def positive_part(weights: dict, s: Iterable[Hashable]) -> float:
+    """μ⁺(A) для атомарної дійсної μ = Σ cᵥδ(aᵥ): сума додатних cᵥ в A (теорема 18)."""
+    return float(sum(max(weights.get(a, 0.0), 0.0) for a in s))
+
+
+def negative_part(weights: dict, s: Iterable[Hashable]) -> float:
+    return float(sum(max(-weights.get(a, 0.0), 0.0) for a in s))
+
+
+def sup_over_subsets(weights: dict, s: Iterable[Hashable]) -> float:
+    """sup_{B⊂A} μ(B) повним перебором підмножин — права частина (IV, 4; 64)."""
+    items = list(s)
+    best = 0.0
+    for r in range(len(items) + 1):
+        for sub in itertools.combinations(items, r):
+            best = max(best, finite_measure_of(weights, sub))
+    return best
+
+
+def hahn_decomposition(weights: dict) -> tuple[frozenset, frozenset]:
+    """Теорема 50₅ для атомарної міри: X⁺ = {cᵥ ≥ 0}, X⁻ = {cᵥ < 0}."""
+    plus = frozenset(a for a, c in weights.items() if c >= 0)
+    return plus, frozenset(weights) - plus
+
+
+def is_completely(weights: dict, s: Iterable[Hashable], sign: int) -> bool:
+    """μ(A) ≫ 0 (sign = 1), ≪ 0 (sign = −1) чи вполне нульова (sign = 0) на A: знак μ(B) для всіх B ⊂ A.
+    Для атомарної міри досить перевірити одноточкові B."""
+    vals = [weights.get(a, 0.0) for a in s]
+    if sign > 0:
+        return all(v >= 0 for v in vals)
+    if sign < 0:
+        return all(v <= 0 for v in vals)
+    return all(v == 0 for v in vals)
+
+
+def hahn_construction(
+    weights: dict, n_steps: int, rng: np.random.Generator
+) -> tuple[list[frozenset], list[frozenset], frozenset]:
+    """Доведення теореми 50₅ на атомарній мірі: випадкові Aₙ ⊂ K з μ(Aₙ) ≥ μ⁺(K) − 2⁻ⁿ (до X⁺
+    додаємо від'ємні атоми і викидаємо додатні, поки бюджет 2⁻ⁿ дозволяє), Bₙ = ∪_{p≥n} A_p,
+    K⁺ = ∩ Bₙ (обчислено на скінченному відрізку послідовності)."""
+    plus, _ = hahn_decomposition(weights)
+    sets = []
+    for n in range(n_steps):
+        budget = 2.0**-n
+        a = set(plus)
+        keys = sorted(weights, key=str)
+        for i in rng.permutation(len(keys)):
+            atom = keys[i]
+            c = abs(weights[atom])
+            if c <= budget and rng.random() < 0.5:
+                budget -= c
+                if atom in plus:
+                    a.discard(atom)
+                else:
+                    a.add(atom)
+        sets.append(frozenset(a))
+    tails = [frozenset().union(*sets[n:]) for n in range(n_steps)]
+    k_plus = frozenset.intersection(*tails)
+    return sets, tails, k_plus
+
+
+def hahn_eps_choice(eps: float, mu_plus_a: float) -> tuple[float, float]:
+    """Вибір η, δ у доведенні (IV, 4; 64), с. 586: η = ε/(2μ⁺(A)), δ = ε/[2(1 + 1/η)];
+    тоді δ + ημ⁺(A) + δ/η = ε."""
+    eta = eps / (2 * mu_plus_a)
+    delta = eps / (2 * (1 + 1 / eta))
+    return eta, delta
+
+
+def inf_atomic(w1: dict, w2: dict) -> dict:
+    """inf(μ, ν) для атомарних μ, ν ≥ 0: поатомний мінімум (с. 481)."""
+    return {a: min(w1.get(a, 0.0), w2.get(a, 0.0)) for a in set(w1) | set(w2)}
+
+
+def are_disjoint_atomic(w1: dict, w2: dict) -> bool:
+    """μ ⊥ ν ⇔ inf(μ, ν) = 0 ⇔ атоми з ненульовою вагою не спільні (наслідок теореми 50₅)."""
+    return all(v == 0 for v in inf_atomic(w1, w2).values())
+
+
+def density_hahn_set(
+    f: Callable, a: float, b: float, n: int = 20001
+) -> tuple[np.ndarray, np.ndarray]:
+    """Міра μ = f dx на [a, b]: X⁺ = {f ≥ 0} на сітці; повертає сітку і маску X⁺."""
+    x = np.linspace(a, b, n)
+    return x, np.asarray(f(x)) >= 0
+
+
+def density_parts(f: Callable, a: float, b: float) -> tuple[float, float]:
+    """(μ⁺([a, b]), μ⁻([a, b])) для μ = f dx: ∫f⁺, ∫f⁻."""
+    pos = _quad(lambda x: np.maximum(f(x), 0.0), a, b)
+    neg = _quad(lambda x: np.maximum(-f(x), 0.0), a, b)
+    return float(np.real(pos)), float(np.real(neg))
+
+
+def best_interval_union(f: Callable, a: float, b: float, n: int = 2000) -> float:
+    """sup μ(B) по B — об'єднаннях клітинок сітки: набирає клітинки з ∫f > 0. Прямує до ∫f⁺
+    (рівність (IV, 4; 64) для μ = f dx)."""
+    edges = np.linspace(a, b, n + 1)
+    total = 0.0
+    for lo, hi in itertools.pairwise(edges):
+        v = float(np.real(_quad(f, lo, hi)))
+        total += max(v, 0.0)
+    return total

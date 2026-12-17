@@ -37,6 +37,13 @@ import Mathlib
 * теорема 47 (Фішер — Рісс): `fischer_riesz`; теорема 48: `norm_integral_le`,
   `norm_integral_clm_le_one`; теорема 49: `dense_continuous`;
 * `𝓛^∞`: `norm_le_essSup`, `eLpNorm_top`; теорема 50 при `‖μ‖ = 1`: `norm_mono_exponent`.
+
+Частина 5 (с. 578–590): продовження мір без додатності. Шварц працює з `L`-неперервними
+формами на `Γ(X)`; mathlib — зі знаковими мірами на σ-алгебрі, тож переносимо суть:
+
+* лема 1 (π-λ, монотонний клас): `isPiSystem_open`, `lemma1`; теорема 50₂: `uniqueness`;
+* теорема 50₅ (Ган) і неєдиність: `hahn`, `hahn_unique`; Жордан: `jordan_disjoint`;
+* наслідок (диз'юнктні міри): `disjoint_iff`.
 -/
 
 namespace Atlas.An0404
@@ -261,5 +268,53 @@ theorem norm_mono_exponent [IsProbabilityMeasure μ] {p q : ℝ≥0∞} (hpq : p
   eLpNorm_le_eLpNorm_of_exponent_le hpq
 
 end Part4
+
+section Part5
+
+/-- Лема 1 (π-λ): відкриті множини стійкі відносно перетину. -/
+theorem isPiSystem_open {β : Type*} [TopologicalSpace β] : IsPiSystem {s : Set β | IsOpen s} :=
+  isPiSystem_isOpen
+
+open Function in
+/-- Лема 1 (π-λ, форма індукції): властивість, що виконується на π-системі-генераторі, на `∅`
+і зберігається доповненням та зліченним диз'юнктним об'єднанням, виконується на всіх вимірних. -/
+theorem lemma1 {β : Type*} {m : MeasurableSpace β} {C : ∀ s : Set β, MeasurableSet s → Prop}
+    {S : Set (Set β)} (h_eq : m = MeasurableSpace.generateFrom S) (h_inter : IsPiSystem S)
+    (empty : C ∅ .empty) (basic : ∀ t (ht : t ∈ S), C t (h_eq ▸ .basic t ht))
+    (compl : ∀ t (htm : MeasurableSet t), C t htm → C tᶜ htm.compl)
+    (iUnion : ∀ (f : ℕ → Set β), Pairwise (Disjoint on f) → ∀ (hfm : ∀ i, MeasurableSet (f i)),
+      (∀ i, C (f i) (hfm i)) → C (⋃ i, f i) (.iUnion hfm)) :
+    ∀ t (ht : MeasurableSet t), C t ht :=
+  MeasurableSpace.induction_on_inter h_eq h_inter empty basic compl iUnion
+
+/-- Теорема 50₂ (форма для скінченних мір): міри, рівні на π-системі-генераторі і на `X`,
+рівні. -/
+theorem uniqueness {ν : Measure α} [IsFiniteMeasure μ] (S : Set (Set α))
+    (hA : ‹MeasurableSpace α› = MeasurableSpace.generateFrom S) (hS : IsPiSystem S)
+    (h : ∀ s ∈ S, μ s = ν s) (h_univ : μ univ = ν univ) : μ = ν :=
+  ext_of_generate_finite S hA hS h h_univ
+
+/-- Теорема 50₅ (Ган): `X = X⁺ ⊔ X⁻`, `μ` вполне додатна на `X⁺` і вполне від'ємна на `X⁻`. -/
+theorem hahn (s : SignedMeasure α) :
+    ∃ i j : Set α, MeasurableSet i ∧ 0 ≤[i] s ∧ MeasurableSet j ∧ s ≤[j] 0 ∧ IsCompl i j :=
+  s.exists_isCompl_positive_negative
+
+/-- Зауваження с. 588: два розклади Гана відрізняються на вполне нульову множину. -/
+theorem hahn_unique {s : SignedMeasure α} {i j : Set α} (hi : MeasurableSet i)
+    (hj : MeasurableSet j) (hi' : 0 ≤[i] s ∧ s ≤[iᶜ] 0) (hj' : 0 ≤[j] s ∧ s ≤[jᶜ] 0) :
+    s (symmDiff i j) = 0 :=
+  (SignedMeasure.of_symmDiff_compl_positive_negative hi hj hi' hj').1
+
+/-- Теорема 18 + 50₅: `μ⁺` і `μ⁻` диз'юнктні (розклад Жордана). -/
+theorem jordan_disjoint (s : SignedMeasure α) :
+    s.toJordanDecomposition.posPart ⟂ₘ s.toJordanDecomposition.negPart :=
+  s.toJordanDecomposition.mutuallySingular
+
+/-- Наслідок теореми 50₅: `μ ⊥ ν` ⇔ є вимірна `X_μ` з `ν(X_μ) = 0`, `μ(∁X_μ) = 0`. -/
+theorem disjoint_iff {ν : Measure α} :
+    ν ⟂ₘ μ ↔ ∃ s, MeasurableSet s ∧ ν s = 0 ∧ μ sᶜ = 0 :=
+  Iff.rfl
+
+end Part5
 
 end Atlas.An0404

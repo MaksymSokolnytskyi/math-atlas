@@ -61,6 +61,7 @@ tags: [moc, generated]
 | [[Lp space\|Простір Lᵖ]] | *Lp space* | Пространство Lᵖ | Espace Lᵖ | def |
 | [[Subgroup\|Підгрупа]] | *Subgroup* | Подгруппа | Sous-groupe | def |
 | [[Partition of unity\|Розбиття одиниці]] | *Partition of unity* | Разложение единицы | Partition de l'unité | def |
+| [[Hahn decomposition\|Розклад Гана]] | *Hahn decomposition* | Разложение Хана | Décomposition de Hahn | thm |
 | [[Uniform convergence\|Рівномірна збіжність]] | *Uniform convergence* | Равномерная сходимость | Convergence uniforme | def |
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
 | [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
