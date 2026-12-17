@@ -446,3 +446,186 @@ def stationary_distribution(p: np.ndarray) -> np.ndarray:
     k = int(np.argmin(np.abs(w - 1)))
     pi = np.real(v[:, k])
     return pi / pi.sum()
+
+
+# ── §06.03 оператори в евклідовому просторі ──────────────────────────────────
+
+
+def bilinear_of_operator(a: np.ndarray, g: np.ndarray) -> np.ndarray:
+    """Матриця φ_𝒜(x, y) = (x, 𝒜y) (19) у базисі з матрицею Грама G: G·A. В ортонормованому
+    базисі (G = E) збігається з A, в іншому — ні."""
+    return np.asarray(g) @ np.asarray(a)
+
+
+def adjoint(a: np.ndarray, g: np.ndarray | None = None) -> np.ndarray:
+    """Матриця 𝒜* ((𝒜*x, y) = (x, 𝒜y), (20)) у базисі з матрицею Грама G: G⁻¹AᵀG;
+    в ортонормованому базисі — Aᵀ (в ермітовому — Āᵀ)."""
+    a = np.asarray(a)
+    at = a.conj().T
+    if g is None:
+        return at
+    g = np.asarray(g)
+    return np.linalg.solve(g, at @ g)
+
+
+def is_symmetric_op(a: np.ndarray, tol: float = 1e-10) -> bool:
+    return bool(np.allclose(a, adjoint(a), atol=tol))
+
+
+def is_skew_op(a: np.ndarray, tol: float = 1e-10) -> bool:
+    return bool(np.allclose(a, -adjoint(a), atol=tol))
+
+
+def is_orthogonal_op(a: np.ndarray, tol: float = 1e-10) -> bool:
+    a = np.asarray(a)
+    return bool(np.allclose(adjoint(a) @ a, np.eye(len(a)), atol=tol))
+
+
+def jacobi_eigen(a: np.ndarray, tol: float = 1e-12, max_sweeps: int = 100):
+    """Теорема 1 конструктивно: метод Якобі. Кожен крок — поворот у площині ⟨eₚ, e_q⟩, що
+    діагоналізує 2×2-блок (той самий двовимірний випадок, з якого Вінберг виводить теорему);
+    повороти накопичуються в ортогональну Q, і QᵀAQ → diag(λ). Повертає (λ, Q)."""
+    a = np.array(a, dtype=float)
+    n = len(a)
+    q = np.eye(n)
+    for _ in range(max_sweeps):
+        off = float(np.linalg.norm(a - np.diag(np.diag(a))))
+        if off < tol:
+            break
+        for p in range(n - 1):
+            for r in range(p + 1, n):
+                if abs(a[p, r]) < 1e-300:
+                    continue
+                theta = 0.5 * math.atan2(2 * a[p, r], a[r, r] - a[p, p])
+                c, s = math.cos(theta), math.sin(theta)
+                j = np.eye(n)
+                j[p, p] = j[r, r] = c
+                j[p, r], j[r, p] = s, -s
+                a = j.T @ a @ j
+                q = q @ j
+    return np.diag(a).copy(), q
+
+
+def principal_axes(q: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Наслідок 2: q(x) = Σ λᵢ xᵢ² в ортонормованому базисі зі стовпців Q (λ за спаданням)."""
+    w, v = np.linalg.eigh(np.asarray(q, dtype=float))
+    order = np.argsort(w)[::-1]
+    return w[order], v[:, order]
+
+
+def rayleigh_ascent(a: np.ndarray, x0: np.ndarray, steps: int = 500, lr: float = 0.2):
+    """Пропозиція 2: підйом q(x) = (𝒜x, x) по сфері (градієнт 2𝒜x, проєкція на дотичну
+    площину (x, dx) = 0, нормування). Збігається до власного вектора з найбільшим λ."""
+    a = np.asarray(a, dtype=float)
+    x = np.asarray(x0, dtype=float)
+    x = x / np.linalg.norm(x)
+    for _ in range(steps):
+        g = 2 * a @ x
+        g = g - (g @ x) * x
+        x = x + lr * g
+        x = x / np.linalg.norm(x)
+    return x, float(x @ a @ x)
+
+
+def real_schur_blocks(a: np.ndarray, tol: float = 1e-9) -> tuple[np.ndarray, np.ndarray]:
+    """Ортонормований базис Q, у якому QᵀAQ блочно-діагональна (для нормальних A — кососиметричних,
+    ортогональних, симетричних): дійсна форма Шура (scipy) з блоками 1×1 і 2×2."""
+    from scipy.linalg import schur
+
+    t, q = schur(np.asarray(a, dtype=float), output="real")
+    t[np.abs(t) < tol] = 0.0
+    return t, q
+
+
+def skew_canonical(a: np.ndarray) -> list[float]:
+    """Теорема 2: числа aᵢ > 0 у блоках H(aᵢ) = [[0, −aᵢ], [aᵢ, 0]] (решта — нулі)."""
+    w = np.linalg.eigvals(np.asarray(a, dtype=float))
+    return sorted(float(abs(z.imag)) for z in w if z.imag > 1e-9)
+
+
+def orthogonal_canonical(a: np.ndarray) -> tuple[list[float], int, int]:
+    """Теорема 3: (кути αᵢ ∈ ]0, π[ блоків Π(αᵢ), кількість −1, кількість +1)."""
+    w = np.linalg.eigvals(np.asarray(a, dtype=float))
+    angles = sorted(float(math.atan2(z.imag, z.real)) for z in w if z.imag > 1e-9)
+    real = [z.real for z in w if abs(z.imag) <= 1e-9]
+    return angles, sum(1 for x in real if x < 0), sum(1 for x in real if x > 0)
+
+
+def reflection_line(beta: float) -> np.ndarray:
+    """r_β — відбиття площини відносно прямої під кутом β до осі (приклад 4)."""
+    c, s = math.cos(2 * beta), math.sin(2 * beta)
+    return np.array([[c, s], [s, -c]])
+
+
+def householder(v: np.ndarray) -> np.ndarray:
+    """Відбиття відносно гіперплощини v^⊥: E − 2vvᵀ/(v, v)."""
+    v = np.asarray(v, dtype=float).reshape(-1, 1)
+    return np.eye(len(v)) - 2 * (v @ v.T) / float((v.T @ v)[0, 0])
+
+
+def reflections_of(o: np.ndarray, tol: float = 1e-12) -> list[np.ndarray]:
+    """Задача 1: розклад ортогонального O в добуток ≤ n відбиттів відносно гіперплощин
+    (Картан — Дьєдонне): відбиття Хаусхолдера переводять стовпці O в базисні вектори."""
+    o = np.array(o, dtype=float)
+    n = len(o)
+    hs = []
+    m = o.copy()
+    for k in range(n):
+        target = np.zeros(n)
+        target[k] = 1.0
+        col = m[:, k]
+        if np.linalg.norm(col - target) > tol:
+            h = householder(col - target)
+            hs.append(h)
+            m = h @ m
+    # тепер m = E, тож O = H₁H₂…H_s (кожне Hᵢ — інволюція)
+    return hs
+
+
+def sqrt_pos_def(b: np.ndarray) -> np.ndarray:
+    """Пропозиція 3: єдиний додатно визначений симетричний 𝒞 з 𝒞² = ℬ — множення на √λᵢ
+    на власних підпросторах ℬ."""
+    w, v = np.linalg.eigh(np.asarray(b, dtype=float))
+    if np.min(w) <= 0:
+        raise ValueError("ℬ не додатно визначений")
+    return v @ np.diag(np.sqrt(w)) @ v.T
+
+
+def polar(a: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Теорема 4: 𝒜 = 𝒞𝒪 з 𝒞 = √(𝒜𝒜*) додатно визначеним симетричним, 𝒪 = 𝒞⁻¹𝒜 ортогональним."""
+    a = np.asarray(a, dtype=float)
+    c = sqrt_pos_def(a @ a.T)
+    return c, np.linalg.solve(c, a)
+
+
+def svd_from_polar(a: np.ndarray) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Задача 2 Вінберга: A = O₁DO₂ з ортогональними O₁, O₂ і D > 0 діагональною: A = 𝒞𝒪,
+    𝒞 = O₁DO₁ᵀ (теорема 1) ⇒ A = O₁·D·(O₁ᵀ𝒪)."""
+    c, o = polar(a)
+    w, o1 = principal_axes(c)
+    return o1, np.diag(w), o1.T @ o
+
+
+def kabsch(p: np.ndarray, q: np.ndarray) -> np.ndarray:
+    """Задача Прокруста: обертання R (det R = 1), що мінімізує Σ‖R pᵢ − qᵢ‖² для центрованих
+    хмар p, q (стовпці — точки): ортогональний множник полярного розкладу матриці Q Pᵀ."""
+    m = np.asarray(q) @ np.asarray(p).T
+    u, _, vt = np.linalg.svd(m)
+    d = np.sign(np.linalg.det(u @ vt))
+    return u @ np.diag([1.0] * (len(m) - 1) + [d]) @ vt
+
+
+def is_hermitian(a: np.ndarray, tol: float = 1e-10) -> bool:
+    return bool(np.allclose(a, np.asarray(a).conj().T, atol=tol))
+
+
+def is_unitary(a: np.ndarray, tol: float = 1e-10) -> bool:
+    a = np.asarray(a)
+    return bool(np.allclose(a.conj().T @ a, np.eye(len(a)), atol=tol))
+
+
+def complexified_inner(x1, y1, x2, y2) -> complex:
+    """(x₁ + iy₁, x₂ + iy₂) = [(x₁, x₂) + (y₁, y₂)] + i[(x₁, y₂) − (y₁, x₂)] (с. 257) — ермітів
+    добуток у V(ℂ), лінійний за другим аргументом, як у Вінберга."""
+    x1, y1, x2, y2 = (np.asarray(t, dtype=float) for t in (x1, y1, x2, y2))
+    return complex(x1 @ x2 + y1 @ y2, x1 @ y2 - y1 @ x2)

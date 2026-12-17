@@ -4092,7 +4092,7 @@
     "node": "al.06.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "d54a9e6933865283",
+    "hash": "a31a24e3b734a972",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4106,7 +4106,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "299901d59c80e3cc",
+    "hash": "13f9f1a9c2892e80",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4120,7 +4120,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "785e44d7cd61f577",
+    "hash": "9570d66879e972e9",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4134,7 +4134,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "6276d4477a6cd3c4",
+    "hash": "1f6dbe05943d9633",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4148,7 +4148,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "329b3fd73bc04693",
+    "hash": "1549963d68c375bd",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4162,7 +4162,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "a41f5bb42b2a3f50",
+    "hash": "94e7852e3d8985e1",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4176,7 +4176,7 @@
     "node": "al.06.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "3dc469abf8d3ab32",
+    "hash": "fb21b7983338c788",
     "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
     "versions": {
       "python": "3.12.12",
@@ -4190,7 +4190,7 @@
     "node": "al.06.02",
     "kind": "webp",
     "seed": 0,
-    "hash": "2c9a09e188c8a61a",
+    "hash": "a35fd56c8741cc44",
     "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
     "versions": {
       "python": "3.12.12",
@@ -4204,7 +4204,7 @@
     "node": "al.06.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "d09d567285653db8",
+    "hash": "06bdbea8e08e7cae",
     "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
     "versions": {
       "python": "3.12.12",
@@ -4218,7 +4218,7 @@
     "node": "al.06.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "bc2ab96bba210e63",
+    "hash": "26db10afd3da61a5",
     "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
     "versions": {
       "python": "3.12.12",
@@ -4232,7 +4232,7 @@
     "node": "al.06.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "df556c7ec283ac22",
+    "hash": "f855cdf1cbd0db73",
     "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
     "versions": {
       "python": "3.12.12",
@@ -4246,7 +4246,7 @@
     "node": "al.06.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "8579845db1e8cecb",
+    "hash": "c102e637c4451146",
     "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
     "versions": {
       "python": "3.12.12",
@@ -4260,8 +4260,134 @@
     "node": "al.06.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "6f8bf6d886816598",
+    "hash": "e4c305d1479875bc",
     "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-jacobi": {
+    "file": "al.06.03-jacobi.svg",
+    "node": "al.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2083000085e9f610",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-o2-reflections": {
+    "file": "al.06.03-o2-reflections.svg",
+    "node": "al.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4560b5916405df71",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-polar": {
+    "file": "al.06.03-polar.svg",
+    "node": "al.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4b5b2bb3f9ff612f",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-rayleigh-circle": {
+    "file": "al.06.03-rayleigh-circle.svg",
+    "node": "al.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "06969c3f1bce92ac",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-rayleigh-sphere": {
+    "file": "al.06.03-rayleigh-sphere.webp",
+    "node": "al.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c6d9f26b3a4293a7",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-symmetric-ellipse": {
+    "file": "al.06.03-symmetric-ellipse.svg",
+    "node": "al.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "efef9c10c9e1d6f8",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-task-euler": {
+    "file": "al.06.03-task-euler.webp",
+    "node": "al.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7c0f227916db1e48",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-task-kabsch": {
+    "file": "al.06.03-task-kabsch.svg",
+    "node": "al.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7600480717bcd923",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.03-task-quadric": {
+    "file": "al.06.03-task-quadric.svg",
+    "node": "al.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ae1d0a1fcd0cf8e7",
+    "source": "src/mathkit/figures/algebra/al_06_operators_euclidean.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",

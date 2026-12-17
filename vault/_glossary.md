@@ -70,6 +70,7 @@ tags: [moc, generated]
 | [[Hahn decomposition\|Розклад Гана]] | *Hahn decomposition* | Разложение Хана | Décomposition de Hahn | thm |
 | [[Uniform convergence\|Рівномірна збіжність]] | *Uniform convergence* | Равномерная сходимость | Convergence uniforme | def |
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
+| [[Spectral theorem\|Спектральна теорема]] | *Spectral theorem* | Теорема о приведении к главным осям | Théorème spectral | thm |
 | [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
 | [[Cantor's theorem\|Теорема Кантора]] | *Cantor's theorem* | Теорема Кантора | Théorème de Cantor | thm |
 | [[Cantor-Bernstein theorem\|Теорема Кантора–Бернштейна]] | *Cantor-Bernstein theorem* | Теорема Кантора–Бернштейна | Théorème de Cantor–Bernstein | thm |

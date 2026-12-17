@@ -74,3 +74,4 @@ import MathAtlas.Algebra.Ch05.Euclidean
 import MathAtlas.Algebra.Ch05.Hermitian
 import MathAtlas.Algebra.Ch06.OperatorMatrix
 import MathAtlas.Algebra.Ch06.Eigenvectors
+import MathAtlas.Algebra.Ch06.OperatorsEuclidean

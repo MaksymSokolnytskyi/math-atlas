@@ -3,7 +3,7 @@ type: def
 uk: "Власний вектор"
 ru: "Собственный вектор"
 fr: "Vecteur propre"
-nodes: [al.06.02]
+nodes: [al.06.02, al.06.03]
 aliases: [Власний вектор, власне значення, характеристичний многочлен, власний підпростір, діагоналізовність, eigenvalue]
 ---
 
@@ -22,9 +22,10 @@ aliases: [Власний вектор, власне значення, харак
 ## Де зустрічається
 
 - Вінберг, [[al.06.02 Eigenvectors#^def-eigen|§06.02]] (с. 240–246): [[al.06.02 Eigenvectors#^thm-1|теорема 1]], [[al.06.02 Eigenvectors#^prop-1|комплексифікація]], [[al.06.02 Eigenvectors#^thm-4|критерій діагоналізовності]].
+- Вінберг, [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1|§06.03]]: для симетричного оператора — ортонормований власний базис ([[Spectral theorem]]); максимуми $(\mathcal Ax,x)$ на сфері — власні вектори ([[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-2|пропозиція 2]]).
 - Застосування: PCA, стійкість лінійних систем, ланцюги Маркова, моди коливань.
 - Код: `mathkit.core.linear_operators` (`char_poly`, `diagonalizable_rational`).
 
 ## Пов'язане
 
-- [[Linear operator]] · [[Quadratic form]] · [[Vector space]]
+- [[Linear operator]] · [[Quadratic form]] · [[Vector space]] · [[Spectral theorem]]

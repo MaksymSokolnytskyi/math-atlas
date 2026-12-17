@@ -3,7 +3,7 @@ type: def
 uk: "Лінійний оператор"
 ru: "Линейный оператор"
 fr: "Opérateur linéaire (endomorphisme)"
-nodes: [al.06.01, al.06.02]
+nodes: [al.06.01, al.06.02, al.06.03]
 aliases: [Лінійний оператор, лінійне перетворення, матриця оператора, інваріантний підпростір, подібні матриці, ендоморфізм]
 ---
 
@@ -24,9 +24,10 @@ aliases: [Лінійний оператор, лінійне перетворен
 
 - Вінберг, [[al.06.01 The matrix of a linear operator#^def-operator|§06.01]] (с. 234–240): [[al.06.01 The matrix of a linear operator#^thm-5|заміна базису (5)]], [[al.06.01 The matrix of a linear operator#^thm-blocks|інваріантні підпростори (6)–(8)]], [[al.06.01 The matrix of a linear operator#^thm-algebra|алгебра L(V)]].
 - Вінберг, [[al.06.02 Eigenvectors#^def-eigen|§06.02]]: [[Eigenvector|власні вектори]], характеристичний многочлен, діагоналізовність.
+- Вінберг, [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types|§06.03]]: спряжений оператор, симетричні, кососиметричні, ортогональні; канонічні вигляди ([[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-2|теореми 2–3]]), [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-4|полярний розклад]].
 - Відображення між різними просторами: [[al.05.02 Linear maps#^def-matrix|§05.02]].
 - Неперервні оператори в нормованих просторах (Шварц): [[Bounded linear operator]].
 
 ## Пов'язане
 
-- [[Eigenvector]] · [[Vector space]] · [[Bounded linear operator]] · [[Quadratic form]] · [[Pullback and pushforward of functions]] · [[Group]]
+- [[Eigenvector]] · [[Vector space]] · [[Bounded linear operator]] · [[Quadratic form]] · [[Pullback and pushforward of functions]] · [[Group]] · [[Spectral theorem]]

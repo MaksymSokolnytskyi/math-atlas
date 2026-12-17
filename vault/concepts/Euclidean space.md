@@ -3,7 +3,7 @@ type: def
 uk: "Евклідів простір"
 ru: "Евклидово пространство"
 fr: "Espace euclidien"
-nodes: [al.05.05]
+nodes: [al.05.05, al.06.03]
 aliases: [Евклідів простір, скалярний добуток, матриця Грама, ортогональна проєкція, ортонормований базис, ортогональна матриця]
 ---
 
@@ -22,9 +22,10 @@ aliases: [Евклідів простір, скалярний добуток, м
 ## Де зустрічається
 
 - Вінберг, [[al.05.05 Euclidean space#^def-euclidean|§05.05]] (с. 221–230): [[al.05.05 Euclidean space#^thm-1|теорема 1 (Грам)]], [[al.05.05 Euclidean space#^thm-2|найближча точка]], [[al.05.05 Euclidean space#^thm-4-5|об'єм]].
+- Вінберг, [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-adjoint|§06.03]]: $V\cong V^*$, спряжений оператор, симетричні / кососиметричні / ортогональні оператори, [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-4|полярний розклад]].
 - Шварц, [[an.03.01 Affine spaces#^def-euclidean|§03.01]]: предгільбертові простори, Грам — Шмідт, Ріс.
 - Форми, з яких він виростає: [[al.05.04 Bilinear and quadratic functions#^def-pd|§05.04]].
 
 ## Пов'язане
 
-- [[Hermitian space]] · [[Quadratic form]] · [[Cauchy-Schwarz inequality]] · [[Vector space]] · [[Norm]] · [[Lp space]]
+- [[Hermitian space]] · [[Quadratic form]] · [[Cauchy-Schwarz inequality]] · [[Vector space]] · [[Norm]] · [[Lp space]] · [[Spectral theorem]]

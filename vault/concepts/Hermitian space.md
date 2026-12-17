@@ -3,7 +3,7 @@ type: def
 uk: "Ермітів простір"
 ru: "Эрмитово пространство"
 fr: "Espace hermitien"
-nodes: [al.05.06]
+nodes: [al.05.06, al.06.03]
 aliases: [Ермітів простір, півторалінійна функція, ермітова форма, ермітова матриця, унітарна матриця, унітарний простір]
 ---
 
@@ -24,9 +24,10 @@ aliases: [Ермітів простір, півторалінійна функц
 ## Де зустрічається
 
 - Вінберг, [[al.05.06 Hermitian spaces#^def-hermitian-space|§05.06]] (с. 230–233): [[al.05.06 Hermitian spaces#^def-sesq|півторалінійні функції]], [[al.05.06 Hermitian spaces#^thm-normal-form|закон інерції]], [[al.05.06 Hermitian spaces#^def-unitary|унітарні матриці]], [[al.05.06 Hermitian spaces#^thm-projection|проєкція]].
+- Вінберг, [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-hermitian-ops|§06.03]]: ермітові, косоермітові, унітарні оператори; канонічний вигляд (23), $U(V)$, $SU(V)$.
 - Шварц, [[an.03.01 Affine spaces#^def-hermitian|§03.01]]: ермітові форми, предгільбертові простори.
 - Дійсний аналог: [[Euclidean space]].
 
 ## Пов'язане
 
-- [[Euclidean space]] · [[Quadratic form]] · [[Cauchy-Schwarz inequality]] · [[Lp space]]
+- [[Euclidean space]] · [[Quadratic form]] · [[Cauchy-Schwarz inequality]] · [[Lp space]] · [[Spectral theorem]]

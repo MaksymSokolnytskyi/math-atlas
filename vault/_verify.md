@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 348 з 348 пунктів.**
+**Відкрито 352 з 352 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -89,6 +89,7 @@ tags: [moc, generated]
 | [[al.05.06 Hermitian spaces#Перевірка\|§05.06]] | чернетка | 3 / 3 | с. 230, 231, 232, 233 |
 | [[al.06.01 The matrix of a linear operator#Перевірка\|§06.01]] | чернетка | 3 / 3 | с. 234, 235, 236, 237, 238, 239, 240 |
 | [[al.06.02 Eigenvectors#Перевірка\|§06.02]] | чернетка | 3 / 3 | с. 240, 241, 242, 243, 244, 245, 246 |
+| [[al.06.03 Linear operators and bilinear functions in Euclidean space#Перевірка\|§06.03]] | чернетка | 4 / 4 | с. 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -815,3 +816,12 @@ tags: [moc, generated]
 - ☐ Звірка: [[al.06.02 Eigenvectors#^verify-p240-eigen|с. 240–246]], [[al.06.02 Eigenvectors#^verify-terms|термінологія]].
 - ☐ Доведення: [[al.06.02 Eigenvectors#^proof-minors|задача 1]], [[al.06.02 Eigenvectors#^proof-1|теорема 1]], [[al.06.02 Eigenvectors#^proof-prop-1|пропозиція 1]], [[al.06.02 Eigenvectors#^proof-2|теорема 2]], [[al.06.02 Eigenvectors#^proof-3|теорема 3]], [[al.06.02 Eigenvectors#^proof-prop-2|пропозиція 2]], [[al.06.02 Eigenvectors#^proof-4|теорема 4]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–3, задачі 4–7, застосування.
+
+## §06.03 Лінійні оператори й білінійні функції в евклідовому просторі
+
+Сторінки скану: с. 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258 · `uv run mathkit review al.06.03 --render`
+
+- ☐ Звірка: [[al.06.03 Linear operators and bilinear functions in Euclidean space#^verify-p246-euclid|с. 246–258]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-prop-1|пропозиція 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-1|теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-cor-1|наслідок 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-prop-2|пропозиція 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-2|теорема 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-3|теорема 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-problem-1|задача 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-prop-3|пропозиція 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-4|теорема 4]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-problem-2|задача 2]].
+- ☐ Прогалина: [[al.06.03 Linear operators and bilinear functions in Euclidean space#^gap-lagrange|множники Лагранжа в пропозиції 2]].
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 3–6, застосування.
