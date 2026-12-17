@@ -414,3 +414,263 @@ def normals_gram_det(vertices) -> float:
     двогранними кутами, де G має 1 на діагоналі і −cos φᵢⱼ поза нею."""
     n, _ = face_normals(vertices)
     return float(np.linalg.det(n @ n.T))
+
+
+# ── Площини, барицентричні координати, скінченні афінні геометрії (Вінберг, гл. 7 §1) ──────────
+# Площина P = p₀ + U задається парою (p₀, B), де стовпці B — базис напрямного підпростору U
+# (B форми (n, 0) — точка).
+
+
+def _basis(cols, n: int, tol: float = 1e-9) -> np.ndarray:
+    """Ортонормований базис лінійної оболонки стовпців (n × r), r = ранг."""
+    m = np.asarray(cols, float).reshape(n, -1)
+    if m.shape[1] == 0:
+        return np.zeros((n, 0))
+    u, s, _vt = np.linalg.svd(m, full_matrices=False)
+    return u[:, : int((s > tol * max(1.0, s[0])).sum())]
+
+
+def _null(m, n: int, tol: float = 1e-9) -> np.ndarray:
+    """Базис ядра матриці m (k × n) — стовпці (n × (n − rank))."""
+    m = np.asarray(m, float).reshape(-1, n)
+    if m.shape[0] == 0:
+        return np.eye(n)
+    _u, s, vt = np.linalg.svd(m)
+    r = int((s > tol * max(1.0, s[0] if len(s) else 0.0)).sum())
+    return vt[r:].T
+
+
+def flat_through(points) -> tuple[np.ndarray, np.ndarray]:
+    """Теорема 1: P = p₀ + ⟨p₀p₁, …, p₀pₖ⟩ — найменша площина через точки (aff M)."""
+    p = np.asarray(points, float)
+    return p[0], _basis((p[1:] - p[0]).T, p.shape[1])
+
+
+def flat_dim(flat) -> int:
+    return int(flat[1].shape[1])
+
+
+def on_flat(flat, x, tol: float = 1e-8) -> bool:
+    """x ∈ p₀ + U ⇔ p₀x ∈ U."""
+    p0, b = flat
+    b = _basis(b, len(p0))
+    d = np.asarray(x, float) - p0
+    return bool(np.linalg.norm(d - b @ (b.T @ d)) < tol * max(1.0, np.linalg.norm(d)))
+
+
+def flat_from_system(a, rhs) -> tuple[np.ndarray, np.ndarray] | None:
+    """Множина розв'язків Ax = b (2) — площина p₀ + Ker A (теорема 2.1.3), або None, якщо система
+    несумісна."""
+    a = np.asarray(a, float)
+    rhs = np.asarray(rhs, float)
+    n = a.shape[1]
+    p0, *_ = np.linalg.lstsq(a, rhs, rcond=None)
+    if not np.allclose(a @ p0, rhs, atol=1e-8):
+        return None
+    return p0, _null(a, n)
+
+
+def system_from_flat(flat) -> tuple[np.ndarray, np.ndarray]:
+    """Теорема 2: рівняння площини. Рядки A — базис анулятора U (теорема 5.3.4), b = A p₀;
+    рівнянь рівно n − dim U."""
+    p0, b = flat
+    n = len(p0)
+    a = _null(b.T, n).T if b.shape[1] else np.eye(n)
+    return a, a @ p0
+
+
+def flats_intersect(f1, f2) -> bool:
+    """Теорема 3: P₁ ∩ P₂ ≠ ∅ ⇔ p₁p₂ ∈ U₁ + U₂."""
+    (p1, b1), (p2, b2) = f1, f2
+    n = len(p1)
+    return on_flat((np.zeros(n), _basis(np.hstack([b1, b2]), n)), p2 - p1)
+
+
+def flat_intersection(f1, f2):
+    """P₁ ∩ P₂ = p₀ + (U₁ ∩ U₂) або None. p₀ = p₁ + B₁s з p₁ + B₁s = p₂ + B₂t."""
+    (p1, b1), (p2, b2) = f1, f2
+    if not flats_intersect(f1, f2):
+        return None
+    m = np.hstack([b1, -b2])
+    st, *_ = np.linalg.lstsq(m, p2 - p1, rcond=None)
+    p0 = p1 + b1 @ st[: b1.shape[1]]
+    n = len(p1)
+    # U₁ ∩ U₂ = B₁ · (перші координати ядра [B₁ | −B₂])
+    ker = _null(m, m.shape[1]) if m.shape[1] else np.zeros((0, 0))
+    common = b1 @ ker[: b1.shape[1]] if ker.size else np.zeros((n, 0))
+    return p0, _basis(common, n)
+
+
+def subspace_sum_dim(b1, b2) -> int:
+    n = b1.shape[0]
+    return _basis(np.hstack([b1, b2]), n).shape[1]
+
+
+def relative_position(f1, f2) -> str:
+    """'intersect' / 'parallel' (U₁ ⊂ U₂ або U₂ ⊂ U₁, без спільних точок) / 'skew'
+    (P₁ ∩ P₂ = ∅, U₁ ∩ U₂ = 0) / 'other' (не перетинаються, але мають спільний напрям)."""
+    (_p1, b1), (_p2, b2) = f1, f2
+    if flats_intersect(f1, f2):
+        return "intersect"
+    d1, d2, ds = b1.shape[1], b2.shape[1], subspace_sum_dim(b1, b2)
+    if ds == max(d1, d2):
+        return "parallel"
+    if ds == d1 + d2:
+        return "skew"
+    return "other"
+
+
+def dim_aff_union(f1, f2) -> int:
+    """Задача 2: dim aff(P₁ ∪ P₂) = dim(U₁ + U₂), якщо P₁ ∩ P₂ ≠ ∅, інакше dim(U₁ + U₂) + 1."""
+    (_p1, b1), (_p2, b2) = f1, f2
+    return subspace_sum_dim(b1, b2) + (0 if flats_intersect(f1, f2) else 1)
+
+
+def barycentric_combination(points, weights, origin=None) -> np.ndarray:
+    """Σ λᵢpᵢ при Σλᵢ = 1: точка o + Σ λᵢ·opᵢ — не залежить від o."""
+    w = np.asarray(weights, float)
+    if abs(w.sum() - 1) > 1e-9:
+        raise ValueError("барицентрична комбінація вимагає Σλᵢ = 1")
+    p = np.asarray(points, float)
+    o = np.zeros(p.shape[1]) if origin is None else np.asarray(origin, float)
+    return o + (w[:, None] * (p - o)).sum(0)
+
+
+def centroid(points) -> np.ndarray:
+    """center(p₁, …, pₖ) = (1/k)(p₁ + … + pₖ)."""
+    return np.asarray(points, float).mean(0)
+
+
+def affinely_independent(points, tol: float = 1e-9) -> bool:
+    """p₀, …, pₖ афінно незалежні ⇔ p₀p₁, …, p₀pₖ лінійно незалежні ⇔ rank [pᵢ | 1] = k + 1."""
+    p = np.asarray(points, float)
+    aug = np.hstack([p, np.ones((len(p), 1))])
+    return int(np.linalg.matrix_rank(aug, tol=tol)) == len(p)
+
+
+def barycentric_coords(simplex, x) -> np.ndarray:
+    """Барицентричні координати (x₀, …, xₙ) точки x відносно p₀, …, pₙ (афінно незалежних,
+    n = dim S): p₀x = Σ_{i≥1} xᵢ p₀pᵢ, x₀ = 1 − Σ_{i≥1} xᵢ."""
+    s = np.asarray(simplex, float)
+    d = (s[1:] - s[0]).T
+    rest = np.linalg.solve(d, np.asarray(x, float) - s[0])
+    return np.concatenate([[1 - rest.sum()], rest])
+
+
+def divide(p, q, lam: float, mu: float) -> np.ndarray:
+    """Точка, що ділить pq у відношенні λ : μ (від p): r = (μp + λq)/(λ + μ), pr = (λ/μ)·rq."""
+    p, q = np.asarray(p, float), np.asarray(q, float)
+    return (mu * p + lam * q) / (lam + mu)
+
+
+def _cross2(a, b) -> float:
+    return float(a[0] * b[1] - a[1] * b[0])
+
+
+def _line_meet(a, b, c, d):
+    """Точка перетину прямих ab і cd на площині (None, якщо паралельні)."""
+    m = np.column_stack([b - a, c - d])
+    if abs(np.linalg.det(m)) < 1e-12:
+        return None
+    s, _t = np.linalg.solve(m, c - a)
+    return a + s * (b - a)
+
+
+def ceva_points(p, q, r, lam: float, mu: float, nu: float):
+    """u ∈ qr, v ∈ rp, w ∈ pq ділять сторони у відношеннях λ:1, μ:1, ν:1 (приклад 1)."""
+    p, q, r = (np.asarray(t, float) for t in (p, q, r))
+    return divide(q, r, lam, 1), divide(r, p, mu, 1), divide(p, q, nu, 1)
+
+
+def cevians_concurrent(p, q, r, lam, mu, nu, tol: float = 1e-9) -> bool:
+    """Теорема Чеви: pu, qv, rw перетинаються в одній точці ⇔ λμν = 1."""
+    p, q, r = (np.asarray(t, float) for t in (p, q, r))
+    u, v, w = ceva_points(p, q, r, lam, mu, nu)
+    x = _line_meet(p, u, q, v)
+    if x is None:
+        return False
+    return abs(_cross2(w - r, x - r)) < tol * max(
+        1.0, np.linalg.norm(w - r) * np.linalg.norm(x - r)
+    )
+
+
+def menelaus_collinear(p, q, r, lam, mu, nu, tol: float = 1e-9) -> bool:
+    """Теорема Менелая (задача 6): u, v, w на одній прямій ⇔ λμν = −1 (знакові відношення)."""
+    u, v, w = ceva_points(p, q, r, lam, mu, nu)
+    return abs(_cross2(v - u, w - u)) < tol * max(
+        1.0, np.linalg.norm(v - u) * np.linalg.norm(w - u)
+    )
+
+
+# скінченні афінні простори 𝔽_q^n (q просте): теорема 4 і зауваження 1
+
+
+def fq_points(q: int, n: int) -> list[tuple[int, ...]]:
+    from itertools import product
+
+    return list(product(range(q), repeat=n))
+
+
+def fq_line(p, u, q: int) -> frozenset:
+    """Пряма p + 𝔽_q·u."""
+    return frozenset(tuple((a + t * b) % q for a, b in zip(p, u, strict=True)) for t in range(q))
+
+
+def fq_span(vectors, q: int, n: int) -> frozenset:
+    """Лінійна оболонка векторів над 𝔽_q (перебором)."""
+    span = {tuple([0] * n)}
+    for v in vectors:
+        span = {
+            tuple((a + t * b) % q for a, b in zip(s, v, strict=True))
+            for s in span
+            for t in range(q)
+        }
+    return frozenset(span)
+
+
+def fq_flats(q: int, n: int) -> set[frozenset]:
+    """Усі площини p₀ + U в 𝔽_q^n (перебір підпросторів як оболонок наборів векторів)."""
+    from itertools import combinations
+
+    pts = fq_points(q, n)
+    subspaces = {frozenset({tuple([0] * n)})}
+    for k in range(1, n + 1):
+        for vs in combinations(pts[1:], k):
+            subspaces.add(fq_span(vs, q, n))
+    return {
+        frozenset(tuple((a + b) % q for a, b in zip(p, u, strict=True)) for u in sub)
+        for sub in subspaces
+        for p in pts
+    }
+
+
+def is_line_closed(subset, q: int) -> bool:
+    """Умова теореми 4: разом з будь-якими двома різними точками містить пряму через них."""
+    s = set(subset)
+    for p in s:
+        for r in s:
+            if p != r:
+                u = tuple((b - a) % q for a, b in zip(p, r, strict=True))
+                if not fq_line(p, u, q) <= s:
+                    return False
+    return True
+
+
+def gaussian_binomial(n: int, k: int, q: int) -> int:
+    """[n k]_q — кількість k-вимірних підпросторів у 𝔽_q^n."""
+    num = den = 1
+    for i in range(k):
+        num *= q ** (n - i) - 1
+        den *= q ** (i + 1) - 1
+    return num // den
+
+
+def count_k_flats(n: int, k: int, q: int) -> int:
+    """Кількість k-вимірних площин в 𝔽_q^n: q^(n−k)·[n k]_q (кожен U має q^(n−k) зсувів)."""
+    return q ** (n - k) * gaussian_binomial(n, k, q)
+
+
+def is_set_triple(a, b, c) -> bool:
+    """Гра SET: три карти з 𝔽₃⁴ утворюють «сет» ⇔ a + b + c = 0 по кожній ознаці ⇔ вони на прямій
+    (над 𝔽₃ c = −a − b — третя точка прямої ab, бо 2 = −1)."""
+    return all((x + y + z) % 3 == 0 for x, y, z in zip(a, b, c, strict=True))

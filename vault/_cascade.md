@@ -1145,6 +1145,16 @@ flowchart TB
     al_06_05_thm_4["теорема: Теорема 4 і група"]:::thm
     al_06_05_thm_5["теорема: Теорема 5"]:::thm
   end
+  subgraph al_07_01["al.07.01 Афінні простори"]
+    al_07_01_def_1["озн.: Означення 1"]:::def
+    al_07_01_def_2["озн.: Означення 2"]:::def
+    al_07_01_thm_1["теорема: Теорема 1"]:::thm
+    al_07_01_thm_2["теорема: Теорема 2"]:::thm
+    al_07_01_thm_3["теорема: Теорема 3"]:::thm
+    al_07_01_def_parallel["озн.: Паралельні й мимобіжні площини"]:::def
+    al_07_01_def_barycentric["озн.: Барицентрична комбінація"]:::def
+    al_07_01_thm_4["теорема: Теорема 4"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -3359,6 +3369,22 @@ flowchart TB
   al_06_05_thm_4 --> al_06_05_thm_5
   al_06_05_prop_5 --> al_06_05_thm_5
   al_06_05_prop_3_4 --> al_06_05_thm_5
+  al_01_06_def_vector_space --> al_07_01_def_1
+  an_03_01_def_affine --> al_07_01_def_1
+  al_07_01_def_1 --> al_07_01_def_2
+  al_01_06_def_subspace --> al_07_01_def_2
+  an_03_01_def_affine_subspace --> al_07_01_def_2
+  al_07_01_def_2 --> al_07_01_thm_1
+  al_02_02_thm_extend --> al_07_01_thm_1
+  al_02_01_thm_structure --> al_07_01_thm_2
+  al_05_03_thm_4 --> al_07_01_thm_2
+  al_07_01_def_2 --> al_07_01_thm_3
+  al_05_01_def_sum --> al_07_01_thm_3
+  al_07_01_thm_3 --> al_07_01_def_parallel
+  al_07_01_def_1 --> al_07_01_def_barycentric
+  an_03_01_def_barycenter --> al_07_01_def_barycentric
+  al_07_01_def_2 --> al_07_01_thm_4
+  al_07_01_def_barycentric --> al_07_01_thm_4
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -3764,13 +3790,13 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]], [[an.03.01 Affine spaces#^def-convex\|Опукла множина]], [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-first-kind\|Розрив першого роду, коливання, стрибок]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]] |
-| [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[an.03.01 Affine spaces#^thm-affine-normed\|Теорема 1]] |
+| [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]], [[an.03.01 Affine spaces#^def-convex\|Опукла множина]], [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-first-kind\|Розрив першого роду, коливання, стрибок]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]], [[al.07.01 Affine spaces#^def-1\|Означення 1]] |
+| [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[an.03.01 Affine spaces#^thm-affine-normed\|Теорема 1]], [[al.07.01 Affine spaces#^def-2\|Означення 2]] |
 | [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[an.03.01 Affine spaces#^thm-hyperplane\|Теорема 2]], [[an.03.03 Derivative of a map between affine spaces#^thm-affine-deriv\|Теорема 8₂]], [[al.04.02 Groups in geometry and physics#^def-affine-group\|Повна афінна група]] |
 | [[an.03.01 Affine spaces#^thm-affine-normed\|Теорема 1]] | теорема | [[an.02.11 Complete metric spaces#^def-complete\|Повний метричний простір]], [[an.02.03 Continuous maps. Homeomorphisms#^def-homeomorphism\|Гомеоморфізм]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-bounded\|Теорема 47]], [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[an.02.11 Complete metric spaces#^thm-complete-closed\|Теорема 42]] | — |
 | [[an.03.01 Affine spaces#^thm-hyperplane\|Теорема 2]] | теорема | [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-bounded\|Теорема 47]], [[an.02.02 Open and closed sets. Neighbourhoods, interior, boundary, closure, density#^def-dense-separable\|Щільна множина, сепарабельний простір]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-closed\|Теорема 8]] | [[an.03.01 Affine spaces#^thm-onb\|Теорема 2₅]] |
 | [[an.03.01 Affine spaces#^def-convex\|Опукла множина]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[an.03.01 Affine spaces#^prop-convex-barycenter\|Опуклість через барицентри]], [[an.03.02 Real functions of a real variable. One-sided continuity#^def-convex-function\|Опукла функція]], [[an.03.05 Mean value inequality#^cor-lipschitz\|Наслідок 2]] |
-| [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[an.03.01 Affine spaces#^prop-convex-barycenter\|Опуклість через барицентри]], [[an.04.04 Lebesgue convergence theorem. The space L1#^cor-46-4\|Наслідок 4]] |
+| [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[an.03.01 Affine spaces#^prop-convex-barycenter\|Опуклість через барицентри]], [[an.04.04 Lebesgue convergence theorem. The space L1#^cor-46-4\|Наслідок 4]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] |
 | [[an.03.01 Affine spaces#^prop-convex-barycenter\|Опуклість через барицентри]] | твердж. | [[an.03.01 Affine spaces#^def-convex\|Опукла множина]], [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]] | — |
 | [[an.03.01 Affine spaces#^def-euclidean\|Евклідів скалярний добуток]] | озн. | [[an.02.13 Normed vector spaces and Banach spaces#^def-bilinear\|Білінійне відображення]] | [[an.03.01 Affine spaces#^thm-cauchy-schwarz\|Теорема 2₂]], [[an.03.01 Affine spaces#^def-hermitian\|Напівлінійність, півторалінійність, ермітів добуток]] |
 | [[an.03.01 Affine spaces#^thm-cauchy-schwarz\|Теорема 2₂]] | теорема | [[an.03.01 Affine spaces#^def-euclidean\|Евклідів скалярний добуток]], [[an.02.01 Metric spaces. Elementary examples#^thm-cauchy-schwarz\|Нерівність Коші — Буняковського — Шварца]] | [[an.03.01 Affine spaces#^thm-hermitian-cs\|Теорема 2₃]] |
@@ -4265,9 +4291,9 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.03 The dual space#^def-linear-function\|Означення 1]] |
+| [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.03 The dual space#^def-linear-function\|Означення 1]], [[al.07.01 Affine spaces#^def-1\|Означення 1]] |
 | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] | твердж. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
-| [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.05.01 Subspaces#^def-sum\|Означення 2]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.05.03 The dual space#^def-dual\|Означення 2]], [[al.05.03 The dual space#^def-annihilator\|Означення 3]] |
+| [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.05.01 Subspaces#^def-sum\|Означення 2]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.05.03 The dual space#^def-dual\|Означення 2]], [[al.05.03 The dual space#^def-annihilator\|Означення 3]], [[al.07.01 Affine spaces#^def-2\|Означення 2]] |
 | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | озн. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.03 The dual space#^thm-1\|Теорема 1]] |
 | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.05.03 The dual space#^prop-coefficients\|Формула]] |
 | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | теорема | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.03 The dual space#^prop-coefficients\|Формула]] |
@@ -4304,7 +4330,7 @@ flowchart TB
 | [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | озн. | [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] |
 | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | теорема | [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.01 Systems of linear equations#^def-triangular\|Означення 3 і термінологія]] | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]], [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] |
 | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]] | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] |
-| [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] | теорема | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]] |
+| [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] | теорема | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.07.01 Affine spaces#^thm-2\|Теорема 2]] |
 | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]] | теорема | [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.02.01 Systems of linear equations#^def-elementary\|Означення 1, 1′]] | [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] |
 
 ## [[al.02.02 Basis and dimension of a vector space\|al.02.02 Базис і розмірність векторного простору]]
@@ -4320,7 +4346,7 @@ flowchart TB
 | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | — |
 | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] |
 | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]] |
-| [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.05.03 The dual space#^thm-2\|Теорема 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] |
+| [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.05.03 The dual space#^thm-2\|Теорема 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]], [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]] | теорема | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | [[al.05.05 Euclidean space#^thm-6\|Означення 6 і теорема 6]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] |
@@ -4567,7 +4593,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] |
-| [[al.05.01 Subspaces#^def-sum\|Означення 2]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] |
+| [[al.05.01 Subspaces#^def-sum\|Означення 2]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]], [[al.07.01 Affine spaces#^thm-3\|Теорема 3]] |
 | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | теорема | [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] |
 | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | теорема | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | — |
 | [[al.05.01 Subspaces#^def-independent\|Означення 3]] | озн. | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] |
@@ -4603,7 +4629,7 @@ flowchart TB
 | [[al.05.03 The dual space#^def-annihilator\|Означення 3]] | озн. | [[al.05.03 The dual space#^def-dual\|Означення 2]], [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] |
 | [[al.05.03 The dual space#^thm-2\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.03 The dual space#^prop-coefficients\|Формула]] | [[al.05.03 The dual space#^thm-3\|Теорема 3]], [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]], [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]] |
 | [[al.05.03 The dual space#^thm-3\|Теорема 3]] | теорема | [[al.05.03 The dual space#^thm-2\|Теорема 2]], [[al.05.03 The dual space#^thm-1\|Теорема 1]] | [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] |
-| [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] | теорема | [[al.05.03 The dual space#^thm-3\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.05.03 The dual space#^def-annihilator\|Означення 3]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] | — |
+| [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] | теорема | [[al.05.03 The dual space#^thm-3\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.05.03 The dual space#^def-annihilator\|Означення 3]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] | [[al.07.01 Affine spaces#^thm-2\|Теорема 2]] |
 
 ## [[al.05.04 Bilinear and quadratic functions\|al.05.04 Білінійні й квадратичні функції]]
 
@@ -4740,3 +4766,16 @@ flowchart TB
 | [[al.06.05 Functions of a linear operator#^thm-3\|Теорема 3]] | теорема | [[al.06.05 Functions of a linear operator#^prop-1\|Пропозиція 1]], [[al.06.05 Functions of a linear operator#^thm-2\|Теорема 2]], [[al.06.05 Functions of a linear operator#^thm-1\|Теорема 1 і наслідки 1–3]] | — |
 | [[al.06.05 Functions of a linear operator#^thm-4\|Теорема 4 і група]] | теорема | [[al.06.05 Functions of a linear operator#^prop-3-4\|Означення 3, пропозиції 3–4]], [[al.06.05 Functions of a linear operator#^thm-2\|Теорема 2]] | [[al.06.05 Functions of a linear operator#^thm-5\|Теорема 5]] |
 | [[al.06.05 Functions of a linear operator#^thm-5\|Теорема 5]] | теорема | [[al.06.05 Functions of a linear operator#^thm-4\|Теорема 4 і група]], [[al.06.05 Functions of a linear operator#^prop-5\|Означення 4 і пропозиція 5]], [[al.06.05 Functions of a linear operator#^prop-3-4\|Означення 3, пропозиції 3–4]] | — |
+
+## [[al.07.01 Affine spaces\|al.07.01 Афінні простори]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.07.01 Affine spaces#^def-1\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] |
+| [[al.07.01 Affine spaces#^def-2\|Означення 2]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]] | [[al.07.01 Affine spaces#^thm-1\|Теорема 1]], [[al.07.01 Affine spaces#^thm-3\|Теорема 3]], [[al.07.01 Affine spaces#^thm-4\|Теорема 4]] |
+| [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | — |
+| [[al.07.01 Affine spaces#^thm-2\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] | — |
+| [[al.07.01 Affine spaces#^thm-3\|Теорема 3]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.07.01 Affine spaces#^def-parallel\|Паралельні й мимобіжні площини]] |
+| [[al.07.01 Affine spaces#^def-parallel\|Паралельні й мимобіжні площини]] | озн. | [[al.07.01 Affine spaces#^thm-3\|Теорема 3]] | — |
+| [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]] | [[al.07.01 Affine spaces#^thm-4\|Теорема 4]] |
+| [[al.07.01 Affine spaces#^thm-4\|Теорема 4]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | — |

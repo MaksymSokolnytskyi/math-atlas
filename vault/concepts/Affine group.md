@@ -28,4 +28,4 @@ aliases: [Афінна група, афінна група, повна афін�
 
 ## Пов'язане
 
-- [[Group]] · [[Subgroup]] · [[Equivalence relation]]
+- [[Affine space]] · [[Group]] · [[Subgroup]] · [[Equivalence relation]]

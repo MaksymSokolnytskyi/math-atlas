@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 365 з 365 пунктів.**
+**Відкрито 369 з 369 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -93,6 +93,7 @@ tags: [moc, generated]
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#Перевірка\|§06.03]] | чернетка | 4 / 4 | с. 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258 |
 | [[al.06.04 Jordan normal form#Перевірка\|§06.04]] | чернетка | 4 / 4 | с. 258, 259, 260, 261, 262, 263, 264, 265 |
 | [[al.06.05 Functions of a linear operator#Перевірка\|§06.05]] | чернетка | 4 / 4 | с. 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276 |
+| [[al.07.01 Affine spaces#Перевірка\|§07.01]] | чернетка | 4 / 4 | с. 277, 278, 279, 280, 281, 282, 283 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -856,3 +857,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.06.05 Functions of a linear operator#^proof-lemma-1|лема 1]], [[al.06.05 Functions of a linear operator#^proof-1|теорема 1 і наслідки]], [[al.06.05 Functions of a linear operator#^proof-prop-1|пропозиція 1]], [[al.06.05 Functions of a linear operator#^proof-prop-2|пропозиція 2]], [[al.06.05 Functions of a linear operator#^proof-prop-5|пропозиція 5]], [[al.06.05 Functions of a linear operator#^proof-2|теорема 2]], [[al.06.05 Functions of a linear operator#^proof-3|теорема 3]], [[al.06.05 Functions of a linear operator#^proof-5|теорема 5]].
 - ☐ Прогалина: [[al.06.05 Functions of a linear operator#^gap-cayley-hamilton|Гамільтон — Келі без розкладу]].
 - ☐ Наші доповнення: таблиця контрприкладів, спектральний радіус, БКГ-оцінка, вправи 1–4, задачі 5–8.
+
+## §07.01 Афінні простори
+
+Сторінки скану: с. 277, 278, 279, 280, 281, 282, 283 · `uv run mathkit review al.07.01 --render`
+
+- ☐ Звірка: [[al.07.01 Affine spaces#^verify-p277|с. 277–283]], [[al.07.01 Affine spaces#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.07.01 Affine spaces#^proof-1|теорема 1]], [[al.07.01 Affine spaces#^proof-2|теорема 2]], [[al.07.01 Affine spaces#^proof-3|теорема 3]], [[al.07.01 Affine spaces#^proof-4|теорема 4]].
+- ☐ Прогалини: [[al.07.01 Affine spaces#^gap-f2|поле $\mathbb F_2$]], [[al.07.01 Affine spaces#^gap-ceva|«⇔» у теоремі Чеви]].
+- ☐ Наші доповнення: таблиця контрприкладів, критерій над $\mathbb F_2$, задачі 7–10.
