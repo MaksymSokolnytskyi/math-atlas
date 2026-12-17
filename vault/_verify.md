@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 274 з 274 пунктів.**
+**Відкрито 281 з 281 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -47,7 +47,7 @@ tags: [moc, generated]
 | [[an.03.10 Constrained extrema#Перевірка\|§03.10]] | чернетка | 4 / 4 | с. 360, 364, 368 |
 | [[an.03.11 Calculus of variations#Перевірка\|§03.11]] | чернетка | 3 / 3 | с. 384, 393, 399, 413 |
 | [[an.04.01 Riemann integral on the line#Перевірка\|§04.01]] | чернетка | 3 / 3 | с. 425, 426, 436, 437, 438 |
-| [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | читаю | 10 / 10 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476 |
+| [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | чернетка | 13 / 13 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -75,6 +75,7 @@ tags: [moc, generated]
 | [[al.04.02 Groups in geometry and physics#Перевірка\|§04.02]] | чернетка | 4 / 4 | с. 162, 163, 164, 165, 166 |
 | [[al.04.03 Cyclic groups#Перевірка\|§04.03]] | чернетка | 4 / 4 | с. 166, 167, 168, 169, 170, 171, 172, 173 |
 | [[al.04.04 Generating sets#Перевірка\|§04.04]] | чернетка | 4 / 4 | с. 173, 174, 175 |
+| [[al.04.05 Partition into cosets#Перевірка\|§04.05]] | чернетка | 4 / 4 | с. 175, 176, 177, 178, 179, 180, 181, 182, 183 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -415,7 +416,7 @@ tags: [moc, generated]
 
 ## §04.02 Міри Радона на локально компактному просторі
 
-Сторінки скану: с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476 · `uv run mathkit review an.04.02 --render`
+Сторінки скану: с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489 · `uv run mathkit review an.04.02 --render`
 
 - ☐ Звірка зі сканом: [[an.04.02 Radon measures on a locally compact space#^verify-p440-def|(1)–(4)]], [[an.04.02 Radon measures on a locally compact space#^verify-p441-norms|(5)–(17)]], [[an.04.02 Radon measures on a locally compact space#^verify-p447-locally-compact|означення на локально компактному X, (18)–(19)]], [[an.04.02 Radon measures on a locally compact space#^verify-p450-physics|(20)–(21)]], [[an.04.02 Radon measures on a locally compact space#^verify-p451-vector|векторні міри й поле скалярів]], [[an.04.02 Radon measures on a locally compact space#^verify-terms-radon|терміни]].
 - ☐ Доведення: [[an.04.02 Radon measures on a locally compact space#^proof-atomic|(7)]], [[an.04.02 Radon measures on a locally compact space#^proof-norm-sum|(16)]].
@@ -426,7 +427,10 @@ tags: [moc, generated]
 - ☐ Частина 3, звірка: [[an.04.02 Radon measures on a locally compact space#^verify-p465-support|носій, (27)–(32₇)]], [[an.04.02 Radon measures on a locally compact space#^verify-p473-extension|(33)–(33₅)]].
 - ☐ Частина 3, доведення: [[an.04.02 Radon measures on a locally compact space#^proof-local-zero|теорема 13]], [[an.04.02 Radon measures on a locally compact space#^proof-support-values|теорема 13₂]], [[an.04.02 Radon measures on a locally compact space#^cor-finite-support|скінченний носій]], [[an.04.02 Radon measures on a locally compact space#^proof-atomic-support|приклад 1]], [[an.04.02 Radon measures on a locally compact space#^ex-density-support|приклади 2–3]], [[an.04.02 Radon measures on a locally compact space#^proof-extension|теорема 16]], [[an.04.02 Radon measures on a locally compact space#^proof-gluing-measures|теорема 17]].
 - ☐ Частина 3, прогалини: [[an.04.02 Radon measures on a locally compact space#^gap-dense-atoms|носій-відрізок]], [[an.04.02 Radon measures on a locally compact space#^gap-extension|оцінка (33₂)]].
-- ☐ Наші доповнення: вправи 1–10, задачі 1–7, застосування.
+- ☐ Частина 4, звірка: [[an.04.02 Radon measures on a locally compact space#^verify-p476-lattice|(34)–(42₂), теорема 18, контрприклад с. 489]].
+- ☐ Частина 4, доведення: [[an.04.02 Radon measures on a locally compact space#^proof-real-parts|дійсні частини]], [[an.04.02 Radon measures on a locally compact space#^proof-positive-estimates|(39₂), (39₇)]], [[an.04.02 Radon measures on a locally compact space#^proof-lattice-calculus|решітки]], [[an.04.02 Radon measures on a locally compact space#^proof-lattice-plus|існування μ⁺]], [[an.04.02 Radon measures on a locally compact space#^proof-lattice-complete|норми й повнота]], [[an.04.02 Radon measures on a locally compact space#^thm-majorant|міра без мажоранти]].
+- ☐ Частина 4, прогалини: [[an.04.02 Radon measures on a locally compact space#^gap-total-variation|повна варіація як найменша мажоранта]].
+- ☐ Наші доповнення: вправи 1–13, задачі 1–9, застосування.
 
 ## §01.01 Вступ
 
@@ -657,3 +661,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.04.04 Generating sets#^proof-generated|⟨S⟩ — найменша підгрупа]], [[al.04.04 Generating sets#^proof-dihedral-gen|приклад 1]], [[al.04.04 Generating sets#^proof-transpositions|теорема 1]], [[al.04.04 Generating sets#^proof-elementary|теорема 2]].
 - ☐ Прогалини: [[al.04.04 Generating sets#^gap-transpositions|ліве/праве множення, мінімум n − c(σ)]], [[al.04.04 Generating sets#^gap-elementary|чому невироджена зводиться до E; трансвекції для SLₙ]].
 - ☐ Наші доповнення: вправи 4–5, задачі 1–3, застосування.
+
+## §04.05 Розбиття на суміжні класи
+
+Сторінки скану: с. 175, 176, 177, 178, 179, 180, 181, 182, 183 · `uv run mathkit review al.04.05 --render`
+
+- ☐ Звірка зі сканом: [[al.04.05 Partition into cosets#^verify-p175-cosets|(13)–(14), приклади 1–5]], [[al.04.05 Partition into cosets#^verify-p177-lagrange|теорема 1, наслідки, приклад 6]], [[al.04.05 Partition into cosets#^verify-p178-orbits|орбіти, (15), приклади 7–11]], [[al.04.05 Partition into cosets#^verify-p181-normal|(16)–(17), теорема 3, приклади 12–16]], [[al.04.05 Partition into cosets#^verify-terms-cosets|терміни]].
+- ☐ Доведення: [[al.04.05 Partition into cosets#^proof-coset|(13) — еквівалентність]], [[al.04.05 Partition into cosets#^proof-lagrange|Лагранж]], [[al.04.05 Partition into cosets#^proof-cor-lagrange|наслідки]], [[al.04.05 Partition into cosets#^proof-orbit-stabilizer|теорема 2]], [[al.04.05 Partition into cosets#^proof-normal|теорема 3]].
+- ☐ Прогалини: [[al.04.05 Partition into cosets#^gap-left-right|ліві/праві]], [[al.04.05 Partition into cosets#^gap-lagrange-converse|обернене до Лагранжа]], [[al.04.05 Partition into cosets#^gap-cube|симетрії куба й вершини]], [[al.04.05 Partition into cosets#^gap-normal|квантори в теоремі 3]].
+- ☐ Наші доповнення: вправи 1–7, задачі 1–3, застосування.

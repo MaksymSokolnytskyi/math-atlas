@@ -25,10 +25,12 @@ tags: [moc, generated]
 | [[Partial order\|Відношення порядку (частковий порядок)]] | *Partial order* | Отношение порядка | Relation d'ordre | def |
 | [[Map\|Відображення]] | *Map* | Отображение | Application | def |
 | [[Homeomorphism\|Гомеоморфізм]] | *Homeomorphism* | Гомеоморфизм | Homéomorphisme | def |
+| [[Group homomorphism\|Гомоморфізм груп]] | *Group homomorphism* | Гомоморфизм групп | Morphisme de groupes | def |
 | [[Group\|Група]] | *Group* | Группа | Groupe | def |
 | [[Cartesian product\|Декартів добуток]] | *Cartesian product* | Произведение множеств | Produit cartésien | def |
 | [[Differentiable manifold\|Диференційовний многовид]] | *Differentiable manifold* | Дифференцируемое многообразие | Variété différentiable | def |
 | [[Zero divisor\|Дільник нуля]] | *Zero divisor* | Делитель нуля | Diviseur de zéro | def |
+| [[Group action\|Дія групи]] | *Group action* | Действие группы | Action de groupe | def |
 | [[Equivalent norms\|Еквівалентні норми]] | *Equivalent norms* | Эквивалентные нормы | Normes équivalentes | thm |
 | [[De Morgan laws\|Закони де Моргана]] | *De Morgan laws* | Законы де Моргана | Lois de De Morgan | thm |
 | [[Closure and interior\|Замикання і внутрішність]] | *Closure and interior* | Замыкание и внутренность | Adhérence et intérieur | def |

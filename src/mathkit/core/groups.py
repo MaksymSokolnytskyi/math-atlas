@@ -1,7 +1,8 @@
 """Скінченні групи: перестановки (фактогрупи, Шварц гл. I §3) і абелеві групи ℤ/n, (ℤ/n)*, ℤ², ℝ
 (Вінберг гл. 1 §2); групи перетворень, підгрупи, O₂, Dₙ (гл. 4 §1);
 рівність фігур і транзитивність (гл. 4 §2); порядки, цикли, циклічні групи (гл. 4 §3);
-системи твірних, граф Келі, SL₂(ℤ) = ⟨S, T⟩ (гл. 4 §4).
+системи твірних, граф Келі, SL₂(ℤ) = ⟨S, T⟩ (гл. 4 §4); суміжні класи, Лагранж, орбіти й
+стабілізатори, нормальні підгрупи й фактогрупи, лема Бернсайда, синдромне декодування (гл. 4 §5).
 
 Перестановка {0,…,n−1} — кортеж p, де p[i] — образ i. Добуток — композиція: (p·q)(i) = p(q(i)),
 тобто спершу q, потім p, як і g∘f у §2.
@@ -12,6 +13,7 @@ from __future__ import annotations
 import itertools
 import math
 from collections.abc import Hashable, Iterable, Sequence
+from fractions import Fraction
 
 import numpy as np
 
@@ -589,3 +591,167 @@ def eval_sl2_word(word: Sequence[tuple[str, int]]):
     for sym, k in word:
         out = mat2_mul(out, mat2_pow(SL2_S if sym == "S" else SL2_T, k))
     return out
+
+
+# ── гл. 4 §5: суміжні класи, Лагранж, орбіти, нормальні підгрупи ─────────────
+
+
+def cosets(g: Iterable[Hashable], h: Iterable[Hashable], op, side: str = "left") -> list[frozenset]:
+    """Розбиття G на ліві (gH, умова (13) g₁⁻¹g₂ ∈ H) або праві (Hg, умова (14)) суміжні класи."""
+    hs = list(h)
+    out: list[frozenset] = []
+    seen: set = set()
+    for x in g:
+        if x in seen:
+            continue
+        c = frozenset(op(x, a) for a in hs) if side == "left" else frozenset(op(a, x) for a in hs)
+        out.append(c)
+        seen |= c
+    return out
+
+
+def index(g: Iterable[Hashable], h: Iterable[Hashable]) -> int:
+    """|G : H| = |G| / |H| для скінченної G (теорема Лагранжа)."""
+    return len(set(g)) // len(set(h))
+
+
+def is_normal_op(h: Iterable[Hashable], g: Iterable[Hashable], op, inverse) -> bool:
+    """(17): g H g⁻¹ = H для всіх g ∈ G."""
+    hs = set(h)
+    return all(op(op(a, x), inverse(a)) in hs for a in g for x in hs)
+
+
+def quotient_table(g: Sequence[Hashable], h: Iterable[Hashable], op) -> dict | None:
+    """Таблиця множення в G/H: (g₁H)(g₂H) = g₁g₂H, або None, якщо вона некоректна
+    (результат залежить від представників — теорема 3)."""
+    cl = cosets(g, h, op)
+    where = {x: i for i, c in enumerate(cl) for x in c}
+    table: dict[tuple[int, int], int] = {}
+    for x in g:
+        for y in g:
+            key, val = (where[x], where[y]), where[op(x, y)]
+            if table.setdefault(key, val) != val:
+                return None
+    return table
+
+
+def orbit(x: Hashable, gens_or_group: Iterable, act) -> frozenset:
+    """Орбіта Gx: замикання {x} щодо дій act(g, ·) елементів (твірних) групи."""
+    gs = list(gens_or_group)
+    seen, frontier = {x}, [x]
+    while frontier:
+        y = frontier.pop()
+        for g in gs:
+            z = act(g, y)
+            if z not in seen:
+                seen.add(z)
+                frontier.append(z)
+    return frozenset(seen)
+
+
+def stabilizer(x: Hashable, group: Iterable, act) -> list:
+    """G_x = {g ∈ G : gx = x}."""
+    return [g for g in group if act(g, x) == x]
+
+
+def act_perm(p: Perm, i: int) -> int:
+    return p[i]
+
+
+def burnside_count(group: Sequence, points: Sequence, act) -> Fraction:
+    """Лема Бернсайда: кількість орбіт = (1/|G|) Σ_g |Fix(g)|."""
+    fixed = sum(sum(1 for x in points if act(g, x) == x) for g in group)
+    return Fraction(fixed, len(group))
+
+
+def colourings(n: int, k: int) -> list[tuple[int, ...]]:
+    return list(itertools.product(range(k), repeat=n))
+
+
+def act_on_colouring(p: Perm, c: tuple[int, ...]) -> tuple[int, ...]:
+    """(σc)(i) = c(σ⁻¹(i)): фарба вершини i переїжджає у вершину σ(i)."""
+    out = [0] * len(c)
+    for i, ci in enumerate(c):
+        out[p[i]] = ci
+    return tuple(out)
+
+
+def orbit_representatives(group: Sequence[Perm], items: Iterable[tuple]) -> list[tuple]:
+    """Канонічні (лексикографічно найменші) представники орбіт."""
+    reps: set[tuple] = set()
+    for c in items:
+        reps.add(min(act_on_colouring(g, c) for g in group))
+    return sorted(reps)
+
+
+def cube_group(rotations_only: bool = False) -> list[np.ndarray]:
+    """Група симетрій куба [−1, 1]³: усі 3×3 матриці підстановок зі знаками (48), або
+    лише з det = 1 (24 обертання)."""
+    out = []
+    for perm in itertools.permutations(range(3)):
+        for signs in itertools.product((1, -1), repeat=3):
+            m = np.zeros((3, 3), dtype=int)
+            for i, (j, sg) in enumerate(zip(perm, signs, strict=True)):
+                m[i, j] = sg
+            if rotations_only and round(np.linalg.det(m)) != 1:
+                continue
+            out.append(m)
+    return out
+
+
+def cube_cells() -> dict[str, list[frozenset]]:
+    """Вершини, ребра, грані куба [−1, 1]³ як множини вершин."""
+    verts = [tuple(v) for v in itertools.product((-1, 1), repeat=3)]
+    edges = [
+        frozenset((u, v))
+        for u, v in itertools.combinations(verts, 2)
+        if sum(a != b for a, b in zip(u, v, strict=True)) == 1
+    ]
+    faces = [frozenset(v for v in verts if v[i] == s) for i in range(3) for s in (-1, 1)]
+    return {"vertices": [frozenset([v]) for v in verts], "edges": edges, "faces": faces}
+
+
+def act_matrix_on_cell(m: np.ndarray, cell: frozenset) -> frozenset:
+    return frozenset(tuple(int(t) for t in m @ np.array(v)) for v in cell)
+
+
+def matrix_key(m: np.ndarray) -> tuple:
+    return tuple(int(t) for t in np.asarray(m).ravel())
+
+
+# ── задачі: RSA і синдромне декодування ─────────────────────────────────
+
+
+def rsa_keys(p: int, q: int, e: int) -> tuple[int, int, int]:
+    """(n, e, d): n = pq, d = e⁻¹ mod φ(n)."""
+    n, phi = p * q, (p - 1) * (q - 1)
+    if math.gcd(e, phi) != 1:
+        raise ValueError("e не взаємно просте з φ(n)")
+    return n, e, pow(e, -1, phi)
+
+
+HAMMING_H = np.array(
+    [[1, 0, 1, 0, 1, 0, 1], [0, 1, 1, 0, 0, 1, 1], [0, 0, 0, 1, 1, 1, 1]], dtype=int
+)  # стовпець j — двійковий запис j + 1
+
+
+def hamming_code() -> list[tuple[int, ...]]:
+    """Код Геммінга [7, 4]: ядро H над 𝔽₂ — підгрупа порядку 16 у (𝔽₂⁷, +)."""
+    return [
+        v for v in itertools.product((0, 1), repeat=7) if not (HAMMING_H @ np.array(v) % 2).any()
+    ]
+
+
+def syndrome(v: Sequence[int]) -> tuple[int, ...]:
+    """Синдром Hv: однаковий на суміжному класі v + C (це гомоморфізм з ядром C)."""
+    return tuple(int(t) for t in HAMMING_H @ np.array(v) % 2)
+
+
+def syndrome_decode(v: Sequence[int]) -> tuple[int, ...]:
+    """Віднімаємо лідера класу: для Геммінга синдром — двійковий номер позиції помилки."""
+    s = syndrome(v)
+    pos = s[0] + 2 * s[1] + 4 * s[2]
+    w = list(v)
+    if pos:
+        w[pos - 1] ^= 1
+    return tuple(w)

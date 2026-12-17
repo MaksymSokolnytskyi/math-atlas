@@ -60,3 +60,4 @@ import MathAtlas.Algebra.Ch04.Groups
 import MathAtlas.Algebra.Ch04.GeometryPhysics
 import MathAtlas.Algebra.Ch04.CyclicGroups
 import MathAtlas.Algebra.Ch04.Generators
+import MathAtlas.Algebra.Ch04.Cosets

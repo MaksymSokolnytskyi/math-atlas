@@ -67,7 +67,7 @@ chapters:
       - {n: 2, slug: groups-geometry-physics, uk: "Групи в геометрії й фізиці", en: "Groups in geometry and physics", src: ["vinberg:4.2"], status: drafted}
       - {n: 3, slug: cyclic-groups, uk: "Циклічні групи", en: "Cyclic groups", src: ["vinberg:4.3"], status: drafted}
       - {n: 4, slug: generators, uk: "Системи твірних", en: "Generating sets", src: ["vinberg:4.4"], status: drafted}
-      - {n: 5, slug: cosets, uk: "Розбиття на суміжні класи", en: "Partition into cosets", src: ["vinberg:4.5"], status: todo}
+      - {n: 5, slug: cosets, uk: "Розбиття на суміжні класи", en: "Partition into cosets", src: ["vinberg:4.5"], status: drafted}
       - {n: 6, slug: homomorphisms, uk: "Гомоморфізми", en: "Homomorphisms", src: ["vinberg:4.6"], status: todo}
 
   - n: 5
