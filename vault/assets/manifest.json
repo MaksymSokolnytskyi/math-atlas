@@ -5151,6 +5151,118 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.07.05-center": {
+    "file": "al.07.05-center.svg",
+    "node": "al.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "628413846ec4a290",
+    "source": "src/mathkit/figures/algebra/al_07_quadrics.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.05-conics": {
+    "file": "al.07.05-conics.svg",
+    "node": "al.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d1cf3567abaa6ef2",
+    "source": "src/mathkit/figures/algebra/al_07_quadrics.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.05-cylinder": {
+    "file": "al.07.05-cylinder.webp",
+    "node": "al.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "177f9317ef07e13e",
+    "source": "src/mathkit/figures/algebra/al_07_quadrics.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.05-f3": {
+    "file": "al.07.05-f3.svg",
+    "node": "al.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "72a4e9c00d635120",
+    "source": "src/mathkit/figures/algebra/al_07_quadrics.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.05-paraboloid": {
+    "file": "al.07.05-paraboloid.svg",
+    "node": "al.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "841b79c68d66a414",
+    "source": "src/mathkit/figures/algebra/al_07_quadrics.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.05-rulings": {
+    "file": "al.07.05-rulings.webp",
+    "node": "al.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5abbc8ffe3be988f",
+    "source": "src/mathkit/figures/algebra/al_07_quadrics.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.05-surfaces": {
+    "file": "al.07.05-surfaces.webp",
+    "node": "al.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "92c4a1b656bdfb13",
+    "source": "src/mathkit/figures/algebra/al_07_quadrics.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.05-transitivity": {
+    "file": "al.07.05-transitivity.webp",
+    "node": "al.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f1bb02fe85c290aa",
+    "source": "src/mathkit/figures/algebra/al_07_quadrics.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

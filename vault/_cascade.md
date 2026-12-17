@@ -1270,6 +1270,27 @@ flowchart TB
     al_07_04_thm_problem_6["теорема: Задача 6 Вінберга"]:::thm
     al_07_04_thm_problem_7["теорема: Задача 7 Вінберга"]:::thm
   end
+  subgraph al_07_05["al.07.05 Квадрики"]
+    al_07_05_def_1["озн.: Означення 1"]:::def
+    al_07_05_lem_1["теорема: Лема 1"]:::thm
+    al_07_05_def_2["озн.: Означення 2"]:::def
+    al_07_05_def_3["озн.: Означення 3"]:::def
+    al_07_05_def_4["озн.: Означення 4"]:::def
+    al_07_05_prop_1["теорема: Пропозиція 1"]:::thm
+    al_07_05_prop_2["теорема: Пропозиція 2"]:::thm
+    al_07_05_prop_3["теорема: Пропозиція 3"]:::thm
+    al_07_05_thm_1["теорема: Теорема 1"]:::thm
+    al_07_05_cor_1["теорема: Наслідки 1–2"]:::thm
+    al_07_05_def_ker["озн.: Ядро афінно-квадратичної функції"]:::def
+    al_07_05_prop_4["теорема: Пропозиція 4"]:::thm
+    al_07_05_prop_5["теорема: Пропозиція 5"]:::thm
+    al_07_05_thm_classification["теорема: Класифікація при"]:::thm
+    al_07_05_thm_2["теорема: Теорема 2"]:::thm
+    al_07_05_thm_problem_1["теорема: Задача 1"]:::thm
+    al_07_05_thm_problem_2["теорема: Задача 2"]:::thm
+    al_07_05_prop_6["теорема: Пропозиція 6"]:::thm
+    al_07_05_cor_prop_6["теорема: Наслідок"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -3700,6 +3721,42 @@ flowchart TB
   al_07_04_def_2 --> al_07_04_def_pseudo
   al_05_04_def_quadratic --> al_07_04_thm_problem_7
   al_07_04_def_pseudo --> al_07_04_thm_problem_7
+  al_07_01_def_1 --> al_07_05_def_1
+  al_05_04_def_quadratic --> al_07_05_def_1
+  al_07_02_def_2 --> al_07_05_def_1
+  al_07_05_def_1 --> al_07_05_lem_1
+  al_07_05_lem_1 --> al_07_05_def_2
+  al_07_01_def_2 --> al_07_05_def_2
+  al_07_05_def_1 --> al_07_05_def_3
+  al_07_05_def_3 --> al_07_05_def_4
+  al_07_05_lem_1 --> al_07_05_prop_1
+  al_03_02_thm_root_count --> al_07_05_prop_1
+  al_07_05_def_4 --> al_07_05_prop_2
+  al_07_05_prop_1 --> al_07_05_prop_2
+  al_07_05_prop_2 --> al_07_05_prop_3
+  al_07_01_thm_4 --> al_07_05_prop_3
+  al_07_05_def_3 --> al_07_05_prop_3
+  al_07_05_prop_3 --> al_07_05_thm_1
+  al_07_05_prop_2 --> al_07_05_thm_1
+  al_03_07_cor_dense --> al_07_05_thm_1
+  al_03_07_prop_domain --> al_07_05_thm_1
+  al_07_05_thm_1 --> al_07_05_cor_1
+  al_05_04_def_quadratic --> al_07_05_def_ker
+  al_07_05_lem_1 --> al_07_05_prop_4
+  al_07_05_def_ker --> al_07_05_prop_4
+  al_07_05_cor_1 --> al_07_05_prop_5
+  al_07_05_prop_4 --> al_07_05_prop_5
+  al_07_02_prop_1 --> al_07_05_prop_5
+  al_05_04_thm_3 --> al_07_05_thm_classification
+  al_07_05_thm_1 --> al_07_05_thm_classification
+  al_07_05_thm_classification --> al_07_05_thm_2
+  al_07_04_def_pseudo --> al_07_05_thm_2
+  al_05_05_thm_projection --> al_07_05_thm_2
+  al_05_04_thm_3 --> al_07_05_thm_2
+  al_07_05_prop_1 --> al_07_05_thm_problem_2
+  al_07_04_def_1 --> al_07_05_prop_6
+  al_07_05_prop_6 --> al_07_05_cor_prop_6
+  al_06_03_thm_1 --> al_07_05_cor_prop_6
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -4797,7 +4854,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]] | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]], [[al.03.03 Fundamental theorem of algebra#^def-alg-closed\|Означення]], [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]] |
-| [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] |
+| [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.07.05 Quadrics#^prop-1\|Пропозиція 1]] |
 | [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | озн. | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]] |
 | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]], [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]], [[al.06.05 Functions of a linear operator#^prop-1\|Пропозиція 1]] |
 | [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] |
@@ -4862,9 +4919,9 @@ flowchart TB
 |---|---|---|---|
 | [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | озн. | — | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] |
 | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] | озн. | [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]] |
-| [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
+| [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]], [[al.07.05 Quadrics#^thm-1\|Теорема 1]] |
 | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
-| [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] | теорема | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]], [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | — |
+| [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] | теорема | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]], [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | [[al.07.05 Quadrics#^thm-1\|Теорема 1]] |
 | [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | озн. | — | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]], [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]] |
 | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] | теорема | [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] |
 | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | теорема | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] |
@@ -5022,14 +5079,14 @@ flowchart TB
 | [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | озн. | [[al.05.03 The dual space#^def-linear-function\|Означення 1]] | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.06 Hermitian spaces#^def-sesq\|Означення 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]] |
 | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | твердж. | [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]], [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]], [[al.05.06 Hermitian spaces#^prop-matrix\|Матриця і заміна базису]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] |
-| [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]], [[al.07.04 Euclidean affine spaces#^thm-problem-7\|Задача 7 Вінберга]] |
+| [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]], [[al.07.04 Euclidean affine spaces#^thm-problem-7\|Задача 7 Вінберга]], [[al.07.05 Quadrics#^def-1\|Означення 1]], [[al.07.05 Quadrics#^def-ker\|Ядро афінно-квадратичної функції]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.07.04 Euclidean affine spaces#^thm-1\|Теорема 1]] |
 | [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] | — |
 | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]] |
 | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]], [[al.05.06 Hermitian spaces#^thm-normal-form\|Нормальний вигляд і закон інерції]] |
 | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] |
-| [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]], [[al.05.06 Hermitian spaces#^thm-normal-form\|Нормальний вигляд і закон інерції]], [[al.07.04 Euclidean affine spaces#^def-pseudo\|Псевдоевклідів простір]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]], [[al.05.06 Hermitian spaces#^thm-normal-form\|Нормальний вигляд і закон інерції]], [[al.07.04 Euclidean affine spaces#^def-pseudo\|Псевдоевклідів простір]], [[al.07.05 Quadrics#^thm-classification\|Класифікація при]], [[al.07.05 Quadrics#^thm-2\|Теорема 2]] |
 | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]] |
 | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] |
 | [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] | теорема | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | — |
@@ -5044,7 +5101,7 @@ flowchart TB
 | [[al.05.05 Euclidean space#^def-angle\|Кут]] | озн. | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]] | — |
 | [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | теорема | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] |
 | [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.05 Euclidean space#^thm-6\|Означення 6 і теорема 6]], [[al.05.06 Hermitian spaces#^def-unitary\|Ортонормований базис, унітарні матриці]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]] |
-| [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]], [[al.07.04 Euclidean affine spaces#^thm-perp\|Відстань до площини]] |
+| [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]], [[al.07.04 Euclidean affine spaces#^thm-perp\|Відстань до площини]], [[al.07.05 Quadrics#^thm-2\|Теорема 2]] |
 | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]] | теорема | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | — |
 | [[al.05.05 Euclidean space#^thm-2\|Теорема 2]] | теорема | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] | [[al.05.05 Euclidean space#^thm-3\|Теорема 3]], [[al.05.05 Euclidean space#^def-volume\|Означення 5]], [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]], [[al.07.04 Euclidean affine spaces#^thm-perp\|Відстань до площини]] |
 | [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]] |
@@ -5102,7 +5159,7 @@ flowchart TB
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-adjoint\|Спряжений оператор]] | озн. | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-hermitian-ops\|Оператори в ермітовому просторі]] |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]] | озн. | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-adjoint\|Спряжений оператор]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-2\|Пропозиція 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-problem-1\|Задача 1 Вінберга]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-4\|Теорема 4]], [[al.07.04 Euclidean affine spaces#^def-2\|Означення 2]] |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-2\|Теорема 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-3\|Теорема 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-problem-1\|Задача 1 Вінберга]] |
-| [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-1\|Наслідок 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-3\|Пропозиція 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-problem-2\|Задача 2 Вінберга]] |
+| [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-1\|Наслідок 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-3\|Пропозиція 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-problem-2\|Задача 2 Вінберга]], [[al.07.05 Quadrics#^cor-prop-6\|Наслідок]] |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-1\|Наслідок 1]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-3\|Пропозиція 3]] |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | — |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-2\|Пропозиція 2]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[an.03.10 Constrained extrema#^thm-lagrange\|Теорема 34]] | — |
@@ -5155,25 +5212,25 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.07.01 Affine spaces#^def-1\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]], [[al.07.02 Affine maps#^def-1\|Означення 1]], [[al.07.04 Euclidean affine spaces#^def-1\|Означення 1]] |
-| [[al.07.01 Affine spaces#^def-2\|Означення 2]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]] | [[al.07.01 Affine spaces#^thm-1\|Теорема 1]], [[al.07.01 Affine spaces#^thm-3\|Теорема 3]], [[al.07.01 Affine spaces#^thm-4\|Теорема 4]] |
+| [[al.07.01 Affine spaces#^def-1\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]], [[al.07.02 Affine maps#^def-1\|Означення 1]], [[al.07.04 Euclidean affine spaces#^def-1\|Означення 1]], [[al.07.05 Quadrics#^def-1\|Означення 1]] |
+| [[al.07.01 Affine spaces#^def-2\|Означення 2]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]] | [[al.07.01 Affine spaces#^thm-1\|Теорема 1]], [[al.07.01 Affine spaces#^thm-3\|Теорема 3]], [[al.07.01 Affine spaces#^thm-4\|Теорема 4]], [[al.07.05 Quadrics#^def-2\|Означення 2]] |
 | [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | [[al.07.02 Affine maps#^thm-1\|Теорема 1]], [[al.07.03 Convex sets#^prop-3\|Пропозиція 3]] |
 | [[al.07.01 Affine spaces#^thm-2\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] | — |
 | [[al.07.01 Affine spaces#^thm-3\|Теорема 3]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.07.01 Affine spaces#^def-parallel\|Паралельні й мимобіжні площини]] |
 | [[al.07.01 Affine spaces#^def-parallel\|Паралельні й мимобіжні площини]] | озн. | [[al.07.01 Affine spaces#^thm-3\|Теорема 3]] | — |
 | [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]] | [[al.07.01 Affine spaces#^thm-4\|Теорема 4]], [[al.07.02 Affine maps#^prop-3\|Пропозиція 3]], [[al.07.02 Affine maps#^prop-4\|Пропозиція 4]], [[al.07.02 Affine maps#^def-ratio\|Просте відношення]], [[al.07.03 Convex sets#^def-1\|Означення 1–3]], [[al.07.03 Convex sets#^def-simplex\|Симплекс]] |
-| [[al.07.01 Affine spaces#^thm-4\|Теорема 4]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | — |
+| [[al.07.01 Affine spaces#^thm-4\|Теорема 4]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | [[al.07.05 Quadrics#^prop-3\|Пропозиція 3]] |
 
 ## [[al.07.02 Affine maps\|al.07.02 Афінні відображення]]
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.07.02 Affine maps#^def-1\|Означення 1]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]] | [[al.07.02 Affine maps#^prop-1\|Пропозиція 1]], [[al.07.02 Affine maps#^def-2\|Означення 2]], [[al.07.02 Affine maps#^prop-5\|Пропозиція 5]], [[al.07.02 Affine maps#^thm-ratio\|Інваріантність простого відношення]], [[al.07.04 Euclidean affine spaces#^def-2\|Означення 2]] |
-| [[al.07.02 Affine maps#^prop-1\|Пропозиція 1]] | теорема | [[al.07.02 Affine maps#^def-1\|Означення 1]] | — |
+| [[al.07.02 Affine maps#^prop-1\|Пропозиція 1]] | теорема | [[al.07.02 Affine maps#^def-1\|Означення 1]] | [[al.07.05 Quadrics#^prop-5\|Пропозиція 5]] |
 | [[al.07.02 Affine maps#^prop-2\|Пропозиція 2]] | теорема | — | [[al.07.02 Affine maps#^cor-prop-2\|Наслідок]], [[al.07.04 Euclidean affine spaces#^def-2\|Означення 2]] |
 | [[al.07.02 Affine maps#^cor-prop-2\|Наслідок]] | теорема | [[al.07.02 Affine maps#^prop-2\|Пропозиція 2]] | — |
 | [[al.07.02 Affine maps#^prop-3\|Пропозиція 3]] | теорема | [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | [[al.07.03 Convex sets#^thm-6\|Теорема 6]] |
-| [[al.07.02 Affine maps#^def-2\|Означення 2]] | озн. | [[al.07.02 Affine maps#^def-1\|Означення 1]] | — |
+| [[al.07.02 Affine maps#^def-2\|Означення 2]] | озн. | [[al.07.02 Affine maps#^def-1\|Означення 1]] | [[al.07.05 Quadrics#^def-1\|Означення 1]] |
 | [[al.07.02 Affine maps#^prop-4\|Пропозиція 4]] | теорема | [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | — |
 | [[al.07.02 Affine maps#^prop-5\|Пропозиція 5]] | теорема | [[al.07.02 Affine maps#^def-1\|Означення 1]], [[al.04.02 Groups in geometry and physics#^prop-conj\|Формула]] | — |
 | [[al.07.02 Affine maps#^thm-1\|Теорема 1]] | теорема | [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] | [[al.07.04 Euclidean affine spaces#^thm-problem-2\|Задача 2 Вінберга]] |
@@ -5208,7 +5265,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.07.04 Euclidean affine spaces#^def-1\|Означення 1]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[an.02.01 Metric spaces. Elementary examples#^def-metric\|Метричний простір]] | — |
+| [[al.07.04 Euclidean affine spaces#^def-1\|Означення 1]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[an.02.01 Metric spaces. Elementary examples#^def-metric\|Метричний простір]] | [[al.07.05 Quadrics#^prop-6\|Пропозиція 6]] |
 | [[al.07.04 Euclidean affine spaces#^thm-perp\|Відстань до площини]] | теорема | [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] | [[al.07.04 Euclidean affine spaces#^thm-problem-1\|Задача 1 Вінберга]] |
 | [[al.07.04 Euclidean affine spaces#^thm-problem-1\|Задача 1 Вінберга]] | теорема | [[al.07.04 Euclidean affine spaces#^thm-perp\|Відстань до площини]] | — |
 | [[al.07.04 Euclidean affine spaces#^def-2\|Означення 2]] | озн. | [[al.07.02 Affine maps#^def-1\|Означення 1]], [[al.07.02 Affine maps#^prop-2\|Пропозиція 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]] | [[al.07.04 Euclidean affine spaces#^thm-1\|Теорема 1]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.07.04 Euclidean affine spaces#^def-pseudo\|Псевдоевклідів простір]] |
@@ -5221,6 +5278,30 @@ flowchart TB
 | [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]] | озн. | [[al.07.04 Euclidean affine spaces#^def-2\|Означення 2]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.07.04 Euclidean affine spaces#^def-3\|Означення 3]] |
 | [[al.07.04 Euclidean affine spaces#^def-3\|Означення 3]] | озн. | [[al.07.03 Convex sets#^def-7\|Означення 7]], [[al.07.03 Convex sets#^def-5\|Означення 5]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]] | — |
 | [[al.07.04 Euclidean affine spaces#^thm-problem-5\|Задача 5 Вінберга]] | теорема | — | — |
-| [[al.07.04 Euclidean affine spaces#^def-pseudo\|Псевдоевклідів простір]] | озн. | [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.07.04 Euclidean affine spaces#^def-2\|Означення 2]] | [[al.07.04 Euclidean affine spaces#^thm-problem-7\|Задача 7 Вінберга]] |
+| [[al.07.04 Euclidean affine spaces#^def-pseudo\|Псевдоевклідів простір]] | озн. | [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.07.04 Euclidean affine spaces#^def-2\|Означення 2]] | [[al.07.04 Euclidean affine spaces#^thm-problem-7\|Задача 7 Вінберга]], [[al.07.05 Quadrics#^thm-2\|Теорема 2]] |
 | [[al.07.04 Euclidean affine spaces#^thm-problem-6\|Задача 6 Вінберга]] | теорема | — | — |
 | [[al.07.04 Euclidean affine spaces#^thm-problem-7\|Задача 7 Вінберга]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.07.04 Euclidean affine spaces#^def-pseudo\|Псевдоевклідів простір]] | — |
+
+## [[al.07.05 Quadrics\|al.07.05 Квадрики]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.07.05 Quadrics#^def-1\|Означення 1]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.07.02 Affine maps#^def-2\|Означення 2]] | [[al.07.05 Quadrics#^lem-1\|Лема 1]], [[al.07.05 Quadrics#^def-3\|Означення 3]] |
+| [[al.07.05 Quadrics#^lem-1\|Лема 1]] | теорема | [[al.07.05 Quadrics#^def-1\|Означення 1]] | [[al.07.05 Quadrics#^def-2\|Означення 2]], [[al.07.05 Quadrics#^prop-1\|Пропозиція 1]], [[al.07.05 Quadrics#^prop-4\|Пропозиція 4]] |
+| [[al.07.05 Quadrics#^def-2\|Означення 2]] | озн. | [[al.07.05 Quadrics#^lem-1\|Лема 1]], [[al.07.01 Affine spaces#^def-2\|Означення 2]] | — |
+| [[al.07.05 Quadrics#^def-3\|Означення 3]] | озн. | [[al.07.05 Quadrics#^def-1\|Означення 1]] | [[al.07.05 Quadrics#^def-4\|Означення 4]], [[al.07.05 Quadrics#^prop-3\|Пропозиція 3]] |
+| [[al.07.05 Quadrics#^def-4\|Означення 4]] | озн. | [[al.07.05 Quadrics#^def-3\|Означення 3]] | [[al.07.05 Quadrics#^prop-2\|Пропозиція 2]] |
+| [[al.07.05 Quadrics#^prop-1\|Пропозиція 1]] | теорема | [[al.07.05 Quadrics#^lem-1\|Лема 1]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | [[al.07.05 Quadrics#^prop-2\|Пропозиція 2]], [[al.07.05 Quadrics#^thm-problem-2\|Задача 2]] |
+| [[al.07.05 Quadrics#^prop-2\|Пропозиція 2]] | теорема | [[al.07.05 Quadrics#^def-4\|Означення 4]], [[al.07.05 Quadrics#^prop-1\|Пропозиція 1]] | [[al.07.05 Quadrics#^prop-3\|Пропозиція 3]], [[al.07.05 Quadrics#^thm-1\|Теорема 1]] |
+| [[al.07.05 Quadrics#^prop-3\|Пропозиція 3]] | теорема | [[al.07.05 Quadrics#^prop-2\|Пропозиція 2]], [[al.07.01 Affine spaces#^thm-4\|Теорема 4]], [[al.07.05 Quadrics#^def-3\|Означення 3]] | [[al.07.05 Quadrics#^thm-1\|Теорема 1]] |
+| [[al.07.05 Quadrics#^thm-1\|Теорема 1]] | теорема | [[al.07.05 Quadrics#^prop-3\|Пропозиція 3]], [[al.07.05 Quadrics#^prop-2\|Пропозиція 2]], [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]], [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | [[al.07.05 Quadrics#^cor-1\|Наслідки 1–2]], [[al.07.05 Quadrics#^thm-classification\|Класифікація при]] |
+| [[al.07.05 Quadrics#^cor-1\|Наслідки 1–2]] | теорема | [[al.07.05 Quadrics#^thm-1\|Теорема 1]] | [[al.07.05 Quadrics#^prop-5\|Пропозиція 5]] |
+| [[al.07.05 Quadrics#^def-ker\|Ядро афінно-квадратичної функції]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | [[al.07.05 Quadrics#^prop-4\|Пропозиція 4]] |
+| [[al.07.05 Quadrics#^prop-4\|Пропозиція 4]] | теорема | [[al.07.05 Quadrics#^lem-1\|Лема 1]], [[al.07.05 Quadrics#^def-ker\|Ядро афінно-квадратичної функції]] | [[al.07.05 Quadrics#^prop-5\|Пропозиція 5]] |
+| [[al.07.05 Quadrics#^prop-5\|Пропозиція 5]] | теорема | [[al.07.05 Quadrics#^cor-1\|Наслідки 1–2]], [[al.07.05 Quadrics#^prop-4\|Пропозиція 4]], [[al.07.02 Affine maps#^prop-1\|Пропозиція 1]] | — |
+| [[al.07.05 Quadrics#^thm-classification\|Класифікація при]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.07.05 Quadrics#^thm-1\|Теорема 1]] | [[al.07.05 Quadrics#^thm-2\|Теорема 2]] |
+| [[al.07.05 Quadrics#^thm-2\|Теорема 2]] | теорема | [[al.07.05 Quadrics#^thm-classification\|Класифікація при]], [[al.07.04 Euclidean affine spaces#^def-pseudo\|Псевдоевклідів простір]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | — |
+| [[al.07.05 Quadrics#^thm-problem-1\|Задача 1]] | теорема | — | — |
+| [[al.07.05 Quadrics#^thm-problem-2\|Задача 2]] | теорема | [[al.07.05 Quadrics#^prop-1\|Пропозиція 1]] | — |
+| [[al.07.05 Quadrics#^prop-6\|Пропозиція 6]] | теорема | [[al.07.04 Euclidean affine spaces#^def-1\|Означення 1]] | [[al.07.05 Quadrics#^cor-prop-6\|Наслідок]] |
+| [[al.07.05 Quadrics#^cor-prop-6\|Наслідок]] | теорема | [[al.07.05 Quadrics#^prop-6\|Пропозиція 6]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]] | — |

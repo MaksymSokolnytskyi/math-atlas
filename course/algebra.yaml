@@ -102,7 +102,7 @@ chapters:
       - {n: 2, slug: affine-maps, uk: "Афінні відображення", en: "Affine maps", src: ["vinberg:7.2"], status: drafted}
       - {n: 3, slug: convex-sets, uk: "Опуклі множини", en: "Convex sets", src: ["vinberg:7.3"], status: drafted}
       - {n: 4, slug: euclidean-affine, uk: "Евклідові афінні простори", en: "Euclidean affine spaces", src: ["vinberg:7.4"], status: drafted}
-      - {n: 5, slug: quadrics, uk: "Квадрики", en: "Quadrics", src: ["vinberg:7.5"], status: todo}
+      - {n: 5, slug: quadrics, uk: "Квадрики", en: "Quadrics", src: ["vinberg:7.5"], status: drafted}
       - {n: 6, slug: projective-spaces, uk: "Проективні простори", en: "Projective spaces", src: ["vinberg:7.6"], status: todo}
 
   - n: 8

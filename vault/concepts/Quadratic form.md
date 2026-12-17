@@ -3,7 +3,7 @@ type: def
 uk: "Квадратична форма"
 ru: "Квадратичная форма"
 fr: "Forme quadratique"
-nodes: [al.05.04, al.05.06, al.06.03]
+nodes: [al.05.04, al.05.06, al.06.03, al.07.05]
 aliases: [Квадратична форма, квадратична функція, білінійна форма, сигнатура, закон інерції, критерій Сильвестра]
 ---
 
@@ -34,4 +34,4 @@ aliases: [Квадратична форма, квадратична функці
 
 ## Пов'язане
 
-- [[Vector space]] · [[Cauchy-Schwarz inequality]] · [[Norm]] · [[Euclidean space]] · [[Spectral theorem]]
+- [[Vector space]] · [[Cauchy-Schwarz inequality]] · [[Norm]] · [[Euclidean space]] · [[Spectral theorem]] · [[Quadric]]
