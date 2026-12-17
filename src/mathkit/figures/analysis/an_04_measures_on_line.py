@@ -1,4 +1,4 @@
-"""Шварц, гл. IV §9 (с. 682–706) — міри Радона на прямій: невизначений інтеграл міри з атомами
+"""Шварц, гл. IV §9 (с. 682–741) — міри Радона на прямій: невизначений інтеграл міри з атомами
 (теорема 83 — неперервність зліва, стрибки = атоми), функція Хевісайда, повна варіація як
 довжина вписаної ламаної (для векторних M — довжина кривої), неперервний зигзаг без обмеженої
 варіації, функція варіації й розклад Жордана (теореми 84₂, 86), суми по дрібних розбиттях
@@ -8,7 +8,10 @@
 спрямлюваного шляху (теорема 88₂).
 Частина 3 (с. 706–720): похідна невизначеного інтеграла й теорема Лебега (теореми 89–90),
 дотична до шляху і хорда ~ дуга (теорема 89₂), послідовні первісні (теорема 91), формула
-Тейлора з інтегральним залишком, інтегрування частинами для мір (теорема 92, рис. 19)."""
+Тейлора з інтегральним залишком, інтегрування частинами для мір (теорема 92, рис. 19).
+Частина 4 (с. 720–741): немонотонна заміна змінної (теорема 93), sin x/x і степені (теорема 97),
+критерій Абеля, спіраль Корню (інтеграли Френеля), головне значення (теорема 100), формула
+Сохоцького — Племеля (теорема 101), задача 11."""
 
 from __future__ import annotations
 
@@ -17,6 +20,7 @@ import math
 
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.animation import FuncAnimation
 from matplotlib.patches import Polygon
 
 from mathkit.core import bounded_variation as B
@@ -749,6 +753,327 @@ def tangent(rng: np.random.Generator) -> plt.Figure:
         title="(40$_7$): chord ~ arc",
         ylim=(0.85, 1.01),
     )
+    _spines(ax)
+    fig.tight_layout()
+    return fig
+
+
+# ── Частина 4 (с. 720–741): заміна змінної, невласні інтеграли, v.p. ───────────────────────
+
+
+@figure(
+    f"{NODE}-change-of-var",
+    node=NODE,
+    caption="Теорема 93 (IV, 9; 67) для немонотонної заміни ξ(t) = sin t на [α, β] = [0, 2π/3]: a = ξ(α) = 0, b = ξ(β) = √3/2. Ліворуч: ξ виходить за [a, b] — до 1 (сіра смуга), тож f має бути визначена на всьому образі ξ([α, β]), а не лише на [a, b] (прогалина у формулюванні). Посередині: ∫_a^b f dx для f(x) = 1 + x². Праворуч: f(ξ(t))ξ′(t) — додатна площа, поки ξ зростає (синя), від'ємна, поки спадає (руда); «зайвий» шматок [b, 1] проходиться двічі в протилежних напрямках і скорочується.",
+)
+def change_of_var(rng: np.random.Generator) -> plt.Figure:
+    fig, axs = plt.subplots(1, 3, figsize=(15.0, 4.6))
+    al, be = 0.0, 2 * math.pi / 3
+    b = math.sin(be)
+
+    def f(x):
+        return 1 + x**2
+
+    ts = np.linspace(al, be, 400)
+    ax = axs[0]
+    ax.axhspan(b, 1.0, color=GREY, alpha=0.35, lw=0)
+    ax.plot(ts, np.sin(ts), color=INK, lw=2.2)
+    ax.axhline(b, color=RUST, lw=1, ls="--")
+    ax.text(0.05, b + 0.02, "$b=\\xi(\\beta)$", color=RUST)
+    ax.text(0.15, 0.925, "image leaves $[a,b]$", fontsize=10)
+    ax.set(xlabel="$t$", ylabel="$x=\\xi(t)$", title="$\\xi(t)=\\sin t$ on $[0,2\\pi/3]$")
+    _spines(ax)
+    ax = axs[1]
+    xs = np.linspace(0, 1, 300)
+    ax.plot(xs, f(xs), color=INK, lw=2)
+    xb = np.linspace(0, b, 200)
+    ax.fill_between(xb, f(xb), color=GREEN, alpha=0.35)
+    ax.axvline(b, color=RUST, lw=1, ls="--")
+    val = b + b**3 / 3
+    ax.set(xlabel="$x$", title=rf"$\int_a^b f\,dx={val:.4f}$", ylim=(0, 2.1))
+    _spines(ax)
+    ax = axs[2]
+    g = f(np.sin(ts)) * np.cos(ts)
+    ax.plot(ts, g, color=INK, lw=2)
+    ax.fill_between(ts, g, where=g >= 0, color=BLUE, alpha=0.35)
+    ax.fill_between(ts, g, where=g < 0, color=RUST, alpha=0.35)
+    ax.axhline(0, color=GREY, lw=0.8)
+    _lhs, rhs = B.change_of_variable(f, np.sin, np.cos, al, be)
+    ax.set(xlabel="$t$", title=rf"$\int_\alpha^\beta f(\xi)\xi'\,dt={float(rhs[0]):.4f}$")
+    _spines(ax)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-improper",
+    node=NODE,
+    caption="Теорема 97 і наслідок 1. Ліворуч: невласний інтеграл ∫_0^{→b′} sin x/x → π/2 (синій), але ∫_0^{b′} |sin x|/x росте як (2/π) ln b′ (рудий): функція не інтегровна за Лебегом, тож писати ∫_{[0,+∞[} sin x/x dx некоректно — лише ∫_{[0,→+∞[} (виноска на с. 726). Праворуч: ∫_ε^1 dx/x^α і ∫_1^R dx/x^α за формулою (76) у логарифмічних осях: біля нуля скінченна границя лише при α < 1, на нескінченності — лише при α > 1; на ]0, +∞[ x^{−α} не інтегровна ні при якому α.",
+)
+def improper(rng: np.random.Generator) -> plt.Figure:
+    fig, axs = plt.subplots(1, 2, figsize=(13.0, 4.8))
+    ax = axs[0]
+    bs = np.geomspace(1, 2000, 400)
+    si = np.array([B.sine_integral(x) for x in bs])
+    ns = np.unique(np.geomspace(1, 600, 40).astype(int))
+    ab = np.array([B.abs_sine_integral(int(n)) for n in ns])
+    ax.semilogx(bs, si, color=BLUE, lw=2, label=r"$\int_0^{b'}\sin x/x\,dx$")
+    ax.semilogx(
+        ns * np.pi, ab, "o-", color=RUST, ms=3, lw=1.5, label=r"$\int_0^{b'}|\sin x|/x\,dx$"
+    )
+    ax.axhline(math.pi / 2, color=BLUE, lw=1, ls="--")
+    ax.text(1.2, math.pi / 2 + 0.1, r"$\pi/2$", color=BLUE)
+    ax.set(xlabel="$b'$", title="conditionally convergent, not Lebesgue")
+    ax.legend(frameon=False, loc="upper left")
+    _spines(ax)
+    ax = axs[1]
+    eps = np.geomspace(1e-8, 1, 200)
+    rr = np.geomspace(1, 1e8, 200)
+    for alpha, col in ((0.5, GREEN), (1.0, GOLD), (2.0, PURPLE)):
+        near = np.array([B.power_integral(alpha, e, 1.0) for e in eps])
+        far = np.array([B.power_integral(alpha, 1.0, r) for r in rr])
+        ax.loglog(
+            1 / eps,
+            near,
+            color=col,
+            lw=2,
+            label=rf"$\alpha={alpha:g}$: $\int_\varepsilon^1$ vs $1/\varepsilon$",
+        )
+        ax.loglog(rr, far, color=col, lw=2, ls="--")
+    ax.set(
+        xlabel=r"$1/\varepsilon$ (solid), $R$ (dashed)",
+        ylabel="partial integral",
+        title=r"$\int dx/x^\alpha$: $\alpha<1$ at $0$, $\alpha>1$ at $\infty$",
+    )
+    ax.legend(frameon=False, fontsize=9, loc="upper left")
+    _spines(ax)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-abel",
+    node=NODE,
+    caption="Критерій Абеля (наслідок теореми 98) для u(x) = 1/(1 + x) і v(x) = sin 2x. Ліворуч: u спадає до 0 (обмежена варіація U(c) = u(c)), а «пелюстки» u·v по [kπ/λ, (k+1)π/λ] мають знаки (−1)ᵏ і спадні площі (виноска 2 на с. 733) — це знакозмінний ряд. Праворуч: частинні інтеграли ∫_c^d e^{iλx}u dx на комплексній площині при зростанні d: крива закручується до границі й не виходить із кола радіуса U(c)·2/λ (оцінка (84)).",
+)
+def abel(rng: np.random.Generator) -> plt.Figure:
+    fig, axs = plt.subplots(1, 2, figsize=(13.0, 4.8), gridspec_kw={"width_ratios": [1.5, 1]})
+    lam = 2.0
+
+    def u(x):
+        return 1 / (1 + x)
+
+    ax = axs[0]
+    xs = np.linspace(0, 6 * np.pi, 1200)
+    y = u(xs) * np.sin(lam * xs)
+    ax.plot(xs, u(xs), color=GREY, lw=1.5, ls="--", label="$u$")
+    ax.plot(xs, y, color=INK, lw=1.5)
+    ax.fill_between(xs, y, where=y >= 0, color=BLUE, alpha=0.35)
+    ax.fill_between(xs, y, where=y < 0, color=RUST, alpha=0.35)
+    blocks = B.alternating_blocks(u, lam, 6)
+    for k, val in enumerate(blocks):
+        xm = (k + 0.5) * np.pi / lam
+        ax.text(xm, -0.07 if val > 0 else 0.03, f"{val:+.2f}", ha="center", fontsize=9)
+    ax.axhline(0, color=GREY, lw=0.8)
+    ax.set(xlabel="$x$", title=r"$u(x)\sin\lambda x$: alternating lobes", xlim=(0, 6 * np.pi))
+    ax.legend(frameon=False)
+    _spines(ax)
+    ax = axs[1]
+    c = 1.0
+    ds = np.linspace(c, c + 30, 600)
+    from scipy import integrate
+
+    vals = [0j]
+    for lo, hi in itertools.pairwise(ds):
+        re = integrate.quad(lambda x: u(x) * math.cos(lam * x), lo, hi)[0]
+        im = integrate.quad(lambda x: u(x) * math.sin(lam * x), lo, hi)[0]
+        vals.append(vals[-1] + complex(re, im))
+    vals = np.array(vals)
+    r = u(c) * 2 / lam
+    th = np.linspace(0, 2 * np.pi, 200)
+    ax.plot(r * np.cos(th), r * np.sin(th), color=RUST, lw=1.2, ls="--")
+    ax.plot(vals.real, vals.imag, color=BLUE, lw=1.4)
+    ax.plot(vals[-1].real, vals[-1].imag, "o", color=INK, ms=5)
+    ax.set_aspect("equal")
+    ax.set(
+        title=r"$\int_c^d e^{i\lambda x}u\,dx$, $|\cdot|\leq U(c)\cdot 2/\lambda$",
+        xlabel="Re",
+        ylabel="Im",
+    )
+    _spines(ax)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-fresnel",
+    node=NODE,
+    caption="Інтеграли Френеля (IV, 9; 89)–(90), λ = 1. Ліворуч: cos x² і sin x² не прямують до нуля «за модулем» — вони коливаються дедалі частіше (нулі sin x² — у точках √(nπ), відстань між ними ~ √π/(2√n), виноска 3 на с. 735). Праворуч: точка (∫_0^b cos x², ∫_0^b sin x²) на площині — спіраль Корню (клотоїда); при b → ∞ вона накручується на граничну точку (½√(π/2), ½√(π/2)). Збіжність — умовна; заміна x = √t (теорема 99) зводить її до (87₂).",
+    kind="webp",
+    fps=12,
+)
+def fresnel(rng: np.random.Generator) -> FuncAnimation:
+    fig, axs = plt.subplots(1, 2, figsize=(12.5, 4.8), gridspec_kw={"width_ratios": [1.4, 1]})
+    bmax = 6.0
+    xs = np.linspace(0, bmax, 1500)
+    spiral = np.array([B.fresnel_partial(x) for x in xs])
+    lim = 0.5 * math.sqrt(math.pi / 2)
+    frames = 60
+
+    def update(fr):
+        for ax in axs:
+            ax.clear()
+        b = bmax * (fr + 1) / frames
+        m = xs <= b
+        ax = axs[0]
+        ax.plot(xs, np.cos(xs**2), color=BLUE, lw=1, alpha=0.4)
+        ax.plot(xs, np.sin(xs**2), color=RUST, lw=1, alpha=0.4)
+        ax.fill_between(xs[m], np.cos(xs[m] ** 2), color=BLUE, alpha=0.3, lw=0)
+        ax.fill_between(xs[m], np.sin(xs[m] ** 2), color=RUST, alpha=0.3, lw=0)
+        ax.axvline(b, color=INK, lw=1)
+        ax.set(
+            xlim=(0, bmax),
+            ylim=(-1.1, 1.1),
+            xlabel="$x$",
+            title=r"$\cos x^2$ (blue), $\sin x^2$ (rust)",
+        )
+        _spines(ax)
+        ax = axs[1]
+        ax.plot(*spiral.T, color=GREY, lw=0.8)
+        ax.plot(*spiral[m].T, color=PURPLE, lw=1.8)
+        ax.plot(*spiral[m][-1], "o", color=INK, ms=6)
+        ax.plot(lim, lim, "*", color=GOLD, ms=14)
+        ax.set(
+            xlim=(0, 1.0),
+            ylim=(0, 1.0),
+            xlabel=r"$\int_0^b\cos x^2$",
+            ylabel=r"$\int_0^b\sin x^2$",
+            title=f"Cornu spiral, $b={b:.2f}$",
+        )
+        ax.set_aspect("equal")
+        _spines(ax)
+
+    return FuncAnimation(fig, update, frames=frames)
+
+
+@figure(
+    f"{NODE}-principal-value",
+    node=NODE,
+    caption="Головне значення Коші (с. 736–738). Ліворуч: 1/x на [−1, 1] з вирізаним околом нуля. Симетричне вирізання ]−δ, δ[ — площі по обидва боки рівні й скорочуються (v.p. = 0 при кожному δ); вирізання ]−δ, 2δ[ лишає непарну «смужку» [δ, 2δ] з площею ln 2 (рудий) — тому невласного інтеграла з незалежними δ, δ′ немає. Праворуч, теорема 100: симетричні суми ∫_{δ<|x|<1} f для f = 1/x + |x|^{−1/2} (парна частина інтегровна — границя 4) і для f = 1/x + 1/|x| (парна частина 1/|x| не інтегровна — ростуть як 2 ln(1/δ)).",
+)
+def principal_value(rng: np.random.Generator) -> plt.Figure:
+    fig, axs = plt.subplots(1, 2, figsize=(13.0, 4.8))
+    ax = axs[0]
+    d = 0.12
+    xl = np.linspace(-1, -d, 300)
+    xr = np.linspace(2 * d, 1, 300)
+    xm = np.linspace(d, 2 * d, 100)
+    ax.fill_between(xl, 1 / xl, color=BLUE, alpha=0.3, lw=0)
+    ax.fill_between(xr, 1 / xr, color=BLUE, alpha=0.3, lw=0)
+    ax.fill_between(xm, 1 / xm, color=RUST, alpha=0.45, lw=0)
+    xx = np.linspace(-1, -0.08, 300)
+    ax.plot(xx, 1 / xx, color=INK, lw=2)
+    ax.plot(-xx, -1 / xx, color=INK, lw=2)
+    for x0 in (-d, d, 2 * d):
+        ax.axvline(x0, color=GREY, lw=0.8, ls=":")
+    for x0, lab in ((-d, r"$-\delta$"), (d, r"$\delta$"), (2 * d, r"$2\delta$")):
+        ax.text(x0, -11.5, lab, ha="center")
+    ax.text(0.17, 6.0, r"area $\ln 2$", color=RUST, fontsize=11)
+    ax.axhline(0, color=GREY, lw=0.8)
+    ax.set(
+        ylim=(-12, 12),
+        xlabel="$x$",
+        title=r"$1/x$: symmetric cut $\Rightarrow 0$; cut $]-\delta,2\delta[\ \Rightarrow -\ln 2$",
+    )
+    _spines(ax)
+    ax = axs[1]
+    ds = np.geomspace(1e-8, 0.5, 40)
+    g = [B.principal_value_sym(lambda x: 1 / x + abs(x) ** -0.5, 0, -1, 1, dd) for dd in ds]
+    h = [B.principal_value_sym(lambda x: 1 / x + 1 / abs(x), 0, -1, 1, dd) for dd in ds]
+    ax.semilogx(ds, g, "o-", color=GREEN, ms=3, label=r"$1/x+|x|^{-1/2}$ (v.p. $=4$)")
+    ax.semilogx(ds, h, "o-", color=RUST, ms=3, label=r"$1/x+1/|x|$ (diverges)")
+    ax.axhline(4, color=GREEN, lw=1, ls="--")
+    ax.invert_xaxis()
+    ax.set(
+        xlabel=r"$\delta$", title=r"Theorem 100: v.p. exists $\Leftrightarrow$ even part integrable"
+    )
+    ax.legend(frameon=False)
+    _spines(ax)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-sokhotski",
+    node=NODE,
+    caption="Теорема 101 (формула Сохоцького — Племеля). 1/(x + iy) = x/(x² + y²) − i·y/(x² + y²). При y → 0+ дійсна частина (синя) прямує до 1/x — в інтегралі це v.p.∫ f/x; уявна (руда, «лоренціан») має площу π при будь-якому y і стискається в точку — в інтегралі дає −iπ f(0). Праворуч: значення ∫_{−1}^{2} f(x)/(x + iy) dx для f(x) = e^{x}/(1 + x²) на комплексній площині при спаданні y; зірка — границя v.p.∫ f/x − iπ f(0) (98).",
+    kind="webp",
+    fps=12,
+)
+def sokhotski(rng: np.random.Generator) -> FuncAnimation:
+    fig, axs = plt.subplots(1, 2, figsize=(12.5, 4.8), gridspec_kw={"width_ratios": [1.4, 1]})
+    frames = 60
+    ys = np.geomspace(1.0, 0.01, frames)
+    xs = np.linspace(-2, 2, 2001)
+
+    def f(x):
+        return math.exp(x) / (1 + x * x)
+
+    a, b = -1.0, 2.0
+    vals = np.array([B.sokhotski(f, a, b, y) for y in ys])
+    target = complex(B.pv_cauchy(f, 0.0, a, b), -math.pi * f(0.0))
+
+    def update(fr):
+        for ax in axs:
+            ax.clear()
+        y = ys[fr]
+        ax = axs[0]
+        re = xs / (xs**2 + y**2)
+        im = -y / (xs**2 + y**2)
+        ax.plot(xs, re, color=BLUE, lw=1.8, label=r"$\mathrm{Re}=x/(x^2+y^2)$")
+        ax.fill_between(xs, im, color=RUST, alpha=0.35, lw=0)
+        ax.plot(xs, im, color=RUST, lw=1.8, label=r"$\mathrm{Im}=-y/(x^2+y^2)$, area $-\pi$")
+        ax.plot(xs[xs > 0.05], 1 / xs[xs > 0.05], color=GREY, lw=1, ls="--")
+        ax.plot(xs[xs < -0.05], 1 / xs[xs < -0.05], color=GREY, lw=1, ls="--")
+        ax.set(ylim=(-12, 6), xlim=(-2, 2), xlabel="$x$", title=f"$1/(x+iy)$, $y={y:.3f}$")
+        ax.legend(frameon=False, loc="lower left", fontsize=9)
+        _spines(ax)
+        ax = axs[1]
+        ax.plot(vals.real, vals.imag, color=GREY, lw=1)
+        ax.plot(vals[: fr + 1].real, vals[: fr + 1].imag, color=PURPLE, lw=2)
+        ax.plot(vals[fr].real, vals[fr].imag, "o", color=INK, ms=6)
+        ax.plot(target.real, target.imag, "*", color=GOLD, ms=15)
+        ax.set(
+            xlabel="Re", ylabel="Im", title=r"$\int_{-1}^{2} f/(x+iy)\to$ v.p.$\int f/x-i\pi f(0)$"
+        )
+        _spines(ax)
+
+    return FuncAnimation(fig, update, frames=frames)
+
+
+@figure(
+    f"{NODE}-task-powers",
+    node=NODE,
+    caption="Задача 11. Область збіжності ∫_0^{→∞} xᵖ/(1 + x^q) dx на площині (p, q), q > 0: біля нуля підінтегральна функція ~ xᵖ (потрібно p > −1, наслідок 1 теореми 97), на нескінченності ~ x^{p−q} (потрібно q − p > 1). Усередині смуги інтеграл абсолютно збіжний, тобто це інтеграл Лебега, і дорівнює π/(q sin(π(p+1)/q)); точки — значення в кількох вузлах.",
+)
+def task_powers(rng: np.random.Generator) -> plt.Figure:
+    fig, ax = plt.subplots(figsize=(7.0, 5.2))
+    qs = np.linspace(0, 4.5, 200)
+    ax.fill_between(qs, -1, np.maximum(qs - 1, -1), color=GREEN, alpha=0.3, lw=0)
+    ax.plot(qs, -np.ones_like(qs), color=BLUE, lw=2, label="$p=-1$: diverges at $0$")
+    ax.plot(qs, qs - 1, color=RUST, lw=2, label=r"$p=q-1$: diverges at $\infty$")
+    for q, p in ((2.0, 0.0), (2.0, 0.5), (3.0, 1.0), (4.0, -0.5)):
+        v = math.pi / (q * math.sin(math.pi * (p + 1) / q))
+        ax.plot(q, p, "o", color=INK, ms=6)
+        ax.annotate(f"{v:.3f}", (q, p), xytext=(6, 4), textcoords="offset points", fontsize=10)
+    ax.set(
+        xlabel="$q$",
+        ylabel="$p$",
+        xlim=(0, 4.5),
+        ylim=(-2, 3.5),
+        title=r"$\int_0^{\to\infty}x^p/(1+x^q)\,dx$ converges",
+    )
+    ax.legend(frameon=False, loc="upper left")
     _spines(ax)
     fig.tight_layout()
     return fig

@@ -1,7 +1,7 @@
 ---
 type: section
 node: an.04.09
-src: "schwartz-1 с. 682–720"
+src: "schwartz-1 с. 682–741"
 created: 2026-12-17
 tags: [section]
 ---
@@ -10,7 +10,7 @@ tags: [section]
 
 *Radon measures on the real line* · 4. Інтегральне числення · [[_progress|прогрес]] · [[_cascade|каскад]] · назад: [[an.04.08 Product of measures. Multiple integrals|§04.08]]
 
-Джерело: Шварц, «Анализ», т. 1, с. 682–742. Сторінки: `uv run mathkit pages schwartz-1 682 742`. Параграф великий (61 с.), нотатка пишеться частинами. **Частина 1** (с. 682–694): символ $\int_a^bd\vec\mu$, співвідношення Шаля, невизначені інтеграли мір і їх стрибки (теореми 81–83), функції обмеженої варіації (теореми 83₂–86). **Частина 2** (с. 694–706): варіація невизначеного інтеграла (теорема 87), похідна міра (теорема 88), довжина шляху, криволінійна абсциса, теорема 88₂. **Частина 3** (с. 706–720): невизначений інтеграл і первісна (теореми 89–90), формула Тейлора з інтегральним залишком (теорема 91 і наслідки), інтегрування частинами для мір (теорема 92). Далі: заміна змінних, невласні інтеграли, головне значення.
+Джерело: Шварц, «Анализ», т. 1, с. 682–741. Сторінки: `uv run mathkit pages schwartz-1 682 741`. Параграф великий (61 с.), нотатка пишеться частинами. **Частина 1** (с. 682–694): символ $\int_a^bd\vec\mu$, співвідношення Шаля, невизначені інтеграли мір і їх стрибки (теореми 81–83), функції обмеженої варіації (теореми 83₂–86). **Частина 2** (с. 694–706): варіація невизначеного інтеграла (теорема 87), похідна міра (теорема 88), довжина шляху, криволінійна абсциса, теорема 88₂. **Частина 3** (с. 706–720): невизначений інтеграл і первісна (теореми 89–90), формула Тейлора з інтегральним залишком (теорема 91 і наслідки), інтегрування частинами для мір (теорема 92). **Частина 4** (с. 720–741): заміна змінної (теореми 93–94, 99), невласні інтеграли, критерій Абеля й інтеграли Френеля (теореми 97–98), головне значення Коші й формула Сохоцького — Племеля (теореми 100–101).
 
 > [!en] In a nutshell
 > On $\mathbb R$ a Radon measure can be integrated over intervals. With the **half-open convention** $\int_a^bd\vec\mu=\vec\mu([a,b[)$ for $a<b$ and $-\vec\mu([b,a[)$ for $b<a$, **Chasles' relation** $\int_a^b+\int_b^c+\int_c^a=0$ holds (Theorem 81).
@@ -21,6 +21,7 @@ tags: [section]
 > - **Jordan decomposition** (Theorem 86): a real function is BV iff it is a difference of two bounded increasing functions; a vector function is BV iff all its coordinates are.
 > - Part 2. The variation of an indefinite integral of $\vec p\lambda$ is $\int\|\vec p\|\,d\lambda$ (Theorem 87). Conversely, in finite dimension every left-continuous function of locally bounded variation is the indefinite integral of a unique **derivative measure** $\overrightarrow{dM}$, with $|\overrightarrow{dM}|([a,b[)=V([a,b];M)$ (Theorem 88). Lipschitz with constant $k$ ⇔ density bounded by $k$.
 > - Part 3. For continuous $f$, indefinite integrals and primitives coincide (Theorem 89); in general $F'=f$ almost everywhere (Lebesgue, Theorem 90). One integral gives the $m$-th primitive, $F_m(x)=\int_c^x\frac{(x-\xi)^{m-1}}{(m-1)!}f(\xi)\,d\xi$ (Theorem 91), whence **Taylor's formula with integral remainder**. **Integration by parts** holds for two measures without common atoms: the proof splits a square into two triangles and a diagonal (Theorem 92).
+> - Part 4. **Change of variable** $\int_a^b f\,dx=\int_\alpha^\beta f(\xi)\xi'\,dt$ (Theorem 93); in the set form $\int_{\mathcal O}f\,dx=\int_\Omega f(\xi)|\xi'|\,dt$ it says that $dx$ is the image of $|\xi'|dt$ (Theorem 94). An **absolutely convergent improper integral is just a Lebesgue integral** (Theorem 97); only **conditionally convergent** ones such as $\int_0^{\to\infty}\frac{\sin x}x=\frac\pi2$ or Fresnel's are new, and they need the arrow notation. They are handled by integration by parts (**Abel's test** = by-parts formula, Theorem 98) and substitution (Theorem 99). The **Cauchy principal value** exists iff the even part is integrable (Theorem 100), and $\int\frac{f(x)}{x\pm iy}dx\to\mathrm{v.p.}\int\frac fx\mp i\pi f(0)$ (**Sokhotski–Plemelj**, Theorem 101).
 > - The **length of a path** is its total variation, i.e. the least nonnegative functional with $\ell\ge d(A,B)$ that is additive under concatenation. The **curvilinear abscissa** $s(t)$ gives the natural (unit-speed) parametrization and the arc-length measure $ds$. A rectifiable path in $\mathbb R^n$, $n\ge2$, has Lebesgue measure zero (Theorem 88₂).
 
 ## Навіщо цей розділ
@@ -761,6 +762,311 @@ $$\vec F'=B(\vec u',\vec v)+B(\vec u,\vec v'),\qquad\text{(IV, 9; 56)}$$
 
 ^verify-p706
 
+## Розбір (частина 4, с. 720–741)
+
+Остання частина параграфа — «класичне» інтегральне числення на прямій, переказане мовою мір. Спочатку **заміна змінної** — у звичайному вигляді з $\int_a^b$ і в «множинному» з $\int_{[a,b]}$. Друга форма потім узагальниться на кратні інтеграли (§10). Далі **невласні інтеграли**. Шварц чітко розводить два поняття. *Абсолютно* збіжний невласний інтеграл — це просто інтеграл Лебега (теорема 97), тут нічого нового. *Умовно* збіжний — нове поняття, і для нього потрібен окремий символ $\int_{[a,\to b[}$. Головні інструменти тут — інтегрування частинами (критерій Абеля) і заміна змінної. Нарешті, **головне значення Коші** — ще слабше поняття збіжності, і **формула Сохоцького — Племеля** (теорема 101), з якої виростає теорія розподілів.
+
+### Заміна змінної в простому інтегралі (с. 720–724)
+
+> [!thm] Теорема 93 · с. 720–721, (IV, 9; 67) · *Change of variable*
+> Нехай $t\mapsto x=\xi(t)$ — функція класу $C^1$ на відрізку $[\alpha,\beta]$ ($\alpha,\beta$ — будь-які числа, $\alpha\gtrless\beta$), $\xi(\alpha)=a$, $\xi(\beta)=b$, і $\vec f$ — неперервна функція зі значеннями в банаховому $\vec F$. Тоді
+> $$\int_a^b\vec f(x)\,dx=\int_\alpha^\beta\vec f(\xi(t))\,\xi'(t)\,dt.\qquad\text{(IV, 9; 67)}$$
+>
+> *Спирається на:* [[#^thm-89|теорема 89]] · [[#^cor-89-1|(IV, 9; 38₃)]] · [[an.03.04 Chain rule#^thm-chain|похідна композиції]]
+
+^thm-93
+
+> [!proof]- Доведення
+> 1. **Первісна:** $\vec\Phi(u)=\int_a^u\vec f(x)\,dx$ (IV, 9; 68) — класу $C^1$ і первісна $\vec f$ — *теорема 89, $\vec f$ неперервна*. $\vec\Phi(a)=0$, $\vec\Phi(b)$ — ліва частина (67).
+> 2. **Композиція:** $\vec\Psi(s)=\vec\Phi(\xi(s))$ — класу $C^1$, $\vec\Psi(\alpha)=\vec\Phi(a)=0$ і
+> $$\vec\Psi'(s)=\vec\Phi'(\xi(s))\,\xi'(s)=\vec f(\xi(s))\,\xi'(s)\qquad\text{(IV, 9; 69)}$$
+> — *похідна композиції*.
+> 3. **Відновлення:** $\vec\Psi(s)=\int_\alpha^s\vec f(\xi(t))\xi'(t)\,dt$ (IV, 9; 70) — *(38₃): $C^1$-функція — інтеграл своєї похідної*.
+> 4. **$s=\beta$:** $\vec\Psi(\beta)=\vec\Phi(b)$ — ліва частина (67) дорівнює правій. ∎ Тест `test_thm93_change_of_variable` (немонотонні кубічні $\xi$, векторна $\vec f$); Lean `Atlas.An0409.change_of_var`.
+
+^proof-93
+
+> [!gap] Де має бути визначена $\vec f$
+> Шварц бере $\vec f$ неперервною «на інтервалі $[a,b]$». Але $\xi$ не зобов'язана бути монотонною і може виходити за $[a,b]$. Тоді права частина (67) використовує значення $\vec f$ поза $[a,b]$, і доведення теж: $\vec\Phi(\xi(s))$ потребує $\vec\Phi$ на всьому $\xi([\alpha,\beta])$. Правильна умова: $\vec f$ неперервна на **відрізку $\xi([\alpha,\beta])$** — він містить $[a,b]$ за теоремою про проміжне значення ([[an.02.09 Connected spaces#^cor-ivp|§02.09]]). Приклад: $\xi(t)=\sin t$ на $[0,\pi]$ — $a=b=0$, а $\xi$ пробігає $[0,1]$ (тест `test_thm93_needs_f_on_whole_image`). У mathlib (`intervalIntegral.integral_comp_mul_deriv`) $g$ просто неперервна на всій $\mathbb R$.
+
+^gap-93
+
+![[an.04.09-change-of-var.svg]]
+
+Ця формула не переноситься на кратні інтеграли: вона спирається на орієнтований символ $\int_a^b$, якого в $\mathbb R^n$ немає. Узагальнюється інша форма. Нехай $I$ — відрізок з кінцями $a,b$, $J$ — з кінцями $\alpha,\beta$. Якщо $\xi$ **монотонна** на $J$, то
+$$\int_I\vec f(x)\,dx=\int_J\vec f(\xi(t))\,|\xi'(t)|\,dt.\qquad\text{(IV, 9; 71)}$$
+Справді, $\int_I=\varepsilon\int_a^b$ і $\int_J=\varepsilon'\int_\alpha^\beta$, де $\varepsilon,\varepsilon'=\pm1$. Для зростаючої $\xi$ $\varepsilon=\varepsilon'$ і $|\xi'|=\xi'$. Для спадної $\varepsilon=-\varepsilon'$ і $|\xi'|=-\xi'$ (тест `test_eq71_monotone_abs_derivative`).
+
+> [!thm] Теорема 94 · с. 722–723, (IV, 9; 72) · *Change of variable for open sets*
+> Нехай $\mathcal O$, $\Omega$ — відкриті множини в $\mathbb R$, $\xi$ — гомеоморфізм $\Omega$ на $\mathcal O$, який разом з оберненим належить класу $C^1$, $\vec f$ — неперервна на $\mathcal O$ функція з компактним носієм зі значеннями в банаховому $\vec F$. Тоді
+> $$\int_{\mathcal O}\vec f(x)\,dx=\int_\Omega\vec f(\xi(t))\,|\xi'(t)|\,dt.\qquad\text{(IV, 9; 72)}$$
+>
+> *Спирається на:* [[#^thm-93|(IV, 9; 71)]] · [[an.04.02 Radon measures on a locally compact space#^thm-partition|розбиття одиниці]] · [[an.02.10 Supplement general topology of connected spaces#^thm-monotone-inverse|теорема 37 гл. II]]
+
+^thm-94
+
+> [!proof]- Доведення
+> 1. **Скінченне покриття:** кожна точка носія $\vec f$ — центр відкритого інтервалу, замикання якого лежить в $\mathcal O$ — *$\mathcal O$ відкрита*. Носій компактний, тож вистачає скінченного числа $]a_i,b_i[$, $i\in I$.
+> 2. **Розбиття одиниці:** нехай $(\gamma_i)$ — розбиття одиниці, підпорядковане цьому покриттю — *теорема 11*. Тоді
+> $$\int_{\mathcal O}\vec f\,dx=\sum_{i\in I}\int_{[a_i,b_i]}\gamma_i\vec f\,dx.\qquad\text{(IV, 9; 73)}$$
+> 3. **Монотонність на шматку:** $\xi^{-1}$ — гомеоморфізм інтервалу $]a_i,b_i[$ на його образ, отже, $\xi^{-1}$ і $\xi$ строго монотонні там — *теорема 37 гл. II* (виноска Шварца: інакше знайшлися б $u<v<w$ з $\xi^{-1}(v)$ вище або нижче обох сусідів, і $\xi^{-1}$ набувала б деяких значень двічі, що суперечить бієктивності).
+> 4. **Формула (71) на шматку:** з $a_i=\xi(\alpha_i)$, $b_i=\xi(\beta_i)$
+> $$\int_{[a_i,b_i]}\gamma_i\vec f\,dx=\int_{[\alpha_i,\beta_i]}\gamma_i(\xi(t))\vec f(\xi(t))\,|\xi'(t)|\,dt.\qquad\text{(IV, 9; 74)}$$
+> 5. **Підсумовування:** складаючи (74) і використовуючи $\sum\gamma_i\circ\xi=1$ на носії $\vec f\circ\xi$, дістаємо (72) (IV, 9; 75). ∎ Тест `test_thm94_pushforward_of_abs_derivative_is_lebesgue` ($\xi=\exp\colon\mathbb R\to]0,+\infty[$).
+
+^proof-94
+
+> [!thm] Наслідки 1–2 · с. 723–724 · *The image of $|\xi'|dt$ is $dx$*
+> 1. В умовах теореми 94 образ міри $|\xi'(t)|\,dt$ на $\Omega$ при відображенні $\xi\colon\Omega\to\mathcal O$ — міра Лебега $dx$ на $\mathcal O$.
+> 2. Довільна $\vec f$ на $\mathcal O$ інтегровна відносно $dx$ ⇔ $t\mapsto\vec f(\xi(t))\,|\xi'(t)|$ інтегровна відносно $dt$; тоді (72) правильна.
+>
+> *Спирається на:* [[#^thm-94|теорема 94]] · [[an.04.06 Image (push-forward) of a measure#^def-image|образ міри]] · [[an.04.06 Image (push-forward) of a measure#^thm-60|теорема 60]] · [[an.04.05 Multiplying a measure by a function (densities)#^thm-51|теорема 51]]
+
+^cor-94
+
+Перший наслідок — це (72) для скалярних неперервних $f$ з компактним носієм, тобто означення образу міри. Другий: за теоремою 60 $\vec f$ інтегровна відносно $dx=\xi(|\xi'|dt)$ ⇔ $\vec f\circ\xi$ інтегровна відносно $|\xi'|dt$, а за теоремою 51 це те саме, що інтегровність $(\vec f\circ\xi)|\xi'|$ відносно $dt$ (тест `test_cor94_2_integrability_transfers`).
+
+### Невласні інтеграли (с. 724–728)
+
+Нехай $[a,b[$, $a<b$ — інтервал без правого кінця, $\vec\mu$ — міра Радона на ньому зі значеннями в банаховому $\vec E$ і базою $\ge0$.
+
+> [!def] Невласний інтеграл · с. 724–725 · *Improper integral*
+> **Невласний інтеграл** $\int_{[a,\to b[}d\vec\mu$ **збігається**, якщо $\int_{[a,b'[}d\vec\mu$ має сенс для кожного $b'\in[a,b[$ і існує границя в $\vec E$ при $b'\to b$. Рівносильно: кожен невизначений інтеграл $\vec M$ міри $\vec\mu$ має границю $\vec M(b')$ при $b'\to b$. Для локально $\lambda$-інтегровної $\vec f$ ($\lambda\ge0$) $\int_{[a,\to b[}\vec f\,d\lambda$ збігається, якщо збігається $\int_{[a,\to b[}d\vec\mu$ для $\vec\mu=\vec f\lambda$. Він збігається **абсолютно** (нормально), якщо збігається $\int_{[a,\to b[}\|\vec f\|\,d\lambda$. Аналогічно $\int_{]a\leftarrow,b]}$. Інтеграл $\int_{]a\leftarrow,\to b[}$ збігається, якщо $\int_{[a',b'[}$ має границю, коли $a'\to a$ і $b'\to b$ **незалежно**. Тоді для будь-якого $c\in]a,b[$ обидва $\int_{[c,\to b[}$ і $\int_{]a\leftarrow,c]}$ мають сенс. Кінці можуть бути $\pm\infty$; інші позначення — $\int_a^{\to b}$, $\int_{a\leftarrow}^b$.
+>
+> *Спирається на:* [[#^def-indefinite|невизначений інтеграл]] · [[#^def-symbol|символ $\int_a^b$]]
+
+^def-improper
+
+Стрілка в позначенні — принципова. Вираз $\int_{[a,b[}$ означає інтеграл від інтегровної на $[a,b[$ функції, а невласний інтеграл таким може й не бути.
+
+> [!thm] Теорема 97 · с. 725–727 · *Absolute convergence = Lebesgue integrability*
+> Нехай $\lambda\ge0$ — міра Радона на $[a,b[$, а $\vec f$ — функція зі значеннями в банаховому $\vec F$, $\lambda$-інтегровна на кожному $[a,b'[$, $b'\in[a,b[$. Тоді рівносильні:
+> 1. $\int_{[a,\to b[}\vec f\,d\lambda$ збігається абсолютно;
+> 2. $\int_{[a,b'[}\|\vec f\|\,d\lambda$ обмежений як функція $b'$;
+> 3. $\vec f$ $\lambda$-інтегровна на $[a,b[$.
+>
+> І тоді $\int_{[a,\to b[}\vec f\,d\lambda$ збігається і дорівнює $\int_{[a,b[}\vec f\,d\lambda$.
+>
+> *Спирається на:* [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-36|теорема 36 (Фату)]] · [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-35|теорема 35 (Лебег)]] · [[an.04.03 Extension of a positive measure. Lebesgue theory#^def-measurable|вимірність]]
+
+^thm-97
+
+> [!proof]- Доведення
+> Нехай $\varphi_b$ — індикатор $[a,b[$.
+> 1. **1 ⇔ 2:** $b'\mapsto\int_{[a,b'[}\|\vec f\|\,d\lambda$ зростає, тож має границю при $b'\to b$ ⇔ обмежена — *монотонна функція*.
+> 2. **2 ⇔ 3:** локально інтегровна $\vec f$ вимірна — *примітка на с. 592*. Тому $\vec f$ інтегровна ⇔ $\int^*\|\vec f\|\varphi_b\,d\lambda<+\infty$. За теоремою Фату це границя $\int^*\|\vec f\|\varphi_{b'}\,d\lambda=\int_{[a,b'[}\|\vec f\|\,d\lambda$ — *теорема 36: $\|\vec f\|\varphi_{b'}\uparrow\|\vec f\|\varphi_b$*.
+> 3. **Значення:** при $b'\to b$ $\vec f\varphi_{b'}\to\vec f\varphi_b$ просто, і $\|\vec f\varphi_{b'}\|\le\|\vec f\|$ — інтегровна мажоранта. Тоді $\int_{[a,b'[}\vec f\,d\lambda\to\int_{[a,b[}\vec f\,d\lambda$ — *теорема 35 Лебега*. ∎ Тести `test_thm97_absolute_convergence_equals_lebesgue`, `test_thm97_counterexample_sinc_not_lebesgue`.
+
+^proof-97
+
+Шварц робить звідси методологічний висновок. Інтегровність за Лебегом — це рівно абсолютно збіжний невласний інтеграл Рімана, тож поняття «абсолютно збіжного невласного інтеграла» нічого нового не дає. Новими є лише **умовно збіжні** інтеграли: збіжні, але не абсолютно. Вони — **не** інтеграли від інтегровних функцій, і запис $\int_{[a,b[}$ для них не має сенсу. Класичний приклад — у виносці: усі пишуть $\int_0^{+\infty}\frac{\sin x}x\,dx=\frac\pi2$, хоча $\frac{\sin x}x$ не інтегровна на $[0,+\infty[$. Треба писати $\int_0^{\to+\infty}$.
+
+![[an.04.09-improper.svg]]
+
+> [!thm] Наслідки 1–2 теореми 97 · с. 727–728, (IV, 9; 76) · *Powers $1/|x|^\alpha$*
+> 1. На обмеженому $[a,b]\ni0$ функція $1/|x|^\alpha$ інтегровна за Лебегом ⇔ $\alpha<1$. На $[a,+\infty[$ або $]-\infty,a]$, що не містять 0, — ⇔ $\alpha>1$.
+> 2. Для комплексного $\alpha$ і $x>0$ покладемо $1/x^\alpha=e^{-\alpha\ln x}$. Тоді $1/x^\alpha$ інтегровна на $]0,a]$ ($a>0$) ⇔ $\operatorname{Re}\alpha<1$, на $[a,+\infty[$ ⇔ $\operatorname{Re}\alpha>1$. Невласні інтеграли $\int_{]0\leftarrow,a]}$ і $\int_{[a,\to+\infty[}$ від $dx/x^\alpha$ збігаються **лише абсолютно**.
+>
+> *Спирається на:* [[#^thm-97|теорема 97]] · [[#^thm-89|теорема 89]]
+
+^cor-97
+
+> [!proof]- Доведення
+> 1. **Первісна:** у $\complement\{0\}$ функція $1/|x|^\alpha$ неперервна, отже локально інтегровна. Її первісна — $\frac{\varepsilon}{1-\alpha}\frac1{|x|^{\alpha-1}}$ ($\alpha\ne1$; $\varepsilon=\pm1$ — знак $x$) або $\varepsilon\ln|x|$ ($\alpha=1$). Для $0<c<d<+\infty$
+> $$\int_{[c,d]}\frac{dx}{|x|^\alpha}=\begin{cases}\dfrac1{1-\alpha}\Big(\dfrac1{d^{\alpha-1}}-\dfrac1{c^{\alpha-1}}\Big),&\alpha\ne1,\\[2mm]\ln d-\ln c,&\alpha=1.\end{cases}\qquad\text{(IV, 9; 76)}$$
+> 2. **Біля нуля:** $1/x^\alpha\ge0$, тож інтегровна на $]0,b]$ ⇔ збігається $\int_{]0\leftarrow,b]}$ — *теорема 97*. Це рівносильно існуванню скінченної границі первісної при $x\to0+$, тобто $\alpha<1$. Тоді $\int_{]0,b]}dx/x^\alpha=\frac1{1-\alpha}b^{1-\alpha}$. Те саме на $[a,0]$, а на $[a,b]$ — якщо на обох половинах.
+> 3. **На нескінченності:** так само $\int_{[a,+\infty[}dx/x^\alpha$ існує ⇔ $\alpha>1$ і дорівнює $\frac1{\alpha-1}a^{1-\alpha}$.
+> 4. **Комплексне $\alpha$:** $|1/x^\alpha|=1/x^{\operatorname{Re}\alpha}$, а $1/x^\alpha$ неперервна, отже вимірна — інтегровність зводиться до п. 1. Для збіжності — та сама первісна: з (76) границя $x^{1-\alpha}$ при $x\to0+$ (чи $+\infty$) існує лише при $\operatorname{Re}\alpha<1$ (чи $>1$). При $\operatorname{Re}\alpha=1$, $\alpha\ne1$ вираз $x^{1-\alpha}=e^{-i\operatorname{Im}\alpha\cdot\ln x}$ обертається по колу й границі не має. ∎ Тести `test_eq76_power_integral`, `test_cor97_1_power_integrability`, `test_cor97_2_complex_exponent_no_conditional_convergence`; Lean `Atlas.An0409.cor97_1_zero`, `Atlas.An0409.cor97_1_infty`, `Atlas.An0409.eq76_infty`, `Atlas.An0409.cor97_2`.
+
+^proof-cor-97
+
+> [!verify] с. 721–728
+> Звірте: виноску на с. 721 («$\alpha,\beta,a,b$ — произвольные числа»); (68)–(70), зокрема нижню межу в (70) — на скані вона схожа на «$a$», за змістом має бути $\alpha$; (71) і міркування з $\varepsilon=\pm1$; теорему 94 і (72)–(75), виноску про строгу монотонність $\xi^{-1}$; наслідки 1–2 і посилання на теореми 60 і 51; означення невласного інтеграла, позначення $\int_{[a,\to b[}$, $\int_{]a\leftarrow,b]}$, «абсолютно или нормально сходится»; формулювання теореми 97, коментар про умовну збіжність, виноску з $\sin x/x$; доведення (1°–3°, $\varphi_b$, теореми 35 і 36); наслідки 1–2 і (76).
+
+^verify-p720
+
+### Інтегрування частинами і заміна змінної в невласних інтегралах (с. 728–735)
+
+> [!thm] Теорема 98 · с. 728–729, (IV, 9; 77)–(78) · *Integration by parts for improper integrals*
+> **1° (елементарний випадок).** Нехай $\vec u,\vec v$ — функції класу $C^1$ на $[a,b[$ зі значеннями в банахових $\vec E$, $\vec F$, $B$ — неперервне білінійне відображення $\vec E\times\vec F\to\vec G$. Якщо $B(\vec u(x),\vec v(x))$ має границю при $x\to b$, то $\int_a^{\to b}B(\vec u,\vec v')\,dx$ існує ⇔ існує $\int_a^{\to b}B(\vec u',\vec v)\,dx$, і
+> $$\int_a^{\to b}B(\vec u,\vec v')\,dx=\lim_{b'\to b}B\big(\vec u(b'),\vec v(b')\big)-B\big(\vec u(a),\vec v(a)\big)-\int_a^{\to b}B(\vec u',\vec v)\,dx.\qquad\text{(IV, 9; 77)}$$
+> **2° (загальний випадок).** Для мір $\vec\mu,\vec\nu$ на $[a,b[$ з базами $\ge0$ без спільних точкових мас і невизначених інтегралів $\vec M,\vec N$: якщо $B(\vec M(x),\vec N(x))$ має границю при $x\to b$, то
+> $$\int_a^{\to b}B(\vec M,d\vec\nu)=\lim_{b'\to b}B\big(\vec M(b'),\vec N(b')\big)-B\big(\vec M(a),\vec N(a)\big)-\int_a^{\to b}B(d\vec\mu,\vec N),\qquad\text{(IV, 9; 78)}$$
+> і один інтеграл існує ⇔ існує інший.
+>
+> *Спирається на:* [[#^thm-92|теорема 92]] · [[#^def-improper|невласний інтеграл]]
+
+^thm-98
+
+Доведення — одразу: формула (54)/(55) для $[a,b']$ і граничний перехід $b'\to b$. Виноска: «друга формула про середнє», якою часто користуються в застосуваннях, — частковий випадок (78). Тест `test_thm98_by_parts_improper`: $\int_1^{\to\infty}\frac{\sin x}x=\cos1-\int_1^\infty\frac{\cos x}{x^2}$, і другий інтеграл уже абсолютно збіжний.
+
+> [!thm] Наслідок (критерій Абеля для напівзбіжних інтегралів) · с. 729–731, (IV, 9; 79) · *Abel's test*
+> Нехай $\vec u,\vec v$ — функції на $[a,b[$, $-\infty<a<b\le+\infty$, зі значеннями в банахових $\vec E$, $\vec F$, $B\colon\vec E\times\vec F\to\vec G$ — неперервне білінійне. Нехай
+> 1. $\vec u$ має обмежену варіацію на $[a,b[$ і $\vec u(x)\to0$ при $x\to b$;
+> 2. $\vec v$ локально $dx$-інтегровна і має обмежені невизначені інтеграли: $\vec\sigma_{c,d}=\int_{[c,d]}\vec v\,dx$ обмежені за нормою незалежно від $c,d$.
+>
+> Тоді, якщо $\vec E$ скінченновимірний, $\int_{[a,\to b[}B(\vec u,\vec v)\,dx$ має сенс, і
+> $$\Big\|\int_{[c,\to b[}B(\vec u,\vec v)\,dx\Big\|\le\|B\|\,U(c)\,V(c),\quad a\le c<b,\qquad\text{(IV, 9; 79)}$$
+> де $U(c)$ — повна варіація $\vec u$ на $]c,b[$, $V(c)=\sup_{d\in[c,b[}\|\vec\sigma_{c,d}\|$.
+>
+> *Спирається на:* [[#^thm-98|теорема 98]] · [[#^thm-88|теорема 88]] · [[#^thm-87|теорема 87]]
+
+^cor-98
+
+> [!proof]- Доведення (для $\vec E=\vec F=\vec G=\mathbb C$, $B$ — множення)
+> 1. **Міра з $u$:** $u=:M$ має обмежену варіацію, тож $dM=\mu$ — міра Радона на $[a,b[$ скінченної норми, $U(c)=\int_{[c,b[}d|\mu|$ — *теорема 88; тут потрібна скінченновимірність $\vec E$*.
+> 2. **Міра з $v$:** $\nu=v\,dx$, $N(x)=\int_c^xv(t)\,dt$, $N(c)=0$. $N$ неперервна й обмежена, $V(c)=\sup_{c\le x<b}|N(x)|$.
+> 3. **Частинами:** у $\nu$ немає атомів, тож спільних атомів з $\mu$ немає — *теорема 98*: $\int_{[a,\to b[}M\,dN$ має сенс ⇔ має сенс $\int_{[a,\to b[}N\,dM$, і
+> $$\int_{[a,\to b[}M\,dN=\big(\lim_{x\to b}M(x)N(x)\big)-M(a)N(a)-\int_{[a,\to b[}N\,dM.\qquad\text{(IV, 9; 81)}$$
+> 4. **Границі:** $M(x)\to0$, $N$ обмежена ⇒ $MN\to0$. Інтеграл $\int N\,dM$ збігається **абсолютно**: $\mu$ має скінченну норму, $N$ обмежена. Отже, лівий інтеграл збігається, хоч і не обов'язково абсолютно.
+> 5. **Оцінка:** замінивши $a$ на $c$ і врахувавши $N(c)=0$,
+> $$\int_{[c,\to b[}uv\,dx=-\int_{[c,b[}N\,d\mu\ \Rightarrow\ \Big|\int_{[c,\to b[}uv\,dx\Big|\le\int_{[c,b[}|N|\,d|\mu|\le V(c)\,U(c).\qquad\text{(IV, 9; 81₂)}$$
+> ∎ Тест `test_abel_bound_eq84`.
+
+^proof-cor-98
+
+> [!gap] Скінченновимірність $\vec E$
+> Шварц пояснює у виносці, навіщо вона: через теорему 88 треба отримати, що $\vec u$ — невизначений інтеграл деякої міри з базою $\ge0$, а в нескінченновимірному просторі BV-функція такою може не бути (контрприклад у $\ell^2$ — у таблиці частини 1). Якщо це відомо заздалегідь (наприклад, $\vec u\in C^1$ — наслідок 1 теореми 89), обмеження не потрібне. У випадку $u=M\in C^1$ (81) стає
+> $$\int_{[a,\to b[}uv\,dx=\big(\lim MN\big)-M(a)N(a)-\int_{[a,b[}M'N\,dx,\qquad\Big|\int_{[c,\to b[}uv\,dx\Big|\le V(c)\int_{[c,b[}|M'|\,dx=U(c)V(c).\qquad(81_3)$$
+> На скані в обох формулах (81₃) під інтегралом стоїть $M'(x)v(x)$ (і «$M'vx$»). За змістом має бути $M'(x)N(x)$ — інакше оцінка через $V(c)=\sup|N|$ не мала б сенсу.
+
+^gap-cor-98
+
+**Зауваження (с. 732).** Тепер видно те, що не було очевидним для рядів: **теореми Абеля — це формула інтегрування частинами**. Теорема Абеля для рядів ([[an.02.14 Series in normed spaces#^thm-abel|теорема 63 гл. II]]) — частковий випадок інтегральної. Для послідовностей $\vec u_n$, $\vec v_n$ покладемо
+$$\vec u(x)=\vec u_n,\quad\vec v(x)=\vec v_n\quad\text{при }n\le x<n+1.\qquad\text{(IV, 9; 82)}$$
+Послідовність $(\vec u_n)$ має обмежену варіацію ⇔ функція $\vec u$ має. Часткові суми $\vec\sigma_{m,n}$ обмежені ⇔ обмежені $\int_{[c,d]}\vec v\,dx$. Тоді теорема 63 гл. II і оцінка (II, 14; 31) випливають з (79) при $c=m+1$ (тест `test_abel_series_as_step_functions`).
+
+**Приклади застосування критерію Абеля.** Нехай $u$ — комплексна функція на $[a,+\infty[$ з обмеженою варіацією, $u\to0$ на нескінченності. Тоді для дійсного $\lambda\ne0$ збігається
+$$\int_{[a,\to+\infty[}e^{i\lambda x}u(x)\,dx,\qquad\Big\|\int_{[c,\to+\infty[}e^{i\lambda x}u\,dx\Big\|\le U(c)\frac2{|\lambda|}.\qquad\text{(IV, 9; 83)–(84)}$$
+Справді, $v=e^{i\lambda x}$ має $\sigma_{c,d}=\frac{e^{i\lambda d}-e^{i\lambda c}}{i\lambda}$, $|\sigma_{c,d}|\le2/|\lambda|$. При $\lambda=0$ результат хибний. Так само — для $\int\cos\lambda x\,u\,dx$ і $\int\sin\lambda x\,u\,dx$ (85); останній має сенс і при $\lambda=0$. Виноска 2 дає ще одне доведення для дійсної спадної $u\ge0$. Блоки $\int_{[n\pi/\lambda,(n+1)\pi/\lambda]}u\sin\lambda x\,dx$ мають знак $(-1)^n$ і спадають за модулем ($u(x+\pi/\lambda)\le u(x)$), тож це загальний член знакозмінного ряду Лейбніца (тест `test_abel_alternating_blocks_footnote2`). Якщо $u$ не інтегровна на $[a,+\infty[$, усі три інтеграли **напівзбіжні**.
+
+![[an.04.09-abel.svg]]
+
+Особливий інтерес мають інтеграли
+$$\int_{[0,\to+\infty[}\frac{e^{i\lambda x}}{x^\alpha}dx,\quad\int_{[0,\to+\infty[}\frac{\cos\lambda x}{x^\alpha}dx,\quad\int_{[0,\to+\infty[}\frac{\sin\lambda x}{x^\alpha}dx.\qquad\text{(IV, 9; 86)}$$
+Тут $u=1/x^\alpha$ має особливість у нулі, тож розбиваємо інтеграл на $\int_0^1+\int_1^{\to+\infty}$. $\int_0^1$ — інтеграл Лебега при $\alpha<1$ (для третього — при $\alpha<2$, бо $\sin\lambda x/x^\alpha\sim\lambda x^{1-\alpha}$). $\int_1^{\to+\infty}$ — критерій Абеля, бо $1/x^\alpha$ спадна й обмежена, тобто має обмежену варіацію, і $\to0$ при $\alpha>0$. Отже, перші два збігаються при $0<\alpha<1$, третій — при $0<\alpha<2$ (тест `test_eq86_sine_power_convergence_ranges`). Шварц обіцяє обчислити їх пізніше через Γ-функцію:
+$$\int_{[0,\to+\infty[}\frac{\sin\lambda x}x\,dx=\frac\pi2,\qquad\int_{[0,\to+\infty[}\frac{\cos\lambda x}{\sqrt x}dx=\int_{[0,\to+\infty[}\frac{\sin\lambda x}{\sqrt x}dx=\sqrt{\frac\pi{2\lambda}}\qquad(\lambda>0).\qquad\text{(IV, 9; 87)–(87₂)}$$
+(тест `test_eq87_sine_integral`).
+
+> [!thm] Теорема 99 · с. 735, (IV, 9; 88) · *Change of variable in improper integrals*
+> Нехай $[\alpha,\beta[$ і $[a,b[$ — інтервали прямої, обмежені чи ні, $\xi$ — відображення класу $C^1$ інтервалу $[\alpha,\beta[$ в $[a,b[$, $\xi(\alpha)=a$, $\lim_{\beta'\to\beta}\xi(\beta')=b$ (взаємне розміщення $\alpha,\beta$, як і $a,b$, довільне). Тоді для локально $dx$-інтегровної $\vec f$ на $[a,b[$ інтеграл $\int_a^{\to b}\vec f\,dx$ збігається ⇔ збігається $\int_\alpha^{\to\beta}\vec f(\xi(t))\xi'(t)\,dt$, і
+> $$\int_a^{\to b}\vec f(x)\,dx=\int_\alpha^{\to\beta}\vec f(\xi(t))\,\xi'(t)\,dt.\qquad\text{(IV, 9; 88)}$$
+>
+> *Спирається на:* [[#^cor-94|наслідок 2 теореми 94]] · [[#^def-improper|невласний інтеграл]]
+
+^thm-99
+
+Доведення: формула для $[\alpha,\beta']$ і $\beta'\to\beta$. Для монотонної $\xi$ звідси виходять формули типу (71). Заміна змінної може перетворити невласний інтеграл на власний: $\int_0^{\to1}\frac{dx}{\sqrt{1-x}}$ з $\xi(t)=1-(1-t)^2$ стає $\int_0^12\,dt$ (тест `test_thm99_change_of_variable_improper_to_proper`).
+
+> [!example] Інтеграли Френеля · с. 735, (IV, 9; 89)–(90) · *Fresnel integrals*
+> $$\int_{[0,\to+\infty[}\cos\lambda x^2\,dx,\qquad\int_{[0,\to+\infty[}\sin\lambda x^2\,dx.\qquad\text{(IV, 9; 89)}$$
+> Підінтегральні функції при $x\to\infty$ навіть не прямують до 0, тож збіжність не очевидна. Але графіки дедалі швидше коливаються: нулі $\sin\lambda x^2$ — це $x=\sqrt{n\pi/\lambda}$, відстань між сусідніми $\sim\sqrt{\pi/\lambda}\,\frac1{2\sqrt n}\to0$. Тому збіжність природна — вона випливає з теореми про знакозмінні ряди. Заміна $x=\sqrt t$ (теорема 99) зводить (89) до (87₂):
+> $$\int_{[0,\to+\infty[}\cos\lambda x^2\,dx=\int_{[0,\to+\infty[}\sin\lambda x^2\,dx=\frac12\sqrt{\frac\pi{2\lambda}}.\qquad\text{(IV, 9; 90)}$$
+> Тест `test_eq90_fresnel`.
+
+^ex-fresnel
+
+![[an.04.09-fresnel.webp]]
+
+> [!verify] с. 728–735
+> Звірте: наслідок 2 теореми 97, $1/x^\alpha=e^{-\alpha\ln x}$; теорему 98, 1° і 2°, (77)–(78), виноску про «вторую формулу о среднем»; критерій Абеля: умови 1°–2°, $\vec\sigma_{c,d}$, виноску про скінченновимірність, (79)–(81₂), (81₃) з $M'v$ на скані; зауваження про теорему 63 гл. II, (82), «(II, 14; 31) при $c=m+1$»; (83)–(85), обидві виноски на с. 733; (86), межі $\alpha<1$ і $\alpha<2$, (87), (87₂); теорему 99, (88), обидві виноски; (89)–(90) і виноску 3 про нулі $\sin\lambda x^2$.
+
+^verify-p728
+
+### Головне значення Коші (с. 736–741)
+
+Нехай $c\in]a,b[$, а $\vec f$ задана на $[a,b]\setminus\{c\}$ і інтегровна на $[a,c-\delta]$ і $[c+\delta',b]$ при всіх $\delta,\delta'>0$, але не обов'язково на $[a,b]$. «$\int_{[a,b]}\vec f\,dx$ збігається як невласний» означає, що збігаються обидва $\int_{[a,\to c[}$ і $\int_{]c\leftarrow,b]}$. Тобто $\int_{[a,c-\delta]}+\int_{[c+\delta',b]}$ має границю, коли $\delta,\delta'\to0$ **незалежно**.
+
+> [!def] Головне значення · с. 736 · *Cauchy principal value*
+> Якщо ця границя існує лише при $\delta'=\delta\to0$, кажуть, що інтеграл збігається **в сенсі головного значення Коші**:
+> $$\mathrm{v.p.}\int_{[a,b]}\vec f(x)\,dx=\lim_{\delta\to0}\Big(\int_{[a,c-\delta]}+\int_{[c+\delta,b]}\Big).$$
+> Так само для $\vec f$, інтегровної на кожному скінченному інтервалі: $\mathrm{v.p.}\int_{]-\infty,+\infty[}\vec f\,dx=\lim_{B\to\infty}\int_{[-B,B]}\vec f\,dx$. Для $\vec f$, сумовної на кожній множині $\{|x|\ge\delta\}$ в $\mathbb R^n$, v.p. — границя $\int_{|x|\ge\delta}\vec f\,dx$ при $\delta\to0$.
+>
+> *Спирається на:* [[#^def-improper|невласний інтеграл]]
+
+^def-pv
+
+> [!thm] Теорема 100 · с. 736–737, (IV, 9; 91)–(93) · *When does the principal value exist*
+> v.p.$\int_{[a,b]}\vec f\,dx$ існує ⇔ в околі $c$ функція $\vec f$ є сумою антисиметричної $\vec f_1$ ($\vec f_1(c+u)=-\vec f_1(c-u)$) і симетричної $\vec f_2$ ($\vec f_2(c+u)=\vec f_2(c-u)$), для якої збігається $\int_{]c\leftarrow,b]}\vec f_2\,dx$.
+>
+> *Спирається на:* [[#^def-pv|головне значення]] · [[#^thm-93|заміна $x=c+u$]]
+
+^thm-100
+
+> [!proof]- Доведення
+> 1. **Зведення до $c=0$:** заміна $x=c+u$; симетрія стає парністю, антисиметрія — непарністю.
+> 2. **Розклад:** кожна $\vec f$ єдиним чином розкладається біля 0 на непарну й парну частини:
+> $$\vec f(x)=\underbrace{\frac{\vec f(x)-\vec f(-x)}2}_{\vec f_1\ (\text{непарна})}+\underbrace{\frac{\vec f(x)+\vec f(-x)}2}_{\vec f_2\ (\text{парна})}.\qquad\text{(IV, 9; 91)}$$
+> 3. **Непарна частина зникає:** для $a\le-\alpha<0<\alpha\le b$
+> $$\int_{[-\alpha,-\delta]}\vec f_1\,dx+\int_{[\delta,\alpha]}\vec f_1\,dx=0\qquad\text{(IV, 9; 92)}$$
+> — *заміна $x\mapsto-x$*. Отже, v.p. на $[a,b]$ (чи, що те саме, на $[-\alpha,\alpha]$) існує для $\vec f$ ⇔ існує для $\vec f_2$.
+> 4. **Парна частина подвоюється:** $\int_{[-\alpha,-\delta]}\vec f_2+\int_{[\delta,\alpha]}\vec f_2=2\int_{[\delta,\alpha]}\vec f_2$ (IV, 9; 93), і v.p. існує ⇔ збігається $\int_{]0\leftarrow,\alpha]}\vec f_2\,dx$. ∎ Тест `test_thm100_odd_even_decomposition`.
+
+^proof-100
+
+> [!gap] Плутанина з $\vec f_1$ і $\vec f_2$ у тексті
+> У формулюванні теореми 100 $\vec f_1$ антисиметрична, а $\vec f_2$ симетрична. Але у (91) на скані $\vec f_1=\frac{\vec f(x)+\vec f(-x)}2$ — парна частина, а $\vec f_2$ — непарна. У доведенні (92)–(93) — знову як у формулюванні ($\vec f_1$ непарна, $\vec f_2$ парна). На с. 738 для $]-\infty,+\infty[$ — навпаки: «$\vec f_1$ — парна, $\vec f_2$ — непарна, і збігається $\int_{[0,\to+\infty[}\vec f_2$». Логіка однозначна: непарна частина зникає при симетричному вирізанні, і умова стосується **парної** частини. Ми скрізь пишемо $\vec f_1$ — непарна, $\vec f_2$ — парна. Для $]-\infty,+\infty[$ умова така: збігається $\int_{[0,\to+\infty[}$ від **парної** частини. Також у (92) на скані перший інтеграл $\int_{[-\alpha,\delta]}$ — має бути $[-\alpha,-\delta]$.
+
+^gap-100
+
+![[an.04.09-principal-value.svg]]
+
+**Приклад (с. 737–738).** Нехай біля $c$ функція — «ряд Лорана» $\vec f(x)=\frac{\vec c_{-1}}{x-c}+\vec c_0+\vec c_1(x-c)+\dots$. Функція $1/(x-c)$ антисиметрична, тож v.p. існує. Явно:
+$$\int_{[c+\delta,b]}\vec f\,dx=\vec c_{-1}\big(\ln(b-c)-\ln\delta\big)+\int_{[c+\delta,b]}\Big(\vec f-\frac{\vec c_{-1}}{x-c}\Big)dx,$$
+$$\int_{[a,c-\delta]}\vec f\,dx=\vec c_{-1}\big(\ln\delta-\ln(c-a)\big)+\int_{[a,c-\delta]}\Big(\vec f-\frac{\vec c_{-1}}{x-c}\Big)dx.$$
+Другі доданки мають границі ($\vec f-\frac{\vec c_{-1}}{x-c}$ інтегровна на $[a,b]$), а перші окремо — ні, через $\mp\ln\delta$. У сумі $\pm\vec c_{-1}\ln\delta$ скорочуються:
+$$\mathrm{v.p.}\int_{[a,b]}\vec f\,dx=\vec c_{-1}\ln\frac{b-c}{c-a}+\int_{[a,b]}\Big(\vec f-\frac{\vec c_{-1}}{x-c}\Big)dx.\qquad\text{(IV, 9; 94)}$$
+Зокрема,
+$$\mathrm{v.p.}\int_{[a,b]}\frac{dx}x=\ln\Big|\frac ba\Big|\ (a<0<b),\qquad\mathrm{v.p.}\int_{]-\infty,+\infty[}\frac{dx}x=0.\qquad\text{(IV, 9; 95)–(96)}$$
+Тести `test_eq94_laurent_pv`, `test_eq95_pv_one_over_x`, `test_eq96_pv_on_line_needs_symmetry`; Lean `Atlas.An0409.eq95` (сума $\int_a^{-\delta}+\int_\delta^b\frac{dx}x$ не залежить від $\delta$). На скані в першій формулі перед інтегралом стоїть «−»; за змістом має бути «+» (див. verify).
+
+**Зауваження (ряди по $\mathbb Z$, с. 738–739).** Для $\sum_{n=-\infty}^{+\infty}\vec u_n$ збіжність не визначена, бо $\mathbb Z\ne\mathbb N$. Є лише безумовна збіжність, рівносильна абсолютній у скінченновимірному просторі ([[an.02.14 Series in normed spaces#^def-unconditional|§02.14]]). Зазвичай кажуть, що ряд збігається, якщо збігаються обидва ряди $\sum_{n\ge0}\vec u_n$ і $\sum_{n\ge0}\vec u_{-n}$, тобто $\sum_{-N_1}^{N_2}$ має границю при незалежних $N_1,N_2\to\infty$. Можна було б сказати, що ряд збігається **в сенсі головного значення**, якщо збігається $\sum_{-N}^{N}$. Наприклад, при $\vec u_n=-\vec u_{-n}$ така збіжність завжди є, і сума нульова (тест `test_series_pv_remark`).
+
+### Теорема 101: формула Сохоцького — Племеля (с. 739–741)
+
+Цей приклад, за словами Шварца, особливо важливий у квантовій механіці.
+
+> [!thm] Теорема 101 · с. 739, (IV, 9; 97)–(98) · *Sokhotski–Plemelj formula*
+> Нехай $a<0<b$, $\vec f$ — інтегровна на $[a,b]$ функція зі значеннями в банаховому $\vec F$. Якщо $\vec f$ диференційовна в нулі або, загальніше, $\|\vec f(x)-\vec f(0)\|/|x|^\alpha$ обмежене при $x\to0$ для деякого $\alpha>0$, то $\int_{[a,b]}\frac{\vec f(x)}x\,dx$ існує в сенсі головного значення в нулі. Крім того, інтеграл
+> $$\int_{[a,b]}\frac{\vec f(x)}{x+iy}\,dx\qquad\text{(IV, 9; 97)}$$
+> прямує, коли $y\to0$ зі знаком $\varepsilon=\pm1$, до
+> $$\mathrm{v.p.}\int_{[a,b]}\frac{\vec f(x)}x\,dx-\varepsilon i\pi\vec f(0).\qquad\text{(IV, 9; 98)}$$
+>
+> *Спирається на:* [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-35|теорема 35 (Лебег)]] · [[#^cor-97|наслідок 1 теореми 97]] · [[#^thm-100|теорема 100]]
+
+^thm-101
+
+Можна було б очікувати в границі лише v.p.-член. Але суттєвий саме другий, $-\varepsilon i\pi\vec f(0)$.
+
+> [!proof]- Доведення
+> 1. **Далеко від нуля:** на $[a,-A]$ і $[A,b]$ ($A>0$) функція $\vec f/(x+iy)$ вимірна й мажорується $\|\vec f\|/A$, отже інтегровна. При $y\to0$ $\int_{[A,b]}\frac{\vec f}{x+iy}\to\int_{[A,b]}\frac{\vec f}x$ — *теорема 35*. Лишається відрізок $[-A,A]$.
+> 2. **Розклад:**
+> $$\int_{[-A,A]}\frac{\vec f(x)}{x+iy}dx=\vec f(0)\int_{[-A,A]}\frac{dx}{x+iy}+\int_{[-A,A]}\frac{\vec f(x)-\vec f(0)}{x+iy}dx.\qquad\text{(IV, 9; 99)}$$
+> 3. **Перший доданок, $\varepsilon=+1$:** у площині без півпрямої $\{y=0,\,x\le0\}$ визначено $\ln z=\ln r+i\varphi$, $z=re^{i\varphi}$, $-\pi<\varphi<\pi$ (с. 164). Він класу $C^1$ з похідною $1/z$. Тому при $y\ne0$ функція $x\mapsto\ln(x+iy)$ диференційовна з похідною $1/(x+iy)$, і перший доданок дорівнює
+> $$\vec f(0)\big[\ln(x+iy)\big]_{x=-A}^{x=+A}.\qquad\text{(IV, 9; 100)}$$
+> Бо $|A+iy|=|-A+iy|$, логарифми модулів скорочуються, і (100) $=\vec f(0)\,i(\varphi_2-\varphi_1)$, де $\varphi_2,\varphi_1$ — аргументи $A+iy$ і $-A+iy$. При $y\to0+$ вони прямують до $0$ і $\pi$, тож перший доданок $\to-i\pi\vec f(0)$.
+> 4. **Другий доданок:** при $y\to0$ підінтегральна функція прямує до $\frac{\vec f(x)-\vec f(0)}x$ всюди, крім нуля, тобто майже скрізь. Вона мажорується функцією $\frac{\|\vec f(x)-\vec f(0)\|}{|x|}=\frac{\|\vec f(x)-\vec f(0)\|}{|x|^\alpha}\cdot\frac1{|x|^{1-\alpha}}\le\frac{\mathrm{const}}{|x|^{1-\alpha}}$, інтегровною — *наслідок 1 теореми 97, $1-\alpha<1$*. За теоремою Лебега другий доданок $\to\int_{[-A,A]}\frac{\vec f(x)-\vec f(0)}x\,dx$ (IV, 9; 101).
+> 5. **Це v.p.:** підінтегральна функція інтегровна, тож її інтеграл збігається з v.p. З непарності $1/x$
+> $$\mathrm{v.p.}\int_{[-A,A]}\frac{\vec f}x\,dx-\vec f(0)\,\mathrm{v.p.}\int_{[-A,A]}\frac{dx}x=\mathrm{v.p.}\int_{[-A,A]}\frac{\vec f}x\,dx\qquad\text{(IV, 9; 102)}$$
+> — заодно маємо існування v.p. Складаючи обидві границі (99), дістаємо (98).
+> 6. **$\varepsilon=-1$:** при $y\to0-$ $\varphi_2\to0$, $\varphi_1\to-\pi$, і (100) $\to+i\pi\vec f(0)$. ∎ Тести `test_thm101_sokhotski_plemelj`, `test_eq100_log_term`, `test_thm101_condition_needed`.
+
+^proof-101
+
+Код обчислює (97) саме за розкладом (99): перший доданок — явно через логарифм і арктангенс, другий — квадратурою з обмеженою підінтегральною функцією. Наївна квадратура $\int f/(x+iy)$ при $y=10^{-5}$ губить пік ширини $y$ і дає неправильну дійсну частину. Розклад Шварца — не лише доведення, а й чисельний метод.
+
+![[an.04.09-sokhotski.webp]]
+
+> [!gap] Зауваження Шварца і знак $\delta$-члена
+> Для скалярної неперервної $f$ з компактним носієм хотілося б сказати, що міра $\frac{dx}{x+iy}$ при $y\to0$ зі знаком $\varepsilon$ широко збігається до «міри» v.p.$\frac{dx}x+\varepsilon i\pi\delta$. Але так казати не можна: $1/x$ не локально інтегровна, тож v.p.$\frac{dx}x$ — не міра Радона. Збіжність є не для всіх неперервних $f$, а лише для диференційовних або з умовою в нулі, як у теоремі. Пояснення дає теорія розподілів: $\frac1{x\pm i0}=\mathrm{v.p.}\frac1x\mp i\pi\delta$. На скані в зауваженні стоїть «$+\varepsilon i\pi\delta$», а з (98) випливає $-\varepsilon i\pi\delta$ — звірте. Контрприклад на умову теореми: $f(x)=\operatorname{sgn}x/|\ln|x||$ неперервна, $f(0)=0$, але $f(x)/|x|^\alpha$ необмежена при кожному $\alpha>0$. Тоді $f/x=1/(|x|\,|\ln|x||)$ парна, і $\int_{\delta<|x|<1/2}f/x=2\big(\ln|\ln\delta|-\ln\ln2\big)\to\infty$: v.p. не існує (тест `test_thm101_condition_needed`).
+
+^gap-101
+
+> [!verify] с. 736–741
+> Звірте: означення збіжності на $[a,b]\setminus\{c\}$ і v.p.; теорему 100, (91) — порядок доданків на скані ($\vec f_1$ = парна частина?), (92) з $[-\alpha,\delta]$, (93); приклад з $\vec c_{-1}$, знак «−» перед другим інтегралом у першій формулі, (94); v.p. на $]-\infty,+\infty[$ і умову з «$\vec f_1$ — четная»; (95)–(96); зауваження про ряди по $\mathbb Z$, «(см. замечание 2°) на стр. 133»; v.p. для кратних; теорему 101, (97)–(98), $\varepsilon=\pm1$; доведення: (99), $\ln z$ на с. 164, (100) — на скані «$|x+iA|=|x-iA|$», за змістом $|A+iy|=|-A+iy|$; (101)–(102); зауваження про $\mathrm{v.p.}(dx/x)+\varepsilon i\pi\delta$.
+
+^verify-p736
+
 ## Приклади й контрприклади
 
 | Твердження | Умова | Що ламається без неї |
@@ -792,6 +1098,17 @@ $$\vec F'=B(\vec u',\vec v)+B(\vec u,\vec v'),\qquad\text{(IV, 9; 56)}$$
 | теорема 91 | неперервність $f$ | $f=\operatorname{sign}$: (41) дає $F_2=x\lvert x\rvert/2$, але $F_2''$ у нулі не існує — $F_2$ не друга первісна |
 | формула (50) (Лагранж) | дійсні значення | $f=(\cos t,\sin t)$, $h=2\pi$: залишок 0, а $f'(\theta h)h\ne0$ |
 | теорема 92, 2° | немає спільних атомів | $\mu=\nu=\delta_{(1/2)}$ на $[0,1]$: ліва частина 0, права 1 |
+| теорема 93 | $\vec f$ визначена на всьому $\xi([\alpha,\beta])$ | $\xi=\sin$ на $[0,\pi]$: $[a,b]=\{0\}$, а права частина бере $f$ на $[0,1]$ |
+| (IV, 9; 71) | $\xi$ монотонна | $\xi(t)=t^2$ на $[-1,1]$: $I=\{1\}$, $\int_I=0$, а $\int_J f(t^2)\,2\lvert t\rvert\,dt=2\int_0^1f$ |
+| теорема 97 | абсолютна збіжність | $\sin x/x$: $\int_0^{\to\infty}=\pi/2$, але не інтегровна за Лебегом |
+| наслідок 2 теореми 97 | $\operatorname{Re}\alpha\ne1$ | $\alpha=1+i$: $\int_1^Rx^{-\alpha}dx=(1-R^{-i})/i$ обертається по колу |
+| критерій Абеля, 1° | $u\to0$ | $u\equiv1$, $v=\cos x$: $\int_0^R\cos x=\sin R$ без границі |
+| критерій Абеля, 2° | обмежені $\int v$ | $u=1/x$, $v\equiv1$: $\ln R\to\infty$ |
+| (IV, 9; 83) | $\lambda\ne0$ | $\lambda=0$, $u=1/(1+x)$: $\int_0^R u=\ln(1+R)\to\infty$ |
+| v.p. ⇒ невласний | — (обернене хибне) | $1/x$ на $[-1,1]$: v.p. $=0$, вирізання $]-\delta,2\delta[$ дає $-\ln2$ |
+| теорема 100 | парна частина інтегровна біля $c$ | $1/x+1/\lvert x\rvert$: симетричні суми $\sim2\ln(1/\delta)$ |
+| (IV, 9; 96) | симетричні межі $[-B,B]$ | $\int_{-B}^{2B}dx/x$ (поза нулем) $=\ln2$ |
+| теорема 101 | $\lVert f(x)-f(0)\rVert\le C\lvert x\rvert^\alpha$ | $f=\operatorname{sgn}x/\lvert\ln\lvert x\rvert\rvert$: неперервна, але v.p.$\int f/x=\infty$ |
 
 ## Застосування
 
@@ -805,10 +1122,16 @@ $$\vec F'=B(\vec u',\vec v)+B(\vec u,\vec v'),\qquad\text{(IV, 9; 56)}$$
 > [!app] Інтеграл Стілтьєса й процеси
 > $\int f\,dM$ для зростаючої $M$ — інтеграл за мірою, невизначеним інтегралом якої є $M$; для BV $M=V-W$ — різниця двох таких. Так означають інтеграл за процесом обмеженої варіації (наприклад, за пуассонівським), математичне сподівання $\int x\,dF(x)$ і перетворення Лапласа — Стілтьєса. Броунівський рух має *необмежену* варіацію на кожному відрізку — тому для нього потрібен інтеграл Іто, а не Стілтьєса.
 
+> [!app] Важкі хвости й розподіл Коші
+> Наслідок 1 теореми 97 — критерій існування моментів: щільність з хвостом $\sim x^{-\alpha-1}$ (Парето, Стьюдент) має скінченний $k$-й момент ⇔ $\alpha>k$. Розподіл Коші $\frac1{\pi(1+x^2)}$ не має середнього: $\int x\,p(x)\,dx$ розбігається на обох кінцях, хоча **v.p.**$\int_{\mathbb R}\frac{x\,dx}{\pi(1+x^2)}=0$. Саме тому вибіркові середні Коші не збігаються (закон великих чисел вимагає абсолютної збіжності, тобто інтеграла Лебега, а не головного значення).
+
 ### Сигнали й зображення
 
 > [!app] Total variation: регуляризація, що зберігає стрибки
 > Знешумлення Рудіна — Ошера — Фатемі мінімізує $\frac12\|u-f\|^2+\lambda V(u)$. Для кусково гладкої $u$ варіація — це $\int|u'|$ плюс сума $|$стрибків$|$ (формула (IV, 9; 22)). Тому TV не карає за різкий край сильніше, ніж за плавний підйом тієї самої висоти — края зберігаються, на відміну від $\int|u'|^2$. На тій самій ідеї стоять TV-регуляризація в комп'ютерній томографії, compressed sensing для кусково сталих сигналів і fused LASSO в статистиці.
+
+> [!app] Фур'є-інтеграли: sinc і ідеальний фільтр
+> Імпульсна характеристика ідеального низькочастотного фільтра — $\frac{\sin\Omega t}{\pi t}$, і вона **не** інтегровна за Лебегом (теорема 97). Тому ідеальний фільтр не BIBO-стійкий, а $\int\frac{\sin\Omega t}{\pi t}dt=1$ — лише умовно збіжний інтеграл. Оцінка (84) — швидкість затухання хвоста Фур'є-інтеграла функції обмеженої варіації: $\lvert\hat u(\lambda)\rvert\lesssim V(u)/\lvert\lambda\rvert$. Звідси повільне ($1/\lambda$) спадання спектра функцій зі стрибками.
 
 ### Scientific ML і чисельні методи
 
@@ -830,6 +1153,12 @@ $$\vec F'=B(\vec u',\vec v)+B(\vec u,\vec v'),\qquad\text{(IV, 9; 56)}$$
 > [!app] Інтегрування частинами для мір: Стілтьєс, ймовірність, ціноутворення
 > Формула (55) — це $\mathbb E[g(X)]=g(b)-\int_a^bg'(x)F(x)\,dx$ для функції розподілу $F$, тобто $\mathbb E[X]=\int_0^\infty P(X>x)\,dx$ для $X\ge0$ (задача 9 — частковий випадок). Умова «немає спільних атомів» — та сама, що в формулі Іто — Стілтьєса для процесів зі стрибками: якщо обидва процеси стрибають одночасно, з'являється доданок $\sum\Delta M\,\Delta N$ (квадратична коваріація). У фінансах так рахують виплати купонів (атоми) проти неперервного дисконтування.
 
+> [!app] Заміна змінних у квадратурі й нормалізаційних потоках
+> Теорема 99 — основа квадратур з **подвійною експонентою** (tanh-sinh): заміна $x=\tanh(\frac\pi2\sinh t)$ переводить $[-1,1]$ з особливостями на кінцях у $\mathbb R$ з надзвичайно швидко спадною підінтегральною функцією. Так само $\int_0^{\to1}dx/\sqrt{1-x}$ стає власним (тест до теореми 99). Наслідок 1 теореми 94 — одновимірна формула **нормалізаційних потоків**: густина $p_Y(y)=p_X(\xi^{-1}(y))\,\lvert(\xi^{-1})'(y)\rvert$, а умова «гомеоморфізм класу $C^1$ разом з оберненим» — рівно та, яку забезпечують монотонні шари.
+
+> [!app] Сингулярні інтеграли в чисельних методах
+> Головне значення — стандартна конструкція в **методі граничних елементів** (ядра $1/(x-t)$ на межі), у **перетворенні Гільберта** $\mathcal Hf(t)=\frac1\pi\mathrm{v.p.}\int\frac{f(x)}{t-x}dx$ (аналітичний сигнал, огинаюча, миттєва частота) і в нейрооператорах для задач з сингулярними ядрами. Квадратура QUADPACK QAWC (`scipy.integrate.quad(weight='cauchy')`) обчислює v.p. за формулою (94): віднімає $c_{-1}/(x-c)$ і інтегрує решту. А розклад (99) з доведення теореми 101 — стійкий чисельний спосіб рахувати $\int f/(x+iy)$ при малому $y$, де наївна квадратура губить пік.
+
 ### Фізика
 
 > [!app] Робота вздовж шляху і криволінійний інтеграл
@@ -837,6 +1166,12 @@ $$\vec F'=B(\vec u',\vec v)+B(\vec u,\vec v'),\qquad\text{(IV, 9; 56)}$$
 
 > [!app] Кумулятивні величини
 > Маса стрижня з точковими масами — невизначений інтеграл лінійної густини-міри: точкова маса дає стрибок, неперервна густина — неперервний ріст. Так само заряд на відрізку, накопичена енергія, кількість частинок з енергією $<E$ (інтегрована густина станів — сходинки в атомарних спектрах). Функція Хевісайда (IV, 9; 5) у фізиці й теорії керування — відгук на одиничний стрибок, а $\delta$ — її «похідна» (у теорії розподілів буквально).
+
+> [!app] Сохоцький — Племель: функції Гріна, Крамерс — Кроніг
+> У квантовій механіці й теорії розсіяння резольвента береться як $\frac1{E-H+i0}$, і формула (98), $\frac1{x\pm i0}=\mathrm{v.p.}\frac1x\mp i\pi\delta$, розщеплює її на дисперсійну (v.p.) і поглинальну ($\delta$) частини. Звідси «золоте правило Фермі» (швидкість переходу $\propto\pi\delta(E_f-E_i)$) і **співвідношення Крамерса — Кроніга** в оптиці: дійсна й уявна частини причинного відгуку пов'язані перетворенням Гільберта (v.p.-інтегралом). Знак $\varepsilon$ — це вибір запізнювальної чи випереджальної функції Гріна, тобто напрям часу.
+
+> [!app] Інтеграли Френеля в оптиці
+> Інтеграли (89) описують **дифракцію Френеля** на краю екрана: амплітуда в точці спостереження — відрізок спіралі Корню (рисунок до (90)). Осциляції інтенсивності біля межі тіні — це «закручування» спіралі до граничної точки. Та сама клотоїда — крива перехідних ділянок доріг і залізниць: її кривина лінійна за довжиною дуги.
 
 ## Термінологія
 
@@ -869,9 +1204,17 @@ $$\vec F'=B(\vec u',\vec v)+B(\vec u,\vec v'),\qquad\text{(IV, 9; 56)}$$
 | інтегральний залишковий член | integral remainder | остаточный член (в интегральной форме) | reste intégral |
 | інтегрування частинами | integration by parts | интегрирование по частям | intégration par parties |
 | точкова маса | point mass (atom) | точечная масса | masse ponctuelle |
+| заміна змінної | change of variable (substitution) | замена переменной | changement de variable |
+| невласний інтеграл | improper integral | несобственный интеграл | intégrale impropre (généralisée) |
+| абсолютно (нормально) збіжний | absolutely convergent | абсолютно (нормально) сходящийся | absolument convergente |
+| умовно збіжний, напівзбіжний | conditionally convergent | условно сходящийся, полусходящийся | semi-convergente |
+| критерій Абеля | Abel's (Dirichlet's) test | критерий Абеля | critère d'Abel |
+| інтеграли Френеля; спіраль Корню | Fresnel integrals; Cornu spiral (clothoid) | интегралы Френеля | intégrales de Fresnel; spirale de Cornu |
+| головне значення Коші | Cauchy principal value | главное значение в смысле Коши | valeur principale de Cauchy |
+| формула Сохоцького — Племеля | Sokhotski–Plemelj formula | (у Шварца без назви) | formule de Sokhotski–Plemelj |
 
 > [!verify] Термінологія
-> Зі скану: «соотношение Шаля», «неопределенным интегралом от меры Радона», «функцию Хевисайда», «скачок», «непрерывна слева», «Полной вариацией», «ограниченную вариацию», «разбиениям», «правильная», «локально ограниченную вариацию» (с. 694), «кусочно монотонна», «производной мерой» (с. 698), «Длина пути», «спрямляем», «несобственный путь», «вписанных ломаных», «криволинейной абсциссой», «натуральными параметризациями», «мерой длин», «криволинейном интеграле»; частина 3 — «первообразные», «касательная к пути», «полукасательной», «остаточного члена», «интегрирования по частям», «точечных масс». «Розклад Жордана» — наша назва; Шварц формулює теорему 86 без імені. Французькі — наші (зокрема *paramétrage normal* — звірити).
+> Зі скану: «соотношение Шаля», «неопределенным интегралом от меры Радона», «функцию Хевисайда», «скачок», «непрерывна слева», «Полной вариацией», «ограниченную вариацию», «разбиениям», «правильная», «локально ограниченную вариацию» (с. 694), «кусочно монотонна», «производной мерой» (с. 698), «Длина пути», «спрямляем», «несобственный путь», «вписанных ломаных», «криволинейной абсциссой», «натуральными параметризациями», «мерой длин», «криволинейном интеграле»; частина 3 — «первообразные», «касательная к пути», «полукасательной», «остаточного члена», «интегрирования по частям», «точечных масс». «Розклад Жордана» — наша назва; Шварц формулює теорему 86 без імені. Французькі — наші (зокрема *paramétrage normal* — звірити). Частина 4: «замена переменной», «несобственный интеграл», «абсолютно или нормально сходится», «полусходящихся», «критерий Абеля», «интегралы Френеля», «главного значения Коши»; «Сохоцький — Племель» у Шварца не названо (наш термін).
 
 ^verify-terms
 
@@ -883,8 +1226,9 @@ $$\vec F'=B(\vec u',\vec v)+B(\vec u,\vec v'),\qquad\text{(IV, 9; 56)}$$
   - приклади: `zigzag`, `zigzag_partial_variation` (зауваження с. 689), `jordan` (теорема 86), `piecewise_monotone_variation` ((IV, 9; 22));
   - частина 2: `variation_of_density_integral` (теорема 87), `derivative_measure` (теорема 88, чисельно: атоми + густина), `lipschitz_density_bound` (наслідок с. 701), `path_length`, `straight_path_length`, `arc_length_function`, `natural_parametrization` ((IV, 9; 37₃)), `chord_cover_volume` і `box_count_area` (теорема 88₂);
   - частина 3: `difference_quotient`, `quotient_bound` ((IV, 9; 38)–(38₂)), `arc_length_c1` ((40₂)), `unit_tangent` ((40₃)), `chord_arc_ratio` ((40₇)), `repeated_primitive` ((41)) і `iterated_primitive` (для порівняння), `taylor_integral` ((47)), `taylor_remainder_unit` ((48)), `taylor_multivariate` ((49)), `lagrange_theta` ((50)), `by_parts_c1` ((54)), `by_parts_measures` ((55), скалярні міри з атомами).
-- Тести: `tests/theorems/test_an_04_09_measures_on_line.py` (64; hypothesis на теореми 81–83, 83₂, 85, 87, 91, (IV, 9; 6₂), (40₂), (47), (54), ліпшицеві функції, інваріантність довжини; контрприклади на умови).
-- Рисунки: `src/mathkit/figures/analysis/an_04_measures_on_line.py` (17).
+  - частина 4: `change_of_variable` ((67)), `change_of_variable_abs` ((71)), `truncated_integrals` (невласний інтеграл як границя), `power_integral` ((76)), `power_integrable` (наслідки 1–2 теореми 97), `sine_integral`, `abs_sine_integral`, `alternating_blocks` (виноска на с. 733), `abel_oscillatory` ((83)–(84)), `abel_step_functions` ((82)), `fresnel_partial` ((90)), `principal_value_sym`, `pv_cauchy` (QAWC), `odd_even_parts` ((91)), `pv_laurent` ((94)), `sokhotski` ((97) через розклад (99)), `log_term` ((100)), `symmetric_partial_sums` (v.p. ряду).
+- Тести: `tests/theorems/test_an_04_09_measures_on_line.py` (98; hypothesis на теореми 81–83, 83₂, 85, 87, 91, (IV, 9; 6₂), (40₂), (47), (54), ліпшицеві функції, інваріантність довжини; контрприклади на умови).
+- Рисунки: `src/mathkit/figures/analysis/an_04_measures_on_line.py` (24, з них 2 анімації).
 
 > [!lean] Формалізація: `lean/MathAtlas/Analysis/Ch04/MeasuresOnLine.lean`
 > - теорема 81: `Atlas.An0409.chasles`; наслідок 1 теореми 83: `Atlas.An0409.cor1`;
@@ -893,6 +1237,7 @@ $$\vec F'=B(\vec u',\vec v)+B(\vec u,\vec v'),\qquad\text{(IV, 9; 56)}$$
 > - теорема 84₂ (справа, обидва напрями): `Atlas.An0409.thm84_2_right`; теорема 87 (BV невизначеного інтеграла): `Atlas.An0409.thm87_bv`;
 > - довжина при репараметризації: `Atlas.An0409.length_reparam`; натуральна параметризація: `Atlas.An0409.natural_param`, `Atlas.An0409.natural_param_unit_speed`;
 > - частина 3: теорема 89 `Atlas.An0409.thm89`, (38₃) `Atlas.An0409.eq38_3`, наслідок 1 теореми 90 (п. 1) `Atlas.An0409.cor90_1`, теорема 91 при $m=2$ `Atlas.An0409.thm91_two`, теорема 92, 1° `Atlas.An0409.thm92`, заміна змінної (теорема 93 наступної частини) `Atlas.An0409.change_of_var`.
+> - частина 4: наслідок 1 теореми 97 `Atlas.An0409.cor97_1_zero`, `Atlas.An0409.cor97_1_infty`, (76) на нескінченності `Atlas.An0409.eq76_infty`, наслідок 2 `Atlas.An0409.cor97_2`, (95) — незалежність від $\delta$ `Atlas.An0409.eq95`.
 >
 > У mathlib повна варіація — `eVariationOn f s : ℝ≥0∞` (супремум сум по монотонних скінченних послідовностях у $s$, як (IV, 9; 6)), `BoundedVariationOn`, `LocallyBoundedVariationOn`. Невизначений інтеграл міри зі стрибками в mathlib зручніше брати як `StieltjesFunction` — вона там неперервна *справа* (західна конвенція).
 
@@ -942,6 +1287,26 @@ $\frac d{dx}\int_{a(x)}^{b(x)}f(t)\,dt=f(b(x))b'(x)-f(a(x))a'(x)$.
 > 1. **Частинами:** $u=\sin^{n-1}x$, $v'=\sin x$, $v=-\cos x$ — *(54) з $B(u,v)=uv$*: $I_n=[-\sin^{n-1}x\cos x]_0^{\pi/2}+(n-1)\int_0^{\pi/2}\sin^{n-2}x\cos^2x\,dx$.
 > 2. **Позаінтегральний член** — нуль; $\cos^2=1-\sin^2$ дає $I_n=(n-1)(I_{n-2}-I_n)$, звідки $nI_n=(n-1)I_{n-2}$.
 > 3. **Індукція:** $I_0=\pi/2$. ∎ Тест `test_exercise7_wallis_recursion`.
+
+**8.** Доведіть інтегруванням частинами (77), що $\int_0^{\to\infty}\frac{\sin^2x}{x^2}dx=\frac\pi2$. Чи є цей інтеграл інтегралом Лебега?
+
+> [!solution]-
+> 1. **Частинами:** $u=\sin^2x$, $v=-1/x$: $\int_\varepsilon^{\to\infty}\frac{\sin^2x}{x^2}=\Big[-\frac{\sin^2x}x\Big]_\varepsilon^{\to\infty}+\int_\varepsilon^{\to\infty}\frac{2\sin x\cos x}x\,dx$ — *(77), позаінтегральний член має границю*.
+> 2. **Границя:** при $\varepsilon\to0$ позаінтегральний член $\to0$, а $\int_0^{\to\infty}\frac{\sin2x}x=\frac\pi2$ — *(87) з $\lambda=2$*.
+> 3. **Лебег:** так, $0\le\frac{\sin^2x}{x^2}\le\min(1,x^{-2})$ — інтегровна мажоранта, тож за теоремою 97 це інтеграл Лебега, хоча обчислюється через умовно збіжний. ∎ Тест `test_exercise8_sin_squared_over_x_squared`.
+
+**9.** При яких натуральних $n$ існує v.p.$\int_{-1}^1\frac{dx}{x^n}$?
+
+> [!solution]-
+> 1. **Непарні $n$:** $1/x^n$ непарна, тож за теоремою 100 ($\vec f_2=0$) v.p. існує і дорівнює 0.
+> 2. **Парні $n\ge2$:** функція парна, $\vec f_1=0$, і v.p. існує ⇔ $\int_{]0\leftarrow,1]}x^{-n}dx$ збігається — *теорема 100*. За наслідком 1 теореми 97 це так лише при $n<1$. Симетричні суми $\frac2{n-1}(\delta^{1-n}-1)\to\infty$. ∎ Тест `test_exercise9_pv_of_inverse_powers`.
+
+**10.** Доведіть, що $\int_0^{\to\infty}\sin(e^x)\,dx$ збігається, і виразіть його через $\mathrm{Si}(1)=\int_0^1\frac{\sin t}t\,dt$. Чи збігається він абсолютно?
+
+> [!solution]-
+> 1. **Заміна:** $t=e^x$, $x=\ln t$ — $C^1$-відображення $[1,\to\infty[$ на $[0,\to\infty[$, тож за теоремою 99 $\int_0^{\to\infty}\sin(e^x)dx=\int_1^{\to\infty}\frac{\sin t}t\,dt$.
+> 2. **Значення:** $=\frac\pi2-\mathrm{Si}(1)\approx0.6247$ — *(87)*.
+> 3. **Абсолютна збіжність:** $\int\lvert\sin e^x\rvert dx=\int_1^{\to\infty}\frac{\lvert\sin t\rvert}t\,dt=\infty$ — ні. Цікаво, що підінтегральна функція $\sin(e^x)$ навіть не прямує до нуля. ∎ Тест `test_exercise10_sin_exp_by_substitution`.
 
 ## Задачі
 
@@ -1080,15 +1445,75 @@ $\frac d{dx}\int_{a(x)}^{b(x)}f(t)\,dt=f(b(x))b'(x)-f(a(x))a'(x)$.
 
 ^task-astroid
 
+
+### Задача 11. Степені на півосі
+
+При яких $p\in\mathbb R$, $q>0$ збігається $\int_0^{\to\infty}\frac{x^p}{1+x^q}dx$? Чи можна писати $\int_{[0,+\infty[}$? Обчисліть інтеграл при $p=0$, $q=2$.
+
+> [!solution]- Розв'язок
+> 1. **Біля нуля:** $\frac{x^p}{1+x^q}\sim x^p$, і за наслідком 1 теореми 97 потрібно $p>-1$.
+> 2. **На нескінченності:** $\sim x^{p-q}$, потрібно $q-p>1$.
+> 3. **Абсолютність:** підінтегральна функція додатна, тож збіжність абсолютна, і це інтеграл Лебега — *теорема 97*: писати $\int_{[0,+\infty[}$ можна.
+> 4. **Значення:** $\int_0^\infty\frac{dx}{1+x^2}=[\operatorname{arctg}x]_0^{\to\infty}=\frac\pi2$. Загалом $\frac\pi{q\sin(\pi(p+1)/q)}$ (лишки або бета-функція).
+>
+> **Відповідь:** $-1<p<q-1$; $\pi/2$. Тест `test_problem11_power_rational`.
+>
+> ![[an.04.09-task-powers.svg]]
+
+^task-powers
+
+### Задача 12. Хвіст за Абелем
+
+Доведіть, що $\int_1^{\to\infty}\frac{\cos x}x\,dx$ збігається, але не абсолютно. Знайдіть $c$, після якого хвіст $\int_c^{\to\infty}$ гарантовано менший за $10^{-3}$.
+
+> [!solution]- Розв'язок
+> 1. **Абель:** $u=1/x$ спадає до 0, $U(c)=1/c$; $v=\cos x$, $\lvert\sigma_{c,d}\rvert=\lvert\sin d-\sin c\rvert\le2$ — *критерій Абеля*.
+> 2. **Оцінка (79):** $\Big\lvert\int_c^{\to\infty}\frac{\cos x}x\Big\rvert\le\frac2c$; $c=2000$ досить.
+> 3. **Не абсолютно:** $\lvert\cos x\rvert\ge\cos^2x=\frac{1+\cos2x}2$, а $\int\frac{dx}{2x}=\infty$, тоді як $\int\frac{\cos2x}{2x}$ збігається.
+>
+> **Відповідь:** $c=2000$ (насправді хвіст $=\lvert\mathrm{Ci}(c)\rvert\approx\lvert\sin c\rvert/c$). Тест `test_problem12_abel_tail_cosine`.
+
+^task-abel
+
+### Задача 13. Головне значення з експонентою
+
+Обчисліть v.p.$\int_{-1}^2\frac{e^x}x\,dx$.
+
+> [!solution]- Розв'язок
+> 1. **Лоран:** $\frac{e^x}x=\frac1x+\frac{e^x-1}x$, $c_{-1}=1$, $g=\frac{e^x-1}x$ — неперервна (в нулі 1).
+> 2. **(94):** v.p. $=\ln\frac{2-0}{0-(-1)}+\int_{-1}^2\frac{e^x-1}x\,dx=\ln2+\int_{-1}^2\frac{e^x-1}x\,dx$.
+> 3. **Через Ei:** це $\mathrm{Ei}(2)-\mathrm{Ei}(-1)\approx4.954+0.219=5.174$, де $\mathrm{Ei}$ — інтегральна показникова функція (сама визначена як v.p.).
+>
+> **Відповідь:** $\mathrm{Ei}(2)-\mathrm{Ei}(-1)\approx5.174$. Тест `test_problem13_pv_exp_over_x`.
+
+^task-pv
+
+### Задача 14. Сохоцький для косинуса
+
+Знайдіть $\lim_{y\to0\pm}\int_{-\pi/2}^{\pi}\frac{\cos x}{x+iy}dx$.
+
+> [!solution]- Розв'язок
+> 1. **Умова теореми 101:** $\cos$ диференційовна в нулі.
+> 2. **v.p.:** на $[-\pi/2,\pi/2]$ функція $\frac{\cos x}x$ непарна, тож внесок v.p. — нуль. Лишається $\int_{\pi/2}^\pi\frac{\cos x}x\,dx=\mathrm{Ci}(\pi)-\mathrm{Ci}(\pi/2)\approx-0.546$.
+> 3. **(98):** $\cos0=1$, отже границя $=\mathrm{Ci}(\pi)-\mathrm{Ci}(\pi/2)\mp i\pi$.
+>
+> **Відповідь:** $\mathrm{Ci}(\pi)-\mathrm{Ci}(\pi/2)\mp i\pi\approx-0.546\mp3.142i$. Тест `test_problem14_sokhotski_cosine`.
+
+^task-sokhotski
+
 ## Перевірка
 
-- [ ] Формули й формулювання зі сканів: [[#^verify-p682|с. 682–694]], [[#^verify-p694|с. 694–706]], [[#^verify-87|(IV, 9; 23)]], [[#^verify-88-2|теорема 88₂]], [[#^verify-p706|с. 706–720]], [[#^verify-46|(IV, 9; 46)]], [[#^verify-terms|термінологія]].
+- [ ] Формули й формулювання зі сканів: [[#^verify-p682|с. 682–694]], [[#^verify-p694|с. 694–706]], [[#^verify-87|(IV, 9; 23)]], [[#^verify-88-2|теорема 88₂]], [[#^verify-p706|с. 706–720]], [[#^verify-p720|с. 720–728]], [[#^verify-p728|с. 728–735]], [[#^verify-p736|с. 736–741]], [[#^verify-46|(IV, 9; 46)]], [[#^verify-terms|термінологія]].
 - [ ] Кроки доведень: [[#^proof-82|теорема 82]], [[#^proof-83|теорема 83]], [[#^proof-84|теорема 84]], [[#^proof-lem-1|лема 1]], [[#^proof-lem-2|лема 2]], [[#^proof-84-2|теорема 84₂]], [[#^proof-85|теорема 85]], [[#^proof-86|теорема 86]], [[#^proof-87|теорема 87]], [[#^proof-88|теорема 88]], [[#^proof-cor-88|наслідок с. 701]], [[#^proof-88-2|теорема 88₂]], [[#^proof-89|теорема 89]], [[#^proof-cor-89-1|наслідок 1 теореми 89]], [[#^proof-89-2|теорема 89₂]], [[#^proof-91|теорема 91]], [[#^proof-cor-91-3|наслідок 3 і порівняння з гл. III]], [[#^proof-92|теорема 92]]; обґрунтування мінімальності довжини після [[#^thm-length|властивостей 1°–2°]].
 - [ ] Прогалини: [[#^gap-lem-2|вставка точки в лемі 2]], [[#^gap-88|скінченновимірність у теоремі 88]], [[#^gap-cor-90-2|міра в наслідку 2 теореми 90]].
+- [ ] Частина 4: доведення [[#^proof-93|теореми 93]], [[#^proof-94|94]], [[#^proof-97|97]], [[#^proof-cor-97|наслідків 97]], [[#^proof-cor-98|критерію Абеля]], [[#^proof-100|100]], [[#^proof-101|101]]; прогалини [[#^gap-93|область $f$ у теоремі 93]], [[#^gap-cor-98|$M'N$ у (81₃)]], [[#^gap-100|$f_1$/$f_2$ у теоремі 100]], [[#^gap-101|знак $\delta$-члена]]; вправи 8–10, задачі 11–14.
 - [ ] Наші доповнення: розбір випадків теореми 81, таблиця контрприкладів (зокрема $\ell^2$ до теореми 86), вправи 1–7, задачі 1–10, приклад $x^2\sin(1/x^2)$ до зауваження 3°, контрприклад до форми Лагранжа для векторних функцій.
 
 ## Відкриті питання
 
+- #q Шварц пише, що абсолютно збіжні невласні інтеграли «не представляют никакого интереса». Але в $\mathbb R^n$ немає природного порядку «наближення до межі», і умовно збіжні кратні інтеграли залежать від вичерпування. Як тоді влаштовано v.p. у $\mathbb R^n$ (вирізання куль $|x|\ge\delta$ — с. 739) і чому для ядер Кальдерона — Зигмунда він існує?
+- #q Теорема 101 вимагає гельдерівості $f$ у нулі. Яка точна умова існування v.p.$\int f/x$ для неперервних $f$ (Діні: $\int_0\frac{\omega(t)}t\,dt<\infty$ для модуля неперервності)? Чи вона ж — точна умова збіжності в (98)?
+- #q Перетворення Гільберта обмежене в $L^p$, $1<p<\infty$ (Рісс), але не в $L^1$ і $L^\infty$. Як це видно з (94)–(96)?
 - #q Шварц бере конвенцію $[a,b[$ (неперервність зліва), mathlib і ймовірнісники — $]a,b]$ (неперервність справа, `StieltjesFunction`). У теоремі 92 спільні атоми заборонені — тож конвенція там не грає ролі. Чи є місце, де вибір Шварца реально зручніший? Загальна формула зі спільними атомами: $\int M_-\,dN+\int N_+\,dM$ (ліва й права границі) — чи виводиться вона тим самим розбиттям квадрата?
 - #q Теорема 90 у Шварца — для банахового $\vec E$ без жодних умов (Бохнер-інтегровні функції). Чи правильно це для довільного банахового простору (так — для інтеграла Бохнера), і як це узгоджується з тим, що ліпшицева функція в $L^1$ може бути ніде не диференційовна (наслідок 1, п. 2 — лише скінченновимірний)?
 - #q Наслідок с. 701 (Ліпшиц ⇔ обмежена густина) у Шварца — лише для скінченновимірного $E$. У банахових просторах без властивості Радона — Нікодима (наприклад, $L^1$, $c_0$) ліпшицева $M\colon[0,1]\to E$ може ніде не бути диференційовною. Чи з'явиться в Шварца ця тонкість, коли дійде до диференціювання мір (§10)?

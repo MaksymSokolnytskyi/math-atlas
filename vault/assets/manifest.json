@@ -12488,12 +12488,26 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.09-abel": {
+    "file": "an.04.09-abel.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f3fa1036f9468ab7",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.09-arc-length": {
     "file": "an.04.09-arc-length.svg",
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "a88da6b5082ffbb5",
+    "hash": "ec55cb03996d8e81",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12507,7 +12521,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "c2a0df0b8fad8081",
+    "hash": "9c9ab93254f67477",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12521,7 +12535,21 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "125d0a523e3a0d87",
+    "hash": "b122fa896be102f4",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-change-of-var": {
+    "file": "an.04.09-change-of-var.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5f08e9116de641a0",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12535,7 +12563,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "018ee2b50ce8bce1",
+    "hash": "5c5e36f4c0e20245",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12549,7 +12577,35 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "41236b48a790693c",
+    "hash": "04035ebcccdc2a99",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-fresnel": {
+    "file": "an.04.09-fresnel.webp",
+    "node": "an.04.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ef0e6d239a2043a5",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-improper": {
+    "file": "an.04.09-improper.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "55f4ff345b0a77ef",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12563,7 +12619,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "d4fa7eff0419a3ab",
+    "hash": "da4bc64fa39409ff",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12577,7 +12633,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "4aa9624397980e8f",
+    "hash": "6020590a6019e517",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12591,7 +12647,21 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "af8fcb514e3744ea",
+    "hash": "c3d368d0144a25e3",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-principal-value": {
+    "file": "an.04.09-principal-value.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "37ce179da61b06d3",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12605,7 +12675,21 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "69716ca468f57abc",
+    "hash": "bbf3c338b804ea5f",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-sokhotski": {
+    "file": "an.04.09-sokhotski.webp",
+    "node": "an.04.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "dac3acfafbff54d4",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12619,7 +12703,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "82e8fe7e975bdf9d",
+    "hash": "03a8321f0cd9f513",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12633,7 +12717,21 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "fecf451ae27e774e",
+    "hash": "5e19395ecd4c6e39",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-task-powers": {
+    "file": "an.04.09-task-powers.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f2136eab52424a36",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12647,7 +12745,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "ea7f34959555bbbc",
+    "hash": "2813e9afea4f4e00",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12661,7 +12759,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "80b2be2cce16ed5d",
+    "hash": "6226aa60705fd071",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12675,7 +12773,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "1fc947ad16e786d3",
+    "hash": "eddc94e66e31628b",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12689,7 +12787,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "64c1bf0dc2095cb2",
+    "hash": "cf0fa13a52b6f302",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12703,7 +12801,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "cd32e53ce238e1cb",
+    "hash": "30610649d4265208",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",
@@ -12717,7 +12815,7 @@
     "node": "an.04.09",
     "kind": "svg",
     "seed": 0,
-    "hash": "4fe724f4fc35b9cb",
+    "hash": "75ec079fd2a35a56",
     "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
     "versions": {
       "python": "3.12.12",

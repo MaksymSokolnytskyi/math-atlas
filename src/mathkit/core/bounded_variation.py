@@ -1,4 +1,4 @@
-"""Міри Радона на прямій і функції обмеженої варіації (Шварц, гл. IV §9, с. 682–706).
+"""Міри Радона на прямій і функції обмеженої варіації (Шварц, гл. IV §9, с. 682–741).
 
 Міра на прямій — сума атомів Σ cᵥ δ_(aᵥ) і густини p dx (`LineMeasure`), значення — скаляри або
 вектори ℝᵈ. Символ ∫ₐᵇ dμ — за правилом (IV, 9; 1) на півінтервалах [a, b[, співвідношення Шаля
@@ -11,7 +11,10 @@
 параметризація (IV, 9; 37₃) і покриття кубами з теореми 88₂.
 Частина 3: різницеві частки (теореми 89–90), довжина дуги C¹-шляху й дотична (40₂)–(40₇),
 повторні первісні (41), формула Тейлора з інтегральним залишком (47)–(51), інтегрування
-частинами (54)–(55)."""
+частинами (54)–(55).
+Частина 4: заміна змінної (67), (71), невласні інтеграли й степені (76), критерій Абеля (83)–(84),
+(82), інтеграли Френеля (90), головне значення Коші (91), (94)–(96), формула Сохоцького —
+Племеля (97)–(100)."""
 
 from __future__ import annotations
 
@@ -475,3 +478,169 @@ def chord_arc_ratio(m: Callable, dm: Callable, t0: float, h: float) -> float:
         np.linalg.norm(np.asarray(m(t0 + h), dtype=float) - np.asarray(m(t0 - h), dtype=float))
     )
     return chord / arc_length_c1(dm, t0 - h, t0 + h)
+
+
+# ── Частина 4 (с. 720–741): заміна змінної, невласні інтеграли, головне значення ───────────
+
+
+def change_of_variable(f: Callable, xi: Callable, dxi: Callable, alpha: float, beta: float):
+    """Теорема 93 (IV, 9; 67): ∫_{ξ(α)}^{ξ(β)} f dx = ∫_α^β f(ξ(t)) ξ′(t) dt. Повертає (ліва, права).
+    f має бути визначена на всьому образі ξ([α, β]), а не лише на [ξ(α), ξ(β)]."""
+    lhs = _quad_vec(f, float(xi(alpha)), float(xi(beta)))
+    rhs = _quad_vec(lambda t: np.asarray(f(xi(t)), dtype=float) * dxi(t), alpha, beta)
+    return lhs, rhs
+
+
+def change_of_variable_abs(f: Callable, xi: Callable, dxi: Callable, alpha: float, beta: float):
+    """(IV, 9; 71) для монотонної ξ: ∫_I f dx = ∫_J f(ξ(t)) |ξ′(t)| dt, I, J — невпорядковані
+    відрізки (інтеграли по множинах, без орієнтації). Повертає (ліва, права)."""
+    a, b = sorted((float(xi(alpha)), float(xi(beta))))
+    lhs = _quad_vec(f, a, b)
+    lo, hi = sorted((alpha, beta))
+    rhs = _quad_vec(lambda t: np.asarray(f(xi(t)), dtype=float) * abs(dxi(t)), lo, hi)
+    return lhs, rhs
+
+
+def truncated_integrals(f: Callable, a: float, bs: Sequence[float], points=None) -> np.ndarray:
+    """∫_a^{b′} f dx для зростаючих b′ — «невласний інтеграл» ∫_a^{→b} як границя (с. 724).
+    Рахуємо послідовно по відрізках [b′ₖ, b′ₖ₊₁], щоб квадратура не губила коливання."""
+    out, acc, lo = [], 0.0, a
+    for b in bs:
+        acc += integrate.quad(f, lo, b, limit=2000, points=points)[0]
+        out.append(acc)
+        lo = b
+        points = None
+    return np.array(out)
+
+
+def power_integral(alpha: complex, c: float, d: float) -> complex:
+    """(IV, 9; 76): ∫_c^d dx/x^α = (d^{1−α} − c^{1−α})/(1 − α) (α ≠ 1), ln d − ln c (α = 1);
+    0 < c < d. Для комплексного α — x^{−α} = e^{−α ln x} (наслідок 2)."""
+    if alpha == 1:
+        return math.log(d) - math.log(c)
+    e = 1 - alpha
+    return (d**e - c**e) / e
+
+
+def power_integrable(alpha: complex, where: str) -> bool:
+    """Наслідки 1–2 теореми 97: 1/x^α інтегровна за Лебегом на ]0, a] ⇔ Re α < 1,
+    на [a, +∞[ ⇔ Re α > 1 (a > 0)."""
+    re = complex(alpha).real
+    return re < 1 if where == "zero" else re > 1
+
+
+def sine_integral(b: float, lam: float = 1.0) -> float:
+    """∫_0^b sin(λx)/x dx = Si(λb) → π/2 (IV, 9; 87)."""
+    from scipy.special import sici
+
+    return float(sici(lam * b)[0]) * (1.0 if lam > 0 else -1.0)
+
+
+def abs_sine_integral(n: int) -> float:
+    """∫_0^{nπ} |sin x|/x dx — росте як (2/π) ln n: sin x/x не інтегровна за Лебегом на ]0, +∞[."""
+    total = integrate.quad(lambda x: np.sinc(x / np.pi), 0, np.pi)[0]
+    for k in range(1, n):
+        total += integrate.quad(lambda x: abs(math.sin(x)) / x, k * np.pi, (k + 1) * np.pi)[0]
+    return total
+
+
+def alternating_blocks(u: Callable, lam: float, n: int) -> np.ndarray:
+    """Виноска 2 на с. 733: Iₖ = ∫_{[kπ/λ, (k+1)π/λ]} u(x) sin λx dx, k = 0..n−1 —
+    знакозмінні, |Iₖ| спадають, якщо u ≥ 0 спадає (і → 0, якщо u → 0)."""
+    h = np.pi / lam
+    return np.array(
+        [
+            integrate.quad(lambda x: u(x) * math.sin(lam * x), k * h, (k + 1) * h)[0]
+            for k in range(n)
+        ]
+    )
+
+
+def abel_oscillatory(u: Callable, lam: float, c: float, d: float) -> complex:
+    """∫_c^d e^{iλx} u(x) dx (IV, 9; 83) — для перевірки оцінки (84): |·| ≤ U(c)·2/|λ|."""
+    re = integrate.quad(lambda x: u(x) * math.cos(lam * x), c, d, limit=4000)[0]
+    im = integrate.quad(lambda x: u(x) * math.sin(lam * x), c, d, limit=4000)[0]
+    return complex(re, im)
+
+
+def abel_step_functions(us: Sequence[float], vs: Sequence[float]) -> tuple[float, float]:
+    """(IV, 9; 82): u(x) = uₙ, v(x) = vₙ на [n, n+1[ ⇒ ∫_0^N u v dx = Σ_{n<N} uₙ vₙ.
+    Повертає (інтеграл, сума) — теорема Абеля для рядів як частковий випадок інтегральної."""
+    n = len(us)
+    xs = np.arange(n)
+    integral = sum(integrate.quad(lambda x, k=k: us[k] * vs[k], xs[k], xs[k] + 1)[0] for k in xs)
+    return float(integral), float(np.dot(us, vs))
+
+
+def fresnel_partial(b: float, lam: float = 1.0) -> tuple[float, float]:
+    """(∫_0^b cos λx² dx, ∫_0^b sin λx² dx) через функції Френеля scipy (з масштабом
+    x = t·√(π/(2λ))); при b → ∞ обидва → ½√(π/(2λ)) (IV, 9; 90)."""
+    from scipy.special import fresnel
+
+    k = math.sqrt(math.pi / (2 * lam))
+    s, c = fresnel(b / k)
+    return float(k * c), float(k * s)
+
+
+def principal_value_sym(f: Callable, c: float, a: float, b: float, delta: float, delta2=None):
+    """∫_a^{c−δ} f + ∫_{c+δ′}^b f (с. 736). δ′ = δ — симетричне вирізання (v.p. Коші);
+    інше δ′ — для невласного інтеграла з незалежними δ, δ′."""
+    d2 = delta if delta2 is None else delta2
+    left = integrate.quad(f, a, c - delta, limit=400)[0]
+    right = integrate.quad(f, c + d2, b, limit=400)[0]
+    return left + right
+
+
+def pv_cauchy(g: Callable, c: float, a: float, b: float) -> float:
+    """v.p. ∫_a^b g(x)/(x − c) dx — квадратура з вагою Коші (QAWC з QUADPACK)."""
+    return float(integrate.quad(g, a, b, weight="cauchy", wvar=c, limit=400)[0])
+
+
+def odd_even_parts(f: Callable, c: float = 0.0):
+    """Теорема 100, (IV, 9; 91) у виправленому вигляді: f = f₁ + f₂ біля c, де
+    f₁(c+u) = (f(c+u) − f(c−u))/2 — антисиметрична, f₂(c+u) = (f(c+u) + f(c−u))/2 — симетрична."""
+
+    def f1(x):
+        u = x - c
+        return (f(c + u) - f(c - u)) / 2
+
+    def f2(x):
+        u = x - c
+        return (f(c + u) + f(c - u)) / 2
+
+    return f1, f2
+
+
+def pv_laurent(cm1: float, g: Callable, c: float, a: float, b: float) -> float:
+    """(IV, 9; 94): f = c₋₁/(x − c) + g, g інтегровна ⇒
+    v.p.∫_a^b f dx = c₋₁ ln((b − c)/(c − a)) + ∫_a^b g dx."""
+    return cm1 * math.log((b - c) / (c - a)) + integrate.quad(g, a, b, limit=400)[0]
+
+
+def sokhotski(f: Callable, a: float, b: float, y: float) -> complex:
+    """(IV, 9; 97): ∫_a^b f(x)/(x + iy) dx для дійсної f, a < 0 < b, — через розклад (99):
+    f(0)·∫ dx/(x + iy) (явно: ½ ln((b² + y²)/(a² + y²)) − i(arctg(b/y) − arctg(a/y))) плюс
+    ∫ (f(x) − f(0))/(x + iy) dx з обмеженою підінтегральною функцією.
+    При y → 0 зі знаком ε прямує до v.p.∫ f/x dx − εiπ f(0) (98)."""
+    f0 = f(0.0)
+    first = f0 * complex(
+        0.5 * math.log((b * b + y * y) / (a * a + y * y)), -(math.atan(b / y) - math.atan(a / y))
+    )
+
+    def g(x):
+        return f(x) - f0
+
+    re = integrate.quad(lambda x: g(x) * x / (x * x + y * y), a, b, points=[0.0], limit=800)[0]
+    im = integrate.quad(lambda x: -g(x) * y / (x * x + y * y), a, b, points=[0.0], limit=800)[0]
+    return first + complex(re, im)
+
+
+def log_term(big_a: float, y: float) -> complex:
+    """(IV, 9; 100): [ln(x + iy)]_{x=−A}^{x=A} = i(φ₂ − φ₁) (модулі однакові);
+    → −iπ при y → 0+, → +iπ при y → 0−."""
+    return complex(np.log(complex(big_a, y)) - np.log(complex(-big_a, y)))
+
+
+def symmetric_partial_sums(u: Callable, n_max: int) -> np.ndarray:
+    """Σ_{n=−N}^{N} uₙ, N = 0..n_max — «v.p. ряду по ℤ» (зауваження на с. 738–739)."""
+    return np.cumsum([u(0)] + [u(n) + u(-n) for n in range(1, n_max + 1)])

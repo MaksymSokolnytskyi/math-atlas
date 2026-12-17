@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# an.04.09 Міри Радона на прямій, частини 1–3 (Шварц, гл. IV §9, с. 682–720)
+# an.04.09 Міри Радона на прямій (Шварц, гл. IV §9, с. 682–741)
 
 * теорема 81 (співвідношення Шаля) для мір з густиною (`chasles`);
 * наслідок 1 теореми 83 — невизначений інтеграл від `p dx` неперервний (`cor1`);
@@ -17,7 +17,10 @@ import Mathlib
 * теорема 89 — невизначений інтеграл неперервної функції є первісною (`thm89`), (IV, 9; 38₃) (`eq38_3`);
 * наслідок 1 теореми 90, п. 1 — обмежена похідна ⇒ ліпшицевість (`cor90_1`);
 * теорема 91 при `m = 2` (`thm91_two`); теорема 92, 1° — інтегрування частинами (`thm92`);
-* заміна змінної в простому інтегралі (`change_of_var`, теорема 93).
+* заміна змінної в простому інтегралі (`change_of_var`, теорема 93);
+* наслідки 1–2 теореми 97 — інтегровність `x^s` біля нуля й на нескінченності (`cor97_1_zero`,
+  `cor97_1_infty`, `cor97_2`), (IV, 9; 76) (`eq76_infty`); (IV, 9; 95) — `∫_a^{-δ} + ∫_δ^b` від `1/x`
+  не залежить від `δ` (`eq95`).
 -/
 
 namespace Atlas.An0409
@@ -144,5 +147,37 @@ theorem change_of_var {f ξ ξ' : ℝ → ℝ} {α β : ℝ} (hf : Continuous f)
     ∫ t in α..β, f (ξ t) * ξ' t = ∫ x in ξ α..ξ β, f x := by
   rw [← intervalIntegral.integral_comp_mul_deriv hξ hξ' hf]
   rfl
+
+/-- Наслідок 1 теореми 97: `1/x^α` інтегровна на `]0, t[` ⇔ `α < 1` (тут `s = -α`). -/
+theorem cor97_1_zero {s t : ℝ} (ht : 0 < t) :
+    IntegrableOn (fun x : ℝ ↦ x ^ s) (Ioo 0 t) ↔ -1 < s :=
+  intervalIntegral.integrableOn_Ioo_rpow_iff ht
+
+/-- Наслідок 1 теореми 97: `1/x^α` інтегровна на `]t, +∞[` ⇔ `α > 1`. -/
+theorem cor97_1_infty {s t : ℝ} (ht : 0 < t) :
+    IntegrableOn (fun x : ℝ ↦ x ^ s) (Ioi t) ↔ s < -1 :=
+  integrableOn_Ioi_rpow_iff ht
+
+/-- (IV, 9; 76) на нескінченності: `∫_{]c,+∞[} x^s dx = -c^(s+1)/(s+1)` при `s < -1`. -/
+theorem eq76_infty {s c : ℝ} (hs : s < -1) (hc : 0 < c) :
+    ∫ x in Ioi c, x ^ s = -c ^ (s + 1) / (s + 1) :=
+  integral_Ioi_rpow_of_lt hs hc
+
+/-- Наслідок 2 теореми 97: для комплексного показника важить лише `Re`. -/
+theorem cor97_2 {s : ℂ} {t : ℝ} (ht : 0 < t) :
+    IntegrableOn (fun x : ℝ ↦ (x : ℂ) ^ s) (Ioi t) ↔ s.re < -1 :=
+  integrableOn_Ioi_cpow_iff ht
+
+/-- (IV, 9; 95): сума `∫_a^{-δ} + ∫_δ^b` від `1/x` не залежить від `δ` і дорівнює `ln (b/|a|)`. -/
+theorem eq95 {a b δ : ℝ} (ha : a < -δ) (hδ : 0 < δ) (hb : δ < b) :
+    (∫ x in a..(-δ), x⁻¹) + (∫ x in δ..b, x⁻¹) = Real.log (b / -a) := by
+  have h1 : (0 : ℝ) ∉ uIcc a (-δ) := by
+    rw [uIcc_of_le (by linarith)]; intro h; linarith [h.2]
+  have h2 : (0 : ℝ) ∉ uIcc δ b := by
+    rw [uIcc_of_le hb.le]; intro h; linarith [h.1]
+  rw [integral_inv h1, integral_inv h2, ← Real.log_mul]
+  · congr 1; field_simp
+  · exact div_ne_zero (by linarith) (by linarith)
+  · exact div_ne_zero (by linarith) hδ.ne'
 
 end Atlas.An0409

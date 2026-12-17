@@ -1,8 +1,10 @@
-"""Теореми Шварца IV §9 (с. 682–706) як тести: символ ∫ₐᵇ dμ і співвідношення Шаля (теорема 81),
+"""Теореми Шварца IV §9 (с. 682–741) як тести: символ ∫ₐᵇ dμ і співвідношення Шаля (теорема 81),
 невизначені інтеграли (82–83, наслідки 1–2), повна варіація (IV, 9; 6), ліпшицеві функції,
 (IV, 9; 6₂), теореми 83₂, 84, 84₂, 85, 86, формула (IV, 9; 22); частина 2 — теореми 87, 88,
 наслідок про ліпшицеві функції, довжина шляху, натуральна параметризація, теорема 88₂;
-контрприклади на умови."""
+частина 3 — теореми 89–92, формула Тейлора; частина 4 — заміна змінної (теореми 93–94, 99),
+невласні інтеграли (теорема 97, наслідки), критерій Абеля, Френель, головне значення (теорема 100),
+формула Сохоцького — Племеля (теорема 101); вправи, задачі й контрприклади на умови."""
 
 from __future__ import annotations
 
@@ -907,3 +909,405 @@ def test_problem10_astroid_length():
     assert np.isclose(B.arc_length_c1(dm, 0, 2 * np.pi), 6.0, atol=1e-8)
     for k in range(4):
         assert np.allclose(dm(k * np.pi / 2), 0, atol=1e-12)
+
+
+# ── Частина 4: заміна змінної, невласні інтеграли, головне значення ───────────────────────
+
+
+@settings(max_examples=25, deadline=None)
+@given(SEEDS)
+def test_thm93_change_of_variable(seed):
+    """Теорема 93 (67): довільна (не обов'язково монотонна) ξ ∈ C¹, векторна f."""
+    rng = np.random.default_rng(seed)
+    p = rng.normal(size=4)
+    al, be = rng.uniform(-1.5, 1.5, size=2)
+
+    def xi(t):
+        return p[0] + p[1] * t + p[2] * t**2 + p[3] * t**3
+
+    def dxi(t):
+        return p[1] + 2 * p[2] * t + 3 * p[3] * t**2
+
+    def f(x):
+        return np.array([np.cos(x), x * np.exp(-(x**2))])
+
+    lhs, rhs = B.change_of_variable(f, xi, dxi, al, be)
+    assert np.allclose(lhs, rhs, atol=1e-8)
+
+
+def test_thm93_needs_f_on_whole_image():
+    """Прогалина в теоремі 93: ξ(t) = sin t на [0, π] — ξ(0) = ξ(π) = 0, тож [a, b] = {0},
+    але ξ пробігає [0, 1]. Формула правильна (обидві частини 0), проте права частина
+    використовує f на [0, 1]: f, задана лише на [a, b], її б не визначала."""
+    seen = []
+
+    def f(x):
+        seen.append(x)
+        return x**2
+
+    lhs, rhs = B.change_of_variable(f, np.sin, np.cos, 0.0, math.pi)
+    assert abs(lhs[0]) < 1e-12 and abs(rhs[0]) < 1e-10
+    assert max(seen) > 0.99
+
+
+@settings(max_examples=20, deadline=None)
+@given(SEEDS)
+def test_eq71_monotone_abs_derivative(seed):
+    """(IV, 9; 71): для спадної ξ ∫_I f = ∫_J f(ξ)|ξ′| — множини, без орієнтації."""
+    rng = np.random.default_rng(seed)
+    s = rng.uniform(0.5, 2.0)
+
+    def xi(t):
+        return -s * t - t**3
+
+    def dxi(t):
+        return -s - 3 * t**2
+
+    lhs, rhs = B.change_of_variable_abs(np.exp, xi, dxi, -1.0, 1.0)
+    assert lhs[0] > 0 and abs(lhs[0] - rhs[0]) < 1e-8
+    signed = B.change_of_variable(np.exp, xi, dxi, -1.0, 1.0)
+    assert abs(signed[0][0] + lhs[0]) < 1e-8  # орієнтований інтеграл — з мінусом
+
+
+def test_thm94_pushforward_of_abs_derivative_is_lebesgue():
+    """Теорема 94 і наслідок 1: ξ = exp — гомеоморфізм ℝ на ]0, +∞[ класу C¹ з оберненим ln.
+    Для f з компактним носієм ∫ f dx = ∫ f(eᵗ) eᵗ dt (72)."""
+
+    def f(x):
+        return max(0.0, 1 - (x - 2) ** 2) ** 2
+
+    from scipy import integrate
+
+    lhs = integrate.quad(f, 1, 3)[0]
+    rhs = integrate.quad(lambda t: f(math.exp(t)) * math.exp(t), 0, math.log(3))[0]
+    assert abs(lhs - rhs) < 1e-10 and abs(lhs - 16 / 15) < 1e-10
+
+
+def test_cor94_2_integrability_transfers():
+    """Наслідок 2 теореми 94: f = x^{−1/2} інтегровна на ]0, 1[; ξ(t) = t² — гомеоморфізм ]0, 1[;
+    f(ξ)|ξ′| = 2 — обмежена; інтеграли рівні (2 = 2)."""
+    tr = B.truncated_integrals(lambda x: x**-0.5, 1e-10, [1.0])
+    assert abs(tr[-1] - 2) < 1e-4
+
+
+def test_thm97_absolute_convergence_equals_lebesgue():
+    """Теорема 97: ∫_0^{b′} |e^{−x} cos x| обмежені ⇒ невласний інтеграл = інтеграл Лебега = 1/2."""
+    bs = [5.0, 10.0, 20.0, 40.0]
+    tr = B.truncated_integrals(lambda x: math.exp(-x) * math.cos(x), 0.0, bs)
+    ab = B.truncated_integrals(lambda x: abs(math.exp(-x) * math.cos(x)), 0.0, bs)
+    assert np.all(np.diff(ab) >= 0) and ab[-1] < 1
+    assert abs(tr[-1] - 0.5) < 1e-10
+
+
+def test_thm97_counterexample_sinc_not_lebesgue():
+    """Виноска на с. 726: ∫_0^{→+∞} sin x/x = π/2, але ∫_0^{nπ} |sin x|/x ~ (2/π) ln n → ∞."""
+    assert abs(B.sine_integral(1e6) - math.pi / 2) < 1e-5
+    a1, a2 = B.abs_sine_integral(100), B.abs_sine_integral(1000)
+    assert abs((a2 - a1) - 2 / math.pi * math.log(10)) < 0.01
+    assert a2 > 5
+
+
+@settings(max_examples=30, deadline=None)
+@given(st.floats(0.1, 3.0), st.floats(0.2, 0.9), st.floats(1.1, 5.0))
+def test_eq76_power_integral(alpha, c, d):
+    """(IV, 9; 76) порівняно з квадратурою."""
+    from scipy import integrate
+
+    num = integrate.quad(lambda x: x**-alpha, c, d)[0]
+    assert abs(B.power_integral(alpha, c, d) - num) < 1e-9
+    assert abs(B.power_integral(1, c, d) - math.log(d / c)) < 1e-12
+
+
+@settings(max_examples=30, deadline=None)
+@given(st.floats(0.05, 3.0).filter(lambda a: abs(a - 1) > 0.25))
+def test_cor97_1_power_integrability(alpha):
+    """Наслідок 1: біля 0 — α < 1, на нескінченності — α > 1 (за первісною (76))."""
+    near0 = B.power_integral(alpha, 1e-12, 1.0)
+    far = B.power_integral(alpha, 1.0, 1e12)
+    if alpha < 1:
+        assert B.power_integrable(alpha, "zero") and abs(near0 - 1 / (1 - alpha)) < 1e-2
+        assert not B.power_integrable(alpha, "infinity") and far > 1e2
+    else:
+        assert B.power_integrable(alpha, "infinity") and abs(far - 1 / (alpha - 1)) < 1e-2
+        assert not B.power_integrable(alpha, "zero") and near0 > 1e2
+    assert not B.power_integrable(1, "zero") and not B.power_integrable(1, "infinity")
+
+
+def test_cor97_2_complex_exponent_no_conditional_convergence():
+    """Наслідок 2: α = 1 + i — |x^{−α}| = 1/x не інтегровна на [1, ∞[, і ∫_1^R x^{−α} dx =
+    (1 − R^{−i})/i не має границі: значення при R = e^{2πk} і R = e^{π(2k+1)} різні."""
+    alpha = 1 + 1j
+    assert not B.power_integrable(alpha, "infinity") and not B.power_integrable(alpha, "zero")
+    for k in (3, 6):
+        v_even = B.power_integral(alpha, 1.0, math.exp(2 * math.pi * k))
+        v_odd = B.power_integral(alpha, 1.0, math.exp(math.pi * (2 * k + 1)))
+        assert abs(v_even) < 1e-9 and abs(v_odd - 2 / 1j) < 1e-9
+    assert B.power_integrable(0.5 + 3j, "zero") and B.power_integrable(1.5 - 2j, "infinity")
+
+
+def test_thm98_by_parts_improper():
+    """(IV, 9; 77): u = 1/x, v = −cos x на [1, →∞[: B(u, v) → 0, тож
+    ∫_1^{→∞} sin x/x = cos 1 − ∫_1^∞ cos x/x² (останній — абсолютно збіжний)."""
+    from scipy import integrate
+
+    rest = integrate.quad(lambda x: math.cos(x) / x**2, 1, np.inf, limit=4000)[0]
+    target = math.pi / 2 - B.sine_integral(1.0)
+    assert abs(math.cos(1) - rest - target) < 1e-6
+
+
+@settings(max_examples=20, deadline=None)
+@given(st.floats(0.3, 3.0), st.floats(0.3, 2.0), st.floats(1.0, 4.0), st.floats(0.0, 3.0))
+def test_abel_bound_eq84(lam, p, c, s):
+    """Оцінка (84): u(x) = (x + s)^{−p} спадає до 0, U(c) = u(c);
+    |∫_c^d e^{iλx}u dx| ≤ U(c)·2/λ для будь-якого d ≥ c."""
+
+    def u(x):
+        return (x + s) ** -p
+
+    for d in (c + 1.0, c + 7.3, c + 40.0):
+        val = B.abel_oscillatory(u, lam, c, d)
+        assert abs(val) <= u(c) * 2 / lam + 1e-9
+
+
+def test_abel_alternating_blocks_footnote2():
+    """Виноска 2 на с. 733: блоки ∫ u sin λx по [kπ/λ, (k+1)π/λ] — знакозмінні, спадають за модулем."""
+    blocks = B.alternating_blocks(lambda x: 1 / (1 + x), 2.0, 30)
+    assert np.all(np.sign(blocks) == (-1.0) ** np.arange(30))
+    assert np.all(np.diff(np.abs(blocks)) < 0)
+
+
+def test_abel_series_as_step_functions():
+    """Зауваження на с. 732 (IV, 9; 82): ∫_0^N u v dx = Σ uₙ vₙ для сходинкових u, v;
+    uₙ = 1/(n+1), vₙ = sin(n+1): частинні суми Σ sin n / n → (π − 1)/2."""
+    n = 4000
+    us = 1 / np.arange(1, n + 1)
+    vs = np.sin(np.arange(1, n + 1))
+    integral, ssum = B.abel_step_functions(us[:50], vs[:50])
+    assert abs(integral - ssum) < 1e-12
+    assert abs(np.dot(us, vs) - (math.pi - 1) / 2) < 1e-3
+
+
+def test_eq86_sine_power_convergence_ranges():
+    """(86): ∫_0^1 sin x/x^α має сенс при α < 2 (sin x/x^α ~ x^{1−α}); при α = 2.2 —
+    ні (частинні інтеграли від δ ростуть як δ^{−0.2})."""
+    from scipy import integrate
+
+    ok = integrate.quad(lambda x: math.sin(x) / x**1.8, 0, 1, limit=400)[0]
+    assert ok < 10
+    vals = [integrate.quad(lambda x: math.sin(x) / x**2.2, d, 1)[0] for d in (1e-3, 1e-6)]
+    assert vals[1] > 3 * vals[0]
+
+
+@settings(max_examples=20, deadline=None)
+@given(st.floats(0.2, 5.0))
+def test_eq87_sine_integral(lam):
+    """(IV, 9; 87): ∫_0^{→∞} sin λx/x dx = π/2 при λ > 0 (не залежить від λ — заміна x ↦ x/λ)."""
+    assert abs(B.sine_integral(1e7, lam) - math.pi / 2) < 1e-6
+
+
+@settings(max_examples=20, deadline=None)
+@given(st.floats(0.2, 5.0))
+def test_eq90_fresnel(lam):
+    """(IV, 9; 90): ∫_0^{→∞} cos λx² = ∫_0^{→∞} sin λx² = ½√(π/(2λ)); через теорему 99 з x = √t
+    це (87₂): ∫ cos λt/√t = ∫ sin λt/√t = √(π/(2λ))."""
+    target = 0.5 * math.sqrt(math.pi / (2 * lam))
+    c, s = B.fresnel_partial(1e4, lam)
+    assert abs(c - target) < 1e-3 and abs(s - target) < 1e-3
+
+
+def test_thm99_change_of_variable_improper_to_proper():
+    """Теорема 99 (88): ∫_0^{→1} dx/√(1−x) = 2; ξ(t) = 1 − (1−t)², ξ′ = 2(1−t):
+    f(ξ(t))ξ′(t) ≡ 2 на [0, 1[ — невласний інтеграл стає власним."""
+    tr = B.truncated_integrals(lambda x: (1 - x) ** -0.5, 0.0, [1 - 1e-4, 1 - 1e-8])
+    assert abs(tr[-1] - 2) < 1e-3
+
+    def xi(t):
+        return 1 - (1 - t) ** 2
+
+    def dxi(t):
+        return 2 * (1 - t)
+
+    lhs, rhs = B.change_of_variable(lambda x: (1 - x) ** -0.5, xi, dxi, 0.0, 0.999)
+    assert abs(rhs[0] - 2 * 0.999) < 1e-8 and abs(lhs[0] - rhs[0]) < 1e-6
+
+
+def test_pv_symmetric_vs_independent():
+    """С. 736: для 1/x на [−1, 1] симетричне вирізання дає 0 при кожному δ, а δ′ = 2δ — −ln 2:
+    невласного інтеграла з незалежними δ, δ′ немає, v.p. існує."""
+    for d in (1e-2, 1e-4, 1e-6):
+        assert abs(B.principal_value_sym(lambda x: 1 / x, 0, -1, 1, d)) < 1e-9
+        assert abs(B.principal_value_sym(lambda x: 1 / x, 0, -1, 1, d, 2 * d) + math.log(2)) < 1e-9
+
+
+@settings(max_examples=25, deadline=None)
+@given(st.floats(-3.0, -0.2), st.floats(0.2, 3.0))
+def test_eq95_pv_one_over_x(a, b):
+    """(IV, 9; 95): v.p.∫_a^b dx/x = ln|b/a|; QAWC дає те саме."""
+    assert abs(B.pv_cauchy(lambda x: 1.0, 0.0, a, b) - math.log(abs(b / a))) < 1e-9
+    assert abs(B.principal_value_sym(lambda x: 1 / x, 0, a, b, 1e-5) - math.log(b / -a)) < 1e-7
+
+
+def test_thm100_odd_even_decomposition():
+    """Теорема 100: f = f₁ + f₂, f₁ непарна, f₂ парна; v.p. існує ⇔ ∫_{]0←, α]} f₂ збігається.
+    f = 1/x + 1/|x|^{1/2}: f₂ = |x|^{−1/2} інтегровна — v.p. існує;
+    f = 1/x + 1/|x|: f₂ = 1/|x| — ні: симетричні суми ростуть як 2 ln(1/δ)."""
+
+    def g(x):
+        return 1 / x + abs(x) ** -0.5
+
+    f1, f2 = B.odd_even_parts(g)
+    for x in (0.3, 1.7):
+        assert abs(f1(x) + f1(-x)) < 1e-12 and abs(f2(x) - f2(-x)) < 1e-12
+        assert abs(f1(x) + f2(x) - g(x)) < 1e-12
+    vals = [B.principal_value_sym(g, 0, -1, 1, d) for d in (1e-4, 1e-8)]
+    assert abs(vals[1] - 4) < 1e-3 and abs(vals[0] - vals[1]) < 0.05
+
+    def h(x):
+        return 1 / x + 1 / abs(x)
+
+    w = [B.principal_value_sym(h, 0, -1, 1, d) for d in (1e-3, 1e-6)]
+    assert abs((w[1] - w[0]) - 2 * math.log(1e3)) < 1e-6
+
+
+@settings(max_examples=20, deadline=None)
+@given(st.floats(-2.0, -0.3), st.floats(0.3, 2.0), st.floats(-0.2, 0.2), st.floats(-2.0, 2.0))
+def test_eq94_laurent_pv(a, b, c, cm1):
+    """(IV, 9; 94): f = c₋₁/(x − c) + cos x ⇒ v.p.∫ f = c₋₁ ln((b−c)/(c−a)) + ∫ cos."""
+    pv = B.pv_laurent(cm1, math.cos, c, a, b)
+    direct = cm1 * B.pv_cauchy(lambda x: 1.0, c, a, b) + math.sin(b) - math.sin(a)
+    assert abs(pv - direct) < 1e-9
+
+
+def test_eq96_pv_on_line_needs_symmetry():
+    """(IV, 9; 96): v.p.∫_ℝ dx/x = lim ∫_{−B}^{B} = 0, але ∫_{−B}^{2B} (поза 0) → ln 2."""
+    for big in (10.0, 1e3):
+        sym = B.principal_value_sym(lambda x: 1 / x, 0, -big, big, 1e-6)
+        asym = B.principal_value_sym(lambda x: 1 / x, 0, -big, 2 * big, 1e-6)
+        assert abs(sym) < 1e-9 and abs(asym - math.log(2)) < 1e-9
+
+
+def test_series_pv_remark():
+    """Зауваження на с. 738–739: uₙ = 1/n при n > 0, −1/|n| при n < 0, u₀ = 0 — симетричні
+    суми нульові («v.p. ряду» = 0), але Σ_{n≥0} uₙ розбіжний — у звичному сенсі ряд по ℤ розбіжний."""
+
+    def u(n):
+        return 0.0 if n == 0 else 1.0 / n
+
+    sums = B.symmetric_partial_sums(u, 1000)
+    assert np.all(np.abs(sums) < 1e-12)
+    assert sum(1 / n for n in range(1, 10**5)) > 11
+
+
+@settings(max_examples=12, deadline=None)
+@given(st.floats(-2.0, -0.5), st.floats(0.5, 2.0), st.floats(-1.0, 1.0), st.sampled_from([1, -1]))
+def test_thm101_sokhotski_plemelj(a, b, s, eps):
+    """Теорема 101 (98): ∫_a^b f/(x + iy) → v.p.∫ f/x − εiπ f(0) при y → 0 зі знаком ε."""
+
+    def f(x):
+        return math.exp(s * x) / (1 + x * x)
+
+    pv = B.pv_cauchy(f, 0.0, a, b)
+    target = complex(pv, -eps * math.pi * f(0.0))
+    val = B.sokhotski(f, a, b, eps * 1e-5)
+    assert abs(val - target) < 1e-3
+
+
+def test_eq100_log_term():
+    """(IV, 9; 100): [ln(x + iy)]_{−A}^{A} = i(φ₂ − φ₁) → −iπ (y → 0+), +iπ (y → 0−)."""
+    for y in (1e-3, 1e-6):
+        assert abs(B.log_term(2.0, y) + 1j * math.pi) < 2e-3
+        assert abs(B.log_term(2.0, -y) - 1j * math.pi) < 2e-3
+    assert abs(B.log_term(2.0, 0.5).real) < 1e-12
+
+
+def test_thm101_condition_needed():
+    """Контрприклад на умову теореми 101: f(x) = sgn x/|ln|x|| неперервна, f(0) = 0, але
+    (f(x) − f(0))/|x|^α не обмежена ні при якому α > 0. Тоді f/x = 1/(|x| |ln|x||) парна, і
+    симетричні суми ∫_{δ<|x|<1/2} f/x = 2(ln|ln δ| − ln ln 2) → ∞: v.p. не існує."""
+
+    def f(x):
+        return math.copysign(1 / abs(math.log(abs(x))), x)
+
+    for d in (1e-4, 1e-10):
+        val = B.principal_value_sym(lambda x: f(x) / x, 0, -0.5, 0.5, d)
+        exact = 2 * (math.log(abs(math.log(d))) - math.log(math.log(2)))
+        assert abs(val - exact) < 1e-6
+    ratios = [abs(f(math.exp(-big))) / math.exp(-big) ** 0.1 for big in (100.0, 200.0, 400.0)]
+    assert ratios[0] > 1 and np.all(np.diff(ratios) > 0)  # (f(x) − f(0))/|x|^0.1 → ∞
+
+
+# ── Частина 4: вправи й задачі ──────────────────────────────────────────────────────────────
+
+
+def test_exercise8_sin_squared_over_x_squared():
+    """Вправа 8: ∫_0^{→∞} sin²x/x² = ∫_0^{→∞} sin 2x/x = π/2 (частинами, (77))."""
+    from scipy import integrate
+
+    head = integrate.quad(lambda x: (math.sin(x) / x) ** 2 if x else 1.0, 0, 200, limit=2000)[0]
+    tail_bound = 1 / 200  # ∫_200^∞ sin²x/x² ≤ ∫ 1/x²
+    assert abs(head - math.pi / 2) < tail_bound
+    assert abs(B.sine_integral(1e7, 2.0) - math.pi / 2) < 1e-6
+
+
+def test_exercise9_pv_of_inverse_powers():
+    """Вправа 9: v.p.∫_{−1}^{1} dx/xⁿ існує ⇔ n непарне (тоді = 0); для парних n ≥ 2 —
+    симетричні суми 2(δ^{1−n} − 1)/(n − 1) → ∞."""
+    for n in (1, 3, 5):
+        assert abs(B.principal_value_sym(lambda x, n=n: x**-n, 0, -1, 1, 1e-3)) < 1e-6
+    for n in (2, 4):
+        v1 = B.principal_value_sym(lambda x, n=n: x**-n, 0, -1, 1, 1e-2)
+        assert abs(v1 - 2 * (1e-2 ** (1 - n) - 1) / (n - 1)) < 1e-6 * abs(v1)
+
+
+def test_exercise10_sin_exp_by_substitution():
+    """Вправа 10: ∫_0^{→∞} sin(eˣ) dx = ∫_1^{→∞} sin t/t dt = π/2 − Si(1) (теорема 99, t = eˣ)."""
+    target = math.pi / 2 - B.sine_integral(1.0)
+    tr = B.truncated_integrals(
+        lambda x: math.sin(math.exp(x)), 0.0, [math.log(10.0**k) for k in (2, 4)]
+    )
+    assert abs(tr[-1] - target) < 2e-4  # хвіст ≤ 2/10⁴ за (84)
+
+
+@settings(max_examples=20, deadline=None)
+@given(st.floats(0.5, 4.0), st.floats(0.0, 1.0))
+def test_problem11_power_rational(q, frac):
+    """Задача 11: ∫_0^{→∞} xᵖ/(1 + x^q) dx збігається ⇔ −1 < p < q − 1, і тоді
+    = π/(q sin(π(p+1)/q))."""
+    from scipy import integrate
+
+    p = -1 + 0.1 + frac * (q - 0.2)
+    f = lambda x: x**p / (1 + x**q)  # noqa: E731
+    val = integrate.quad(f, 0, 1, limit=400)[0] + integrate.quad(f, 1, np.inf, limit=400)[0]
+    assert abs(val - math.pi / (q * math.sin(math.pi * (p + 1) / q))) < 1e-6 * max(1.0, val)
+
+
+def test_problem12_abel_tail_cosine():
+    """Задача 12: |∫_c^{→∞} cos x/x dx| = |Ci(c)| ≤ 2/c (оцінка (84) з U(c) = 1/c, λ = 1);
+    c = 2000 гарантує хвіст < 10⁻³."""
+    from scipy.special import sici
+
+    for c in (1.0, 10.0, 2000.0):
+        assert abs(sici(c)[1]) <= 2 / c
+    assert 2 / 2000 <= 1e-3
+
+
+def test_problem13_pv_exp_over_x():
+    """Задача 13: v.p.∫_{−1}^{2} eˣ/x dx = ln 2 + ∫_{−1}^{2}(eˣ − 1)/x dx = Ei(2) − Ei(−1)."""
+    from scipy.special import expi
+
+    def g(x):
+        return math.expm1(x) / x if x else 1.0
+
+    pv = B.pv_laurent(1.0, g, 0.0, -1.0, 2.0)
+    assert abs(pv - (expi(2.0) - expi(-1.0))) < 1e-9
+    assert abs(pv - B.pv_cauchy(math.exp, 0.0, -1.0, 2.0)) < 1e-9
+
+
+def test_problem14_sokhotski_cosine():
+    """Задача 14: lim_{y→0±} ∫_{−π/2}^{π} cos x/(x + iy) dx = Ci(π) − Ci(π/2) ∓ iπ."""
+    from scipy.special import sici
+
+    pv = sici(math.pi)[1] - sici(math.pi / 2)[1]
+    for eps in (1, -1):
+        val = B.sokhotski(math.cos, -math.pi / 2, math.pi, eps * 1e-6)
+        assert abs(val - complex(pv, -eps * math.pi)) < 1e-4
