@@ -629,3 +629,250 @@ def complexified_inner(x1, y1, x2, y2) -> complex:
     добуток у V(ℂ), лінійний за другим аргументом, як у Вінберга."""
     x1, y1, x2, y2 = (np.asarray(t, dtype=float) for t in (x1, y1, x2, y2))
     return complex(x1 @ x2 + y1 @ y2, x1 @ y2 - y1 @ x2)
+
+
+# ── §06.04 жорданова форма ───────────────────────────────────────────────────
+
+
+def sub_scalar(a: Sequence[Sequence], lam) -> Mat:
+    """A − λE."""
+    m = frac(a)
+    return [
+        [x - (Fraction(lam) if i == j else 0) for j, x in enumerate(row)] for i, row in enumerate(m)
+    ]
+
+
+def mat_pow(a: Sequence[Sequence], k: int) -> Mat:
+    n = len(a)
+    out = [[Fraction(int(i == j)) for j in range(n)] for i in range(n)]
+    for _ in range(k):
+        out = mul(a, out)
+    return out
+
+
+def apply(a: Sequence[Sequence], v: Sequence) -> list[Fraction]:
+    return [
+        sum((Fraction(x) * Fraction(y) for x, y in zip(row, v, strict=True)), Fraction(0))
+        for row in a
+    ]
+
+
+def kernel_basis(a: Sequence[Sequence]) -> list[list[Fraction]]:
+    """Базис ядра (точно): зведений ступінчастий вигляд, вільні змінні = 1 по черзі."""
+    m = frac(a)
+    rows, cols = len(m), len(m[0])
+    pivots: list[int] = []
+    r = 0
+    for c in range(cols):
+        piv = next((i for i in range(r, rows) if m[i][c] != 0), None)
+        if piv is None:
+            continue
+        m[r], m[piv] = m[piv], m[r]
+        p = m[r][c]
+        m[r] = [x / p for x in m[r]]
+        for i in range(rows):
+            if i != r and m[i][c] != 0:
+                f = m[i][c]
+                m[i] = [x - f * y for x, y in zip(m[i], m[r], strict=True)]
+        pivots.append(c)
+        r += 1
+    free = [c for c in range(cols) if c not in pivots]
+    basis = []
+    for fc in free:
+        v = [Fraction(0)] * cols
+        v[fc] = Fraction(1)
+        for i, pc in enumerate(pivots):
+            v[pc] = -m[i][fc]
+        basis.append(v)
+    return basis
+
+
+def root_height(a: Sequence[Sequence], lam, v: Sequence) -> int | None:
+    """Висота кореневого вектора: найменше m з (𝒜 − λℰ)ᵐ v = 0 (означення 1); None, якщо v не
+    кореневий. Нульовий вектор має висоту 0."""
+    n = len(a)
+    b = sub_scalar(a, lam)
+    w = [Fraction(x) for x in v]
+    for m in range(n + 1):
+        if all(x == 0 for x in w):
+            return m
+        w = apply(b, w)
+    return None
+
+
+def kernel_chain(a: Sequence[Sequence], lam) -> list[int]:
+    """dₖ = dim Ker(𝒜 − λℰ)ᵏ, k = 0, 1, …, n — зростаюча ланцюжок, що стабілізується на
+    dim V^λ(𝒜) (с. 259)."""
+    n = len(a)
+    b = sub_scalar(a, lam)
+    return [n - rank_frac(mat_pow(b, k)) for k in range(n + 1)]
+
+
+def root_subspace_dim(a: Sequence[Sequence], lam) -> int:
+    """dim V^λ(𝒜) = dim Ker(𝒜 − λℰ)ⁿ."""
+    return kernel_chain(a, lam)[-1]
+
+
+def nilpotent_height(a: Sequence[Sequence]) -> int | None:
+    """Висота нільпотентного оператора (означення 2) або None, якщо він не нільпотентний."""
+    n = len(a)
+    for m in range(n + 1):
+        if all(x == 0 for row in mat_pow(a, m) for x in row):
+            return m
+    return None
+
+
+def block_sizes_from_chain(d: Sequence[int]) -> list[int]:
+    """Розміри жорданових клітин з ланцюжка dₖ: клітин розміру ≥ k рівно dₖ − dₖ₋₁ (кількість
+    ланцюжків, що «доживають» до висоти k). Повертає спадний список (розбиття dim V^λ)."""
+    ge = [d[k] - d[k - 1] for k in range(1, len(d))]
+    sizes = []
+    for k, cnt in enumerate(ge, start=1):
+        nxt = ge[k] if k < len(ge) else 0
+        sizes += [k] * (cnt - nxt)
+    return sorted(sizes, reverse=True)
+
+
+def jordan_structure(a: Sequence[Sequence], eigenvalues: Sequence) -> dict:
+    """{λ: [розміри клітин]} — жорданова форма з точністю до перестановки клітин."""
+    return {lam: block_sizes_from_chain(kernel_chain(a, lam)) for lam in eigenvalues}
+
+
+def jordan_block(lam, m: int) -> Mat:
+    """J(λ) порядку m: λ на діагоналі, 1 над діагоналлю (с. 264)."""
+    return [
+        [Fraction(lam) if i == j else Fraction(int(j == i + 1)) for j in range(m)] for i in range(m)
+    ]
+
+
+def jordan_matrix(blocks: Sequence[tuple]) -> Mat:
+    """Клітинно-діагональна J = diag(J₁, …, Jₖ) з клітин [(λ, m), …] (означення 4)."""
+    n = sum(m for _, m in blocks)
+    out = [[Fraction(0)] * n for _ in range(n)]
+    s = 0
+    for lam, m in blocks:
+        jb = jordan_block(lam, m)
+        for i in range(m):
+            for j in range(m):
+                out[s + i][s + j] = jb[i][j]
+        s += m
+    return out
+
+
+def _extend(span: list[list[Fraction]], candidates: list[list[Fraction]]) -> list[list[Fraction]]:
+    """Жадібно додає кандидатів, що збільшують ранг span; повертає додані."""
+    added = []
+    cur = list(span)
+    r = rank_frac(cur) if cur else 0
+    for v in candidates:
+        test = [*cur, v]
+        r2 = rank_frac(test)
+        if r2 > r:
+            cur, r = test, r2
+            added.append(v)
+    return added
+
+
+def jordan_chains(a: Sequence[Sequence], lam) -> list[list[list[Fraction]]]:
+    """Жорданові ланцюжки для λ: кожен — [Nᵐ⁻¹e, …, Ne, e] (так N діє як J(0) з одиницями над
+    діагоналлю, с. 262). Будуємо зверху вниз: на висоті k доповнюємо Ker Nᵏ⁻¹ + (вже знайдені
+    вектори висоти k) до Ker Nᵏ — нові вектори стають вершинами ланцюжків довжини k."""
+    n = len(a)
+    nm = sub_scalar(a, lam)
+    d = kernel_chain(a, lam)
+    h = next(k for k in range(n + 1) if d[k] == d[-1])
+    kers = [kernel_basis(mat_pow(nm, k)) if k else [] for k in range(h + 1)]
+    chains: list[list[list[Fraction]]] = []
+    for k in range(h, 0, -1):
+        level = [ch[k - 1] for ch in chains if len(ch) >= k]
+        tops = _extend([*kers[k - 1], *level], kers[k])
+        for e in tops:
+            chain = [e]
+            for _ in range(k - 1):
+                chain.append(apply(nm, chain[-1]))
+            chains.append(chain[::-1])
+    return chains
+
+
+def jordan_basis(a: Sequence[Sequence], eigenvalues: Sequence) -> tuple[Mat, Mat]:
+    """(C, J): стовпці C — жорданів базис, C⁻¹AC = J (теорема 3). Власні значення — у порядку
+    передачі, клітини для кожного λ — за спаданням розміру."""
+    cols: list[list[Fraction]] = []
+    blocks = []
+    for lam in eigenvalues:
+        chains = sorted(jordan_chains(a, lam), key=len, reverse=True)
+        for ch in chains:
+            cols += ch
+            blocks.append((lam, len(ch)))
+    n = len(a)
+    c = [[cols[j][i] for j in range(n)] for i in range(n)]
+    return c, jordan_matrix(blocks)
+
+
+def cyclic_vectors(nm: Sequence[Sequence], e: Sequence) -> list[list[Fraction]]:
+    """e, Ne, …, N^{m−1}e до першого нуля (пропозиція 3)."""
+    out = [[Fraction(x) for x in e]]
+    while True:
+        w = apply(nm, out[-1])
+        if all(x == 0 for x in w) or len(out) > len(nm):
+            return out
+        out.append(w)
+
+
+def transpose_similarity(a: Sequence[Sequence], eigenvalues: Sequence) -> Mat:
+    """Задача 3: S з S⁻¹AS = Aᵀ. Якщо A = CJC⁻¹ і P — оборотне впорядкування в кожній клітині
+    (Jᵀ = PJP), то S = CPCᵀ."""
+    c, j = jordan_basis(a, eigenvalues)
+    n = len(a)
+    p = [[Fraction(0)] * n for _ in range(n)]
+    s = 0
+    k = 0
+    while s < n:
+        m = 1
+        while s + m < n and j[s + m - 1][s + m] == 1:
+            m += 1
+        for i in range(m):
+            p[s + i][s + m - 1 - i] = Fraction(1)
+        s += m
+        k += 1
+    ct = [list(row) for row in zip(*c, strict=True)]
+    return mul(mul(c, p), ct)
+
+
+def quasi_poly_derivative(lam, m: int) -> Mat:
+    """Приклад 1: матриця d/dx у базисі e^{λx}·xᵏ/k!, k = 0..m−1 — це J(λ): D(xᵏ/k!·e^{λx}) =
+    x^{k−1}/(k−1)!·e^{λx} + λ·xᵏ/k!·e^{λx}."""
+    return jordan_block(lam, m)
+
+
+def exp_jordan_block(lam: float, m: int, t: float) -> np.ndarray:
+    """exp(t·J(λ)) = e^{λt} Σ_{k<m} tᵏNᵏ/k! — тому розв'язки x′ = Ax з жордановими клітинами
+    містять tᵏe^{λt}."""
+    out = np.zeros((m, m))
+    for k in range(m):
+        out += np.diag(np.full(m - k, t**k / math.factorial(k)), k)
+    return math.exp(lam * t) * out
+
+
+def perturbed_block_eigs(n: int, eps: float) -> np.ndarray:
+    """Власні значення J_n(0) + ε·E_{n1}: корені tⁿ = ε, модуль ε^{1/n} — жорданова форма
+    нестійка (не обчислюється в арифметиці з плаваючою точкою)."""
+    j = np.diag(np.ones(n - 1), 1)
+    j[n - 1, 0] = eps
+    return np.linalg.eigvals(j)
+
+
+def damped_solution(zeta: float, t: np.ndarray, x0: float = 1.0, v0: float = 0.0) -> np.ndarray:
+    """x″ + 2ζx′ + x = 0 через exp(tA), A = [[0, 1], [−1, −2ζ]]; при ζ = 1 A подібна J(−1)."""
+    from scipy.linalg import expm
+
+    a = np.array([[0.0, 1.0], [-1.0, -2.0 * zeta]])
+    return np.array([(expm(a * s) @ np.array([x0, v0]))[0] for s in np.atleast_1d(t)])
+
+
+def recurrence_double_root(r: float, a0: float, a1: float, n: int) -> list[float]:
+    """aₖ = 2r·aₖ₋₁ − r²·aₖ₋₂: супровідна матриця подібна J(r), aₖ = (c₁ + c₂k)rᵏ."""
+    seq = [a0, a1]
+    for _ in range(2, n):
+        seq.append(2 * r * seq[-1] - r * r * seq[-2])
+    return seq[:n]

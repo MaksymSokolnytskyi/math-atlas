@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 356 з 356 пунктів.**
+**Відкрито 360 з 360 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -91,6 +91,7 @@ tags: [moc, generated]
 | [[al.06.01 The matrix of a linear operator#Перевірка\|§06.01]] | чернетка | 3 / 3 | с. 234, 235, 236, 237, 238, 239, 240 |
 | [[al.06.02 Eigenvectors#Перевірка\|§06.02]] | чернетка | 3 / 3 | с. 240, 241, 242, 243, 244, 245, 246 |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#Перевірка\|§06.03]] | чернетка | 4 / 4 | с. 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258 |
+| [[al.06.04 Jordan normal form#Перевірка\|§06.04]] | чернетка | 4 / 4 | с. 258, 259, 260, 261, 262, 263, 264, 265 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -835,3 +836,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-prop-1|пропозиція 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-1|теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-cor-1|наслідок 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-prop-2|пропозиція 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-2|теорема 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-3|теорема 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-problem-1|задача 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-prop-3|пропозиція 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-4|теорема 4]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^proof-problem-2|задача 2]].
 - ☐ Прогалина: [[al.06.03 Linear operators and bilinear functions in Euclidean space#^gap-lagrange|множники Лагранжа в пропозиції 2]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 3–6, застосування.
+
+## §06.04 Жорданова форма
+
+Сторінки скану: с. 258, 259, 260, 261, 262, 263, 264, 265 · `uv run mathkit review al.06.04 --render`
+
+- ☐ Звірка: [[al.06.04 Jordan normal form#^verify-p258-jordan|с. 258–265]], [[al.06.04 Jordan normal form#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.06.04 Jordan normal form#^proof-problem-1|задача 1]], [[al.06.04 Jordan normal form#^proof-prop-1|пропозиція 1]], [[al.06.04 Jordan normal form#^proof-prop-2|пропозиція 2]], [[al.06.04 Jordan normal form#^proof-prop-3|пропозиція 3]], [[al.06.04 Jordan normal form#^proof-prop-4|пропозиція 4]], [[al.06.04 Jordan normal form#^proof-2|теорема 2]], [[al.06.04 Jordan normal form#^proof-3|теорема 3]], [[al.06.04 Jordan normal form#^proof-problems-2-3|задачі 2–3]].
+- ☐ Прогалина: [[al.06.04 Jordan normal form#^gap-uniqueness|однозначність форми]].
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 4–7, застосування, алгоритм `jordan_chains`.

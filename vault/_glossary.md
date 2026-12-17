@@ -37,6 +37,7 @@ tags: [moc, generated]
 | [[Euclidean space\|Евклідів простір]] | *Euclidean space* | Евклидово пространство | Espace euclidien | def |
 | [[Equivalent norms\|Еквівалентні норми]] | *Equivalent norms* | Эквивалентные нормы | Normes équivalentes | thm |
 | [[Hermitian space\|Ермітів простір]] | *Hermitian space* | Эрмитово пространство | Espace hermitien | def |
+| [[Jordan normal form\|Жорданова нормальна форма]] | *Jordan normal form* | Жорданова форма | Forme normale de Jordan | thm |
 | [[De Morgan laws\|Закони де Моргана]] | *De Morgan laws* | Законы де Моргана | Lois de De Morgan | thm |
 | [[Closure and interior\|Замикання і внутрішність]] | *Closure and interior* | Замыкание и внутренность | Adhérence et intérieur | def |
 | [[Pullback and pushforward of functions\|Заміна змінних і заміна функції]] | *Pullback and pushforward of functions* | Замена переменных | Changement de variables | def |

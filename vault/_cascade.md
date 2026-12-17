@@ -1105,6 +1105,22 @@ flowchart TB
     al_06_03_def_hermitian_ops["озн.: Оператори в ермітовому просторі"]:::def
     al_06_03_def_complex_euclid["озн.: Комплексифікація евклідового простору"]:::def
   end
+  subgraph al_06_04["al.06.04 Жорданова форма"]
+    al_06_04_def_root["озн.: Означення 1"]:::def
+    al_06_04_def_root_subspace["озн.: Кореневий підпростір"]:::def
+    al_06_04_thm_problem_1["теорема: Задача 1 Вінберга"]:::thm
+    al_06_04_prop_1["теорема: Пропозиція 1"]:::thm
+    al_06_04_prop_2["теорема: Пропозиція 2"]:::thm
+    al_06_04_thm_1["теорема: Теорема 1"]:::thm
+    al_06_04_def_nilpotent["озн.: Означення 2"]:::def
+    al_06_04_prop_3["теорема: Пропозиція 3"]:::thm
+    al_06_04_def_cyclic["озн.: Означення 3"]:::def
+    al_06_04_prop_4["теорема: Пропозиція 4"]:::thm
+    al_06_04_thm_2["теорема: Теорема 2"]:::thm
+    al_06_04_def_jordan["озн.: Означення 4"]:::def
+    al_06_04_thm_3["теорема: Теорема 3 і наслідок"]:::thm
+    al_06_04_thm_problems_2_3["теорема: Задачі 2–3 Вінберга"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -3241,6 +3257,32 @@ flowchart TB
   al_06_03_def_adjoint --> al_06_03_def_hermitian_ops
   al_06_02_def_complexification --> al_06_03_def_complex_euclid
   al_05_06_def_hermitian_space --> al_06_03_def_complex_euclid
+  al_06_02_def_eigen --> al_06_04_def_root
+  al_06_01_thm_algebra --> al_06_04_def_root
+  al_06_04_def_root --> al_06_04_def_root_subspace
+  al_06_01_def_invariant --> al_06_04_def_root_subspace
+  al_06_04_def_root_subspace --> al_06_04_thm_problem_1
+  al_06_04_def_root_subspace --> al_06_04_prop_1
+  al_06_01_thm_blocks --> al_06_04_prop_1
+  al_06_02_prop_2 --> al_06_04_prop_1
+  al_06_02_thm_3 --> al_06_04_prop_2
+  al_06_04_def_root_subspace --> al_06_04_prop_2
+  al_06_04_prop_1 --> al_06_04_thm_1
+  al_06_04_prop_2 --> al_06_04_thm_1
+  al_06_04_def_root --> al_06_04_def_nilpotent
+  al_06_04_def_nilpotent --> al_06_04_prop_3
+  al_06_04_prop_3 --> al_06_04_def_cyclic
+  al_06_01_def_matrix --> al_06_04_def_cyclic
+  al_06_04_prop_3 --> al_06_04_prop_4
+  al_06_04_def_cyclic --> al_06_04_prop_4
+  al_06_04_prop_4 --> al_06_04_thm_2
+  al_06_04_def_cyclic --> al_06_04_thm_2
+  al_06_04_def_cyclic --> al_06_04_def_jordan
+  al_06_04_thm_1 --> al_06_04_thm_3
+  al_06_04_thm_2 --> al_06_04_thm_3
+  al_06_01_thm_blocks --> al_06_04_thm_3
+  al_06_04_thm_3 --> al_06_04_thm_problems_2_3
+  al_06_04_def_nilpotent --> al_06_04_thm_problems_2_3
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -4534,26 +4576,26 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]] | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] |
-| [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]] |
+| [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]], [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] |
 | [[al.06.01 The matrix of a linear operator#^thm-matrix-determines\|Оператор визначається матрицею; координати образу]] | теорема | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | — |
 | [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | теорема | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
-| [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]], [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]] |
-| [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | теорема | [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]] |
-| [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | теорема | [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]] |
+| [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]], [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^def-root-subspace\|Кореневий підпростір]] |
+| [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | теорема | [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]], [[al.06.04 Jordan normal form#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] |
+| [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | теорема | [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^def-root\|Означення 1]] |
 
 ## [[al.06.02 Eigenvectors\|al.06.02 Власні вектори]]
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]] | озн. | [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] |
+| [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]] | озн. | [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]], [[al.06.04 Jordan normal form#^def-root\|Означення 1]] |
 | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]] | озн. | [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.06.02 Eigenvectors#^thm-minors\|Задача 1 Вінберга]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] |
 | [[al.06.02 Eigenvectors#^thm-minors\|Задача 1 Вінберга]] | теорема | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | — |
 | [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] | теорема | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]] |
 | [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]] | озн. | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]] | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-complex-euclid\|Комплексифікація евклідового простору]] |
 | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]] | теорема | [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]], [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]] | [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]] |
 | [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]] | теорема | [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]], [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-2\|Теорема 2]] |
-| [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] | теорема | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]] |
-| [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]] | теорема | [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]] |
+| [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] | теорема | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]], [[al.06.04 Jordan normal form#^prop-2\|Пропозиція 2]] |
+| [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]] | теорема | [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]], [[al.06.04 Jordan normal form#^prop-1\|Пропозиція 1]] |
 | [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]] | теорема | [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-1\|Наслідок 1]] |
 
 ## [[al.06.03 Linear operators and bilinear functions in Euclidean space\|al.06.03 Лінійні оператори й білінійні функції в евклідовому просторі]]
@@ -4576,3 +4618,22 @@ flowchart TB
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-problem-2\|Задача 2 Вінберга]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-4\|Теорема 4]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]] | — |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-hermitian-ops\|Оператори в ермітовому просторі]] | озн. | [[al.05.06 Hermitian spaces#^def-hermitian-space\|Ермітів простір]], [[al.05.06 Hermitian spaces#^def-unitary\|Ортонормований базис, унітарні матриці]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-adjoint\|Спряжений оператор]] | — |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-complex-euclid\|Комплексифікація евклідового простору]] | озн. | [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]], [[al.05.06 Hermitian spaces#^def-hermitian-space\|Ермітів простір]] | — |
+
+## [[al.06.04 Jordan normal form\|al.06.04 Жорданова форма]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.06.04 Jordan normal form#^def-root\|Означення 1]] | озн. | [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | [[al.06.04 Jordan normal form#^def-root-subspace\|Кореневий підпростір]], [[al.06.04 Jordan normal form#^def-nilpotent\|Означення 2]] |
+| [[al.06.04 Jordan normal form#^def-root-subspace\|Кореневий підпростір]] | озн. | [[al.06.04 Jordan normal form#^def-root\|Означення 1]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] | [[al.06.04 Jordan normal form#^thm-problem-1\|Задача 1 Вінберга]], [[al.06.04 Jordan normal form#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^prop-2\|Пропозиція 2]] |
+| [[al.06.04 Jordan normal form#^thm-problem-1\|Задача 1 Вінберга]] | теорема | [[al.06.04 Jordan normal form#^def-root-subspace\|Кореневий підпростір]] | — |
+| [[al.06.04 Jordan normal form#^prop-1\|Пропозиція 1]] | теорема | [[al.06.04 Jordan normal form#^def-root-subspace\|Кореневий підпростір]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]] | [[al.06.04 Jordan normal form#^thm-1\|Теорема 1]] |
+| [[al.06.04 Jordan normal form#^prop-2\|Пропозиція 2]] | теорема | [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]], [[al.06.04 Jordan normal form#^def-root-subspace\|Кореневий підпростір]] | [[al.06.04 Jordan normal form#^thm-1\|Теорема 1]] |
+| [[al.06.04 Jordan normal form#^thm-1\|Теорема 1]] | теорема | [[al.06.04 Jordan normal form#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^prop-2\|Пропозиція 2]] | [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] |
+| [[al.06.04 Jordan normal form#^def-nilpotent\|Означення 2]] | озн. | [[al.06.04 Jordan normal form#^def-root\|Означення 1]] | [[al.06.04 Jordan normal form#^prop-3\|Пропозиція 3]], [[al.06.04 Jordan normal form#^thm-problems-2-3\|Задачі 2–3 Вінберга]] |
+| [[al.06.04 Jordan normal form#^prop-3\|Пропозиція 3]] | теорема | [[al.06.04 Jordan normal form#^def-nilpotent\|Означення 2]] | [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]], [[al.06.04 Jordan normal form#^prop-4\|Пропозиція 4]] |
+| [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] | озн. | [[al.06.04 Jordan normal form#^prop-3\|Пропозиція 3]], [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]] | [[al.06.04 Jordan normal form#^prop-4\|Пропозиція 4]], [[al.06.04 Jordan normal form#^thm-2\|Теорема 2]], [[al.06.04 Jordan normal form#^def-jordan\|Означення 4]] |
+| [[al.06.04 Jordan normal form#^prop-4\|Пропозиція 4]] | теорема | [[al.06.04 Jordan normal form#^prop-3\|Пропозиція 3]], [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] | [[al.06.04 Jordan normal form#^thm-2\|Теорема 2]] |
+| [[al.06.04 Jordan normal form#^thm-2\|Теорема 2]] | теорема | [[al.06.04 Jordan normal form#^prop-4\|Пропозиція 4]], [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] | [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] |
+| [[al.06.04 Jordan normal form#^def-jordan\|Означення 4]] | озн. | [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] | — |
+| [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] | теорема | [[al.06.04 Jordan normal form#^thm-1\|Теорема 1]], [[al.06.04 Jordan normal form#^thm-2\|Теорема 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | [[al.06.04 Jordan normal form#^thm-problems-2-3\|Задачі 2–3 Вінберга]] |
+| [[al.06.04 Jordan normal form#^thm-problems-2-3\|Задачі 2–3 Вінберга]] | теорема | [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]], [[al.06.04 Jordan normal form#^def-nilpotent\|Означення 2]] | — |

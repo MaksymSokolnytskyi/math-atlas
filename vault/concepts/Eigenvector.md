@@ -3,7 +3,7 @@ type: def
 uk: "Власний вектор"
 ru: "Собственный вектор"
 fr: "Vecteur propre"
-nodes: [al.06.02, al.06.03]
+nodes: [al.06.02, al.06.03, al.06.04]
 aliases: [Власний вектор, власне значення, характеристичний многочлен, власний підпростір, діагоналізовність, eigenvalue]
 ---
 
@@ -25,6 +25,7 @@ aliases: [Власний вектор, власне значення, харак
 - Вінберг, [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1|§06.03]]: для симетричного оператора — ортонормований власний базис ([[Spectral theorem]]); максимуми $(\mathcal Ax,x)$ на сфері — власні вектори ([[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-2|пропозиція 2]]).
 - Застосування: PCA, стійкість лінійних систем, ланцюги Маркова, моди коливань.
 - Код: `mathkit.core.linear_operators` (`char_poly`, `diagonalizable_rational`).
+- Вінберг, [[al.06.04 Jordan normal form#^def-root|§06.04]]: кореневі вектори $(\mathcal A-\lambda\mathcal E)^me=0$ — заміна власних, коли їх не вистачає; [[Jordan normal form|жорданова форма]].
 
 ## Пов'язане
 
