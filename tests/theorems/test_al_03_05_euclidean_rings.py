@@ -80,10 +80,12 @@ def test_euclid_chain_norms_decrease():
     assert all(x > y for x, y in itertools.pairwise(degs))
 
 
+_PRIMES_400 = [p for p in range(2, 401) if len(E.factor_int(p)) == 1]
+
+
 @settings(max_examples=200, deadline=None)
-@given(st.integers(2, 400), st.integers(1, 10**4), st.integers(1, 10**4))
+@given(st.sampled_from(_PRIMES_400), st.integers(1, 10**4), st.integers(1, 10**4))
 def test_lemma1_prime_divides_product(p, a, b):
-    assume(len(E.factor_int(p)) == 1)
     if (a * b) % p == 0:
         assert a % p == 0 or b % p == 0
 

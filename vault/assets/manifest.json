@@ -8847,5 +8847,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.03-continuity": {
+    "file": "an.04.03-continuity.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "40db10731c60a084",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-hierarchy": {
+    "file": "an.04.03-hierarchy.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0987b00417fa5246",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-outer-inner": {
+    "file": "an.04.03-outer-inner.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "08749a488ac14621",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-rational-cover": {
+    "file": "an.04.03-rational-cover.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "30e5329b96d9a0ab",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-sigma-lattice": {
+    "file": "an.04.03-sigma-lattice.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "85458485c0db01c6",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-squeeze": {
+    "file": "an.04.03-squeeze.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6cf08071a4827d0c",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-subadditivity": {
+    "file": "an.04.03-subadditivity.webp",
+    "node": "an.04.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "de2c509905e4de77",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-task-cdf": {
+    "file": "an.04.03-task-cdf.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "adda963bf5cd432e",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-task-filtration": {
+    "file": "an.04.03-task-filtration.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "69f5ff0ac43cce85",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-task-windows": {
+    "file": "an.04.03-task-windows.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "df22fe6d0b3265af",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-vitali": {
+    "file": "an.04.03-vitali.webp",
+    "node": "an.04.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "503be7b744d0b18d",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

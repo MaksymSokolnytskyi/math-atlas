@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 285 з 285 пунктів.**
+**Відкрито 289 з 289 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -48,6 +48,7 @@ tags: [moc, generated]
 | [[an.03.11 Calculus of variations#Перевірка\|§03.11]] | чернетка | 3 / 3 | с. 384, 393, 399, 413 |
 | [[an.04.01 Riemann integral on the line#Перевірка\|§04.01]] | чернетка | 3 / 3 | с. 425, 426, 436, 437, 438 |
 | [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | чернетка | 13 / 13 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489 |
+| [[an.04.03 Extension of a positive measure. Lebesgue theory#Перевірка\|§04.03]] | читаю | 4 / 4 | с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -432,6 +433,15 @@ tags: [moc, generated]
 - ☐ Частина 4, доведення: [[an.04.02 Radon measures on a locally compact space#^proof-real-parts|дійсні частини]], [[an.04.02 Radon measures on a locally compact space#^proof-positive-estimates|(39₂), (39₇)]], [[an.04.02 Radon measures on a locally compact space#^proof-lattice-calculus|решітки]], [[an.04.02 Radon measures on a locally compact space#^proof-lattice-plus|існування μ⁺]], [[an.04.02 Radon measures on a locally compact space#^proof-lattice-complete|норми й повнота]], [[an.04.02 Radon measures on a locally compact space#^thm-majorant|міра без мажоранти]].
 - ☐ Частина 4, прогалини: [[an.04.02 Radon measures on a locally compact space#^gap-total-variation|повна варіація як найменша мажоранта]].
 - ☐ Наші доповнення: вправи 1–13, задачі 1–9, застосування.
+
+## §04.03 Продовження додатної міри. Теорія Лебега
+
+Сторінки скану: с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506 · `uv run mathkit review an.04.03 --render`
+
+- ☐ Звірка зі сканом: [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p489-open|с. 489–494]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p494-sets|с. 494–496]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p496-pseudo|с. 496–500]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p500-thm19|теорема 19]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p503-vitali|Віталі]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p505-sigma|σ-алгебри]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-terms-sets|терміни]].
+- ☐ Доведення: [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-open-props|(IV, 3; 1)–(IV, 3; 3)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-ex-open|(IV, 3; 5)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-ex-compact|(IV, 3; 5₂)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-sub-super|(IV, 3; 6)–(IV, 3; 7₂)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-pseudo-1-4|1°–4°]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-pseudo-5-8|5°–8°]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-19|теорема 19]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-sup-compact|зауваження 1]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-vitali|Віталі]].
+- ☐ Прогалини: [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-assumptions|домовленість]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-pseudo-defects|дефекти псевдовимірності]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-caratheodory|Каратеодорі]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-choice|вибір]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-sigma-empty|порожня σ-алгебра]].
+- ☐ Наші доповнення: вправи 1–5, задачі 1–3, застосування.
 
 ## §01.01 Вступ
 
