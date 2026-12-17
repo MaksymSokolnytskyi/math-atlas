@@ -61,7 +61,9 @@ def test_lemma6_dalembert(f, z0):
     # гарантія 1 − tᵖ(1 − At) < 1 точна, але при майже нульовому c_p крок t мізерний
     # і tᵖ губиться в округленні — такі випадки чисельно нічого не перевіряють
     assume(1 - s["bound"] > 1e-9)
-    assert s["ratio"] <= s["bound"] + 1e-12
+    # ratio = |f(z₁)|/|f(z₀)|: абсолютна похибка чисельника ~1e-16 ділиться на v (знайдено
+    # hypothesis: f = 1 + iz, z₀ = 0.99999i, v = 1e-5 — ratio перевищує bound на 5.5e-12)
+    assert s["ratio"] <= s["bound"] + 1e-12 * (1 + 1 / v)
 
 
 def test_lemma6_at_critical_point():
