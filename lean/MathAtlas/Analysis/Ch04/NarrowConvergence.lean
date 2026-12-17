@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Шварц, гл. IV §7 (с. 630–645) — широка збіжність мір Радона
+# Шварц, гл. IV §7 (с. 630–657) — широка і вузька збіжність мір Радона
 
 * приклад 1°: `δ_(aₙ) → δ_(a)` широко (`example1_dirac`);
 * приклад 2°: рівномірна неперервність фінітної неперервної функції і рівномірна збіжність
@@ -9,10 +9,13 @@ import Mathlib
 * приклад 3°: образи мір `Hₙμ → Hμ` при поточковій збіжності `Hₙ → H` (`example3_images`);
 * наслідок 2 теореми 63 для ймовірнісних мір — портманто (`cor2_null_frontier`);
 * лема Бера (`baire`), теорема Банаха — Штейнгауза (`thm65_bounded`, `thm65_limit`,
-  `thm65_limit_apply`), наслідок 2 (IV, 7; 17₂) (`cor2_moving`).
+  `thm65_limit_apply`), наслідок 2 (IV, 7; 17₂) (`cor2_moving`);
+* частина 2: теорема 66 (`thm66`), оцінка `(1 − u)ⁿ ≤ e^{−nu}` (`one_sub_pow_le_exp`), маса, що тікає
+  на нескінченність (`escaping_dirac`, `escaping_dirac_mass`), теорема 69 (`thm69`).
 -/
 
 open Filter Topology MeasureTheory
+open scoped BoundedContinuousFunction
 
 namespace Atlas.An0407
 
@@ -104,5 +107,45 @@ theorem cor2_moving {u : ℕ → E →L[ℝ] F} {w : E →L[ℝ] F} {M : ℝ}
     simpa using this
   have := h1.add (hu φ₀)
   simpa [map_sub] using this
+
+/-- Теорема 66 (с. 645): `A` компактний, `f : B × A → C` неперервна ⇒ частинні функції `f_y`
+рівномірно на `A` збігаються до `f_b` при `y → b`. -/
+theorem thm66 {A B C : Type*} [TopologicalSpace A] [CompactSpace A] [TopologicalSpace B]
+    [MetricSpace C] (f : C(B × A, C)) (b : B) {ε : ℝ} (hε : 0 < ε) :
+    ∀ᶠ y in 𝓝 b, ∀ x : A, dist (f (y, x)) (f (b, x)) < ε := by
+  have hc : Continuous f.curry := f.curry.continuous
+  have h := (hc.tendsto b).eventually (Metric.ball_mem_nhds (f.curry b) hε)
+  filter_upwards [h] with y hy x
+  exact (ContinuousMap.dist_lt_iff hε).1 hy x
+
+/-- Оцінка с. 652: `(1 − u)ⁿ ≤ e^{−nu}` для `0 ≤ u ≤ 1`. -/
+theorem one_sub_pow_le_exp {u : ℝ} (h1 : u ≤ 1) (n : ℕ) :
+    (1 - u) ^ n ≤ Real.exp (-(n * u)) := by
+  have hb : 1 - u ≤ Real.exp (-u) := by linarith [Real.add_one_le_exp (-u)]
+  calc (1 - u) ^ n ≤ Real.exp (-u) ^ n := pow_le_pow_left₀ (by linarith) hb n
+    _ = Real.exp (-(n * u)) := by rw [← Real.exp_natCast_mul]; ring_nf
+
+/-- Зауваження с. 656: якщо `aₙ` тікають на нескінченність, то `φ(aₙ) = 0` з деякого `n` для
+кожної `φ` з компактним носієм — тому `δ_(aₙ) → 0` широко. -/
+theorem escaping_dirac {X : Type*} [TopologicalSpace X] {φ : X → ℝ} (hφ : HasCompactSupport φ)
+    {a : ℕ → X} (ha : Tendsto a atTop (cocompact X)) : ∀ᶠ n in atTop, φ (a n) = 0 := by
+  have h := ha (hφ.isCompact.compl_mem_cocompact)
+  filter_upwards [h] with n hn
+  exact image_eq_zero_of_notMem_tsupport hn
+
+/-- …але повна маса `δ_(aₙ)` дорівнює 1: вузької збіжності до 0 немає. -/
+theorem escaping_dirac_mass {X : Type*} [MeasurableSpace X] (a : X) :
+    (Measure.dirac a) Set.univ = 1 := by simp
+
+/-- Теорема 69 (с. 653): вузько збіжна послідовність — поточково збіжні неперервні функціонали на
+банаховому просторі `(X →ᵇ ℝ)` обмежених неперервних функцій, тож їхні норми обмежені
+(Банах — Штейнгауз). -/
+theorem thm69 {X : Type*} [TopologicalSpace X] {u : ℕ → (X →ᵇ ℝ) →L[ℝ] ℝ}
+    {v : (X →ᵇ ℝ) → ℝ} (h : ∀ φ, Tendsto (fun n => u n φ) atTop (𝓝 (v φ))) :
+    ∃ C, ∀ n, ‖u n‖ ≤ C := by
+  apply banach_steinhaus
+  intro φ
+  obtain ⟨C, hC⟩ := isBounded_iff_forall_norm_le.1 (Metric.isBounded_range_of_tendsto _ (h φ))
+  exact ⟨C, fun n => hC _ ⟨n, rfl⟩⟩
 
 end Atlas.An0407

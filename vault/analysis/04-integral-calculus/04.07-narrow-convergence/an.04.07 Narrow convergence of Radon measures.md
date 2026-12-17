@@ -10,25 +10,32 @@ tags: [section]
 
 *Narrow (vague) convergence of Radon measures* · 4. Інтегральне числення · [[_progress|прогрес]] · [[_cascade|каскад]] · назад: [[an.04.06 Image (push-forward) of a measure|§04.06]]
 
-Джерело: Шварц, «Анализ», т. 1, с. 630–645 (до пункту «Компактні підмножини простору $\mathscr C_K(X)$»). Частина 2 — с. 645–657: теорема 66, збіжність до міри Дірака, вузька збіжність мір скінченної норми. Сторінки: `uv run mathkit pages schwartz-1 630 645`.
+Джерело: Шварц, «Анализ», т. 1, с. 630–657. Сторінки: `uv run mathkit pages schwartz-1 630 657`. Нотатка у двох частинах. **Частина 1** (с. 630–645): збіжність за нормою, широка збіжність, інтеграл Рімана відносно міри, Банах — Штейнгауз. **Частина 2** (с. 645–657): компакти тестових функцій (теорема 66), збіжність до міри Дірака (теореми 67–68), вузька збіжність мір скінченної норми (теореми 69–72).
 
 > [!en] In a nutshell
-> When does $\vec\mu_n\to\vec\mu$? **Norm** convergence $\|\vec\mu_n-\vec\mu\|\to0$ (or **local** norm convergence $\|\vec\mu_n-\vec\mu\|_K\to0$ for every compact $K$) is natural, but *far too strong*: $\|\delta_{(a_n)}-\delta_{(a)}\|=2$ even as $a_n\to a$. The right notion is **narrow convergence** (Schwartz: *широкая сходимость*; in modern English usually *vague* convergence, since test functions have compact support): $\vec\mu_n(\varphi)\to\vec\mu(\varphi)$ for every $\varphi\in\mathscr C(X)$ — simple convergence of the measures as functions on $\mathscr C(X)$.
+> When does $\vec\mu_n\to\vec\mu$? **Norm** convergence $\|\vec\mu_n-\vec\mu\|\to0$ (or **local** norm convergence $\|\vec\mu_n-\vec\mu\|_K\to0$ for every compact $K$) is natural, but *far too strong*: $\|\delta_{(a_n)}-\delta_{(a)}\|=2$ even as $a_n\to a$. The right notion is **vague convergence** (Schwartz: *широкая сходимость*, French *convergence vague*; test functions have compact support): $\vec\mu_n(\varphi)\to\vec\mu(\varphi)$ for every $\varphi\in\mathscr C(X)$ — simple convergence of the measures as functions on $\mathscr C(X)$. Part 2 adds **narrow convergence** (*узкая*, *étroite*): test functions bounded continuous; for probability measures this is weak convergence of distributions.
 > - **Examples:** $\delta_{(a_n)}\to\delta_{(a)}$; translations $\tau_{h_n}\mu\to\tau_h\mu$ (uniform continuity of compactly supported $\varphi$); images $H_n\mu\to H\mu$ when $H_n\to H$ pointwise (dominated convergence); Riemann sums (IV, 7; 3) $\to dx/(b-a)$. Norm convergence of densities $p_n\mu\to p\mu$ follows from dominated convergence (IV, 7; 1).
 > - **Riemann integrability w.r.t. $\mu\ge0$:** the upper Riemann integral is $\inf\mu(\varphi)$ over *continuous* majorants $\varphi$. For $\mu=dx$ it agrees with the step-function version of §1, but for $\mu=dx+\delta$ and $f=\chi_{]0,1]}$ the two give 1 and 2. **Theorem 62:** $\mu_n\to\mu$ narrowly, $f$ Riemann-integrable w.r.t. the *limit* $\mu$ (and measurable for each $\mu_n$) ⇒ $\int f\,d\mu_n\to\int f\,d\mu$. **Theorem 63 (Lebesgue's criterion):** $f$ is $\mu$-Riemann-integrable ⇔ its discontinuity set is $\mu$-null. **Corollary 2:** $\mu(\partial A)=0$ ⇒ $\mu_n(A)\to\mu(A)$ (portmanteau). **Theorem 64** (exercise): on $\mathbb R$, convergence on intervals with null endpoints implies narrow convergence.
 > - **Theorem 65 (Banach–Steinhaus)**, via the **Baire lemma**: pointwise convergent continuous linear maps on a *Banach* space have uniformly bounded norms, the limit is continuous linear, and convergence is uniform on compact sets. **Corollary 1:** narrowly convergent measures have bounded $\|\mu_n\|_K$, and $\mu_n(\varphi)\to\mu(\varphi)$ uniformly on compacts of $\mathscr C_K(X)$ (not on the unit ball). **Corollary 2:** $\varphi_n\to\varphi$ uniformly with supports in one compact ⇒ $\mu_n(\varphi_n)\to\mu(\varphi)$.
+> - **Theorem 66:** for compact $A$ and continuous $f\colon A\times B\to C$, $y\mapsto f(\cdot,y)$ is continuous into $(C^A)_{cb}$; hence $\{\varphi(\cdot,t)\}_{t\in T}$ is compact in $\mathscr C_K(X)$, and $\int\varphi(x,t)\,d\vec\mu_n\to\int\varphi(x,t)\,d\vec\mu$ uniformly in $t\in T$.
+> - **Convergence to δ (Theorem 67):** $\mu_n\ge0$ and $\mu_n(\mathscr V)\to1$ for every compact neighbourhood $\mathscr V$ of $a$ ⇒ $\mu_n\to\delta_{(a)}$. Approximate identities $|k|^nf(kx)\,dx\to\delta$ (Gauss, Cauchy); $n\chi_{]0,1/n]}dx\to\delta$ explains where the mass goes when dominated convergence fails; $\|\mu_k-\delta\|_K\to2$. **Theorem 68:** nonnegative polynomials $P_n=\frac{e_n}{\sqrt{2\pi}}(1-\frac{e_n^2x^2}{2n})^n$ with $e_n\to\infty$, $e_n/\sqrt n\to0$ give $P_n\,dx\to\delta$ (the road to Weierstrass).
+> - **Narrow convergence** of finite-norm measures: $\int\varphi\,d\vec\mu_n\to\int\varphi\,d\vec\mu$ for bounded continuous $\varphi$. **Theorem 69:** norms are bounded (Banach–Steinhaus on $(\mathbb K^X)_{cb}$). **Theorems 69₂–70:** Riemann integrability and the portmanteau for finite measures. **Theorem 71:** for $\mu_n\ge0$, narrow ⇔ vague + $\|\mu_n\|\to\|\mu\|$ — no mass escapes to infinity ($\delta_{(n)}\to0$ vaguely, not narrowly). **Theorem 72:** uniformity over a compact parameter set — e.g. characteristic functions converge uniformly on compacts.
 
 ## Навіщо цей розділ
 
 У §§1–6 міра була одна. Тепер з'являються послідовності мір, і питання «що означає $\mu_n\to\mu$» виявляється змістовним. Відповідь Шварца — [[Vague convergence of measures|*широка збіжність*]]: $\mu_n(\varphi)\to\mu(\varphi)$ для кожної пробної функції. Це головна топологія на мірах у всьому сучасному аналізі. Центральна гранична теорема, закон великих чисел для емпіричних мір, апроксимація інтеграла квадратурною формулою, наближення одиниці згортками, границі середнього поля в нейромережах і частинкові методи — усе це твердження про широку збіжність.
 
-Друга половина розділу — про те, *що можна вивести* з широкої збіжності. З одного боку, інтеграли від розривних функцій: тут природно виникає інтеграл Рімана відносно довільної міри, і закривається прогалина §1 — [[an.04.01 Riemann integral on the line#^gap-lebesgue-criterion|критерій Лебега]] (теорема 63). З другого боку, рівномірність: [[Banach-Steinhaus theorem|теорема Банаха — Штейнгауза]] каже, що поточкова збіжність на банаховому просторі автоматично дає обмеженість норм і рівномірність на компактах. Шварц називає її однією з найглибших і найплідніших теорем сучасного аналізу.
+Друга половина частини 1 — про те, *що можна вивести* з широкої збіжності. З одного боку, інтеграли від розривних функцій: тут природно виникає інтеграл Рімана відносно довільної міри, і закривається прогалина §1 — [[an.04.01 Riemann integral on the line#^gap-lebesgue-criterion|критерій Лебега]] (теорема 63). З другого боку, рівномірність: [[Banach-Steinhaus theorem|теорема Банаха — Штейнгауза]] каже, що поточкова збіжність на банаховому просторі автоматично дає обмеженість норм і рівномірність на компактах. Шварц називає її однією з найглибших і найплідніших теорем сучасного аналізу.
+
+Частина 2 робить два кроки. Перший — найважливіший приклад широкої збіжності, до міри Дірака: гаусові ядра, ядро Пуассона, згладжувальні функції, многочлени Ландау. На них тримаються згортки, наближення одиниці, теорема Вейєрштрасса і розв'язання рівнянь теплопровідності й Лапласа. Другий — **вузька** збіжність мір скінченної норми, де тестові функції лише обмежені. Різниця між широкою і вузькою — маса, що тікає на нескінченність. Звідси щільність (tightness) і теорема Прохорова в теорії ймовірностей.
 
 Що варто винести:
 1. Збіжність за нормою — надто сильна ($\|\delta_{(a_n)}-\delta_{(a)}\|=2$), поточкова на $\mathscr C(X)$ — якраз така, як треба.
 2. Інтеграл Рімана відносно $\mu$ означується через **неперервні** мажоранти, і тоді атом на розриві робить функцію неінтегровною.
 3. $\mu(\text{розриви }f)=0$ ⇔ $f$ інтегровна за Ріманом відносно $\mu$ ⇒ $\mu_n(f)\to\mu(f)$.
 4. Банах — Штейнгауз: поточково ⇒ обмежено ⇒ рівномірно на компактах. Повнота суттєва.
+5. Ядра $|k|^nf(kx)\,dx$ з $\int f=1$, $f\ge0$ збігаються до $\delta$ широко, але ніколи за нормою ($\|\mu_k-\delta\|_K\to2$).
+6. Вузька збіжність = широка + маса не тікає на нескінченність (для мір $\ge0$). Саме вона — «збіжність за розподілом» у ймовірності.
 
 ## Розбір (частина 1, с. 630–645)
 
@@ -269,7 +276,7 @@ tags: [section]
 
 ^proof-cor-65
 
-Як упізнати компакти в $\mathscr C_K(X)$ — тема наступного пункту (теорема 66, частина 2). Найважливіший приклад — теорема Арцела — Асколі: рівностепенево неперервні рівномірно обмежені функції з носієм у $K$. Наприклад, множина 1-ліпшицевих $\varphi$ з $|\varphi|\le1$. На ній $\delta_{(1/n)}\to\delta_{(0)}$ рівномірно з похибкою $1/n$, а на одиничній кулі похибка весь час 2.
+Як упізнати компакти в $\mathscr C_K(X)$ — тема наступного пункту ([[#^thm-66|теорема 66]], частина 2). Найважливіший приклад — теорема Арцела — Асколі: рівностепенево неперервні рівномірно обмежені функції з носієм у $K$. Наприклад, множина 1-ліпшицевих $\varphi$ з $|\varphi|\le1$. На ній $\delta_{(1/n)}\to\delta_{(0)}$ рівномірно з похибкою $1/n$, а на одиничній кулі похибка весь час 2.
 
 ![[an.04.07-banach-steinhaus.svg]]
 
@@ -279,6 +286,237 @@ tags: [section]
 > Звірте: означення збіжності за нормою і виноску про нескінченну норму; означення локальної збіжності за нормою; приклад з густинами і (IV, 7; 1); «оно, вообще говоря, слишком жестко», $\|\delta_{(a_n)}-\delta_{(a)}\|=2$; означення широкої збіжності, «простой сходимостью», виноску про §15 гл. II; приклади 1°–4°, (IV, 7; 2), (IV, 7; 3), доведення рівномірної неперервності ($B(a_0,R_0+1)$, $0<\eta\le1$), умову «мера $\ge0$ на $X$ с конечной нормой» і виноску про власні відображення; означення верхнього інтеграла Рімана відносно $\mu$; доведення збігу для $dx$ ($a'=a-\varepsilon/4MN$, $b'=b+\varepsilon/4MN$); приклад $\mu=dx+\delta$, $\chi_{]0,1]}$: 1 і 2; означення $\mu$-інтегровності за Ріманом через $\mathscr C(X)\otimes\vec F$; зауваження про наслідок 2 теореми 8; теорему 62 і доведення ($\varepsilon/8$, $\varepsilon/4$, $\varepsilon/2$); зауваження після неї; теорему 63 і доведення (коливання, $A_\alpha$, $2\varepsilon/\alpha$, Лузін, теорема 32, $h^*$, теорема 39₂); наслідки 1–3; теорему 64 («в качестве упражнения»); теорему 65, лему Бера і її доведення, двоїсте формулювання, приклад $\mathbb Q$; доведення теореми 65 ($F_{n,k}$, $2k/\rho$, (IV, 7; 16), (IV, 7; 17)); наслідки 1–2 і (IV, 7; 17₂), виноску про нескінченновимірність $\mathscr C_K(X)$.
 
 ^verify-p630-narrow
+
+## Розбір (частина 2, с. 645–657)
+
+Друга частина відповідає на два питання, які залишила перша. Перше: *як* виглядають компакти тестових функцій, на яких широка збіжність рівномірна ([[#^cor-65|наслідок 1 теореми 65]])? Друге: що буде, якщо тестувати міри не лише фінітними функціями, а всіма обмеженими неперервними? Друга відповідь — вузька збіжність, головна збіжність теорії ймовірностей. Посередині Шварц розбирає найважливіший приклад широкої збіжності — до міри Дірака.
+
+### Компакти в $\mathscr C_K(X)$: теорема 66 (с. 645–646)
+
+> [!thm] Теорема 66 · с. 645 · *Partial maps of a continuous function*
+> Нехай $A$, $B$, $C$ — топологічні простори, $A$ компактний, $C$ метричний, $f\colon A\times B\to C$ неперервне. Для кожного $y\in B$ частинне відображення $f_y\colon x\mapsto f(x,y)$ лежить у $(C^A)_{cb}$. Якщо $y\to b$ у $B$, то $f_y\to f_b$ рівномірно на $A$. Інакше кажучи, $y\mapsto f_y$ — неперервне відображення $B\to(C^A)_{cb}$.
+>
+> *Спирається на:* [[an.02.15 Common function spaces. Pointwise and uniform convergence#^def-uniform|рівномірна збіжність]] · [[an.02.07 Compact spaces. Elementary properties#^thm-heine-borel|компактність (скінченні підпокриття)]] · [[an.02.06 Product topology|топологія добутку]]
+
+^thm-66
+
+> [!proof]- Доведення
+> 1. **Локально біля $(a,b)$:** зафіксуємо $b$, $\varepsilon>0$ і точку $a\in A$. З неперервності $f$ у $(a,b)$ є відкриті околи $\mathscr U_a\ni a$ і $\mathscr V_a\ni b$ з $d(f(x,y),f(a,b))\le\varepsilon/2$ при $x\in\mathscr U_a$, $y\in\mathscr V_a$ (IV, 7; 18) — *означення неперервності в топології добутку*.
+> 2. **Зокрема при $y=b$:** $d(f(x,b),f(a,b))\le\varepsilon/2$ (19), тож за трикутником $d(f(x,y),f(x,b))\le\varepsilon$ на $\mathscr U_a\times\mathscr V_a$ (20).
+> 3. **Скінченне підпокриття:** $\{\mathscr U_a\}$ покривають компакт $A$; візьмемо скінченне $(\mathscr U_{a_i})_{i\in I}$ — *[[an.02.07 Compact spaces. Elementary properties#^thm-heine-borel|компактність]]*.
+> 4. **Спільний окіл $b$:** $\mathscr V=\bigcap_{i\in I}\mathscr V_{a_i}$ — окіл $b$ як скінченний перетин. Для $y\in\mathscr V$ і будь-якого $x\in A$ (він лежить у деякому $\mathscr U_{a_i}$) маємо (20): $d(f_y,f_b)\le\varepsilon$. ∎ Тести `test_thm66_uniform_on_compact`, `test_thm66_needs_compact_a`; Lean `Atlas.An0407.thm66`.
+
+^proof-66
+
+Якщо $A$ і $B$ обидва метричні компакти, доведення коротше. $f$ рівномірно неперервна на $A\times B$ ([[an.02.08 Continuous functions on compact spaces#^thm-heine-cantor|теорема 31 гл. II]]), тож $d(y,b)\le\eta$ дає $d(f(x,y),f(x,b))\le\varepsilon$ одразу для всіх $x$.
+
+Без компактності $A$ теорема хибна. Для $f(x,y)=\sin(xy)$ на $A=[0,\infty)$ частинні функції $f_y$ при $y\ne b$ рано чи пізно розходяться по фазі на $\pi$. Тоді $\sup_A|f_y-f_b|=2$, хоч яким близьким буде $y$ до $b$.
+
+![[an.04.07-partial-maps.svg]]
+
+> [!thm] Наслідки 1–3 · с. 646 · *Compact families of test functions; uniformity in a parameter*
+> 1. $A$, $B$ компактні, $C$ метричний, $f\colon A\times B\to C$ неперервне ⇒ $\{f_y:y\in B\}$ — компактна підмножина $(C^A)_{cb}$.
+> 2. $X$ локально компактний, $T$ компактний, $\varphi\colon X\times T\to\mathbb R$ (або $\mathbb C$) неперервна, і носії всіх $\varphi_t$ лежать в одному компакті $K\subset X$ ⇒ $\{\varphi_t:t\in T\}$ — компактна частина $\mathscr C_K(X)$.
+> 3. Якщо, крім того, $\vec\mu_n\to\vec\mu$ широко (міри Радона на $X$ зі значеннями в нормованому $\vec E$), то $\int\varphi(x,t)\,d\vec\mu_n(x)\to\int\varphi(x,t)\,d\vec\mu(x)$ **рівномірно** по $t\in T$.
+>
+> *Спирається на:* [[#^thm-66|теорема 66]] · [[#^cor-65|наслідок 1 теореми 65]] · [[an.02.07 Compact spaces. Elementary properties#^thm-heine-borel|образ компакта]]
+
+^cor-66
+
+Наслідок 1 — образ компакта $B$ при неперервному $y\mapsto f_y$. Наслідок 2 — наслідок 1 при $f=\varphi$, $A=K$, $B=T$, $C=\mathbb R$. Наслідок 3 — [[#^cor-65|наслідок 1 теореми 65]] (рівномірність на компактах $\mathscr C_K(X)$), застосований до компакта з наслідку 2. Типовий приклад — $\varphi(x,t)=\psi(x)e^{itx}$, $t\in[-T,T]$: перетворення Фур'є широко збіжних мір збігаються рівномірно на відрізках частот.
+
+### Широка збіжність до міри Дірака (с. 646–651)
+
+> [!thm] Теорема 67 · с. 646–647 · *A criterion for convergence to δ*
+> Нехай $\mu_n\ge0$ — міри на локально компактному $X$, $a\in X$, і для кожного компактного околу $\mathscr V$ точки $a$
+> $$\int_{\mathscr V}d\mu_n\xrightarrow[n\to\infty]{}1.$$
+> Тоді $\mu_n\to\delta_{(a)}$ широко.
+>
+> *Спирається на:* [[#^def-narrow|широка збіжність]] · [[Radon measure|додатна міра Радона]]
+
+^thm-67
+
+Умова каже, що маса на скінченній відстані прямує до 1 і концентрується в $a$. Перед доведенням Шварц виводить з неї друге: **для кожного компакта $K\not\ni a$ маємо $\int_Kd\mu_n\to0$.** Справді, $\complement K$ відкрите й локально компактне, тож у ньому є компактний окіл $\mathscr V$ точки $a$, що не перетинає $K$. Тоді $\int_{\mathscr V\cup K}d\mu_n\to1$ і $\int_{\mathscr V}d\mu_n\to1$, а отже $\int_Kd\mu_n\to0$. Тут і далі $\mathscr V\cup K$ — компактний окіл $a$.
+
+> [!proof]- Доведення
+> 1. **Вибір околу:** нехай $\varphi\in\mathscr C(X)$ з компактним носієм $K$, $\varepsilon>0$. З неперервності $\varphi$ в $a$ є відкрита множина $\ni a$, на якій $|\varphi(x)-\varphi(a)|\le\varepsilon/4$; візьмемо в ній компактний окіл $\mathscr V$ — *локальна компактність*.
+> 2. **Розклад на три доданки:**
+> $$\int\varphi\,d\mu_n-\varphi(a)=\int_{\complement\mathscr V}\varphi\,d\mu_n+\int_{\mathscr V}(\varphi(x)-\varphi(a))\,d\mu_n(x)+\varphi(a)\Big[\int_{\mathscr V}d\mu_n-1\Big].\qquad(\text{IV},7;21)$$
+> 3. **1°: поза $\mathscr V$.** Інтеграл фактично береться по $K\cap\complement\mathscr V$, тож він не більший за $|||\varphi|||\int_Ad\mu_n$, де $A=\overline{K\cap\complement\mathscr V}$ — *$\mu_n\ge0$*. $A$ — компакт (замкнена частина $K$) і не містить $a$ (бо $A\subset\overline{\complement\mathscr V}$, а $a$ — внутрішня точка $\mathscr V$). За зауваженням вище $\int_Ad\mu_n\to0$.
+> 4. **3°: дужка** $\to0$ за умовою. Тож є $p'$, з якого сума модулів 1° і 3° не більша за $\varepsilon/2$.
+> 5. **2°: усередині $\mathscr V$** доданок не більший за $\frac\varepsilon4\int_{\mathscr V}d\mu_n$ — *вибір $\mathscr V$, $\mu_n\ge0$*. Інтеграл прямує до 1, тож з деякого $p''$ він $\le2$, і доданок $\le\varepsilon/2$.
+> 6. **Висновок:** при $n\ge p=\max(p',p'')$ маємо $\big|\int\varphi\,d\mu_n-\varphi(a)\big|\le\varepsilon$. ∎ Тести `test_example2_dilations_to_dirac`, `test_thm67_needs_positivity`.
+
+^proof-67
+
+![[an.04.07-thm67-terms.svg]]
+
+Додатність $\mu_n$ працює в кроках 3 і 5: інтеграл модуля оцінюється масою. Без неї теорема хибна. Міри $\mu_n=n(\delta_{(1/n)}-\delta_{(0)})+\delta_{(0)}$ мають $\int_{\mathscr V}d\mu_n=1$ для кожного околу нуля, коли $1/n\in\mathscr V$. Але $\mu_n(\varphi)=n(\varphi(1/n)-\varphi(0))+\varphi(0)\to\varphi'(0)+\varphi(0)$ для гладкої $\varphi$ — це не $\delta$, а $\delta-\delta'$.
+
+> [!thm] Приклади 1, 1₂, 2 · с. 648–651 · *Approximate identities*
+> 1. $\mu_n\ge0$, $\int d\mu_n\to1$, носії $\mu_n$ **рівномірно збігаються до $a$** (кожен окіл $a$ містить $\operatorname{supp}\mu_n$ при великих $n$) ⇒ $\mu_n\to\delta_{(a)}$ широко.
+> 
+> 1₂. Зокрема, $p_n\ge0$ на $\mathbb R$, $\int p_n\,dx\to1$, носії $p_n$ рівномірно збігаються до $a$ ⇒ $p_n\,dx\to\delta_{(a)}$. Наприклад,
+> $$p_n(x)=\begin{cases}n,&0<x\le1/n,\\0&\text{в інших точках}.\end{cases}\qquad(\text{IV},7;22)$$
+> 2. $f\ge0$ на $\mathbb R^n$, $\int f\,dx=1$ ⇒ міри
+> $$\mu_k=|k|^nf(kx)\,dx\qquad(\text{IV},7;23)$$
+> широко збігаються до $\delta$ при $k\to\infty$. Для $\varphi\in\mathscr C(\mathbb R^n)$
+> $$\mu_k(\varphi)=\int\varphi(x)f(kx)|k|^n\,dx=\int\varphi\Big(\frac\xi k\Big)f(\xi)\,d\xi.\qquad(\text{IV},7;24\text{–}25)$$
+> Найуживаніші: a) гаусове ядро $f(x)=\frac1{\sqrt{2\pi}}e^{-x^2/2}$, $\mu_n=\frac1{\sqrt{2\pi}}e^{-nx^2/2}\sqrt n\,dx$ (IV, 7; 26–27), або $f(x)=e^{-\pi x^2}$ (28); b) ядро Коші $f(x)=\frac1\pi\frac1{1+x^2}$, $\mu_n=\frac{n\,dx}{\pi(1+n^2x^2)}$ (IV, 7; 29–30).
+>
+> *Спирається на:* [[#^thm-67|теорема 67]] · [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-35|теорема 35 (Лебег)]] · [[#^ex-1-4|приклад 3° (образи мір)]]
+
+^ex-dirac
+
+> [!proof]- Доведення
+> 1. **Приклад 1:** для околу $\mathscr V$ точки $a$ з деякого $n$ маємо $\operatorname{supp}\mu_n\subset\mathscr V$, тож $\int_{\mathscr V}d\mu_n=\int d\mu_n\to1$ — *умова [[#^thm-67|теореми 67]]*.
+> 2. **Приклад 2 через Лебега:** у (25) підінтегральна функція $\xi\mapsto\varphi(\xi/k)f(\xi)$ поточково прямує до $\varphi(0)f(\xi)$ — *неперервність $\varphi$ у нулі*. Вона мажорується $|||\varphi|||f(\xi)$, інтегровною. Тому $\mu_k(\varphi)\to\varphi(0)\int f=\varphi(0)$ — *[[an.04.04 Lebesgue convergence theorem. The space L1#^thm-35|теорема 35]]*.
+> 3. **Приклад 2 через образи:** $\mu_k=H_k(f\,dx)$ — образ при гомотетії $H_k\colon x\mapsto x/k$ (заміна змінних (25)). $H_k\to H\equiv0$ поточково, $f\,dx\ge0$ має скінченну норму 1. За [[#^ex-1-4|прикладом 3°]] $H_k(f\,dx)\to H(f\,dx)=1\cdot\delta$ — *приклад 1° с. 628: образ при сталому відображенні — маса в точці*. ∎
+
+^proof-ex-dirac
+
+![[an.04.07-delta-kernels.svg]]
+
+Приклад 1₂ дає нове тлумачення випадку, де не працює теорема Лебега. Функції $p_n$ з (22) прямують до 0 у кожній точці, але не мажоруються жодною локально інтегровною функцією, і $\int p_n\,dx=1\not\to0$. Тепер видно, куди «поділася» маса: міри $p_n\,dx$ широко збігаються не до 0, а до $\delta$. Так буває часто: якщо $p_n\to p$ майже скрізь, а інтеграли не збігаються, то найчастіше $p_n\,dx$ збігаються до $p\,dx$ плюс кілька точкових мас. Виноска застерігає: «найчастіше» — не завжди. З $n^\alpha$ замість $n$ у (22) при $\alpha>1$ маси $n^{\alpha-1}\to\infty$, і граничної міри немає (тест `test_example1_2_lebesgue_fails`).
+
+> [!gap] Зауваження с. 651: за нормою — ні
+> Ці властивості неможливо сформулювати без широкої збіжності. Для $K=[-A,A]$ абсолютно неперервна частина і атом не перетинаються, тож
+> $$\|\mu_k-\delta\|_K=\big\|f(kx)|k|^n\,dx-\delta\big\|_K=\int_Kf(kx)|k|^n\,dx+1\xrightarrow[k\to\infty]{}2.$$
+> Локальної збіжності за нормою немає (тест `test_remark_local_norm_tends_to_2`). Це той самий ефект, що й $\|\delta_{(1/n)}-\delta_{(0)}\|=2$ з [[#^def-local-norm|частини 1]].
+
+^gap-norm-dirac
+
+### Теорема 68: многочлени, що збігаються до δ (с. 651–652)
+
+> [!thm] Теорема 68 · с. 651 · *Polynomial approximate identity*
+> Існує послідовність многочленів $P_n\ge0$ однієї дійсної змінної, для якої $P_n\,dx\to\delta$ широко.
+>
+> *Спирається на:* [[#^ex-dirac|приклад 2]] · [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-35|теорема 35]]
+
+^thm-68
+
+Значення теореми — у наслідку: у §8 з неї вийде теорема Вейєрштрасса (теорема 80₂ про наближення неперервних функцій многочленами). Згортка $P_n*\varphi$ — многочлен, і вона наближає $\varphi$ ([[#^task-landau|задача 6]]).
+
+> [!proof]- Доведення
+> 1. **Конструкція:** $e_n\to+\infty$ з $e_n/\sqrt n\to0$ (наприклад, $e_n=n^{1/4}$),
+> $$P_n(x)=\frac{e_n}{\sqrt{2\pi}}\Big(1-\frac{e_n^2x^2}{2n}\Big)^n.\qquad(\text{IV},7;31)$$
+> Для парного $n$ маємо $P_n\ge0$.
+> 2. **Заміна змінних:** для $\varphi\in\mathscr C(\mathbb R)$ з носієм у $[-A,A]$
+> $$(P_n\,dx)(\varphi)=\frac1{\sqrt{2\pi}}\int\Big(1-\frac{\xi^2}{2n}\Big)^n\varphi\Big(\frac\xi{e_n}\Big)\,d\xi\qquad(\text{IV},7;33)$$
+> по $[-e_nA,e_nA]$ — *$e_nx=\xi$*.
+> 3. **Поточкова границя:** при фіксованому $\xi$ маємо $\varphi(\xi/e_n)\to\varphi(0)$ — *неперервність*, а $(1-\xi^2/2n)^n\to e^{-\xi^2/2}$. Гранична функція $\varphi(0)e^{-\xi^2/2}$ має інтеграл $\sqrt{2\pi}\,\varphi(0)$.
+> 4. **Мажоранта, оцінка логарифма:** для $0\le u<1$ маємо $\ln(1-u)\le-u$, тож $(1-u)^n\le e^{-nu}$ і $(1-\xi^2/2n)^n\le e^{-\xi^2/2}$ при $\xi^2/2n<1$ — *розклад $\ln(1-u)=-u-u^2/2-\dots$*. Lean `Atlas.An0407.one_sub_pow_le_exp`.
+> 5. **Тут потрібна умова $e_n/\sqrt n\to0$:** для $|\xi|\le e_nA$ маємо $\xi^2/2n\le(A^2/2)(e_n^2/n)$, і з деякого $p$ це $<1$. Тоді при $n\ge p$
+> $$\Big|\Big(1-\frac{\xi^2}{2n}\Big)^n\varphi\Big(\frac\xi{e_n}\Big)\Big|\le|||\varphi|||\,e^{-\xi^2/2}\qquad(\text{IV},7;34)$$
+> — інтегровна мажоранта. Застосовуємо [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-35|теорему 35]]. ∎ Тести `test_thm68_landau_to_dirac`, `test_thm68_log_bound`.
+
+^proof-68
+
+Умова $e_n/\sqrt n\to0$ не технічна. При $e_n=2\sqrt n$ маємо $P_n(x)\propto(1-2x^2)^n$, і на носії $[-2,2]$ значення сягають $7^n$. Інтеграли $\int P_n\varphi$ для $\varphi$ з носієм біля $x=1{,}8$ вибухають (тест `test_thm68_needs_e_over_sqrt_n_to_0`). Многочлен не може бути малим на всій прямій: поза «дзвоном» він неминуче росте, і умова гарантує, що це відбувається поза носієм $\varphi$.
+
+![[an.04.07-landau.svg]]
+
+### Вузька збіжність мір скінченної норми (с. 652–656)
+
+Нехай $\vec\mu$ — міра Радона на $X$ зі значеннями в **скінченновимірному** $\vec E$ і зі **скінченною нормою**. Тоді для кожної скалярної обмеженої неперервної $\varphi$ інтеграл $\int\varphi\,d\vec\mu$ має сенс — *[[an.04.05 Multiplying a measure by a function (densities)#^cor-54-2|наслідок теореми 54₂]]*. Це дозволяє ширший клас тестових функцій.
+
+> [!def] Вузька збіжність · с. 652–653 · *Narrow convergence*
+> Послідовність мір $\vec\mu_n$ скінченної норми зі значеннями в скінченновимірному $\vec E$ **вузько збігається** до міри $\vec\mu$ скінченної норми, якщо для кожної скалярної неперервної **обмеженої** $\varphi$ на $X$
+> $$\int\varphi\,d\vec\mu_n\to\int\varphi\,d\vec\mu.$$
+>
+> *Спирається на:* [[#^def-narrow|широка збіжність]] · [[an.04.05 Multiplying a measure by a function (densities)#^cor-54-2|обмежені неперервні функції інтегровні]]
+
+^def-narrow-finite
+
+Вузька збіжність тягне широку: тестових функцій більше. Вона слабша за збіжність за нормою, бо $\|\vec\mu_n-\vec\mu\|\to0$ дає збіжність $\int\varphi\,d\vec\mu_n$ *рівномірно* по $\varphi$ з $|||\varphi|||\le1$. Підставивши $\varphi\equiv1$, маємо $\int d\vec\mu_n\to\int d\vec\mu$. Зокрема, для $\mu_n,\mu\ge0$ норми збігаються: $\|\mu_n\|\to\|\mu\|$. У теорії ймовірностей це **слабка збіжність розподілів** (*weak convergence*, $\Rightarrow$): саме її мають на увазі в центральній граничній теоремі.
+
+> [!thm] Теорема 69 · с. 653 · *Narrowly convergent sequences are bounded*
+> Якщо міри $\vec\mu_n$ на $X$ зі значеннями в скінченновимірному нормованому $\vec E$ вузько збігаються до $\vec\mu$, то норми $\|\vec\mu_n\|$ обмежені в сукупності.
+>
+> *Спирається на:* [[#^thm-65|теорема 65 (Банах — Штейнгауз)]] · [[an.02.15 Common function spaces. Pointwise and uniform convergence#^cor-bc-banach|$(\mathbb K^X)_{cb}$ банахів]]
+
+^thm-69
+
+> [!proof]- Доведення
+> 1. **Функціонали:** $\vec\mu_n$ задає лінійне неперервне $u_n\colon(\mathbb K^X)_{cb}\to\vec E$, $\varphi\mapsto\int\varphi\,d\vec\mu_n$, на просторі скалярних обмежених неперервних функцій з sup-нормою.
+> 2. **$\|u_n\|\ge\|\vec\mu_n\|$:** $\|\vec\mu_n\|$ — точна верхня межа $\|\vec\mu_n(\varphi)\|$ по $\varphi\in\mathscr C(X)$ з $|||\varphi|||\le1$, а це частина одиничної кулі $(\mathbb K^X)_{cb}$. (Насправді $\|u_n\|=\|\vec\mu_n\|$ — виноска.)
+> 3. **Банах — Штейнгауз:** $(\mathbb K^X)_{cb}$ банахів — *[[an.02.15 Common function spaces. Pointwise and uniform convergence#^cor-bc-banach|наслідок 3 теореми 65 гл. II]]*. $u_n$ збігаються поточково — *вузька збіжність*. Отже, $\|u_n\|$ обмежені — *[[#^thm-65|теорема 65]]*, а з ними й $\|\vec\mu_n\|$. ∎ Тест `test_thm69_unbounded_norms_not_narrow`; Lean `Atlas.An0407.thm69`.
+
+^proof-69
+
+Для широкої збіжності аналог слабший: обмежені лише $\|\mu_n\|_K$ на компактах ([[#^cor-65|наслідок 1]]). Приклад $n\delta_{(n)}\to0$ широко, але $\|n\delta_{(n)}\|=n\to\infty$. Тому вузько ця послідовність не збігається, і $\varphi\equiv1$ це показує: $\int d(n\delta_{(n)})=n$.
+
+**Інтеграл Рімана для мір скінченної норми** (с. 653–654). Нехай $\mu\ge0$ скінченної норми. **Верхній інтеграл Рімана** обмеженої $f\ge0$ (з довільним носієм) — точна нижня межа $\int g\,d\mu$ по неперервних обмежених $g\ge f$. Для $f$ з компактним носієм це те саме, що означення [[#^def-upper-riemann|с. 635]]. Якщо неперервна обмежена $g$ мажорує $f$, а $\alpha\in\mathscr C(X)$, $0\le\alpha\le1$, дорівнює 1 на околі носія $f$, то $\alpha g$ — фінітна мажоранта з $\int\alpha g\,d\mu\le\int g\,d\mu$. Неперервна обмежена $\vec f=\sum_{i=1}^N\vec g_i\varphi_i$ ($\vec g_i\in\vec F$, $\varphi_i$ скалярні неперервні обмежені) — **розкладна**. $\vec f$ **$\mu$-інтегровна за Ріманом**, якщо її наближає (у сенсі верхнього інтеграла Рімана від $\|\vec f-\vec f_k\|$) послідовність неперервних обмежених розкладних функцій.
+
+> [!thm] Теореми 69₂, 70 і наслідки · с. 654 · *Riemann integrability for finite measures; portmanteau*
+> - **69₂.** $\mu_n\ge0$ скінченної норми вузько збігаються до $\mu$ скінченної норми; $\varphi$ дійсна чи комплексна, обмежена, вимірна відносно всіх $\mu_n$ і $\mu$-інтегровна за Ріманом ⇒ $\int\varphi\,d\mu_n\to\int\varphi\,d\mu$.
+> - **70.** Обмежена $\vec f$ зі значеннями в $\vec F$ $\mu$-інтегровна за Ріманом ⇔ множина її точок розриву має $\mu$-міру (Лебега) нуль.
+> - **Наслідок 1.** $\chi_A$ $\mu$-інтегровна за Ріманом ⇔ $\mu(\dot A)=0$ (межа).
+> - **Наслідок 2.** $\mu_n\ge0$ скінченної норми вузько збігаються до $\mu$ скінченної норми, $A$ вимірна відносно всіх $\mu_n$, $\mu(\dot A)=0$ ⇒ $\mu_n(A)\to\mu(A)$.
+>
+> *Спирається на:* [[#^thm-62|теорема 62]] · [[#^thm-63|теорема 63]] · [[#^def-narrow-finite|вузька збіжність]]
+
+^thm-69-2-70
+
+Доведення — дослівно як у теоремах [[#^proof-62|62]] і [[#^proof-63|63]]. Різниця одна: компактний носій замінюється скінченністю норми, і «$\varepsilon$-хвости» оцінюються масою. Головна відмінність від частини 1 — у наслідку 2: тепер $A$ може бути необмеженою, наприклад $A=]-\infty,b]$. Тому з вузької збіжності випливає збіжність функцій розподілу $F_n(b)\to F(b)$ у точках неперервності $F$. Без $\mu(\dot A)=0$ наслідок хибний: $\delta_{(1/n)}\to\delta_{(0)}$ вузько, але $\delta_{(1/n)}(]0,1])=1\ne0=\delta_{(0)}(]0,1])$ (тест `test_thm70_cor2_needs_null_boundary`).
+
+### Широка збіжність і вузька: теореми 71–72 (с. 654–657)
+
+> [!thm] Теорема 71 · с. 654–655 · *Narrow = vague + convergence of total masses*
+> Послідовність мір $\mu_n\ge0$ скінченної норми вузько збігається до міри $\mu\ge0$ скінченної норми тоді й лише тоді, коли $\mu_n\to\mu$ широко і $\|\mu_n\|=\int d\mu_n\to\|\mu\|=\int d\mu$.
+>
+> *Спирається на:* [[#^def-narrow|широка збіжність]] · [[#^def-narrow-finite|вузька збіжність]] · [[Radon measure|норма міри ≥ 0]]
+
+^thm-71
+
+> [!proof]- Доведення
+> 1. **Необхідність** очевидна: $\mathscr C(X)\subset(\mathbb K^X)_{cb}$ і $\varphi\equiv1$.
+> 2. **Зрізка:** нехай $\varphi$ неперервна обмежена, $M=|||\varphi|||$, $\varepsilon>0$. Є неперервна $\alpha$ з компактним носієм, $0\le\alpha\le1$, з
+> $$\int\alpha\,d\mu\ge\int d\mu-\frac\varepsilon{4M}\qquad(\text{IV},7;36)$$
+> — *означення норми міри $\ge0$ як $\sup$ по фінітних $0\le\alpha\le1$*.
+> 3. **Маса поза зрізкою:** $\int\alpha\,d\mu_n\to\int\alpha\,d\mu$ (широка збіжність) і $\int d\mu_n\to\int d\mu$ (умова). Тож з деякого $p'$ маємо $\int\alpha\,d\mu_n\ge\int d\mu_n-\frac\varepsilon{3M}$ (37), тобто
+> $$\int(1-\alpha)\,d\mu_n\le\frac\varepsilon{3M},\qquad\int(1-\alpha)\,d\mu\le\frac\varepsilon{4M}.\qquad(\text{IV},7;38)$$
+> 4. **Розклад:**
+> $$\mu_n(\varphi)-\mu(\varphi)=\big(\mu_n(\alpha\varphi)-\mu(\alpha\varphi)\big)+\mu_n((1-\alpha)\varphi)-\mu((1-\alpha)\varphi).\qquad(\text{IV},7;39)$$
+> 5. **Перший доданок:** $\alpha\varphi\in\mathscr C(X)$ фінітна, тож $|\mu_n(\alpha\varphi)-\mu(\alpha\varphi)|\le\varepsilon/3$ з деякого $p''$ (40) — *широка збіжність*.
+> 6. **Решта:** $|\mu_n((1-\alpha)\varphi)|\le M\int(1-\alpha)\,d\mu_n$ — *$\mu_n\ge0$, $0\le1-\alpha\le1$*. З (38) при $n\ge p=\max(p',p'')$
+> $$|\mu_n(\varphi)-\mu(\varphi)|\le\frac\varepsilon3+M\frac\varepsilon{3M}+M\frac\varepsilon{4M}<\varepsilon.\qquad(\text{IV},7;41)\ ∎$$
+> Тести `test_thm71_binomial_narrow`, `test_thm71_mass_escapes`, `test_thm71_cutoff_properties`.
+
+^proof-71
+
+![[an.04.07-thm71-cutoff.svg]]
+
+Додатність знову суттєва. Для знакозмінних мір $\mu_n=\delta_{(n)}-\delta_{(n+1)}$ маємо $\mu_n\to0$ широко і $\int d\mu_n=0=\int d0$. Але $\varphi(x)=\cos\pi x$ дає $\mu_n(\varphi)=2(-1)^n$ (тест `test_thm71_needs_positivity`). Для знакозмінних мір треба вимагати збіжності $|\mu_n|$, а не $\int d\mu_n$.
+
+**Зауваження** (с. 655–656). Приклади 1, 1₂, 2 збіжності до $\delta$ — вузькі, так само як приклади 1°, 3°, 4° частини 1: усі міри там $\ge0$ з масами, що прямують до маси границі. Для теореми 68 упевненості немає: $\int P_n\,dx=+\infty$ (многочлен не інтегровний на прямій), тож норми нескінченні. Найпоказовіший приклад — $\delta_{(a_n)}$ з точками $a_n$, що необмежено віддаляються (*tend to infinity*, наслідок теореми 55). Для $\varphi\in\mathscr C(X)$ з якогось $n$ точки $a_n$ лежать поза компактним носієм $\varphi$, і $\varphi(a_n)=0$. Тож $\delta_{(a_n)}\to0$ широко (Lean `Atlas.An0407.escaping_dirac`), але $\|\delta_{(a_n)}\|=1$, і вузько вони до 0 не збігаються.
+
+Фізичне тлумачення Шварца: широка збіжність враховує лише те, що відбувається на скінченній відстані. Додатні $\mu_n$ можуть широко збігатися до $\mu$, і при цьому значна частина маси «губиться» на нескінченності. Вузька збіжність цього не допускає: $\|\mu_n\|\to\|\mu\|$. У сучасній мові умова «маса не тікає» — це **щільність** (*tightness*) сімейства мір, а теорема Прохорова робить з неї критерій відносної компактності.
+
+![[an.04.07-escaping-mass.webp]]
+
+> [!thm] Теорема 72 · с. 656–657 · *Uniformity in a compact parameter (narrow version)*
+> $X$ локально компактний, $T$ компактний, $\varphi$ — скалярна неперервна **обмежена** функція на $X\times T$. $\mu_n\ge0$ скінченної норми вузько збігаються до $\mu$. Тоді $\int\varphi(x,t)\,d\mu_n\to\int\varphi(x,t)\,d\mu$ **рівномірно** по $t\in T$.
+>
+> *Спирається на:* [[#^cor-66|наслідок 3 теореми 66]] · [[#^thm-71|теорема 71 і її доведення]]
+
+^thm-72
+
+> [!proof]- Доведення
+> 1. **Зрізка, не залежна від $t$:** $M=\sup_{x,t}|\varphi(x,t)|$. Як у [[#^proof-71|доведенні теореми 71]], є фінітна $\alpha$ з (36), а отже (38) при $n\ge p'$ — *$\alpha$ залежить лише від $M$, не від $t$*.
+> 2. **Розклад (39) для $\varphi_t\colon x\mapsto\varphi(x,t)$:** перший доданок $\mu_n(\alpha\varphi_t)-\mu(\alpha\varphi_t)$. Функція $(x,t)\mapsto\alpha(x)\varphi(x,t)$ неперервна, і всі $\alpha\varphi_t$ мають носій у фіксованому компакті $\operatorname{supp}\alpha$. Отже, за [[#^cor-66|наслідком 3 теореми 66]] збіжність рівномірна по $t$: одне $p''$ для всіх $t$ у (40).
+> 3. **Решта** оцінюється (38) незалежно від $t$. Тож (41) виконується при $n\ge\max(p',p'')$ для всіх $t\in T$. ∎ Тести `test_thm72_char_functions_uniform_on_compact`, `test_thm72_needs_compact_t`.
+
+^proof-72
+
+Найважливіший випадок — $\varphi(x,t)=e^{itx}$, $T=[-T_0,T_0]$. Якщо розподіли $\mu_n$ вузько збігаються до $\mu$, то їхні **характеристичні функції** $\hat\mu_n(t)=\int e^{itx}d\mu_n$ збігаються до $\hat\mu(t)$ рівномірно на відрізках. Це «легка» половина теореми Леві про неперервність. Компактність $T$ суттєва: для стандартизованого біноміального закону $\hat\mu_n$ періодична з періодом $2\pi\sigma_n$ і повертається до $\pm1$, тож на всій прямій рівномірності немає.
+
+![[an.04.07-char-functions.svg]]
+
+> [!verify] с. 645–657
+> Звірте: пункт «Компактні підмножини простору $\mathscr C_K(X)$»; теорему 66 і доведення ((IV, 7; 18)–(20), $\mathscr U_a$, $\mathscr V_a$); зауваження про метричні компакти і теорему 31 гл. II; наслідки 1–3 ($(C^A)_{cb}$, $\mathscr C_K(X)$, рівномірно по $t\in T$); теорему 67, зауваження перед доведенням (виноска про с. 453 і 475), доведення ((IV, 7; 21), $\varepsilon/4$, $A=\overline{K\cap\complement\mathscr V}$, 1°–3°, $p'$, $p''$, «не больше 2»); приклади 1 і 1₂, (IV, 7; 22), формулу (IV, 4; 11), виноску про $n^\alpha$, $\alpha>1$; приклад 2, (IV, 7; 23)–(25), теореми 35 і 102, гомотетію, приклад 1° с. 628 і приклад 3° с. 634; (IV, 7; 26)–(30), рис. 18; зауваження про $\|\mu_k-\delta\|_K\to2$ і формулу (IV, 2; 16); теорему 68, (IV, 7; 31)–(34), умову «$e_n/\sqrt n$ стремятся к нулю», $\ln(1-u)\le-u$, $(A^2/2)(e_n^2/n)<1$; означення вузької збіжності, наслідок теореми 54₂, виноску про «конечные»; теорему 69 і доведення, $(\mathbb K^X)_{cb}$, наслідок 3 теореми 65 гл. II, виноску $\|u_n\|=\|\vec\mu_n\|$; верхній інтеграл Рімана для мір скінченної норми, $\alpha g$, «разложимой», $\sum\vec g_i\varphi_i$; теореми 69₂, 70, наслідки 1–2; теорему 71 і доведення, (IV, 7; 36)–(41), $\varepsilon/4M$, $\varepsilon/3M$; зауваження про приклади с. 648–649 і 632–634; теорему 68 і $\int P_n\,dx=+\infty$; $\delta_{(a_n)}$ і наслідок теореми 55; фізичне тлумачення; теорему 72 і доведення.
+
+^verify-p645-narrow
 
 ## Приклади й контрприклади
 
@@ -292,6 +530,15 @@ tags: [section]
 | наслідок 1: рівномірно | $\mathscr A$ компактна | одинична куля $\mathscr C_K$: $\sup|\delta_{(1/n)}(\varphi)-\delta_{(0)}(\varphi)|=2$ |
 | наслідок 1 (контрапозиція): широка збіжність ⇒ $\|\mu_n\|_K$ обмежені | — | $\mu_n=n(\delta_{(1/n)}-\delta_{(0)})$: $\mu_n(\varphi)\to\varphi'(0)$ на $C^1$, але $\mu_n(\sqrt{|x|})=\sqrt n$ |
 | наслідок 2 | носії в одному компакті | $\varphi_n=\frac1n\cdot$шапочка радіуса $n^2$: $\varphi_n\to0$ рівномірно, $\int\varphi_n\,dx=n$ |
+| теорема 66 | $A$ компактний | $\sin(xy)$ на $A=[0,\infty)$: $\sup_A|f_y-f_b|=2$ при $y\ne b$ |
+| теорема 67 | $\mu_n\ge0$ | $\mu_n=n(\delta_{(1/n)}-\delta_{(0)})+\delta_{(0)}$: $\mu_n(\mathscr V)=1$, але $\mu_n(\varphi)\to\varphi(0)+\varphi'(0)$ |
+| приклад 1₂ | $\int p_n\to1$ | $n^\alpha\chi_{]0,1/n]}$, $\alpha>1$: маси $n^{\alpha-1}\to\infty$ |
+| теорема 68 | $e_n/\sqrt n\to0$ | $e_n=2\sqrt n$: $|P_n(2)|\sim7^n$, $\int P_n\varphi\to\infty$ |
+| теорема 69 | вузька збіжність | $n\delta_{(n)}\to0$ широко, $\|n\delta_{(n)}\|=n$ |
+| теорема 71 | $\mu_n\ge0$ | $\delta_{(n)}-\delta_{(n+1)}$: $\int d\mu_n=0$, але $\mu_n(\cos\pi x)=2(-1)^n$ |
+| теорема 71 | $\|\mu_n\|\to\|\mu\|$ | $\frac12\delta_{(0)}+\frac12\delta_{(n)}\to\frac12\delta_{(0)}$ широко, але $\varphi\equiv1$ дає $1\ne\frac12$ |
+| наслідок 2 теореми 70 | $\mu(\dot A)=0$ | $\delta_{(1/n)}\to\delta_{(0)}$ вузько, $A=]0,1]$ |
+| теорема 72 | $T$ компактний | біноміальні $\hat\mu_n$ періодичні: $|\hat\mu_n(2\pi\sigma_n)|=1$ |
 
 ## Застосування
 
@@ -299,21 +546,29 @@ tags: [section]
 
 > [!app] Слабка збіжність розподілів
 > Збіжність за розподілом випадкових величин — це широка збіжність їхніх законів (для ймовірнісних мір тестові функції з компактним носієм можна замінити обмеженими неперервними; це «вузька» збіжність частини 2). Центральна гранична теорема, Муавр — Лаплас ([[#^cor-62-63|наслідок 2]]: $P(a<Z_n\le b)\to\Phi(b)-\Phi(a)$, бо межі мають гауссову міру 0) і закон великих чисел для емпіричних мір (Варадараджан) — це теореми про широку збіжність. Теорема 63 — точна умова, коли граничний перехід працює для розривних статистик (квантилі, індикатори подій).
+>
+> Формально для ймовірнісних мір правильна саме **вузька** збіжність ([[#^def-narrow-finite|частина 2]]). [[#^thm-71|Теорема 71]] каже, що для розподілів вона рівносильна широкій, бо повні маси дорівнюють 1 і у межі. Інакше кажучи, щільність (*tightness*) — умова, що маса не тікає, — автоматична, якщо границя теж ймовірнісна. [[#^thm-72|Теорема 72]] з $\varphi(x,t)=e^{itx}$ — пряма половина теореми Леві: вузька збіжність ⇒ характеристичні функції збігаються рівномірно на компактах ([[#^task-char|задача 7]]). Обернена половина (з поточкової збіжності $\hat\mu_n$ до неперервної в нулі функції — вузька збіжність) — основний інструмент доведення ЦГТ.
 
 ### Machine learning і Scientific ML
 
 > [!ml] Метрики на розподілах, середнє поле, частинки
 > Генеративні моделі (GAN, дифузійні, flow matching) вчаться наближати розподіл даних, тобто будують $\mu_n\to\mu$ широко. Wasserstein-GAN міряє відстань $W_1=\sup$ по 1-ліпшицевих $\varphi$ — рівномірну похибку на компакті тестових функцій з [[#^cor-65|наслідку 1]]. Теорія середнього поля (mean-field) для широких нейромереж описує нейрони як частинки, а емпірична міра параметрів збігається широко до розв'язку рівняння типу Васерштайн-градієнтного потоку. У Scientific ML частинкові методи (SPH, Монте-Карло для рівнянь Больцмана і Фоккера — Планка) — це атомарні наближення густини, збіжні широко. Похибка для гладких спостережуваних контролюється модулем неперервності.
+>
+> Дифузійні моделі зашумлюють дані гаусовим ядром $\mu*G_\sigma$, а $G_\sigma\,dx\to\delta$ при $\sigma\to0$ ([[#^ex-dirac|приклад 2]]) — тому розподіл, відновлений при малому шумі, наближає розподіл даних. Gaussian smoothing, kernel density estimation і згладжування градієнтів у randomized smoothing — та сама наближена одиниця. «Маса, що тікає» — режим, у якому GAN або flow розкидає частину ймовірності далеко за межі даних: широко модель може збігатися, а вузько — ні.
 
 ### Чисельні методи
 
 > [!app] Квадратури і теорема Пойа
 > Квадратурна формула — атомарна міра $Q_n=\sum w_k\delta_{(x_k)}$, а збіжність $Q_n(f)\to\int f$ для всіх неперервних $f$ — широка збіжність. Банах — Штейнгауз дає **теорему Пойа**: вона рівносильна збіжності на многочленах (щільна множина) разом з $\sup_n\sum|w_k|<\infty$. Звідси розбіжність Ньютона — Котеса високих порядків і збіжність Гаусса ([[#^task-polya|задача 2]]). Та сама схема — збіжність інтерполяційних процесів, рядів Фур'є (розбіжність у точці для неперервної функції — класичне застосування принципу рівномірної обмеженості).
+>
+> [[#^thm-68|Теорема 68]] конструктивна: $P_n*\varphi$ — явний многочлен, що рівномірно наближає неперервну $\varphi$ ([[#^task-landau|задача 6]]). Збігається він повільно, зі швидкістю модуля неперервності на масштабі $1/e_n$. Практичні наближення (Чебишов, Бернштейн) кращі, але схема та сама: наближена одиниця + згортка.
 
 ### Фізика і сигнали
 
 > [!app] Дельта-функції як границі
 > Точкові заряди й маси, імпульсні відгуки, дискретизація сигналу — це $\delta$-міри як широкі границі гладких густин ([[#^task-mollifier|задача 4]]). Гребінка Дірака $\frac1n\sum\delta_{(k/n)}$ широко збігається до $dx$ — суми Рімана (приклад 4°), тобто вибірка сигналу на густій сітці відтворює інтеграли від нього. Теорема 62 пояснює, чому вибірка розривного сигналу не зобов'язана давати правильні середні, якщо розриви несуть масу граничної міри.
+>
+> Ядро Коші $\frac{y}{\pi(x^2+y^2)}$ — це ядро Пуассона верхньої півплощини: $u(x,y)=(P_y*\varphi)(x)$ гармонічна і прямує до $\varphi$ при $y\to0$ ([[#^task-poisson|задача 5]]). Гаусове ядро $G_{\sqrt{2t}}$ — розв'язок рівняння теплопровідності з початковою умовою $\delta$. В обох випадках «граничне значення» розуміється як широка збіжність до $\delta$. Шварц ще формалізує це в теорії розподілів (узагальнених функцій), де $\delta$ — границя гладких ядер.
 
 ## Термінологія
 
@@ -329,9 +584,15 @@ tags: [section]
 | лема (теорема) Бера | Baire category theorem | лемма (теорема) Бэра | théorème de Baire |
 | теорема Банаха — Штейнгауза | Banach–Steinhaus (uniform boundedness) theorem | теорема Банаха — Штейнгауза | théorème de Banach-Steinhaus |
 | порожня внутрішність | empty interior | пустая внутренность | intérieur vide |
+| частинне відображення | partial map | частное отображение | application partielle |
+| вузька збіжність | narrow convergence (weak convergence of distributions) | узкая сходимость | convergence étroite |
+| міра скінченної норми | finite (bounded) measure | мера с конечной нормой | mesure bornée |
+| розкладна функція | decomposable function | разложимая функция | fonction décomposable |
+| необмежено віддалені точки | points tending to infinity | неограниченно удаляющиеся точки | points tendant vers l'infini |
+| щільність сімейства мір | tightness | плотность (семейства мер) | tension (équitension) |
 
 > [!verify] Термінологія
-> Зі скану: «сходимостью по норме», «локальной сходимостью по норме», «широко сходится», «простой сходимостью», «Верхним интегралом Римана», «μ-интегрируема по Риману», «колебанием функции», «Теорема Бэра», «Банаха — Штейнгауза», «пустую внутренность». Шварцове «широкая» відповідає французькому *vague*. «Узкая сходимость» (*étroite*, англ. *narrow*) з'явиться в частині 2 для мір скінченної норми. Англійські терміни в таблиці — сучасні відповідники, не з книги.
+> Зі скану: «сходимостью по норме», «локальной сходимостью по норме», «широко сходится», «простой сходимостью», «Верхним интегралом Римана», «μ-интегрируема по Риману», «колебанием функции», «Теорема Бэра», «Банаха — Штейнгауза», «пустую внутренность». Шварцове «широкая» відповідає французькому *vague*. «Узкая сходимость» (*étroite*, англ. *narrow*) — для мір скінченної норми в частині 2: «узко сходится», «частное отображение», «с конечной нормой», «разложимой», «неограниченно удаляющихся точек». «Щільність» (*tightness*) — наш термін, у Шварца лише фізичне тлумачення «маса губиться на нескінченності». Англійські терміни в таблиці — сучасні відповідники, не з книги.
 
 ^verify-terms
 
@@ -341,14 +602,16 @@ tags: [section]
   - атомарні міри: `dirac`, `apply_atomic`, `norm_atomic`, `sub_atomic`, `translate_atomic`, `image_atomic`, `mass_on`; суми Рімана (IV, 7; 3) `riemann_atoms`, `mean_value`;
   - інтеграл Рімана відносно міри: `usc_envelope`, `lsc_envelope`, `riemann_upper`, `riemann_lower`, приклад с. 636 `step_upper_dx_plus_delta`, `majorant_family`; коливання `oscillation`, `oscillation_at`, `discontinuity_mass`;
   - Банах — Штейнгауз: `difference_quotient`, `c00_functional`, `unit_ball_gap`, `lipschitz_gap`, `spreading_bumps`, `sequence_apply`;
-  - задачі: `w1_to_uniform`, `newton_cotes_weights` (точно, `Fraction`), `gauss_atoms`, `runge`, `binomial_interval`, `normal_interval`, `mollifier_apply`.
-- Тести: `tests/theorems/test_an_04_07_narrow_convergence.py` (30; hypothesis — центри й радіуси пробних функцій, межі інтервалів; контрприклад на кожну умову).
-- Рисунки: `src/mathkit/figures/analysis/an_04_narrow_convergence.py` (11; дві webp-анімації — суми Рімана і згладжувальне ядро).
+  - задачі: `w1_to_uniform`, `newton_cotes_weights` (точно, `Fraction`), `gauss_atoms`, `runge`, `binomial_interval`, `normal_interval`, `mollifier_apply`;
+  - частина 2: `partial_sup_distance` (теорема 66); ядра `gauss_density`, `cauchy_density`, `box_density`, `dilation_apply` (IV, 7; 24–25), `box_power_mass`, `local_norm_dilation`, `signed_dipole_apply`; многочлени Ландау `landau_poly`, `landau_apply`, `landau_convolve`, `one_minus_pow_bound`; вузька збіжність `apply_bounded_atomic`, `escaping_mass`, `thm71_cutoff`; характеристичні функції `binomial_char`, `char_sup_error`; ядро Пуассона `poisson_extension`.
+- Тести: `tests/theorems/test_an_04_07_narrow_convergence.py` (56; hypothesis — центри й радіуси пробних функцій, межі інтервалів, параметри частинних відображень; контрприклад на кожну умову).
+- Рисунки: `src/mathkit/figures/analysis/an_04_narrow_convergence.py` (20; три webp-анімації — суми Рімана, згладжувальне ядро, маса, що тікає).
 
 > [!lean] Формалізація: `lean/MathAtlas/Analysis/Ch04/NarrowConvergence.lean`
 > - приклади 1°–3°: `Atlas.An0407.example1_dirac`, `Atlas.An0407.uniformContinuous_of_compact_support`, `Atlas.An0407.example2_translate`, `Atlas.An0407.example3_images`;
 > - наслідок 2 теореми 63 (портманто): `Atlas.An0407.cor2_null_frontier`;
-> - лема Бера: `Atlas.An0407.baire`; теорема 65: `Atlas.An0407.thm65_bounded`, `Atlas.An0407.thm65_limit`, `Atlas.An0407.thm65_limit_apply`; (IV, 7; 17₂): `Atlas.An0407.cor2_moving`.
+> - лема Бера: `Atlas.An0407.baire`; теорема 65: `Atlas.An0407.thm65_bounded`, `Atlas.An0407.thm65_limit`, `Atlas.An0407.thm65_limit_apply`; (IV, 7; 17₂): `Atlas.An0407.cor2_moving`;
+> - частина 2: теорема 66 `Atlas.An0407.thm66`; оцінка $(1-u)^n\le e^{-nu}$ `Atlas.An0407.one_sub_pow_le_exp`; маса, що тікає: `Atlas.An0407.escaping_dirac`, `Atlas.An0407.escaping_dirac_mass`; теорема 69 `Atlas.An0407.thm69` (Банах — Штейнгауз на `X →ᵇ ℝ`).
 
 ## Вправи
 
@@ -377,6 +640,23 @@ tags: [section]
 
 > [!solution]-
 > $\varphi_n=\varphi(\cdot-h_n)\to\varphi(\cdot-h)$ рівномірно (приклад 2°), і носії лежать в одному компакті — *$h_n$ обмежені*. Застосовуємо [[#^cor-65|наслідок 2]]. ∎ Lean `Atlas.An0407.cor2_moving` (абстрактна форма).
+
+**5.** Доведіть наслідок 3 теореми 66 напряму для $X=\mathbb R$, $\varphi(x,t)=\psi(x)\cos tx$, $\psi\in\mathscr C(\mathbb R)$, $t\in[0,1]$, не посилаючись на Банаха — Штейнгауза, а використовуючи лише обмеженість $\|\mu_n\|_K$ і ліпшицевість по $t$.
+
+> [!solution]-
+> 1. **Ліпшицевість по $t$:** $|\varphi(x,t)-\varphi(x,s)|\le|\psi(x)||x||t-s|\le L|t-s|$ на носії $K$ функції $\psi$, $L=|||\psi|||\max_K|x|$.
+> 2. **Сітка:** $t_j=j/N$. Тоді $|\mu_n(\varphi_t)-\mu(\varphi_t)|\le|\mu_n(\varphi_{t_j})-\mu(\varphi_{t_j})|+(\|\mu_n\|_K+\|\mu\|_K)L/N$ для найближчого $t_j$.
+> 3. **Обмеженість:** $\|\mu_n\|_K\le C$ ([[#^cor-65|наслідок 1 теореми 65]] — тут він і потрібен). Вибираємо $N$ з $(C+\|\mu\|_K)L/N\le\varepsilon/2$, потім $n$ — для скінченного числа $t_j$. ∎
+
+**6.** Покажіть, що всі міри прикладів 1, 1₂, 2 збігаються до $\delta$ вузько, а не лише широко.
+
+> [!solution]-
+> Міри $\ge0$, $\|\mu_n\|=\int d\mu_n\to1=\|\delta\|$ (у прикладі 2 — рівно 1), широка збіжність доведена — *[[#^thm-71|теорема 71]]*. ∎
+
+**7.** Нехай $\mu_n\ge0$ вузько збігаються до $\mu$, $F_n(b)=\mu_n(]-\infty,b])$, $F(b)=\mu(]-\infty,b])$. Доведіть $F_n(b)\to F(b)$ у кожній точці, де $\mu(\{b\})=0$, і наведіть приклад, коли це хибне в атомі.
+
+> [!solution]-
+> Межа $]-\infty,b]$ — точка $\{b\}$, $\mu(\{b\})=0$ ⇒ [[#^thm-69-2-70|наслідок 2 теореми 70]]. Необмеженість множини тут не заважає — саме в цьому виграш вузької збіжності над широкою. Приклад: $\delta_{(1/n)}\to\delta_{(0)}$, $b=0$: $F_n(0)=0\not\to1=F(0)$. ∎
 
 ## Задачі
 
@@ -436,14 +716,61 @@ $\rho_\varepsilon(x)=\frac1\varepsilon\max(0,1-|x|/\varepsilon)$. Доведіт
 
 ^task-mollifier
 
+### Задача 5. Ядро Пуассона
+
+Для обмеженої неперервної $\varphi$ на $\mathbb R$ покладемо $u(x,y)=\int\varphi(x-y\xi)\frac{d\xi}{\pi(1+\xi^2)}$, $y>0$. Доведіть, що $u(\cdot,y)\to\varphi$ при $y\to0$, і обчисліть $u$ для $\varphi=\chi_{]0,\infty[}$ (розривної).
+
+> [!solution]- Розв'язок
+> 1. **Наближена одиниця:** $u(x,y)=\int\varphi(x-t)\,d\mu_y(t)$ з $\mu_y=\frac{y\,dt}{\pi(y^2+t^2)}$ — гомотетія ядра Коші (IV, 7; 30) з $k=1/y$. За [[#^ex-dirac|прикладом 2]] $\mu_y\to\delta$ (і вузько, вправа 6).
+> 2. **Збіжність:** $t\mapsto\varphi(x-t)$ обмежена неперервна, тож $u(x,y)\to\varphi(x)$ — *вузька збіжність*. Рівномірно по $x$ на компакті — *[[#^thm-72|теорема 72]] з $T$ = компакт значень $x$*.
+> 3. **Сходинка:** $u(x,y)=\mu_y(]-\infty,x[)=\frac12+\frac1\pi\operatorname{arctg}\frac xy$. При $y\to0$: 1 для $x>0$, 0 для $x<0$ — *для $x\ne0$ межа $\{x\}$ має $\delta$-міру 0, [[#^thm-69-2-70|наслідок 2 теореми 70]]*. У точці розриву $x=0$ межа несе атом, і границя $\frac12$ — не $\varphi(0)=0$.
+> 4. **Гармонічність:** $\frac{y}{x^2+y^2}=\operatorname{Im}\big(-\frac1{x+iy}\big)$ — гармонічна; диференціювання під інтегралом.
+>
+> ![[an.04.07-task-poisson.svg]]
+>
+> **Відповідь:** $u=\frac12+\frac1\pi\operatorname{arctg}\frac xy=1-\frac\theta\pi$ (θ — полярний кут). Тест `test_task_poisson_kernel`.
+
+^task-poisson
+
+### Задача 6. Вейєрштрасс через Ландау
+
+Нехай $\varphi$ неперервна з носієм у $[-1,1]$. Доведіть, що $(P_n*\varphi)(x)=\int P_n(x-y)\varphi(y)\,dy$ — многочлен і що $P_n*\varphi\to\varphi$ рівномірно на $[-\frac12,\frac12]$. Оцініть похибку для $\varphi$ з куточком.
+
+> [!solution]- Розв'язок
+> 1. **Многочлен:** $P_n(x-y)=\sum_ka_k(y)x^k$ — розкладаємо $(x-y)^{2j}$ за біномом. Тож $P_n*\varphi=\sum_kx^k\int a_k(y)\varphi(y)\,dy$, степінь $\le2n$.
+> 2. **Збіжність у точці:** $(P_n*\varphi)(x)=(P_n\,dt)(\varphi(x-\cdot))\to\varphi(x)$ — *[[#^thm-68|теорема 68]]* (але інтеграл береться лише по $[-1,1]$, тож поза $[x-1,x+1]$ многочлен не заважає).
+> 3. **Рівномірно:** $\{\varphi(x-\cdot):|x|\le\frac12\}$ — компакт у $\mathscr C_K$ ([[#^cor-66|наслідок 2 теореми 66]]), тож збіжність рівномірна — *[[#^cor-66|наслідок 3]]*.
+> 4. **Швидкість:** $\big|\int P_n(t)(\varphi(x-t)-\varphi(x))\,dt\big|\lesssim L\int|t|P_n\approx L\sqrt{2/\pi}/e_n$ для $L$-ліпшицевої $\varphi$ — порядок $1/e_n=n^{-0{,}4}$ при $e_n=n^{0{,}4}$.
+>
+> ![[an.04.07-task-landau-weierstrass.svg]]
+>
+> **Відповідь:** многочлен степеня $\le2n$, похибка $O(1/e_n)$ для ліпшицевої $\varphi$. Тест `test_task_landau_weierstrass`.
+
+^task-landau
+
+### Задача 7. Характеристичні функції біноміального закону
+
+$Z_n=(S_n-n/2)/(\sqrt n/2)$, $S_n\sim\mathrm{Bin}(n,\frac12)$. Знайдіть $\hat\mu_n(t)=\mathbb Ee^{itZ_n}$, доведіть, що $\sup_{|t|\le T}|\hat\mu_n(t)-e^{-t^2/2}|\to0$, і покажіть, що на всій прямій це хибно.
+
+> [!solution]- Розв'язок
+> 1. **Формула:** $\hat\mu_n(t)=\big(\cos\frac t{\sqrt n}\big)^n$ — *незалежні доданки $\pm\frac1{\sqrt n}$*.
+> 2. **Рівномірно на $[-T,T]$:** $\ln\cos u=-\frac{u^2}2-\frac{u^4}{12}+O(u^6)$, тож $n\ln\cos\frac t{\sqrt n}=-\frac{t^2}2-\frac{t^4}{12n}+\dots$, похибка $\le Ct^4/n$ — рівномірно при $|t|\le T$. Це й [[#^thm-72|теорема 72]] з $\varphi(x,t)=e^{itx}$ (вузька збіжність — Муавр — Лаплас).
+> 3. **На всій прямій:** $\hat\mu_n(\pi\sqrt n)=(\cos\pi)^n=\pm1$, а $e^{-\pi^2n/2}\approx0$. Закон гратчастий (крок $2/\sqrt n$), тому $\hat\mu_n$ періодична — *компактність $T$ суттєва*.
+>
+> **Відповідь:** $(\cos\frac t{\sqrt n})^n$; похибка на $[-3,3]$ порядку $1/n$; на $\mathbb R$ sup дорівнює 1. Тести `test_thm72_char_functions_uniform_on_compact`, `test_thm72_needs_compact_t`; рисунок — [[#^proof-72|після теореми 72]].
+
+^task-char
+
 ## Перевірка
 
-- [ ] Звірка: [[#^verify-p630-narrow|с. 630–645]], [[#^verify-terms|термінологія]].
-- [ ] Доведення: [[#^proof-ex-densities|густини]], [[#^proof-ex-1-4|приклади 1°–4°]], [[#^proof-62|теорема 62]], [[#^proof-63|теорема 63]], [[#^proof-cor-62-63|наслідки 1–3]], [[#^proof-baire|лема Бера]], [[#^proof-65|теорема 65]], [[#^proof-cor-65|наслідки 1–2]].
-- [ ] Прогалина: [[#^gap-ex-3|норма в прикладі 3°]].
-- [ ] Наші доповнення: вправа 1 (теорема 64), таблиця контрприкладів, задачі 1–4.
+- [ ] Звірка: [[#^verify-p630-narrow|с. 630–645]], [[#^verify-p645-narrow|с. 645–657]], [[#^verify-terms|термінологія]].
+- [ ] Доведення (частина 1): [[#^proof-ex-densities|густини]], [[#^proof-ex-1-4|приклади 1°–4°]], [[#^proof-62|теорема 62]], [[#^proof-63|теорема 63]], [[#^proof-cor-62-63|наслідки 1–3]], [[#^proof-baire|лема Бера]], [[#^proof-65|теорема 65]], [[#^proof-cor-65|наслідки 1–2]].
+- [ ] Доведення (частина 2): [[#^proof-66|теорема 66]], [[#^proof-67|теорема 67]], [[#^proof-ex-dirac|приклади 1, 2]], [[#^proof-68|теорема 68]], [[#^proof-69|теорема 69]], [[#^proof-71|теорема 71]], [[#^proof-72|теорема 72]].
+- [ ] Прогалини: [[#^gap-ex-3|норма в прикладі 3°]], [[#^gap-norm-dirac|‖μₖ − δ‖_K → 2]].
+- [ ] Наші доповнення: вправи 1 (теорема 64), 5–7, таблиця контрприкладів, задачі 1–7.
 
 ## Відкриті питання
 
 - #q Теорема 62 вимагає $\mu_n\ge0$. Для знакозмінних $\mu_n$ з обмеженими $\|\mu_n\|_K$ (наслідок 1 це гарантує) чи досить інтегровності за Ріманом відносно $|\mu|$, чи потрібна ще якась умова на $|\mu_n|$? Контрприклад: $\mu_n=\delta_{(1/n)}-\delta_{(-1/n)}\to0$ широко, $f=\chi_{]0,1]}$: $\mu_n(f)=1\not\to0$, хоча $f$ інтегровна за Ріманом відносно $\mu=0$. Отже, знак істотний.
-- #q Шварцова «широка» — це *vague* (тестові функції з компактним носієм). Чим вона відрізняється від «вузької» для мір скінченної норми? Втрата маси на нескінченності: $\delta_{(n)}\to0$ широко, але не вузько. Чекаємо частину 2.
+- #q Теорема 71 — для послідовності. Для сімейства мір відносна компактність у вузькій топології рівносильна обмеженості мас і щільності (теорема Прохорова). Шварц у т. 1 її не доводить. Чи виводиться вона з теореми Ріса (двоїстість $\mathscr C_0(X)'$) і теореми 71 так само коротко, як теорема 69 з Банаха — Штейнгауза?
+- #q Теорема 72 дає пряму половину теореми Леві. Обернена — поточкова збіжність $\hat\mu_n\to\psi$, $\psi$ неперервна в нулі ⇒ вузька збіжність — потребує щільності, яку дає саме неперервність $\psi$ у нулі. Де це в Шварца (гл. про перетворення Фур'є)?

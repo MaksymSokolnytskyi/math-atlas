@@ -1,7 +1,10 @@
-"""Шварц, гл. IV §7 (с. 630–645) — збіжність за нормою і локальна збіжність за нормою, широка
+"""Шварц, гл. IV §7 (с. 630–657) — збіжність за нормою і локальна збіжність за нормою, широка
 збіжність мір Радона; приклади 1°–4° (Дірак, зсув, образ, суми Рімана); інтеграл Рімана відносно
-міри (теореми 62–63, наслідки 1–2); теорема Банаха — Штейнгауза і наслідки 1–2; контрприклади на
-умови і задачі (емпірична міра і W₁, теорема Пойа, Муавр — Лаплас, згладжувальні ядра)."""
+міри (теореми 62–63, наслідки 1–2); теорема Банаха — Штейнгауза і наслідки 1–2; частина 2:
+теорема 66 (частинні відображення), збіжність до δ (теореми 67–68, приклади 1₂, 2), вузька
+збіжність мір скінченної норми (теореми 69–72); контрприклади на умови і задачі (емпірична міра і
+W₁, теорема Пойа, Муавр — Лаплас, згладжувальні ядра, ядро Пуассона, многочлени Ландау,
+характеристичні функції)."""
 
 from __future__ import annotations
 
@@ -51,9 +54,12 @@ def test_local_norm_convergence_densities():
 def test_example1_dirac(c, r, a):
     """1°: aₙ → a ⇒ δ_(aₙ) → δ_(a) широко: φ(aₙ) → φ(a) для неперервної φ."""
     phi = N.bump(c, r)
-    gaps = [abs(N.apply_atomic(N.dirac(a + 1.0 / n), phi) - phi(a)) for n in (10, 100, 10**4)]
-    assert gaps[-1] <= 1e-4 / r + 1e-12
-    assert gaps[-1] <= gaps[0] + 1e-12
+    ns = (10, 100, 10**4)
+    gaps = [abs(N.apply_atomic(N.dirac(a + 1.0 / n), phi) - phi(a)) for n in ns]
+    # φ ліпшицева зі сталою 1/r: |φ(aₙ) − φ(a)| ≤ 1/(n r). Монотонності за n немає — пік
+    # шапочки може лежати між a і aₙ.
+    for g, n in zip(gaps, ns, strict=True):
+        assert g <= 1.0 / (n * r) + 1e-12
 
 
 @settings(max_examples=40, deadline=None)
@@ -328,3 +334,220 @@ def test_task_mollifier(eps):
     assert N.mollifier_apply(abs, eps) == pytest.approx(eps / 3)
     err = N.mollifier_apply(N.sqrt_bump, eps)
     assert err == pytest.approx((8 / 15) * math.sqrt(eps), rel=1e-6)
+
+
+# ── Частина 2. Теорема 66: частинні відображення (с. 645–646) ────────────────────────────────
+
+
+def _sin_xy(x, y):
+    return np.sin(x * y)
+
+
+@settings(max_examples=30, deadline=None)
+@given(st.floats(-3.0, 3.0))
+def test_thm66_uniform_on_compact(b):
+    xs = np.linspace(0.0, 1.0, 401)
+    gaps = [N.partial_sup_distance(_sin_xy, b + h, b, xs) for h in (0.1, 0.01, 0.001)]
+    assert gaps[0] >= gaps[1] >= gaps[2]
+    assert gaps[2] <= 0.001 + 1e-12  # |sin(xy) − sin(xb)| ≤ |x||y − b| ≤ |y − b|
+
+
+def test_thm66_needs_compact_a():
+    # A = [0, ∞) не компактна: sup |sin(xy) − sin(xb)| не прямує до 0 при y → b.
+    for h in (0.1, 0.01, 0.001):
+        xs = np.linspace(0.0, 4.0 / h, 40001)
+        assert N.partial_sup_distance(_sin_xy, 1.0 + h, 1.0, xs) > 1.9
+
+
+# ── Теорема 67 і приклади 1₂, 2: збіжність до δ (с. 646–651) ─────────────────────────────────
+
+
+def _test_phi(x):
+    return math.cos(x) * math.exp(-x * x)
+
+
+@pytest.mark.parametrize(
+    ("f", "support"),
+    [(N.gauss_density, None), (N.cauchy_density, None), (N.box_density, (0.0, 1.0))],
+)
+def test_example2_dilations_to_dirac(f, support):
+    errs = [abs(N.dilation_apply(f, k, _test_phi, support) - 1.0) for k in (1, 10, 100)]
+    assert errs[0] > errs[1] > errs[2]
+    assert errs[2] < 0.02
+
+
+def test_example1_2_lebesgue_fails():
+    # pₙ → 0 у кожній точці, але ∫pₙ dx = 1: маса не зникає, а збирається в δ.
+    for n in (1, 10, 1000):
+        assert n * N.box_density(n / (2 * n)) == n  # pₙ(1/(2n)) = n·χ(1/2) = n
+        assert N.box_power_mass(1.0, n) == 1.0
+    assert all(N.box_density(np.array([x * k for k in (1000, 10**6)])).sum() == 0 for x in (0.5, 2))
+    # виноска: n^α при α > 1 — маси n^{α−1} → ∞, широкої збіжності немає.
+    assert N.box_power_mass(2.0, 10**6) == 10**6
+
+
+def test_remark_local_norm_tends_to_2():
+    norms = [N.local_norm_dilation(N.gauss_density, k, 1.0) for k in (1, 10, 100)]
+    assert norms[0] < norms[1] < 2.0 + 1e-12
+    assert norms[2] == pytest.approx(2.0, abs=1e-9)
+
+
+def test_thm67_needs_positivity():
+    # ∫_V dμₙ = 1 для μₙ = n(δ_{1/n} − δ₀) + δ₀, але μₙ(φ) → φ′(0) + φ(0).
+    def phi(x):
+        return math.sin(x) + 1.0
+
+    assert N.signed_dipole_apply(phi, 10**5) == pytest.approx(2.0, abs=1e-4)
+    for n in (10, 100):
+        atoms = {1.0 / n: float(n), 0.0: 1.0 - n}
+        assert sum(atoms.values()) == pytest.approx(1.0)
+
+
+# ── Теорема 68: многочлени Ландау (с. 651–652) ───────────────────────────────────────────────
+
+
+def _tent(x):
+    return max(0.0, 1.0 - abs(x))
+
+
+@pytest.mark.parametrize("n", [10, 100, 1000])
+def test_thm68_landau_to_dirac(n):
+    e = n**0.25
+    assert np.all(N.landau_poly(np.linspace(-3, 3, 61), 2 * (n // 2), e) >= 0)  # парне n
+    assert abs(N.landau_apply(_tent, n, e, 1.0) - 1.0) <= 1.0 / e
+
+
+def test_thm68_needs_e_over_sqrt_n_to_0():
+    # eₙ = 2√n: на носії [−2, 2] множник (1 − 2x²)ⁿ вибухає, інтеграли → ∞.
+    def phi(x):
+        return max(0.0, 1.0 - abs(x - 1.8) / 0.2)
+
+    vals = [N.landau_apply(phi, n, 2 * math.sqrt(n), 2.0) for n in (10, 20, 40)]
+    assert vals[0] < vals[1] < vals[2]
+    assert vals[2] > 1e20
+
+
+@settings(max_examples=60, deadline=None)
+@given(st.floats(0.0, 0.999), st.integers(1, 200))
+def test_thm68_log_bound(u, n):
+    lhs, rhs = N.one_minus_pow_bound(u, n)
+    assert lhs <= rhs * (1 + 1e-12)
+
+
+# ── Вузька збіжність: теореми 69–71 (с. 652–656) ─────────────────────────────────────────────
+
+
+def test_narrow_implies_wide_not_conversely():
+    # δ_{aₙ}, aₙ → ∞: широко → 0, але φ ≡ 1 дає 1, тож вузько не → 0.
+    for n in (10, 100):
+        mu = N.dirac(float(n))
+        assert N.apply_atomic(mu, N.bump(0.0, 3.0)) == 0.0
+        assert N.apply_bounded_atomic(mu, lambda x: 1.0) == 1.0
+
+
+def test_thm69_unbounded_norms_not_narrow():
+    # n·δₙ широко → 0, але ‖μₙ‖ = n необмежені — отже вузько не збігається (теорема 69).
+    for n in (10, 100, 1000):
+        mu = {float(n): float(n)}
+        assert N.apply_atomic(mu, N.bump(0.0, 3.0)) == 0.0
+        assert N.norm_atomic(mu) == n
+
+
+@pytest.mark.parametrize("frac", [0.25, 0.5, 0.9])
+def test_thm71_mass_escapes(frac):
+    for n in (10, 100):
+        mu = N.escaping_mass(n, frac)
+        assert N.apply_atomic(mu, N.bump(0.0, 3.0)) == pytest.approx(
+            (1 - frac) * N.bump(0.0, 3.0)(0)
+        )
+        assert N.norm_atomic(mu) == pytest.approx(1.0)
+    # ‖μₙ‖ = 1 ≠ 1 − frac = ‖μ‖: умова теореми 71 порушена, і справді φ ≡ 1 розрізняє.
+    assert N.apply_bounded_atomic(N.escaping_mass(10**6, frac), lambda x: 1.0) != 1 - frac
+
+
+@settings(max_examples=40, deadline=None)
+@given(st.integers(5, 400))
+def test_thm71_binomial_narrow(n):
+    # Стандартизований біноміальний розподіл: ≥ 0, повна маса 1 = ‖N(0,1)‖, широка збіжність
+    # (Муавр — Лаплас) ⇒ вузька: перевіряємо на обмеженій неперервній φ = arctg без компактного носія.
+    p = 0.5
+    s = math.sqrt(n * p * (1 - p))
+    from scipy.stats import binom
+
+    k = np.arange(n + 1)
+    lhs = float(np.sum(binom.pmf(k, n, p) * np.arctan((k - n * p) / s + 0.5)))
+    xs = np.linspace(-10, 10, 20001)
+    rhs = float(
+        np.trapezoid(np.arctan(xs + 0.5) * np.exp(-xs * xs / 2), xs) / math.sqrt(2 * math.pi)
+    )
+    assert abs(lhs - rhs) <= 1.5 / math.sqrt(n)
+
+
+def test_thm71_needs_positivity():
+    # Знакозмінні μₙ = δₙ − δ_{n+1}: широко → 0, ∫dμₙ = 0 = ∫d0, але φ(x) = cos πx дає 2(−1)ⁿ.
+    vals = [
+        N.apply_bounded_atomic({float(n): 1.0, float(n + 1): -1.0}, lambda x: math.cos(math.pi * x))
+        for n in (10, 11, 12)
+    ]
+    assert vals == pytest.approx([2.0, -2.0, 2.0])
+
+
+def test_thm71_cutoff_properties():
+    alpha = N.thm71_cutoff(1.0, 2.0)
+    xs = np.linspace(-3, 3, 601)
+    a = alpha(xs)
+    assert np.all((a >= 0) & (a <= 1))
+    assert np.all(a[np.abs(xs) <= 1] == 1) and np.all(a[np.abs(xs) >= 2] == 0)
+
+
+def test_thm70_cor2_needs_null_boundary():
+    # δ_{1/n} → δ₀ вузько; A = (0, 1], μ(∂A) = δ₀({0}) = 1 ≠ 0: μₙ(A) = 1, μ(A) = 0.
+    for n in (10, 100):
+        assert N.mass_on(N.dirac(1.0 / n), lambda x: 0 < x <= 1) == 1.0
+    assert N.mass_on(N.dirac(0.0), lambda x: 0 < x <= 1) == 0.0
+
+
+# ── Теорема 72: рівномірність по компакту T; характеристичні функції (с. 656–657) ──────────
+
+
+def test_thm72_char_functions_uniform_on_compact():
+    errs = [N.char_sup_error(n, 3.0) for n in (10, 100, 1000)]
+    assert errs[0] > errs[1] > errs[2]
+    assert errs[2] < 1e-3
+
+
+def test_thm72_needs_compact_t():
+    # Для гратчастого біноміального φₙ періодична з періодом 2πσ: на всій прямій sup не → 0.
+    for n in (10, 100, 1000):
+        s = math.sqrt(n * 0.25)
+        assert abs(N.binomial_char(2 * math.pi * s, n)) == pytest.approx(1.0)
+
+
+# ── Задачі (частина 2) ───────────────────────────────────────────────────────────────────────
+
+
+def _step(t):
+    return 1.0 if t > 0 else 0.0
+
+
+def test_task_poisson_kernel():
+    # Ядро Коші = ядро Пуассона: u(x, y) гармонічне, u → φ при y → 0 (у точках неперервності).
+    assert N.poisson_extension(_step, 1.0, 1.0) == pytest.approx(0.5 + math.atan(1.0) / math.pi)
+    errs = [abs(N.poisson_extension(_step, 0.5, y) - 1.0) for y in (0.5, 0.05, 0.005)]
+    assert errs[0] > errs[1] > errs[2]
+    assert errs[2] < 0.01
+    assert N.poisson_extension(_step, 0.0, 0.001) == pytest.approx(0.5)  # точка розриву: середнє
+
+
+def test_task_landau_weierstrass():
+    # Pₙ ∗ φ — многочлен степеня 2n, і він рівномірно наближає неперервну φ на [−1/2, 1/2].
+    def phi(y):
+        return abs(y) if abs(y) <= 0.5 else max(0.0, 1.0 - abs(y))
+
+    xs = np.linspace(-0.5, 0.5, 21)
+    errs = []
+    for n in (20, 200):
+        e = n**0.4
+        approx = N.landau_convolve(phi, n, e, xs, 1.0)
+        errs.append(float(np.max(np.abs(approx - np.array([phi(x) for x in xs])))))
+    assert errs[1] < errs[0] < 0.3

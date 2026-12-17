@@ -304,3 +304,136 @@ def mollifier_apply(phi: Callable, eps: float) -> float:
         return phi(x) * max(0.0, 1.0 - abs(x) / eps) / eps
 
     return integrate.quad(g, -eps, eps, points=[0.0], limit=200)[0]
+
+
+# ── Частина 2: теорема 66, збіжність до δ, вузька збіжність (с. 645–657) ─────────────────────
+
+
+def partial_sup_distance(f: Callable, y: float, b: float, xs: np.ndarray) -> float:
+    """sup_{x ∈ A} |f(x, y) − f(x, b)| на сітці xs множини A — відстань частинних функцій f_y, f_b
+    у (C^A)_cb (теорема 66)."""
+    xs = np.asarray(xs, dtype=float)
+    return float(np.max(np.abs(f(xs, y) - f(xs, b))))
+
+
+def gauss_density(x):
+    """f(x) = e^{−x²/2}/√(2π) (IV, 7; 26)."""
+    return np.exp(-(np.asarray(x, dtype=float) ** 2) / 2) / math.sqrt(2 * math.pi)
+
+
+def cauchy_density(x):
+    """f(x) = 1/(π(1 + x²)) (IV, 7; 29) — ядро Пуассона півплощини."""
+    return 1.0 / (math.pi * (1.0 + np.asarray(x, dtype=float) ** 2))
+
+
+def box_density(x):
+    """f = χ_(0,1] — для неї |k| f(kx) = p_k з (IV, 7; 22)."""
+    x = np.asarray(x, dtype=float)
+    return ((x > 0) & (x <= 1)).astype(float)
+
+
+def dilation_apply(f: Callable, k: float, phi: Callable, support=None) -> float:
+    """μ_k(φ) = ∫ φ(x) f(kx) |k| dx = ∫ φ(ξ/k) f(ξ) dξ (IV, 7; 24)–(25). support — відрізок,
+    поза яким f = 0 (інакше інтегруємо по ℝ)."""
+
+    def g(xi):
+        return float(phi(xi / k) * f(xi))
+
+    if support is not None:
+        return integrate.quad(g, *support, limit=400)[0]
+    return integrate.quad(g, -np.inf, np.inf, limit=400)[0]
+
+
+def box_power_mass(alpha: float, n: int) -> float:
+    """∫ n^α χ_(0,1/n] dx = n^{α−1} — виноска до прикладу 1₂: при α > 1 маси вибухають."""
+    return float(n) ** (alpha - 1)
+
+
+def local_norm_dilation(f: Callable, k: float, a: float) -> float:
+    """‖μ_k − δ‖_K для K = [−A, A] (зауваження с. 651): ∫_K f(kx)|k| dx + 1 (атом δ окремо від
+    абсолютно неперервної частини)."""
+    return integrate.quad(f, -k * a, k * a, limit=400)[0] + 1.0
+
+
+def signed_dipole_apply(phi: Callable, n: int, h: float = 1e-7) -> float:
+    """μₙ = n(δ_{1/n} − δ₀) + δ₀: ∫_V dμₙ = 1 для кожного околу V нуля, але μₙ(φ) → φ′(0) + φ(0)
+    — без умови μₙ ≥ 0 теорема 67 хибна."""
+    return n * (phi(1.0 / n) - phi(0.0)) + phi(0.0)
+
+
+def landau_poly(x, n: int, e: float):
+    """Pₙ(x) = eₙ/√(2π) · (1 − eₙ²x²/(2n))ⁿ (IV, 7; 31)."""
+    x = np.asarray(x, dtype=float)
+    return e / math.sqrt(2 * math.pi) * (1.0 - e**2 * x**2 / (2 * n)) ** n
+
+
+def landau_apply(phi: Callable, n: int, e: float, a: float) -> float:
+    """(Pₙ dx)(φ) для φ з носієм у [−A, A] (IV, 7; 32)."""
+
+    def g(x):
+        return float(landau_poly(x, n, e) * phi(x))
+
+    return integrate.quad(g, -a, a, limit=400, points=[0.0])[0]
+
+
+def landau_convolve(phi: Callable, n: int, e: float, xs: np.ndarray, a: float) -> np.ndarray:
+    """(Pₙ ∗ φ)(x) = ∫ Pₙ(x − y) φ(y) dy, φ з носієм у [−A, A] — многочлен від x (задача
+    «Вейєрштрасс через Ландау»)."""
+    out = []
+    for x in np.asarray(xs, dtype=float):
+
+        def g(y, x=x):
+            return float(landau_poly(x - y, n, e) * phi(y))
+
+        out.append(integrate.quad(g, -a, a, limit=400, points=[x])[0])
+    return np.array(out)
+
+
+def one_minus_pow_bound(u: float, n: int) -> tuple[float, float]:
+    """((1 − u)ⁿ, e^{−nu}) — оцінка с. 652: для 0 ≤ u < 1 перше ≤ другого."""
+    return (1.0 - u) ** n, math.exp(-n * u)
+
+
+def apply_bounded_atomic(atoms: dict, phi: Callable) -> float:
+    """μ(φ) для обмеженої неперервної φ (не обов'язково з компактним носієм)."""
+    return float(sum(c * phi(x) for x, c in atoms.items()))
+
+
+def escaping_mass(n: int, frac: float = 0.5) -> dict:
+    """μₙ = (1 − frac)δ₀ + frac·δₙ: широко → (1 − frac)δ₀, але ‖μₙ‖ = 1 не → 1 − frac — частина маси
+    «губиться на нескінченності», вузької збіжності немає (теорема 71)."""
+    return {0.0: 1.0 - frac, float(n): frac}
+
+
+def thm71_cutoff(r: float, s: float) -> Callable:
+    """α: 1 на [−r, r], 0 поза [−s, s], лінійна між — функція з (IV, 7; 36)."""
+
+    def alpha(x):
+        x = np.abs(np.asarray(x, dtype=float))
+        return np.clip((s - x) / (s - r), 0.0, 1.0)
+
+    return alpha
+
+
+def binomial_char(t, n: int, p: float = 0.5):
+    """Характеристична функція стандартизованого біноміального: E e^{it(Sₙ−np)/σ}."""
+    t = np.asarray(t, dtype=float)
+    s = math.sqrt(n * p * (1 - p))
+    return (np.exp(-1j * t * p / s) * (1 - p + p * np.exp(1j * t / s))) ** n
+
+
+def char_sup_error(n: int, t_max: float, p: float = 0.5, k: int = 2001) -> float:
+    """sup_{|t| ≤ T} |φₙ(t) − e^{−t²/2}| — теорема 72 з φ(x, t) = e^{itx}."""
+    t = np.linspace(-t_max, t_max, k)
+    return float(np.max(np.abs(binomial_char(t, n, p) - np.exp(-(t**2) / 2))))
+
+
+def poisson_extension(phi: Callable, x: float, y: float) -> float:
+    """u(x, y) = ∫ φ(x − yξ) f(ξ) dξ з ядром Коші f — гармонічне продовження обмеженої φ у
+    півплощину; u(x, y) → φ(x) при y → 0 (приклад 2 b)."""
+
+    def g(theta):  # ξ = tg θ: f(ξ)dξ = dθ/π
+        return float(phi(x - y * math.tan(theta))) / math.pi
+
+    h = math.pi / 2
+    return integrate.quad(g, -h, h, limit=400)[0]

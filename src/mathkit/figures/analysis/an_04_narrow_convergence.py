@@ -1,8 +1,10 @@
-"""Гл. IV §7 Шварца (с. 630–645) — широка збіжність мір Радона: Дірак за нормою і широко, суми
+"""Гл. IV §7 Шварца (с. 630–657) — широка збіжність мір Радона: Дірак за нормою і широко, суми
 Рімана (анімація), верхній інтеграл Рімана відносно μ = dx + δ₀, коливання і критерій Лебега
 (теорема 63), множини з нульовою межею (наслідок 2), лема Бера, Банах — Штейнгауз (наслідок 1)
-і рівномірність на компактах; задачі — емпірична міра і W₁, теорема Пойа, згладжувальне ядро
-(анімація)."""
+і рівномірність на компактах; частина 2 — частинні відображення (теорема 66), ядра, що
+збігаються до δ (приклад 2, теорема 67), многочлени Ландау (теорема 68), маса, що тікає на
+нескінченність (анімація, теорема 71), характеристичні функції (теорема 72); задачі — емпірична
+міра і W₁, теорема Пойа, згладжувальне ядро (анімація), ядро Пуассона, Вейєрштрасс через Ландау."""
 
 from __future__ import annotations
 
@@ -559,3 +561,386 @@ def task_mollifier(rng: np.random.Generator):
         fig.tight_layout()
 
     return FuncAnimation(fig, update, frames=len(eps_list))
+
+
+# ── Частина 2 (с. 645–657) ───────────────────────────────────────────────────────────────────
+
+
+@figure(
+    f"{NODE}-partial-maps",
+    node=NODE,
+    caption="Теорема 66 для f(x, y) = sin(xy). Ліворуч: A = [0, 1] компактна — частинні функції f_y (y = 1.3, 1.1, 1.03) рівномірно наближаються до f_b (b = 1, чорна), і sup_A |f_y − f_b| ≤ |y − b| (вставка). Праворуч: A = [0, ∞) не компактна — при будь-якому y ≠ b частинні функції розходяться по фазі, і на досить далеких x відстань сягає 2: рівномірної збіжності немає, хоча поточкова є.",
+)
+def partial_maps(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 4.4))
+    for ax in (ax1, ax2):
+        _spines(ax)
+    xs = np.linspace(0, 1, 300)
+    cols = (BLUE, GREEN, PURPLE)
+    for y, c in zip((1.3, 1.1, 1.03), cols, strict=True):
+        ax1.plot(xs, np.sin(xs * y), color=c, lw=1.4, label=f"y = {y}")
+    ax1.plot(xs, np.sin(xs), color=INK, lw=2, label="b = 1")
+    ax1.legend(loc="upper left", fontsize=9)
+    ax1.set_title(r"$A=[0,1]$: $f_y\to f_b$ uniformly")
+    ins = ax1.inset_axes((0.62, 0.1, 0.34, 0.34))
+    hs = np.logspace(-3, 0, 30)
+    ins.loglog(
+        hs,
+        [N.partial_sup_distance(lambda x, y: np.sin(x * y), 1 + h, 1, xs) for h in hs],
+        color=RUST,
+    )
+    ins.loglog(hs, hs, color=GREY, ls=":")
+    ins.set_xlabel(r"$|y-b|$", fontsize=8)
+    ins.tick_params(labelsize=7)
+    xl = np.linspace(0, 60, 3000)
+    ax2.plot(xl, np.sin(1.1 * xl), color=GREEN, lw=1.1, label="y = 1.1")
+    ax2.plot(xl, np.sin(xl), color=INK, lw=1.1, label="b = 1")
+    ax2.fill_between(xl, np.sin(xl), np.sin(1.1 * xl), color=RUST, alpha=0.15)
+    gap = np.abs(np.sin(xl) - np.sin(1.1 * xl))
+    x0 = float(xl[np.argmax(gap)])
+    ax2.annotate(
+        "gap = 2",
+        xy=(x0, np.sin(x0)),
+        xytext=(x0 + 8, 1.35),
+        color=RUST,
+        arrowprops={"arrowstyle": "->", "color": RUST},
+    )
+    ax2.plot([x0, x0], [np.sin(x0), np.sin(1.1 * x0)], color=RUST, lw=2)
+    ax2.set_ylim(-1.3, 1.6)
+    ax2.legend(loc="upper left", fontsize=9, ncol=2)
+    ax2.set_title(r"$A=[0,\infty)$: no uniform convergence")
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-delta-kernels",
+    node=NODE,
+    caption="Приклад 2 (пор. рис. 18 Шварца): гомотетії |k| f(kx) щільності з ∫f = 1 широко збігаються до δ. Гаусове ядро (IV, 7; 27), ядро Коші (IV, 7; 30) і «сходинка» pₖ = k·χ_(0,1/k] (приклад 1₂). Праворуч — μₖ(φ) → φ(0) = 1 для φ(x) = cos x·e^{−x²}: найповільніше в Коші, бо його хвости важкі (∫|ξ|f(ξ)dξ = ∞, похибка порядку 1/k замість 1/k²: для гладкої парної φ перший член — φ″(0)/2 · ∫ξ²f/k², а в Коші другий момент нескінченний).",
+)
+def delta_kernels(rng: np.random.Generator) -> plt.Figure:
+    fig, axs = plt.subplots(
+        1, 4, figsize=(15.0, 3.9), gridspec_kw={"width_ratios": [1, 1, 1, 1.15]}
+    )
+    xs = np.linspace(-2, 2, 2001)
+    for ax, f, title in zip(
+        axs[:3],
+        (N.gauss_density, N.cauchy_density, N.box_density),
+        ("Gauss", "Cauchy", r"box $p_k$"),
+        strict=True,
+    ):
+        _spines(ax)
+        for k, c in ((1, GREY), (3, BLUE), (10, RUST)):
+            ax.plot(xs, k * f(k * xs), color=c, lw=1.5, label=f"k = {k}")
+        ax.set_ylim(0, 4.2)
+        ax.set_title(title)
+        ax.legend(loc="upper right", fontsize=8)
+    ax = axs[3]
+    _spines(ax)
+
+    def phi(x):
+        return math.cos(x) * math.exp(-x * x)
+
+    ks = np.logspace(0, 3, 16)
+    for f, c, lab, sup in (
+        (N.gauss_density, BLUE, "Gauss", None),
+        (N.cauchy_density, RUST, "Cauchy", None),
+        (N.box_density, GREEN, "box", (0.0, 1.0)),
+    ):
+        ax.loglog(
+            ks,
+            [abs(N.dilation_apply(f, k, phi, sup) - 1) for k in ks],
+            "o-",
+            color=c,
+            ms=3,
+            label=lab,
+        )
+    ax.set_xlabel("k")
+    ax.set_title(r"$|\mu_k(\varphi)-\varphi(0)|$")
+    ax.legend(loc="lower left", fontsize=8)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-thm67-terms",
+    node=NODE,
+    caption="Доведення теореми 67: різниця ∫φ dμₙ − φ(a) розкладається на три доданки (IV, 7; 21). Окіл 𝒱 точки a вибрано так, що на ньому |φ − φ(a)| ≤ ε/4 (смуга). 1° — маса μₙ поза 𝒱 на компакті K ∩ ∁𝒱 (зелене) → 0; 2° — внесок усередині 𝒱 не більший за ε/4 · μₙ(𝒱); 3° — φ(a)(μₙ(𝒱) − 1) → 0. Додатність μₙ потрібна в 1° і 2°: без неї μₙ = n(δ_(1/n) − δ₀) + δ₀ має μₙ(𝒱) = 1, але μₙ(φ) → φ(0) + φ′(0).",
+)
+def thm67_terms(rng: np.random.Generator) -> plt.Figure:
+    fig, ax = plt.subplots(figsize=(9.6, 4.6))
+    _spines(ax)
+    xs = np.linspace(-3, 3, 1200)
+    phi = 0.8 + 0.5 * np.sin(1.3 * xs + 0.4) * np.exp(-0.1 * xs**2)
+    a, r = 0.0, 0.45
+    pa = 0.8 + 0.5 * math.sin(0.4)
+    dens = 1.2 * np.exp(-((xs - 0.05) ** 2) / (2 * 0.25**2)) + 0.25 * np.exp(
+        -((xs - 1.8) ** 2) / 0.08
+    )
+    inside = np.abs(xs - a) <= r
+    ax.fill_between(
+        xs,
+        0,
+        dens,
+        where=inside,
+        color=BLUE,
+        alpha=0.3,
+        label=r"$\mu_n$ on $\mathscr{V}$ (terms 2°, 3°)",
+    )
+    ax.fill_between(
+        xs,
+        0,
+        dens,
+        where=~inside,
+        color=GREEN,
+        alpha=0.35,
+        label=r"$\mu_n$ on $K\cap\complement\mathscr{V}$ (term 1°)",
+    )
+    ax.plot(xs, phi, color=INK, lw=2, label=r"$\varphi$")
+    ax.axhspan(
+        pa - 0.12, pa + 0.12, xmin=(a - r + 3) / 6, xmax=(a + r + 3) / 6, color=RUST, alpha=0.25
+    )
+    ax.text(
+        a + r + 0.05, pa + 0.15, r"$|\varphi-\varphi(a)|\leq\varepsilon/4$", color=RUST, fontsize=10
+    )
+    for x in (a - r, a + r):
+        ax.axvline(x, color=RUST, ls="--", lw=1)
+    ax.text(a, -0.13, r"$\mathscr{V}$", ha="center", color=RUST, fontsize=12)
+    ax.plot(a, pa, "o", color=RUST)
+    ax.set_xlim(-3, 3)
+    ax.set_ylim(-0.2, 1.75)
+    ax.legend(loc="upper left", fontsize=9)
+    return fig
+
+
+@figure(
+    f"{NODE}-landau",
+    node=NODE,
+    caption="Теорема 68: невід'ємні многочлени Pₙ(x) = eₙ/√(2π) · (1 − eₙ²x²/(2n))ⁿ (парне n) широко збігаються до δ, якщо eₙ → ∞ і eₙ/√n → 0. Ліворуч — eₙ = n^{1/4}: на [−1, 1] Pₙ — дедалі вужчий «дзвін», близький до гаусового √(2π)⁻¹eₙe^{−eₙ²x²/2} (пунктир), бо (1 − u/n)ⁿ ≤ e^{−u}. Праворуч — порушення умови, eₙ = 2√n: многочлен вибухає як 7ⁿ при |x| = 2, і ∫Pₙφ → ∞ для φ з носієм біля x = 1.8 (логарифмічна шкала).",
+)
+def landau(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 4.4))
+    for ax in (ax1, ax2):
+        _spines(ax)
+    xs = np.linspace(-1, 1, 1001)
+    for n, c in ((4, GREY), (16, BLUE), (64, GREEN), (256, RUST)):
+        e = n**0.25
+        ax1.plot(xs, N.landau_poly(xs, n, e), color=c, lw=1.6, label=f"n = {n}")
+        ax1.plot(
+            xs, e * np.exp(-(e**2) * xs**2 / 2) / math.sqrt(2 * math.pi), color=c, lw=0.9, ls=":"
+        )
+    ax1.legend(loc="upper right", fontsize=9)
+    ax1.set_title(r"$e_n=n^{1/4}$: $P_n\,dx\to\delta$")
+    xb = np.linspace(-2, 2, 801)
+    for n, c in ((4, BLUE), (10, GREEN), (20, RUST)):
+        ax2.semilogy(
+            xb,
+            np.abs(N.landau_poly(xb, n, 2 * math.sqrt(n))) + 1e-12,
+            color=c,
+            lw=1.4,
+            label=f"n = {n}",
+        )
+    ax2.axvspan(1.6, 2.0, color=GOLD, alpha=0.2, label=r"supp $\varphi$")
+    ax2.set_ylim(1e-6, 1e20)
+    ax2.legend(loc="upper center", fontsize=9)
+    ax2.set_title(r"$e_n=2\sqrt{n}$: $|P_n|$ explodes")
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-escaping-mass",
+    node=NODE,
+    caption="Широка й вузька збіжність (теорема 71). μₙ = ½δ₀ + ½δₙ: друга половина маси тікає на нескінченність. Будь-яка φ з компактним носієм (жовта) з якогось n бачить лише ½δ₀ — широко μₙ → ½δ₀. Але φ ≡ 1 дає ∫dμₙ = 1 ≠ ½ = ‖½δ₀‖: вузької збіжності немає, маса «загубилася». Теорема 71: для мір ≥ 0 вузька збіжність = широка + збіжність повних мас — тобто жодна маса не тікає (у теорії ймовірностей — щільність, tightness).",
+    kind="webp",
+    fps=10,
+)
+def escaping_mass(rng: np.random.Generator) -> FuncAnimation:
+    fig, (ax, axn) = plt.subplots(2, 1, figsize=(9.0, 5.6), gridspec_kw={"height_ratios": [2, 1]})
+    ns = np.linspace(1, 14, 40)
+
+    def update(fr):
+        ax.clear()
+        axn.clear()
+        for a_ in (ax, axn):
+            _spines(a_)
+        n = ns[fr]
+        xs = np.linspace(-2, 15, 600)
+        ax.fill_between(
+            xs,
+            0,
+            0.9 * np.clip(1 - np.abs(xs) / 3, 0, 1),
+            color=GOLD,
+            alpha=0.35,
+            label=r"$\varphi\in\mathscr{C}_K$",
+        )
+        _atoms(ax, N.escaping_mass(n), BLUE, scale=1.0, lw=3)
+        ax.annotate(
+            "", xy=(n + 0.8, 0.5), xytext=(n, 0.5), arrowprops={"arrowstyle": "->", "color": RUST}
+        )
+        ax.set_xlim(-2, 15)
+        ax.set_ylim(0, 1.0)
+        ax.legend(loc="upper right", fontsize=9)
+        ax.set_title(rf"$\mu_n=\frac{{1}}{{2}}\delta_0+\frac{{1}}{{2}}\delta_n$, $n={n:.1f}$")
+        done = ns[: fr + 1]
+        wide = [N.apply_atomic(N.escaping_mass(m), N.bump(0.0, 3.0)) for m in done]
+        total = [N.apply_bounded_atomic(N.escaping_mass(m), lambda x: 1.0) for m in done]
+        axn.plot(done, wide, color=GOLD, lw=2, label=r"$\mu_n(\varphi)$, $\varphi\in\mathscr{C}_K$")
+        axn.plot(done, total, color=BLUE, lw=2, label=r"$\mu_n(1)=\|\mu_n\|$")
+        axn.axhline(0.5, color=RUST, ls="--", lw=1, label=r"$\|\frac{1}{2}\delta_0\|=\frac{1}{2}$")
+        axn.set_xlim(1, 14)
+        axn.set_ylim(0, 1.15)
+        axn.set_xlabel("n")
+        axn.legend(loc="lower right", fontsize=8, ncol=3)
+
+    return FuncAnimation(fig, update, frames=len(ns))
+
+
+@figure(
+    f"{NODE}-thm71-cutoff",
+    node=NODE,
+    caption="Доведення теореми 71 через «зрізку» α ∈ 𝒞_K, 0 ≤ α ≤ 1 (IV, 7; 36). Ліворуч: для стандартизованого біноміального μₙ (≥ 0, маса 1) і граничної N(0, 1) маса поза α мала рівномірно по n — тоді μₙ(φ) − μ(φ) = [μₙ(αφ) − μ(αφ)] + [μₙ((1 − α)φ) − μ((1 − α)φ)], перша дужка → 0 широко, друга ≤ M·μₙ(1 − α) + M·μ(1 − α). Праворуч: μₙ(1 − α) як функція n — для біноміальних прямує до μ(1 − α) ≈ 0.016, для μₙ = ½δ₀ + ½δₙ застрягає на ½.",
+)
+def thm71_cutoff(rng: np.random.Generator) -> plt.Figure:
+    from scipy.stats import binom
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 4.3))
+    for ax in (ax1, ax2):
+        _spines(ax)
+    alpha = N.thm71_cutoff(2.0, 3.0)
+    xs = np.linspace(-5, 5, 801)
+    ax1.plot(xs, alpha(xs), color=RUST, lw=2, label=r"$\alpha$")
+    n, p = 40, 0.5
+    s = math.sqrt(n * p * (1 - p))
+    k = np.arange(n + 1)
+    z = (k - n * p) / s
+    ax1.vlines(z, 0, binom.pmf(k, n, p) * s, color=BLUE, lw=2, label=r"$\mu_{40}$ (scaled)")
+    ax1.plot(xs, np.exp(-(xs**2) / 2) / math.sqrt(2 * math.pi), color=INK, lw=1.2, label="N(0,1)")
+    ax1.legend(loc="upper left", fontsize=9)
+    ax1.set_title(r"cut-off $\alpha$: $1$ on $[-2,2]$, $0$ off $[-3,3]$")
+    nn = np.arange(4, 200, 4)
+    out = []
+    for m in nn:
+        sm = math.sqrt(m * p * (1 - p))
+        km = np.arange(m + 1)
+        out.append(float(np.sum(binom.pmf(km, m, p) * (1 - alpha((km - m * p) / sm)))))
+    lim = float(np.trapezoid((1 - alpha(xs)) * np.exp(-(xs**2) / 2), xs) / math.sqrt(2 * math.pi))
+    ax2.plot(nn, out, "o-", color=BLUE, ms=3, label="binomial")
+    ax2.axhline(lim, color=INK, ls=":", lw=1, label=rf"$\mu(1-\alpha)\approx{lim:.3f}$")
+    ax2.plot(
+        nn, [0.5] * len(nn), color=RUST, lw=2, label=r"$\frac{1}{2}\delta_0+\frac{1}{2}\delta_n$"
+    )
+    ax2.set_xlabel("n")
+    ax2.set_title(r"$\mu_n(1-\alpha)$: mass outside the cut-off")
+    ax2.legend(loc="center right", fontsize=9)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-char-functions",
+    node=NODE,
+    caption="Теорема 72 з φ(x, t) = e^{itx}: якщо μₙ → μ вузько, то характеристичні функції ∫e^{itx}dμₙ збігаються до ∫e^{itx}dμ рівномірно по t на компакті T. Стандартизований біноміальний (p = ½): Re φₙ(t) → e^{−t²/2} рівномірно на [−3, 3]. Але T = ℝ не компакт: φₙ періодична з періодом 2πσₙ (σₙ = √n/2), і біля t = 2πσₙ знову дорівнює ±1 — рівномірності на всій прямій немає. Праворуч — sup по |t| ≤ 3 спадає як 1/n.",
+)
+def char_functions(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax1, ax2) = plt.subplots(
+        1, 2, figsize=(12.0, 4.3), gridspec_kw={"width_ratios": [1.7, 1]}
+    )
+    for ax in (ax1, ax2):
+        _spines(ax)
+    t = np.linspace(-4, 2 * math.pi * 2 + 2, 2400)
+    for n, c in ((4, GREEN), (16, BLUE)):
+        ax1.plot(t, N.binomial_char(t, n).real, color=c, lw=1.3, label=f"n = {n}")
+        ax1.axvline(2 * math.pi * math.sqrt(n) / 2, color=c, ls=":", lw=1)
+    ax1.plot(t, np.exp(-(t**2) / 2), color=INK, lw=2, label=r"$e^{-t^2/2}$")
+    ax1.axvspan(-3, 3, color=GOLD, alpha=0.15, label="T = [−3, 3]")
+    ax1.set_xlabel("t")
+    ax1.legend(loc="upper center", bbox_to_anchor=(0.66, 1.0), fontsize=9)
+    ax1.set_title(r"Re $\varphi_n(t)$")
+    nn = np.array([4, 8, 16, 32, 64, 128, 256, 512, 1024])
+    ax2.loglog(nn, [N.char_sup_error(int(n), 3.0) for n in nn], "o-", color=RUST, ms=4)
+    ax2.loglog(nn, 0.2 / nn, color=GREY, ls=":", label=r"$\sim 1/n$")
+    ax2.set_xlabel("n")
+    ax2.set_title(r"$\sup_{|t|\leq 3}|\varphi_n(t)-e^{-t^2/2}|$")
+    ax2.legend(loc="upper right", fontsize=9)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-task-poisson",
+    node=NODE,
+    caption="Задача 5: ядро Коші — це ядро Пуассона. u(x, y) = ∫φ(x − yξ)f(ξ)dξ — гармонічна функція у верхній півплощині (Δu = 0), а при y → 0 міри f(ξ/y)dξ/y → δ широко, тож u(·, y) → φ у точках неперервності (ліворуч — φ = χ_(0,∞), лінії рівня u — промені з початку координат: u = 1 − θ/π). Праворуч — перерізи u(·, y) при y = 1, 0.3, 0.1, 0.01: у точці розриву x = 0 значення завжди ½.",
+)
+def task_poisson(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 4.4))
+    xg = np.linspace(-2, 2, 161)
+    yg = np.linspace(0.01, 1.5, 120)
+    xx, yy = np.meshgrid(xg, yg)
+    u = 0.5 + np.arctan(xx / yy) / math.pi
+    cs = ax1.contourf(xx, yy, u, levels=np.linspace(0, 1, 11), cmap="Blues")
+    ax1.contour(xx, yy, u, levels=np.linspace(0.1, 0.9, 9), colors=INK, linewidths=0.6)
+    fig.colorbar(cs, ax=ax1, shrink=0.85)
+    ax1.set_xlabel("x")
+    ax1.set_ylabel("y")
+    ax1.set_title(r"$u(x,y)$ for $\varphi=\chi_{(0,\infty)}$")
+    _spines(ax2)
+
+    def step(t):
+        return 1.0 if t > 0 else 0.0
+
+    xs = np.linspace(-2, 2, 81)
+    for y, c in ((1.0, GREY), (0.3, BLUE), (0.1, GREEN), (0.01, RUST)):
+        ax2.plot(
+            xs, [N.poisson_extension(step, x, y) for x in xs], color=c, lw=1.5, label=f"y = {y}"
+        )
+    ax2.step(xs, (xs > 0).astype(float), where="post", color=INK, lw=1, ls="--", label=r"$\varphi$")
+    ax2.legend(loc="upper left", fontsize=9)
+    ax2.set_title(r"$u(\cdot,y)\to\varphi$ as $y\to0$")
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-task-landau-weierstrass",
+    node=NODE,
+    caption="Задача 6: Вейєрштрасс через Ландау. Згортка (Pₙ ∗ φ)(x) = ∫Pₙ(x − y)φ(y)dy — многочлен від x степеня ≤ 2n (Pₙ(x − y) — многочлен від x з коефіцієнтами, що залежать від y), а Pₙ dx → δ дає Pₙ ∗ φ → φ рівномірно на [−½, ½]. Для φ з куточком (|x| біля нуля, неперервна функція з носієм у [−1, 1]) похибка найбільша в куточках (x = 0 і x = ±½) і спадає повільно — як 1/eₙ (ліворуч n = 20, 200, eₙ = n^{0.4}; праворуч — sup-похибка).",
+)
+def task_landau_weierstrass(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 4.3))
+    for ax in (ax1, ax2):
+        _spines(ax)
+
+    def phi(y):
+        return abs(y) if abs(y) <= 0.5 else max(0.0, 1.0 - abs(y))
+
+    xs = np.linspace(-0.5, 0.5, 61)
+    ax1.plot(xs, [phi(x) for x in xs], color=INK, lw=2, label=r"$\varphi$")
+    for n, c in ((20, BLUE), (200, RUST)):
+        ax1.plot(
+            xs,
+            N.landau_convolve(phi, n, n**0.4, xs, 1.0),
+            color=c,
+            lw=1.4,
+            label=rf"$P_{{{n}}}*\varphi$",
+        )
+    ax1.legend(loc="upper center", fontsize=9)
+    ax1.set_title(r"polynomial approximations on $[-\frac{1}{2},\frac{1}{2}]$")
+    nn = np.array([10, 20, 50, 100, 200, 500])
+    xe = np.linspace(-0.5, 0.5, 21)
+    errs = [
+        float(
+            np.max(
+                np.abs(
+                    N.landau_convolve(phi, int(n), n**0.4, xe, 1.0) - np.array([phi(x) for x in xe])
+                )
+            )
+        )
+        for n in nn
+    ]
+    ax2.loglog(nn, errs, "o-", color=RUST, ms=4, label="sup error")
+    ax2.loglog(nn, 0.5 * nn**-0.4, color=GREY, ls=":", label=r"$\sim 1/e_n$")
+    ax2.set_xlabel("n")
+    ax2.legend(loc="upper right", fontsize=9)
+    fig.tight_layout()
+    return fig
