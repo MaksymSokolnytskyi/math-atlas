@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 313 з 313 пунктів.**
+**Відкрито 316 з 316 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -49,7 +49,7 @@ tags: [moc, generated]
 | [[an.04.01 Riemann integral on the line#Перевірка\|§04.01]] | чернетка | 3 / 3 | с. 425, 426, 436, 437, 438 |
 | [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | чернетка | 13 / 13 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489 |
 | [[an.04.03 Extension of a positive measure. Lebesgue theory#Перевірка\|§04.03]] | чернетка | 10 / 10 | с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533 |
-| [[an.04.04 Lebesgue convergence theorem. The space L1#Перевірка\|§04.04]] | читаю | 7 / 7 | с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561 |
+| [[an.04.04 Lebesgue convergence theorem. The space L1#Перевірка\|§04.04]] | читаю | 10 / 10 | с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -455,7 +455,7 @@ tags: [moc, generated]
 
 ## §04.04 Теорема Лебега про збіжність. Простір L¹
 
-Сторінки скану: с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561 · `uv run mathkit review an.04.04 --render`
+Сторінки скану: с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572 · `uv run mathkit review an.04.04 --render`
 
 - ☐ Звірка: [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p534-egorov|с. 534–536]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p536-lusin|с. 536–538]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p538-lebesgue|с. 538–542]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p542-fatou|с. 542–547]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p547-series|с. 547–551]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-terms|термінологія]].
 - ☐ Доведення: [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-33|теорема 33]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-lusin|Лузін]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-34|теорема 34]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-35|теорема 35]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-lemma-36|лема]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-36|теорема 36]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-cor-36|наслідки 0–2]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-cor-36-series|наслідки 3–4]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-37|теорема 37]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-38|теорема 38]].
@@ -464,6 +464,9 @@ tags: [moc, generated]
 - ☐ Частина 2 — звірка: [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p551-thm39|с. 551–555]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p555-lsc|с. 555–561]].
 - ☐ Частина 2 — доведення: [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-39|теорема 39]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-cor-39-4|наслідок 4]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-lsc-borel|борелівість н. н. знизу]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-39-2|теорема 39₂]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-39-3|теорема 39₃]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-39-4|теорема 39₄]].
 - ☐ Частина 2 — прогалини: [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-39-2|умова $\varphi_k\le1$]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-sigma-compact|простори, не зліченні на нескінченності]]; вправа 8(в) — доведення без замкненості в $\mathbb R^n$.
+- ☐ Частина 3 — звірка: [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p561-lp|с. 561–567]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p567-holder|с. 567–572]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p568-conjugate|$p'$ на с. 568]].
+- ☐ Частина 3 — доведення: [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-40|теорема 40]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-41-42|теореми 41–42]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-43|теорема 43]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-44|теорема 44]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-46|теорема 46]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-46-3|наслідок 3]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-rem-46|зауваження 3°]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-46-4|наслідок 4]].
+- ☐ Частина 3 — прогалини: [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-lp-not-integrable|«інтегровність гарантована»]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-numbering|подвійний номер (IV, 4; 61₂)]].
 
 ## §01.01 Вступ
 

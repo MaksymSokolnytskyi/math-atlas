@@ -57,6 +57,7 @@ tags: [moc, generated]
 | [[Field\|Поле]] | *Field* | Поле | Corps | def |
 | [[Extended real line\|Пополнена пряма]] | *Extended real line* | Пополненная прямая | Droite achevée | def |
 | [[Cardinality\|Потужність (кардинальне число)]] | *Cardinality* | Мощность (кардинальное число) | Cardinal (puissance) | def |
+| [[Lp space\|Простір Lᵖ]] | *Lp space* | Пространство Lᵖ | Espace Lᵖ | def |
 | [[Subgroup\|Підгрупа]] | *Subgroup* | Подгруппа | Sous-groupe | def |
 | [[Partition of unity\|Розбиття одиниці]] | *Partition of unity* | Разложение единицы | Partition de l'unité | def |
 | [[Uniform convergence\|Рівномірна збіжність]] | *Uniform convergence* | Равномерная сходимость | Convergence uniforme | def |

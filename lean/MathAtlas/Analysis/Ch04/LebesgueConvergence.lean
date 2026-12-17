@@ -24,6 +24,13 @@ import Mathlib
 * н. н. знизу функція вимірна: `lsc_measurable`;
 * теорема 39₃ (Віталі — Каратеодорі): `lsc_majorant`;
 * теорема 39₄ (лише зліченні напрямлені сім'ї): `directed_sup`.
+Частина 3 (с. 561–572): простори 𝓛ᵖ.
+
+* теорема 40 (Мінковський): `minkowski`; теореми 41–42: `memLp_norm`, `memLp_add`;
+* теорема 44 (у mathlib — фактично означення `MemLp`): `memLp_iff_meas`; `memLp_one`;
+* теорема 45: `memLp_comp_clm`, `integral_clm`;
+* теорема 46 (Гельдер): `holder`, `memLp_mul`; наслідок 3 (скінченна міра):
+  `norm_le_of_finite`, `memLp_of_le_exponent`.
 -/
 
 namespace Atlas.An0404
@@ -145,5 +152,69 @@ theorem directed_sup {α ι : Type*} [MeasurableSpace α] {μ : Measure α} [Cou
   lintegral_iSup_directed hf hd
 
 end Part2
+
+/-! ### Частина 3 (с. 561–572): простори 𝓛ᵖ -/
+
+section Part3
+
+variable {E : Type*} [NormedAddCommGroup E]
+
+/-- Теорема 40 (Мінковський): `Nₚ(f + g) ≤ Nₚ(f) + Nₚ(g)` при `p ≥ 1`. -/
+theorem minkowski {p : ℝ≥0∞} (hp : 1 ≤ p) (f g : α → E) :
+    eLpNorm (f + g) p μ ≤ eLpNorm f p μ + eLpNorm g p μ :=
+  eLpNorm_add_le hp
+
+/-- Теорема 42: 𝓛ᵖ замкнений щодо додавання. -/
+theorem memLp_add {p : ℝ≥0∞} {f g : α → E} (hf : MemLp f p μ) (hg : MemLp g p μ) :
+    MemLp (f + g) p μ :=
+  hf.add hg
+
+/-- Теорема 41: `f ∈ 𝓛ᵖ ⇒ ‖f‖ ∈ 𝓛ᵖ`. -/
+theorem memLp_norm {p : ℝ≥0∞} {f : α → E} (hf : MemLp f p μ) : MemLp (fun x => ‖f x‖) p μ :=
+  hf.norm
+
+/-- Теорема 44 (у mathlib — фактично означення `MemLp`): `f ∈ 𝓛ᵖ ⇔` вимірна і `Nₚ(f) < ∞`. -/
+theorem memLp_iff_meas {p : ℝ≥0∞} (hp : p ≠ 0) (f : α → E) :
+    MemLp f p μ ↔ AEStronglyMeasurable f μ ∧ eLpNorm f p μ < ∞ :=
+  ⟨fun h => ⟨h.aestronglyMeasurable, h.eLpNorm_lt_top⟩,
+    fun h => (memLp_iff_eLpNorm_of_ne_zero hp).2 h.2⟩
+
+/-- `𝓛¹` — інтегровні функції. -/
+theorem memLp_one {f : α → E} : MemLp f 1 μ ↔ Integrable f μ :=
+  memLp_one_iff_integrable
+
+/-- Теорема 46 (Гельдер) для невід'ємних дійсних функцій і спряжених показників. -/
+theorem holder {p q : ℝ} (hpq : p.HolderConjugate q) {f g : α → ℝ} (hf0 : 0 ≤ᵐ[μ] f)
+    (hg0 : 0 ≤ᵐ[μ] g) (hf : MemLp f (ENNReal.ofReal p) μ) (hg : MemLp g (ENNReal.ofReal q) μ) :
+    ∫ a, f a * g a ∂μ ≤ (∫ a, f a ^ p ∂μ) ^ (1 / p) * (∫ a, g a ^ q ∂μ) ^ (1 / q) :=
+  integral_mul_le_Lp_mul_Lq_of_nonneg hpq hf0 hg0 hf hg
+
+/-- Теорема 46: добуток `𝓛ᵖ · 𝓛^q ⊂ 𝓛ʳ` при `1/r = 1/p + 1/q`. -/
+theorem memLp_mul {p q r : ℝ≥0∞} [ENNReal.HolderTriple p q r] {f g : α → ℝ}
+    (hf : MemLp f p μ) (hg : MemLp g q μ) : MemLp (f * g) r μ :=
+  hf.mul hg
+
+/-- Наслідок 3: при скінченній мірі `N_r(f) ≤ Nₚ(f) · μ(X)^(1/r − 1/p)` для `r ≤ p`. -/
+theorem norm_le_of_finite {r p : ℝ≥0∞} (hrp : r ≤ p) {f : α → E} (hf : AEStronglyMeasurable f μ) :
+    eLpNorm f r μ ≤ eLpNorm f p μ * μ Set.univ ^ (1 / r.toReal - 1 / p.toReal) :=
+  eLpNorm_le_eLpNorm_mul_rpow_measure_univ hrp hf
+
+/-- Наслідок 3: при скінченній мірі `𝓛ᵖ ⊂ 𝓛ʳ` для `r ≤ p`. -/
+theorem memLp_of_le_exponent [IsFiniteMeasure μ] {r p : ℝ≥0∞} {f : α → E} (hf : MemLp f p μ)
+    (hrp : r ≤ p) : MemLp f r μ :=
+  hf.mono_exponent hrp
+
+/-- Теорема 45: неперервне лінійне `L` переводить 𝓛ᵖ в 𝓛ᵖ. -/
+theorem memLp_comp_clm {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ E] [NormedSpace ℝ F]
+    {p : ℝ≥0∞} (L : E →L[ℝ] F) {f : α → E} (hf : MemLp f p μ) : MemLp (L ∘ f) p μ :=
+  L.comp_memLp' hf
+
+/-- Теорема 45, `p = 1`: `∫ L ∘ f = L (∫ f)` (IV, 4; 53). -/
+theorem integral_clm {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ E] [NormedSpace ℝ F]
+    [CompleteSpace E] [CompleteSpace F] (L : E →L[ℝ] F) {f : α → E} (hf : Integrable f μ) :
+    ∫ x, L (f x) ∂μ = L (∫ x, f x ∂μ) :=
+  L.integral_comp_comm hf
+
+end Part3
 
 end Atlas.An0404

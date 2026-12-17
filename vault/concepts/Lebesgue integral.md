@@ -25,7 +25,7 @@ aliases: [Інтеграл Лебега, інтегровна за Лебего�
 ## Де зустрічається
 
 - Шварц, [[an.04.03 Extension of a positive measure. Lebesgue theory|§04.03]] (с. 520–533) — для мір Радона і векторних функцій одразу.
-- Шварц, [[an.04.04 Lebesgue convergence theorem. The space L1|§04.04]] — граничні теореми ([[an.04.04 Lebesgue convergence theorem. The space L1#^thm-35|Лебег]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-36|монотонна збіжність]]), [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-39|характеристика інтегровних]], [[an.04.04 Lebesgue convergence theorem. The space L1#^cor-39-4|середнє в опуклій множині]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-39-2|н. н. знизу функції]].
+- Шварц, [[an.04.04 Lebesgue convergence theorem. The space L1|§04.04]] — граничні теореми ([[an.04.04 Lebesgue convergence theorem. The space L1#^thm-35|Лебег]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-36|монотонна збіжність]]), [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-39|характеристика інтегровних]], [[an.04.04 Lebesgue convergence theorem. The space L1#^cor-39-4|середнє в опуклій множині]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-39-2|н. н. знизу функції]], простори [[Lp space|$\mathscr L^p$]].
 - Ймовірність: $E X=\int X\,dP$ на абстрактному просторі $\Omega$ — та сама побудова через прості випадкові величини.
 - mathlib: `∫⁻ x, f x ∂μ` (`lintegral`, для $f:X\to[0,\infty]$) і `∫ x, f x ∂μ` (інтеграл Бохнера для банахових значень); `Integrable f μ`.
 
