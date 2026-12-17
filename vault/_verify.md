@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 292 з 292 пунктів.**
+**Відкрито 295 з 295 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -48,7 +48,7 @@ tags: [moc, generated]
 | [[an.03.11 Calculus of variations#Перевірка\|§03.11]] | чернетка | 3 / 3 | с. 384, 393, 399, 413 |
 | [[an.04.01 Riemann integral on the line#Перевірка\|§04.01]] | чернетка | 3 / 3 | с. 425, 426, 436, 437, 438 |
 | [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | чернетка | 13 / 13 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489 |
-| [[an.04.03 Extension of a positive measure. Lebesgue theory#Перевірка\|§04.03]] | читаю | 7 / 7 | с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519 |
+| [[an.04.03 Extension of a positive measure. Lebesgue theory#Перевірка\|§04.03]] | чернетка | 10 / 10 | с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -436,7 +436,7 @@ tags: [moc, generated]
 
 ## §04.03 Продовження додатної міри. Теорія Лебега
 
-Сторінки скану: с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519 · `uv run mathkit review an.04.03 --render`
+Сторінки скану: с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533 · `uv run mathkit review an.04.03 --render`
 
 - ☐ Звірка зі сканом: [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p489-open|с. 489–494]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p494-sets|с. 494–496]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p496-pseudo|с. 496–500]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p500-thm19|теорема 19]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p503-vitali|Віталі]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p505-sigma|σ-алгебри]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-terms-sets|терміни]].
 - ☐ Доведення: [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-open-props|(IV, 3; 1)–(IV, 3; 3)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-ex-open|(IV, 3; 5)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-ex-compact|(IV, 3; 5₂)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-sub-super|(IV, 3; 6)–(IV, 3; 7₂)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-pseudo-1-4|1°–4°]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-pseudo-5-8|5°–8°]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-19|теорема 19]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-sup-compact|зауваження 1]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-vitali|Віталі]].
@@ -444,7 +444,10 @@ tags: [moc, generated]
 - ☐ Частина 2, звірка: [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p506-null|с. 506–508]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p508-ae|с. 508–509]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p510-meas|с. 510–513]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p513-step|с. 513–516]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p517-borel|с. 517–519]].
 - ☐ Частина 2, доведення: [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-20|теорема 20]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-cantor|канторова множина]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-21|теорема 21]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-21-22|21₂, 22]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-23|теорема 23]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-23-2|теорема 23₂]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-cor-23-2|наслідки]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-borel-fn|борелівські функції]].
 - ☐ Частина 2, прогалини: [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-separable|сепарабельність]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-completion|поповнення]].
-- ☐ Наші доповнення: вправи 1–9, задачі 1–6, застосування.
+- ☐ Частина 3, звірка: [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p520-upper|с. 520–523]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p524-int|с. 524–527]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p527-thm30|с. 527–531]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^verify-p531-thm31|с. 531–533]].
+- ☐ Частина 3, доведення: [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-upper|зрізки]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-24|теорема 24]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-25|теорема 25]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-26|теорема 26]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-27|теорема 27]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-28|теорема 28]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-lemma-30-1|лема 1]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-lemma-30-2|лема 2]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-30|теорема 30]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-cor-30|наслідки]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-31|теорема 31]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-32|теорема 32]].
+- ☐ Частина 3, прогалини: [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-strict-convexity|строга опуклість]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-cor-additivity|(IV, 3; 26)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-thm30|загублений μ(β)]].
+- ☐ Наші доповнення: вправи 1–13, задачі 1–9, застосування.
 
 ## §01.01 Вступ
 

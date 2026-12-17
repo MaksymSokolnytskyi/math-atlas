@@ -15,6 +15,11 @@ import Mathlib
 
 Частина 2: `null_iUnion` (теорема 20), `ae_countable_and` (21), `comp_continuous` (22),
 `limit_measurable`, `limit_ae_measurable` (23), `step_approx_tendsto` (23₂).
+
+Частина 3: верхній інтеграл (`upper_congr_ae`, `upper_mono`, `upper_add`, `upper_const_mul`,
+`upper_indicator`), теорема 26 (`markov`, `finite_ae`, `zero_ae`), теореми 27–29
+(`integral_ae`, `integral_additive`, `integral_indicator`, `norm_integral`), теореми 30, 32
+(`continuous_compact_integrable`, `dense_continuous`), наслідок 2 теореми 30 (`ext_by_intervals`).
 -/
 
 namespace Atlas.An0403
@@ -106,5 +111,88 @@ theorem step_approx_tendsto {β : Type*} [MeasurableSpace β] [PseudoEMetricSpac
     [TopologicalSpace.SeparableSpace s] {x : α} (hx : f x ∈ closure s) :
     Tendsto (fun n => SimpleFunc.approxOn f hf s y₀ h₀ n x) atTop (𝓝 (f x)) :=
   SimpleFunc.tendsto_approxOn hf h₀ hx
+
+/-! ## Частина 3: інтеграл Лебега (с. 520–533)
+
+У mathlib `∫⁻` (`lintegral`) — інтеграл функції зі значеннями в `ℝ≥0∞` (аналог верхнього
+інтеграла Шварца для вимірних функцій), `∫` — інтеграл Бохнера (аналог інтеграла Лебега
+векторних функцій зі значеннями в банаховому просторі). -/
+
+/-- Теорема 24: м. в. рівні функції мають рівні (верхні) інтеграли. -/
+theorem upper_congr_ae {f g : α → ℝ≥0∞} (h : f =ᵐ[μ] g) : ∫⁻ a, f a ∂μ = ∫⁻ a, g a ∂μ :=
+  lintegral_congr_ae h
+
+/-- Теорема 25: монотонність. -/
+theorem upper_mono {f g : α → ℝ≥0∞} (h : f ≤ g) : ∫⁻ a, f a ∂μ ≤ ∫⁻ a, g a ∂μ :=
+  lintegral_mono h
+
+/-- Теорема 25 для вимірної f: адитивність (у Шварца для довільних — лише опуклість). -/
+theorem upper_add {f : α → ℝ≥0∞} (hf : Measurable f) (g : α → ℝ≥0∞) :
+    ∫⁻ a, f a + g a ∂μ = ∫⁻ a, f a ∂μ + ∫⁻ a, g a ∂μ :=
+  lintegral_add_left hf g
+
+/-- Теорема 25: однорідність. -/
+theorem upper_const_mul (r : ℝ≥0∞) {f : α → ℝ≥0∞} (hf : Measurable f) :
+    ∫⁻ a, r * f a ∂μ = r * ∫⁻ a, f a ∂μ :=
+  lintegral_const_mul r hf
+
+/-- (IV, 3; 18): інтеграл індикатора — міра. -/
+theorem upper_indicator {s : Set α} (hs : MeasurableSet s) :
+    ∫⁻ a, s.indicator 1 a ∂μ = μ s :=
+  lintegral_indicator_one hs
+
+/-- (IV, 3; 19): нерівність Маркова. -/
+theorem markov {f : α → ℝ≥0∞} (hf : AEMeasurable f μ) (t : ℝ≥0∞) :
+    t * μ {x | t ≤ f x} ≤ ∫⁻ a, f a ∂μ :=
+  mul_meas_ge_le_lintegral₀ hf t
+
+/-- Теорема 26, перша частина: скінченний інтеграл ⇒ f скінченна м. в. -/
+theorem finite_ae {f : α → ℝ≥0∞} (hf : Measurable f) (h : ∫⁻ a, f a ∂μ ≠ ∞) :
+    ∀ᵐ x ∂μ, f x < ∞ :=
+  ae_lt_top hf h
+
+/-- Теорема 26, друга частина: нульовий інтеграл ⇔ f = 0 м. в. -/
+theorem zero_ae {f : α → ℝ≥0∞} (hf : Measurable f) : ∫⁻ a, f a ∂μ = 0 ↔ f =ᵐ[μ] 0 :=
+  lintegral_eq_zero_iff hf
+
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+
+/-- Теорема 27: інтегровні функції, рівні м. в., мають рівні інтеграли. -/
+theorem integral_ae {f g : α → E} (h : f =ᵐ[μ] g) : ∫ a, f a ∂μ = ∫ a, g a ∂μ :=
+  integral_congr_ae h
+
+/-- Теорема 28 (IV, 3; 25): адитивність. -/
+theorem integral_additive {f g : α → E} (hf : Integrable f μ) (hg : Integrable g μ) :
+    ∫ a, f a + g a ∂μ = ∫ a, f a ∂μ + ∫ a, g a ∂μ :=
+  integral_add hf hg
+
+/-- Наслідок 2 теореми 28: ∫ φ_A = μ(A) (для μ(A) < ∞ — `measureReal`). -/
+theorem integral_indicator {s : Set α} (hs : MeasurableSet s) :
+    ∫ a, s.indicator 1 a ∂μ = μ.real s :=
+  integral_indicator_one hs
+
+/-- Теорема 29 (IV, 3; 27): ‖∫f‖ ≤ ∫‖f‖. -/
+theorem norm_integral (f : α → E) : ‖∫ a, f a ∂μ‖ ≤ ∫ a, ‖f a‖ ∂μ :=
+  norm_integral_le_integral_norm f
+
+omit [NormedSpace ℝ E] in
+/-- Теорема 30, крок 1 / теорема 32: неперервні з компактним носієм інтегровні. -/
+theorem continuous_compact_integrable {X : Type*} [TopologicalSpace X] [MeasurableSpace X]
+    [OpensMeasurableSpace X] {ν : Measure X} [IsFiniteMeasureOnCompacts ν] {f : X → E}
+    (hf : Continuous f) (hc : HasCompactSupport f) : Integrable f ν :=
+  hf.integrable_of_hasCompactSupport hc
+
+/-- Теорема 32: неперервні функції з компактним носієм щільні в L¹. -/
+theorem dense_continuous {X : Type*} [TopologicalSpace X] [NormalSpace X] [MeasurableSpace X]
+    [BorelSpace X] [R1Space X] [WeaklyLocallyCompactSpace X] {ν : Measure X} [ν.Regular]
+    {f : X → E} (hf : Integrable f ν) {ε : ℝ} (hε : 0 < ε) :
+    ∃ g : X → E, HasCompactSupport g ∧ (∫ x, ‖f x - g x‖ ∂ν) ≤ ε ∧ Continuous g ∧
+      Integrable g ν :=
+  hf.exists_hasCompactSupport_integral_sub_le hε
+
+/-- Наслідок 2 теореми 30: міра Радона на ℝ визначена мірами відрізків. -/
+theorem ext_by_intervals (ν₁ ν₂ : Measure ℝ) [IsLocallyFiniteMeasure ν₁]
+    (h : ∀ ⦃a b : ℝ⦄, a ≤ b → ν₁ (Set.Icc a b) = ν₂ (Set.Icc a b)) : ν₁ = ν₂ :=
+  Measure.ext_of_Icc ν₁ ν₂ h
 
 end Atlas.An0403

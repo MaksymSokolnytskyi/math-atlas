@@ -74,7 +74,7 @@ chapters:
     sections:
       - {n: 1, slug: riemann-integral, uk: "Інтеграл Рімана на прямій", en: "Riemann integral on the line", src: ["schwartz-1:4.1"], status: drafted}
       - {n: 2, slug: radon-measures, uk: "Міри Радона на локально компактному просторі", en: "Radon measures on a locally compact space", src: ["schwartz-1:4.2"], status: drafted}
-      - {n: 3, slug: lebesgue-extension, uk: "Продовження додатної міри. Теорія Лебега", en: "Extension of a positive measure. Lebesgue theory", src: ["schwartz-1:4.3"], status: reading}
+      - {n: 3, slug: lebesgue-extension, uk: "Продовження додатної міри. Теорія Лебега", en: "Extension of a positive measure. Lebesgue theory", src: ["schwartz-1:4.3"], status: drafted}
       - {n: 4, slug: convergence-l1, uk: "Теорема Лебега про збіжність. Простір L¹", en: "Lebesgue convergence theorem. The space L¹", src: ["schwartz-1:4.4"], status: todo}
       - {n: 5, slug: densities, uk: "Множення міри на функцію", en: "Multiplying a measure by a function (densities)", src: ["schwartz-1:4.5"], status: todo}
       - {n: 6, slug: image-measure, uk: "Образ міри при відображенні", en: "Image (push-forward) of a measure", src: ["schwartz-1:4.6"], status: todo}

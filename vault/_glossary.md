@@ -13,6 +13,7 @@ tags: [moc, generated]
 |---|---|---|---|---|
 | [[Isomorphism\|Ізоморфізм]] | *Isomorphism* | Изоморфизм | Isomorphisme | def |
 | [[Injection surjection bijection\|Ін'єкція, сюр'єкція, бієкція]] | *Injection surjection bijection* | Инъекция, сюръекция, биекция | Injection, surjection, bijection | def |
+| [[Lebesgue integral\|Інтеграл Лебега]] | *Lebesgue integral* | Интеграл Лебега | Intégrale de Lebesgue | def |
 | [[Riemann integral\|Інтеграл Рімана]] | *Riemann integral* | Интеграл Римана | Intégrale de Riemann | def |
 | [[Abelian group\|Абелева група]] | *Abelian group* | Абелева группа | Groupe abélien | def |
 | [[Algebraic operation\|Алгебраїчна операція]] | *Algebraic operation* | Алгебраическая операция | Loi de composition interne | def |

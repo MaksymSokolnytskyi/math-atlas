@@ -8904,6 +8904,48 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.03-l1-vs-sup": {
+    "file": "an.04.03-l1-vs-sup.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9588338f29e866f6",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-lemma2-ramps": {
+    "file": "an.04.03-lemma2-ramps.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "03a4d06edc9d8628",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-markov": {
+    "file": "an.04.03-markov.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5d61c619aa582f9b",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.03-outer-inner": {
     "file": "an.04.03-outer-inner.svg",
     "node": "an.04.03",
@@ -8932,6 +8974,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.03-riemann-vs-lebesgue": {
+    "file": "an.04.03-riemann-vs-lebesgue.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f822b13e6c74a76b",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.03-sandwich": {
     "file": "an.04.03-sandwich.svg",
     "node": "an.04.03",
@@ -8953,6 +9009,20 @@
     "seed": 0,
     "hash": "85458485c0db01c6",
     "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-sinc": {
+    "file": "an.04.03-sinc.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5ea99130cfb9c04e",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
@@ -9030,6 +9100,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.03-task-clipping": {
+    "file": "an.04.03-task-clipping.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "48809c5c7fced31d",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.03-task-filtration": {
     "file": "an.04.03-task-filtration.svg",
     "node": "an.04.03",
@@ -9037,6 +9121,34 @@
     "seed": 0,
     "hash": "69f5ff0ac43cce85",
     "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-task-layer-cake": {
+    "file": "an.04.03-task-layer-cake.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4e7c6f6975208e66",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-task-markov-outliers": {
+    "file": "an.04.03-task-markov-outliers.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "255db6400c5d7e50",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
@@ -9086,6 +9198,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.03-thm30-cover": {
+    "file": "an.04.03-thm30-cover.webp",
+    "node": "an.04.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "15ab595a74ebf22c",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.03-thomae-dirichlet": {
     "file": "an.04.03-thomae-dirichlet.svg",
     "node": "an.04.03",
@@ -9093,6 +9219,20 @@
     "seed": 0,
     "hash": "196ab6c423680e29",
     "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-truncation": {
+    "file": "an.04.03-truncation.webp",
+    "node": "an.04.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9e3b994b3cadda8c",
+    "source": "src/mathkit/figures/analysis/an_04_lebesgue_integral.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
