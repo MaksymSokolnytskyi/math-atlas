@@ -3639,6 +3639,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.05.03-annihilator-3d": {
+    "file": "al.05.03-annihilator-3d.webp",
+    "node": "al.05.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c8125e37873dbc24",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.03-covariance": {
+    "file": "al.05.03-covariance.webp",
+    "node": "al.05.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4ede170d12a9dc6f",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.03-covector": {
+    "file": "al.05.03-covector.svg",
+    "node": "al.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d87fa51147ebef11",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.03-dual-basis": {
+    "file": "al.05.03-dual-basis.svg",
+    "node": "al.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "dbb146bc893746db",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.03-lagrange": {
+    "file": "al.05.03-lagrange.svg",
+    "node": "al.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f27201c8d0b693c7",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.03-task-change-basis": {
+    "file": "al.05.03-task-change-basis.svg",
+    "node": "al.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cd88fac959c2d07a",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.03-task-quadrature": {
+    "file": "al.05.03-task-quadrature.svg",
+    "node": "al.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d657df5e7e15b93b",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.03-task-stencil": {
+    "file": "al.05.03-task-stencil.svg",
+    "node": "al.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "dab97e438b6f457a",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.03-taylor": {
+    "file": "al.05.03-taylor.svg",
+    "node": "al.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "af24225c49bfc6d6",
+    "source": "src/mathkit/figures/algebra/al_05_dual.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
@@ -9548,6 +9674,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.04-mean-convex": {
+    "file": "an.04.04-mean-convex.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a9b75f466ae9aa6f",
+    "source": "src/mathkit/figures/analysis/an_04_semicontinuous.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.04-monotone": {
     "file": "an.04.04-monotone.svg",
     "node": "an.04.04",
@@ -9590,6 +9730,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.04-task-arc-mean": {
+    "file": "an.04.04-task-arc-mean.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "455a6a4ca5a7f909",
+    "source": "src/mathkit/figures/analysis/an_04_semicontinuous.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.04-task-gauss-fourier": {
     "file": "an.04.04-task-gauss-fourier.svg",
     "node": "an.04.04",
@@ -9604,6 +9758,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.04-task-portmanteau": {
+    "file": "an.04.04-task-portmanteau.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "64994315873a4b2f",
+    "source": "src/mathkit/figures/analysis/an_04_semicontinuous.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.04-task-threshold": {
     "file": "an.04.04-task-threshold.svg",
     "node": "an.04.04",
@@ -9611,6 +9779,62 @@
     "seed": 0,
     "hash": "14de520418578830",
     "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-thm39-2": {
+    "file": "an.04.04-thm39-2.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1276a403c2a8d6d3",
+    "source": "src/mathkit/figures/analysis/an_04_semicontinuous.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-thm39-3": {
+    "file": "an.04.04-thm39-3.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d65b86edc106cad0",
+    "source": "src/mathkit/figures/analysis/an_04_semicontinuous.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-thm39-4": {
+    "file": "an.04.04-thm39-4.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "04448676c1823bc1",
+    "source": "src/mathkit/figures/analysis/an_04_semicontinuous.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-thm39-truncation": {
+    "file": "an.04.04-thm39-truncation.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "12049aa318472e3a",
+    "source": "src/mathkit/figures/analysis/an_04_semicontinuous.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",

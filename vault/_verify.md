@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 306 з 306 пунктів.**
+**Відкрито 313 з 313 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -49,7 +49,7 @@ tags: [moc, generated]
 | [[an.04.01 Riemann integral on the line#Перевірка\|§04.01]] | чернетка | 3 / 3 | с. 425, 426, 436, 437, 438 |
 | [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | чернетка | 13 / 13 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489 |
 | [[an.04.03 Extension of a positive measure. Lebesgue theory#Перевірка\|§04.03]] | чернетка | 10 / 10 | с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533 |
-| [[an.04.04 Lebesgue convergence theorem. The space L1#Перевірка\|§04.04]] | читаю | 4 / 4 | с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551 |
+| [[an.04.04 Lebesgue convergence theorem. The space L1#Перевірка\|§04.04]] | читаю | 7 / 7 | с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -81,6 +81,7 @@ tags: [moc, generated]
 | [[al.04.06 Homomorphisms#Перевірка\|§04.06]] | чернетка | 4 / 4 | с. 183, 184, 185, 186, 187, 188, 189, 190, 191 |
 | [[al.05.01 Subspaces#Перевірка\|§05.01]] | чернетка | 4 / 4 | с. 192, 193, 194, 195, 196, 197 |
 | [[al.05.02 Linear maps#Перевірка\|§05.02]] | чернетка | 3 / 3 | с. 197, 198, 199, 200, 201, 202, 203, 204, 205 |
+| [[al.05.03 The dual space#Перевірка\|§05.03]] | чернетка | 4 / 4 | с. 205, 206, 207, 208, 209 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -454,12 +455,15 @@ tags: [moc, generated]
 
 ## §04.04 Теорема Лебега про збіжність. Простір L¹
 
-Сторінки скану: с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551 · `uv run mathkit review an.04.04 --render`
+Сторінки скану: с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561 · `uv run mathkit review an.04.04 --render`
 
 - ☐ Звірка: [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p534-egorov|с. 534–536]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p536-lusin|с. 536–538]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p538-lebesgue|с. 538–542]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p542-fatou|с. 542–547]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p547-series|с. 547–551]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-terms|термінологія]].
 - ☐ Доведення: [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-33|теорема 33]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-lusin|Лузін]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-34|теорема 34]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-35|теорема 35]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-lemma-36|лема]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-36|теорема 36]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-cor-36|наслідки 0–2]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-cor-36-series|наслідки 3–4]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-37|теорема 37]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-38|теорема 38]].
 - ☐ Прогалини: [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-lusin-def|остаточне означення вимірності]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-thm34|м. в. у теоремі 34]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-families|сім'ї]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-fatou-name|назва «Фату»]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-thm37|«=» в (IV, 4; 34)]].
 - ☐ Наші доповнення: контрприклади в таблиці (зокрема телескопічний ряд), вправи 1–5, задачі 1–5, застосування.
+- ☐ Частина 2 — звірка: [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p551-thm39|с. 551–555]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p555-lsc|с. 555–561]].
+- ☐ Частина 2 — доведення: [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-39|теорема 39]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-cor-39-4|наслідок 4]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-lsc-borel|борелівість н. н. знизу]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-39-2|теорема 39₂]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-39-3|теорема 39₃]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-39-4|теорема 39₄]].
+- ☐ Частина 2 — прогалини: [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-39-2|умова $\varphi_k\le1$]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-sigma-compact|простори, не зліченні на нескінченності]]; вправа 8(в) — доведення без замкненості в $\mathbb R^n$.
 
 ## §01.01 Вступ
 
@@ -725,3 +729,12 @@ tags: [moc, generated]
 - ☐ Звірка: [[al.05.02 Linear maps#^verify-p197-matrix|с. 197–200]], [[al.05.02 Linear maps#^verify-p200-thm12|с. 200–202]], [[al.05.02 Linear maps#^verify-p202-ops|с. 202–205]], [[al.05.02 Linear maps#^verify-terms|термінологія]].
 - ☐ Доведення: [[al.05.02 Linear maps#^proof-basis|задання базисом]], [[al.05.02 Linear maps#^proof-matrix|формула (2)]], [[al.05.02 Linear maps#^proof-1|теорема 1]], [[al.05.02 Linear maps#^proof-2|теорема 2]], [[al.05.02 Linear maps#^proof-ex-8|рис. 5]], [[al.05.02 Linear maps#^proof-operations|операції]], [[al.05.02 Linear maps#^proof-inverse|обернене]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 2–3, задачі 2–5, застосування.
+
+## §05.03 Спряжений простір
+
+Сторінки скану: с. 205, 206, 207, 208, 209 · `uv run mathkit review al.05.03 --render`
+
+- ☐ Звірка: [[al.05.03 The dual space#^verify-p205-dual|с. 205–208]], [[al.05.03 The dual space#^verify-p208-annihilator|с. 208–209]], [[al.05.03 The dual space#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.05.03 The dual space#^proof-coefficients|формула (5)]], [[al.05.03 The dual space#^proof-dual-basis|спряжений базис]], [[al.05.03 The dual space#^proof-1|теорема 1]], [[al.05.03 The dual space#^proof-cor-1|наслідок]], [[al.05.03 The dual space#^proof-2|теорема 2]], [[al.05.03 The dual space#^proof-3|теорема 3]], [[al.05.03 The dual space#^proof-4|теорема 4]].
+- ☐ Прогалина: [[al.05.03 The dual space#^gap-natural|«природний» ізоморфізм]].
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 2 (обидва випадки поля), 4 (спряжене відображення і $\operatorname{rk}A=\operatorname{rk}A^\top$), задачі 1–3, застосування.
