@@ -3,7 +3,7 @@ type: thm
 uk: "Розклад Гана"
 ru: "Разложение Хана"
 fr: "Décomposition de Hahn"
-nodes: [an.04.04]
+nodes: [an.04.04, an.04.05]
 aliases: [Розклад Гана, розклад Жордана, диз'юнктні міри, взаємно сингулярні міри, вполне додатна множина]
 ---
 
@@ -22,6 +22,7 @@ aliases: [Розклад Гана, розклад Жордана, диз'юнк�
 ## Де зустрічається
 
 - Шварц, [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-50-5|§04.04, частина 5]] (с. 584–590): [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-50-4|теорема 50₄]], [[an.04.04 Lebesgue convergence theorem. The space L1#^cor-disjoint|диз'юнктні міри]].
+- Головне застосування — побудова щільності в [[an.04.05 Multiplying a measure by a function (densities)#^proof-52-a|теоремі Лебега — Нікодима]]: множини Гана мір $\nu-\frac k{2^n}\mu$ дають сходинки $p_n\uparrow d\nu/d\mu$.
 - Передумова — розклад на рівні $\mathscr C(X)$: [[an.04.02 Radon measures on a locally compact space#^thm-lattice-measures|теорема 18]].
 - mathlib: `SignedMeasure.exists_isCompl_positive_negative`, `toJordanDecomposition`, `Measure.MutuallySingular` (`⟂ₘ`).
 
@@ -31,4 +32,4 @@ $\mu^+(K)=\sup_{A\subset K}\mu(A)$ досягається «в границі»:
 
 ## Пов'язане
 
-- [[Radon measure]] · [[Lebesgue integral]] · [[Supremum and infimum]]
+- [[Radon measure]] · [[Lebesgue integral]] · [[Supremum and infimum]] · [[Radon-Nikodym theorem]]

@@ -3,7 +3,7 @@ type: def
 uk: "Міра Радона"
 ru: "Мера Радона"
 fr: "Mesure de Radon"
-nodes: [an.04.02, an.04.04]
+nodes: [an.04.02, an.04.04, an.04.05]
 aliases: [Міра Радона, міра Радона, міра Дірака, атомарна міра]
 ---
 
@@ -29,4 +29,4 @@ aliases: [Міра Радона, міра Радона, міра Дірака, �
 
 ## Пов'язане
 
-- [[Banach space]] · [[Bounded linear operator]] · [[Hahn decomposition]]
+- [[Banach space]] · [[Bounded linear operator]] · [[Hahn decomposition]] · [[Radon-Nikodym theorem]]

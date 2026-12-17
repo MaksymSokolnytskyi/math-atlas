@@ -35,6 +35,7 @@ import MathAtlas.Analysis.Ch04.RiemannIntegral
 import MathAtlas.Analysis.Ch04.RadonMeasures
 import MathAtlas.Analysis.Ch04.LebesgueExtension
 import MathAtlas.Analysis.Ch04.LebesgueConvergence
+import MathAtlas.Analysis.Ch04.Densities
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields
