@@ -3,7 +3,7 @@ type: def
 uk: "Лінійний оператор"
 ru: "Линейный оператор"
 fr: "Opérateur linéaire (endomorphisme)"
-nodes: [al.06.01, al.06.02, al.06.03, al.06.04]
+nodes: [al.06.01, al.06.02, al.06.03, al.06.04, al.06.05]
 aliases: [Лінійний оператор, лінійне перетворення, матриця оператора, інваріантний підпростір, подібні матриці, ендоморфізм]
 ---
 
@@ -26,6 +26,7 @@ aliases: [Лінійний оператор, лінійне перетворен
 - Вінберг, [[al.06.02 Eigenvectors#^def-eigen|§06.02]]: [[Eigenvector|власні вектори]], характеристичний многочлен, діагоналізовність.
 - Вінберг, [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types|§06.03]]: спряжений оператор, симетричні, кососиметричні, ортогональні; канонічні вигляди ([[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-2|теореми 2–3]]), [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-4|полярний розклад]].
 - Вінберг, [[al.06.04 Jordan normal form#^thm-3|§06.04]]: кореневий розклад, нільпотентні оператори й циклічні підпростори, [[Jordan normal form|жорданова форма]].
+- Вінберг, [[al.06.05 Functions of a linear operator#^thm-3|§06.05]]: многочлени й аналітичні функції від оператора, [[Minimal polynomial|мінімальний многочлен]], [[Matrix exponential|експонента]].
 - Відображення між різними просторами: [[al.05.02 Linear maps#^def-matrix|§05.02]].
 - Неперервні оператори в нормованих просторах (Шварц): [[Bounded linear operator]].
 

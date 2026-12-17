@@ -3,7 +3,7 @@ type: thm
 uk: "Еквівалентні норми"
 ru: "Эквивалентные нормы"
 fr: "Normes équivalentes"
-nodes: [an.02.04, an.02.15]
+nodes: [an.02.04, an.02.15, al.06.05]
 aliases: [Еквівалентні норми, еквівалентні метрики, еквівалентність норм]
 ---
 
@@ -22,6 +22,7 @@ aliases: [Еквівалентні норми, еквівалентні метр
 ## Де зустрічається
 
 - Шварц, [[an.02.04 Metric spaces and topological spaces#^thm-norm-equivalence|теорема 12]], [[an.02.04 Metric spaces and topological spaces#^thm-finite-dim|теорема 13]].
+- Вінберг, [[al.06.05 Functions of a linear operator#^prop-2|§06.05, пропозиція 2]]: доведення через компактність «одиничної сфери» $\|x\|_1=1$; [[al.06.05 Functions of a linear operator#^prop-5|норма оператора]].
 
 ## Пов'язане
 

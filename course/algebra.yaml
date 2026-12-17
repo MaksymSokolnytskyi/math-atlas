@@ -91,7 +91,7 @@ chapters:
       - {n: 2, slug: eigenvectors, uk: "Власні вектори", en: "Eigenvectors", src: ["vinberg:6.2"], status: drafted}
       - {n: 3, slug: operators-euclidean, uk: "Лінійні оператори й білінійні функції в евклідовому просторі", en: "Linear operators and bilinear functions in Euclidean space", src: ["vinberg:6.3"], status: drafted}
       - {n: 4, slug: jordan-form, uk: "Жорданова форма", en: "Jordan normal form", src: ["vinberg:6.4"], status: drafted}
-      - {n: 5, slug: operator-functions, uk: "Функції від лінійного оператора", en: "Functions of a linear operator", src: ["vinberg:6.5"], status: todo}
+      - {n: 5, slug: operator-functions, uk: "Функції від лінійного оператора", en: "Functions of a linear operator", src: ["vinberg:6.5"], status: drafted}
 
   - n: 7
     slug: affine-projective

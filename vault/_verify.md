@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 360 з 360 пунктів.**
+**Відкрито 365 з 365 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -52,7 +52,7 @@ tags: [moc, generated]
 | [[an.04.04 Lebesgue convergence theorem. The space L1#Перевірка\|§04.04]] | чернетка | 16 / 16 | с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590 |
 | [[an.04.05 Multiplying a measure by a function (densities)#Перевірка\|§04.05]] | чернетка | 5 / 5 | с. 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617 |
 | [[an.04.06 Image (push-forward) of a measure#Перевірка\|§04.06]] | чернетка | 4 / 4 | с. 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630 |
-| [[an.04.07 Narrow convergence of Radon measures#Перевірка\|§04.07]] | читаю | 4 / 4 | с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645 |
+| [[an.04.07 Narrow convergence of Radon measures#Перевірка\|§04.07]] | чернетка | 5 / 5 | с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -92,6 +92,7 @@ tags: [moc, generated]
 | [[al.06.02 Eigenvectors#Перевірка\|§06.02]] | чернетка | 3 / 3 | с. 240, 241, 242, 243, 244, 245, 246 |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#Перевірка\|§06.03]] | чернетка | 4 / 4 | с. 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258 |
 | [[al.06.04 Jordan normal form#Перевірка\|§06.04]] | чернетка | 4 / 4 | с. 258, 259, 260, 261, 262, 263, 264, 265 |
+| [[al.06.05 Functions of a linear operator#Перевірка\|§06.05]] | чернетка | 4 / 4 | с. 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -505,12 +506,13 @@ tags: [moc, generated]
 
 ## §04.07 Широка збіжність мір Радона
 
-Сторінки скану: с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645 · `uv run mathkit review an.04.07 --render`
+Сторінки скану: с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657 · `uv run mathkit review an.04.07 --render`
 
-- ☐ Звірка: [[an.04.07 Narrow convergence of Radon measures#^verify-p630-narrow|с. 630–645]], [[an.04.07 Narrow convergence of Radon measures#^verify-terms|термінологія]].
-- ☐ Доведення: [[an.04.07 Narrow convergence of Radon measures#^proof-ex-densities|густини]], [[an.04.07 Narrow convergence of Radon measures#^proof-ex-1-4|приклади 1°–4°]], [[an.04.07 Narrow convergence of Radon measures#^proof-62|теорема 62]], [[an.04.07 Narrow convergence of Radon measures#^proof-63|теорема 63]], [[an.04.07 Narrow convergence of Radon measures#^proof-cor-62-63|наслідки 1–3]], [[an.04.07 Narrow convergence of Radon measures#^proof-baire|лема Бера]], [[an.04.07 Narrow convergence of Radon measures#^proof-65|теорема 65]], [[an.04.07 Narrow convergence of Radon measures#^proof-cor-65|наслідки 1–2]].
-- ☐ Прогалина: [[an.04.07 Narrow convergence of Radon measures#^gap-ex-3|норма в прикладі 3°]].
-- ☐ Наші доповнення: вправа 1 (теорема 64), таблиця контрприкладів, задачі 1–4.
+- ☐ Звірка: [[an.04.07 Narrow convergence of Radon measures#^verify-p630-narrow|с. 630–645]], [[an.04.07 Narrow convergence of Radon measures#^verify-p645-narrow|с. 645–657]], [[an.04.07 Narrow convergence of Radon measures#^verify-terms|термінологія]].
+- ☐ Доведення (частина 1): [[an.04.07 Narrow convergence of Radon measures#^proof-ex-densities|густини]], [[an.04.07 Narrow convergence of Radon measures#^proof-ex-1-4|приклади 1°–4°]], [[an.04.07 Narrow convergence of Radon measures#^proof-62|теорема 62]], [[an.04.07 Narrow convergence of Radon measures#^proof-63|теорема 63]], [[an.04.07 Narrow convergence of Radon measures#^proof-cor-62-63|наслідки 1–3]], [[an.04.07 Narrow convergence of Radon measures#^proof-baire|лема Бера]], [[an.04.07 Narrow convergence of Radon measures#^proof-65|теорема 65]], [[an.04.07 Narrow convergence of Radon measures#^proof-cor-65|наслідки 1–2]].
+- ☐ Доведення (частина 2): [[an.04.07 Narrow convergence of Radon measures#^proof-66|теорема 66]], [[an.04.07 Narrow convergence of Radon measures#^proof-67|теорема 67]], [[an.04.07 Narrow convergence of Radon measures#^proof-ex-dirac|приклади 1, 2]], [[an.04.07 Narrow convergence of Radon measures#^proof-68|теорема 68]], [[an.04.07 Narrow convergence of Radon measures#^proof-69|теорема 69]], [[an.04.07 Narrow convergence of Radon measures#^proof-71|теорема 71]], [[an.04.07 Narrow convergence of Radon measures#^proof-72|теорема 72]].
+- ☐ Прогалини: [[an.04.07 Narrow convergence of Radon measures#^gap-ex-3|норма в прикладі 3°]], [[an.04.07 Narrow convergence of Radon measures#^gap-norm-dirac|‖μₖ − δ‖_K → 2]].
+- ☐ Наші доповнення: вправи 1 (теорема 64), 5–7, таблиця контрприкладів, задачі 1–7.
 
 ## §01.01 Вступ
 
@@ -845,3 +847,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.06.04 Jordan normal form#^proof-problem-1|задача 1]], [[al.06.04 Jordan normal form#^proof-prop-1|пропозиція 1]], [[al.06.04 Jordan normal form#^proof-prop-2|пропозиція 2]], [[al.06.04 Jordan normal form#^proof-prop-3|пропозиція 3]], [[al.06.04 Jordan normal form#^proof-prop-4|пропозиція 4]], [[al.06.04 Jordan normal form#^proof-2|теорема 2]], [[al.06.04 Jordan normal form#^proof-3|теорема 3]], [[al.06.04 Jordan normal form#^proof-problems-2-3|задачі 2–3]].
 - ☐ Прогалина: [[al.06.04 Jordan normal form#^gap-uniqueness|однозначність форми]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 4–7, застосування, алгоритм `jordan_chains`.
+
+## §06.05 Функції від лінійного оператора
+
+Сторінки скану: с. 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276 · `uv run mathkit review al.06.05 --render`
+
+- ☐ Звірка: [[al.06.05 Functions of a linear operator#^verify-p265-minpoly|с. 265–270]], [[al.06.05 Functions of a linear operator#^verify-p270-norms|с. 270–273]], [[al.06.05 Functions of a linear operator#^verify-p273-exp|с. 273–276]], [[al.06.05 Functions of a linear operator#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.06.05 Functions of a linear operator#^proof-lemma-1|лема 1]], [[al.06.05 Functions of a linear operator#^proof-1|теорема 1 і наслідки]], [[al.06.05 Functions of a linear operator#^proof-prop-1|пропозиція 1]], [[al.06.05 Functions of a linear operator#^proof-prop-2|пропозиція 2]], [[al.06.05 Functions of a linear operator#^proof-prop-5|пропозиція 5]], [[al.06.05 Functions of a linear operator#^proof-2|теорема 2]], [[al.06.05 Functions of a linear operator#^proof-3|теорема 3]], [[al.06.05 Functions of a linear operator#^proof-5|теорема 5]].
+- ☐ Прогалина: [[al.06.05 Functions of a linear operator#^gap-cayley-hamilton|Гамільтон — Келі без розкладу]].
+- ☐ Наші доповнення: таблиця контрприкладів, спектральний радіус, БКГ-оцінка, вправи 1–4, задачі 5–8.

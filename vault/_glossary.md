@@ -36,6 +36,7 @@ tags: [moc, generated]
 | [[Group action\|Дія групи]] | *Group action* | Действие группы | Action de groupe | def |
 | [[Euclidean space\|Евклідів простір]] | *Euclidean space* | Евклидово пространство | Espace euclidien | def |
 | [[Equivalent norms\|Еквівалентні норми]] | *Equivalent norms* | Эквивалентные нормы | Normes équivalentes | thm |
+| [[Matrix exponential\|Експонента оператора (матриці)]] | *Matrix exponential* | Экспонента оператора | Exponentielle de matrice | def |
 | [[Hermitian space\|Ермітів простір]] | *Hermitian space* | Эрмитово пространство | Espace hermitien | def |
 | [[Jordan normal form\|Жорданова нормальна форма]] | *Jordan normal form* | Жорданова форма | Forme normale de Jordan | thm |
 | [[De Morgan laws\|Закони де Моргана]] | *De Morgan laws* | Законы де Моргана | Lois de De Morgan | thm |
@@ -53,6 +54,7 @@ tags: [moc, generated]
 | [[Metric space\|Метричний простір]] | *Metric space* | Метрическое пространство | Espace métrique | def |
 | [[Power set\|Множина всіх частин]] | *Power set* | Множество всех частей | Ensemble des parties | def |
 | [[Lagrange multipliers\|Множники Лагранжа]] | *Lagrange multipliers* | Множители Лагранжа | Multiplicateurs de Lagrange | thm |
+| [[Minimal polynomial\|Мінімальний многочлен]] | *Minimal polynomial* | Минимальный многочлен | Polynôme minimal | def |
 | [[Radon measure\|Міра Радона]] | *Radon measure* | Мера Радона | Mesure de Radon | def |
 | [[Continuous map\|Неперервне відображення]] | *Continuous map* | Непрерывное отображение | Application continue | def |
 | [[Cauchy-Schwarz inequality\|Нерівність Коші — Буняковського — Шварца]] | *Cauchy-Schwarz inequality* | Неравенство Коши — Буняковского — Шварца | Inégalité de Cauchy–Schwarz | thm |

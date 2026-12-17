@@ -4493,6 +4493,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.06.05-exp-orbits": {
+    "file": "al.06.05-exp-orbits.webp",
+    "node": "al.06.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cca12038d1d1e5eb",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.05-exp-series": {
+    "file": "al.06.05-exp-series.svg",
+    "node": "al.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c7a2d6346570c240",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.05-infinite-dim": {
+    "file": "al.06.05-infinite-dim.svg",
+    "node": "al.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "56ac3ba9715e7f7d",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.05-interpolation": {
+    "file": "al.06.05-interpolation.svg",
+    "node": "al.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8504bfb8413fbb31",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.05-noncommuting": {
+    "file": "al.06.05-noncommuting.svg",
+    "node": "al.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cd3865e0b364a740",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.05-norms": {
+    "file": "al.06.05-norms.svg",
+    "node": "al.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7d594602ab47bbbc",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.05-phase-portraits": {
+    "file": "al.06.05-phase-portraits.svg",
+    "node": "al.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a113e96eb0e40ba7",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.05-task-example9": {
+    "file": "al.06.05-task-example9.svg",
+    "node": "al.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "04c7a07b7d0055dc",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.05-task-neumann": {
+    "file": "al.06.05-task-neumann.svg",
+    "node": "al.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7008670dc3c5c815",
+    "source": "src/mathkit/figures/algebra/al_06_operator_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
@@ -11219,7 +11345,7 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "d83ed3e4bf980c05",
+    "hash": "2b1b2e343673e045",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11233,7 +11359,7 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "cc5d3aea23e37f06",
+    "hash": "e0561a0b3bdad8c2",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11247,7 +11373,35 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "860a2e71886588a3",
+    "hash": "58c62f77172a83c0",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-char-functions": {
+    "file": "an.04.07-char-functions.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "94eeef4dbe1fb1ce",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-delta-kernels": {
+    "file": "an.04.07-delta-kernels.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d69784e682458634",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11261,7 +11415,35 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "4e5f9ebebf9f1d22",
+    "hash": "9c4790059301877e",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-escaping-mass": {
+    "file": "an.04.07-escaping-mass.webp",
+    "node": "an.04.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "20189e1ace871e94",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-landau": {
+    "file": "an.04.07-landau.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "05b105ef0a856582",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11275,7 +11457,21 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "ab5028b0be897e85",
+    "hash": "314d372a705eeb22",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-partial-maps": {
+    "file": "an.04.07-partial-maps.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "36547a86205f3d86",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11289,7 +11485,7 @@
     "node": "an.04.07",
     "kind": "webp",
     "seed": 0,
-    "hash": "9f3e566e3e0e0737",
+    "hash": "2ac20053eb3e3c58",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11303,7 +11499,21 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "7b599222ebe25ca9",
+    "hash": "b770ea7a15146a5d",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-task-landau-weierstrass": {
+    "file": "an.04.07-task-landau-weierstrass.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2b15333c6d59e7bd",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11317,7 +11527,21 @@
     "node": "an.04.07",
     "kind": "webp",
     "seed": 0,
-    "hash": "9821cca057e094dc",
+    "hash": "973204fa22ee3a06",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-task-poisson": {
+    "file": "an.04.07-task-poisson.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "43753d4a9b4f6db0",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11331,7 +11555,35 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "8eb09656f2048ba3",
+    "hash": "b08a9d6610605f0d",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-thm67-terms": {
+    "file": "an.04.07-thm67-terms.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5301f45014e9e8e0",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-thm71-cutoff": {
+    "file": "an.04.07-thm71-cutoff.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3766fe15f5e53250",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11345,7 +11597,7 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "6c3158e112663860",
+    "hash": "fcaf0b0374dd6797",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
@@ -11359,7 +11611,7 @@
     "node": "an.04.07",
     "kind": "svg",
     "seed": 0,
-    "hash": "1a57884045266667",
+    "hash": "fbdbf934467da756",
     "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
     "versions": {
       "python": "3.12.12",
