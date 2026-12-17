@@ -65,3 +65,4 @@ import MathAtlas.Algebra.Ch04.Generators
 import MathAtlas.Algebra.Ch04.Cosets
 import MathAtlas.Algebra.Ch04.Homomorphisms
 import MathAtlas.Algebra.Ch05.Subspaces
+import MathAtlas.Algebra.Ch05.LinearMaps

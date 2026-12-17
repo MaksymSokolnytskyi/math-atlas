@@ -3513,6 +3513,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.05.02-derivative": {
+    "file": "al.05.02-derivative.svg",
+    "node": "al.05.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1682aa1ab358ffdd",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.02-kernel-fibers-3d": {
+    "file": "al.05.02-kernel-fibers-3d.webp",
+    "node": "al.05.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b9866f43684a55a9",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.02-linearity": {
+    "file": "al.05.02-linearity.svg",
+    "node": "al.05.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "db4bd89f0545052f",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.02-matrix-columns": {
+    "file": "al.05.02-matrix-columns.svg",
+    "node": "al.05.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0aa33c206c9d16bc",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.02-rotation-composition": {
+    "file": "al.05.02-rotation-composition.svg",
+    "node": "al.05.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7601ab6cf157d3bc",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.02-task-bottleneck": {
+    "file": "al.05.02-task-bottleneck.svg",
+    "node": "al.05.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e4c2a393949f91fc",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.02-task-exp-trig": {
+    "file": "al.05.02-task-exp-trig.svg",
+    "node": "al.05.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "093673735f0627ea",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.02-task-incidence": {
+    "file": "al.05.02-task-incidence.svg",
+    "node": "al.05.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7ba3c1f92ac67a55",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.02-tetrahedron": {
+    "file": "al.05.02-tetrahedron.webp",
+    "node": "al.05.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "737db371e489560c",
+    "source": "src/mathkit/figures/algebra/al_05_linear_maps.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
