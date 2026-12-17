@@ -622,9 +622,10 @@ def cardano(p, q) -> list[complex]:
     import cmath
 
     disc = complex(p**3 / 27 + q**2 / 4)
-    u3 = -q / 2 + cmath.sqrt(disc)
-    if abs(u3) < 1e-300:
-        u3 = -q / 2 - cmath.sqrt(disc)
+    # u³ і v³ — обидва корені резольвенти, вибір рівноправний; беремо більший за модулем,
+    # щоб уникнути скорочення −q/2 + √D ≈ 0 при малому p (як у стійкій формулі квадратного)
+    s = cmath.sqrt(disc)
+    u3 = -q / 2 + s if abs(-q / 2 + s) >= abs(-q / 2 - s) else -q / 2 - s
     w = cmath.exp(2j * cmath.pi / 3)
     u = u3 ** (1 / 3) if u3 != 0 else 0
     out = []
