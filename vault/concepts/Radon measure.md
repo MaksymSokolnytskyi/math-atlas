@@ -3,7 +3,7 @@ type: def
 uk: "Міра Радона"
 ru: "Мера Радона"
 fr: "Mesure de Radon"
-nodes: [an.04.02, an.04.04, an.04.05, an.04.06, an.04.07]
+nodes: [an.04.02, an.04.04, an.04.05, an.04.06, an.04.07, an.04.09]
 aliases: [Міра Радона, міра Радона, міра Дірака, атомарна міра]
 ---
 
@@ -28,7 +28,8 @@ aliases: [Міра Радона, міра Радона, міра Дірака, �
 - Шварц, [[an.04.04 Lebesgue convergence theorem. The space L1#^def-borel-ext|§04.04, частина 5]]: борелівське продовження, [[Hahn decomposition|розклад Гана]].
 - Шварц, [[an.04.06 Image (push-forward) of a measure#^def-image|§04.06]]: [[Pushforward measure|образ міри]] $H\mu(\varphi)=\mu(\varphi\circ H)$, $H\delta_{(a)}=\delta_{(H(a))}$.
 - Шварц, [[an.04.07 Narrow convergence of Radon measures#^def-narrow|§04.07]]: [[Vague convergence of measures|широка збіжність]] мір, інтеграл Рімана відносно міри, Банах — Штейнгауз для мір.
+- Шварц, [[an.04.09 Radon measures on the real line#^def-indefinite|§04.09]]: міра на прямій ↔ невизначений інтеграл (з точністю до сталої); атоми — стрибки; [[Bounded variation|обмежена варіація]] і похідна міра $dM$.
 
 ## Пов'язане
 
-- [[Pushforward measure]] · [[Banach space]] · [[Bounded linear operator]] · [[Hahn decomposition]] · [[Radon-Nikodym theorem]] · [[Vague convergence of measures]]
+- [[Pushforward measure]] · [[Banach space]] · [[Bounded linear operator]] · [[Hahn decomposition]] · [[Radon-Nikodym theorem]] · [[Vague convergence of measures]] · [[Bounded variation]]

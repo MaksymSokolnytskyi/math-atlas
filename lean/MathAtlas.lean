@@ -39,6 +39,7 @@ import MathAtlas.Analysis.Ch04.Densities
 import MathAtlas.Analysis.Ch04.ImageMeasure
 import MathAtlas.Analysis.Ch04.NarrowConvergence
 import MathAtlas.Analysis.Ch04.ProductMeasures
+import MathAtlas.Analysis.Ch04.MeasuresOnLine
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields

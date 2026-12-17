@@ -12235,5 +12235,173 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.09-arc-length": {
+    "file": "an.04.09-arc-length.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7e40cb91d06230b0",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-cdf": {
+    "file": "an.04.09-cdf.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "14e72a1bf6128a8d",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-derivative-measure": {
+    "file": "an.04.09-derivative-measure.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "89d7d039a7e3a763",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-fine-partitions": {
+    "file": "an.04.09-fine-partitions.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e15bee1822119e6c",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-indefinite": {
+    "file": "an.04.09-indefinite.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9111f6155d8b0b7b",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-jordan": {
+    "file": "an.04.09-jordan.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d556a9ccd9891fab",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-path-length": {
+    "file": "an.04.09-path-length.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "52524a2f12fe31cc",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-task-cos": {
+    "file": "an.04.09-task-cos.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a6c962d1e42b37f1",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-thm87": {
+    "file": "an.04.09-thm87.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8d940bf9cc7d21aa",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-thm88-2": {
+    "file": "an.04.09-thm88-2.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "763375bf9c663375",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-variation": {
+    "file": "an.04.09-variation.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3824de759c2234bc",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.09-zigzag": {
+    "file": "an.04.09-zigzag.svg",
+    "node": "an.04.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "89cc1d2de6604542",
+    "source": "src/mathkit/figures/analysis/an_04_measures_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

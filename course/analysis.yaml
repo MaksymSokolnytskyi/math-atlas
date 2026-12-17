@@ -80,7 +80,7 @@ chapters:
       - {n: 6, slug: image-measure, uk: "Образ міри при відображенні", en: "Image (push-forward) of a measure", src: ["schwartz-1:4.6"], status: drafted}
       - {n: 7, slug: narrow-convergence, uk: "Широка збіжність мір Радона", en: "Narrow convergence of Radon measures", src: ["schwartz-1:4.7"], status: drafted}
       - {n: 8, slug: product-measures, uk: "Тензорний добуток мір. Кратні інтеграли", en: "Product of measures. Multiple integrals", src: ["schwartz-1:4.8"], status: drafted}
-      - {n: 9, slug: measures-on-line, uk: "Особливі властивості мір Радона на прямій", en: "Radon measures on the real line", src: ["schwartz-1:4.9"], status: todo}
+      - {n: 9, slug: measures-on-line, uk: "Особливі властивості мір Радона на прямій", en: "Radon measures on the real line", src: ["schwartz-1:4.9"], status: reading}
       - {n: 10, slug: change-of-variables, uk: "Кратні інтеграли в ℝⁿ. Довжини, площі, об'єми. Заміна змінних", en: "Multiple integrals in ℝⁿ. Lengths, areas, volumes. Change of variables", src: ["schwartz-1:4.10"], status: todo}
       - {n: 11, slug: series-and-parametric-integrals, uk: "Функції, задані рядами або інтегралами", en: "Functions defined by series or integrals", src: ["schwartz-1:4.11"], status: todo}
 

@@ -62,6 +62,7 @@ tags: [moc, generated]
 | [[Cauchy-Schwarz inequality\|Нерівність Коші — Буняковського — Шварца]] | *Cauchy-Schwarz inequality* | Неравенство Коши — Буняковского — Шварца | Inégalité de Cauchy–Schwarz | thm |
 | [[Infinite product\|Нескінченний добуток]] | *Infinite product* | Бесконечное произведение | Produit infini | def |
 | [[Norm\|Норма]] | *Norm* | Норма | Norme | def |
+| [[Bounded variation\|Обмежена варіація]] | *Bounded variation* | Ограниченная вариация | Variation bornée | def |
 | [[Bounded linear operator\|Обмежений лінійний оператор]] | *Bounded linear operator* | Линейное непрерывное отображение | Application linéaire continue | def |
 | [[Pushforward measure\|Образ міри]] | *Pushforward measure* | Образ меры | Mesure image | def |
 | [[Image and preimage\|Образ і прообраз]] | *Image and preimage* | Образ и прообраз | Image et image réciproque | def |

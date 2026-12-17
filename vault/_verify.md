@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 381 з 381 пунктів.**
+**Відкрито 385 з 385 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -54,6 +54,7 @@ tags: [moc, generated]
 | [[an.04.06 Image (push-forward) of a measure#Перевірка\|§04.06]] | чернетка | 4 / 4 | с. 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630 |
 | [[an.04.07 Narrow convergence of Radon measures#Перевірка\|§04.07]] | чернетка | 5 / 5 | с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657 |
 | [[an.04.08 Product of measures. Multiple integrals#Перевірка\|§04.08]] | чернетка | 4 / 4 | с. 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682 |
+| [[an.04.09 Radon measures on the real line#Перевірка\|§04.09]] | читаю | 4 / 4 | с. 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -526,6 +527,15 @@ tags: [moc, generated]
 - ☐ Доведення: [[an.04.08 Product of measures. Multiple integrals#^proof-74|теорема 74]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-74|єдиність]], [[an.04.08 Product of measures. Multiple integrals#^proof-75|теорема 75]], [[an.04.08 Product of measures. Multiple integrals#^proof-76|теорема 76]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-77-1|лема 1]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-77-2|лема 2]], [[an.04.08 Product of measures. Multiple integrals#^proof-77|теорема 77]], [[an.04.08 Product of measures. Multiple integrals#^proof-78|теорема 78]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-78-2|наслідок 2]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-78-4|наслідок 4]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-79|лема с. 674]], [[an.04.08 Product of measures. Multiple integrals#^proof-79|теорема 79]], [[an.04.08 Product of measures. Multiple integrals#^proof-80|теорема 80]], [[an.04.08 Product of measures. Multiple integrals#^proof-80-2|теорема 80₂]].
 - ☐ Прогалини: [[an.04.08 Product of measures. Multiple integrals#^gap-scalar|чому скалярні міри]], [[an.04.08 Product of measures. Multiple integrals#^gap-nonmetric|неметричний випадок]], [[an.04.08 Product of measures. Multiple integrals#^gap-norm-equality|рівність норм]], [[an.04.08 Product of measures. Multiple integrals#^gap-sigma-finite|σ-скінченність]]; «теорема 50₃» у лемі 2 — описка замість 39₃?
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 1–9.
+
+## §04.09 Особливі властивості мір Радона на прямій
+
+Сторінки скану: с. 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706 · `uv run mathkit review an.04.09 --render`
+
+- ☐ Формули й формулювання зі сканів: [[an.04.09 Radon measures on the real line#^verify-p682|с. 682–694]], [[an.04.09 Radon measures on the real line#^verify-p694|с. 694–706]], [[an.04.09 Radon measures on the real line#^verify-87|(IV, 9; 23)]], [[an.04.09 Radon measures on the real line#^verify-88-2|теорема 88₂]], [[an.04.09 Radon measures on the real line#^verify-terms|термінологія]].
+- ☐ Кроки доведень: [[an.04.09 Radon measures on the real line#^proof-82|теорема 82]], [[an.04.09 Radon measures on the real line#^proof-83|теорема 83]], [[an.04.09 Radon measures on the real line#^proof-84|теорема 84]], [[an.04.09 Radon measures on the real line#^proof-lem-1|лема 1]], [[an.04.09 Radon measures on the real line#^proof-lem-2|лема 2]], [[an.04.09 Radon measures on the real line#^proof-84-2|теорема 84₂]], [[an.04.09 Radon measures on the real line#^proof-85|теорема 85]], [[an.04.09 Radon measures on the real line#^proof-86|теорема 86]], [[an.04.09 Radon measures on the real line#^proof-87|теорема 87]], [[an.04.09 Radon measures on the real line#^proof-88|теорема 88]], [[an.04.09 Radon measures on the real line#^proof-cor-88|наслідок с. 701]], [[an.04.09 Radon measures on the real line#^proof-88-2|теорема 88₂]]; обґрунтування мінімальності довжини після [[an.04.09 Radon measures on the real line#^thm-length|властивостей 1°–2°]].
+- ☐ Прогалини: [[an.04.09 Radon measures on the real line#^gap-lem-2|вставка точки в лемі 2]], [[an.04.09 Radon measures on the real line#^gap-88|скінченновимірність у теоремі 88]].
+- ☐ Наші доповнення: розбір випадків теореми 81, таблиця контрприкладів (зокрема $\ell^2$ до теореми 86), вправи 1–4, задачі 1–6.
 
 ## §01.01 Вступ
 
