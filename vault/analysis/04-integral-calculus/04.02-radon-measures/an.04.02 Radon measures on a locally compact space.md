@@ -10,7 +10,7 @@ tags: [section]
 
 *Radon measures on a locally compact space* · 4. Інтегральне числення · [[_progress|прогрес]] · [[_cascade|каскад]] · назад: [[an.04.01 Riemann integral on the line|§04.01]]
 
-Джерело: Шварц, т. 1, с. 439–489. Сторінки: `uv run mathkit section an.04.02 --render`. Параграф довгий (51 с.), тож нотатка пишеться частинами. **Частина 1** (с. 439–452): означення, приклади, норми, локально компактний випадок, фізика, векторні міри. **Частина 2** (с. 452–465): розбиття одиниці та його наслідки (Урисон, нормальність, склеювання продовжень, розкладні функції, Тітце). **Частина 3** (с. 465–476): носій міри, продовження на функції з некомпактним носієм, склеювання мір. **Далі** (с. 476–489): комплексні, дійсні й додатні міри, решітки.
+Джерело: Шварц, т. 1, с. 439–489. Сторінки: `uv run mathkit section an.04.02 --render`. Параграф довгий (51 с.), тож нотатка пишеться частинами. **Частина 1** (с. 439–452): означення, приклади, норми, локально компактний випадок, фізика, векторні міри. **Частина 2** (с. 452–465): розбиття одиниці та його наслідки (Урисон, нормальність, склеювання продовжень, розкладні функції, Тітце). **Частина 3** (с. 465–476): носій міри, продовження на функції з некомпактним носієм, склеювання мір. **Частина 4** (с. 476–489): комплексні, дійсні й додатні міри, решітки, теорема 18 і абсолютна мажоранта.
 
 > [!en] In a nutshell
 > Schwartz does not start from "measure of a set". A **Radon measure** is a *linear form on continuous functions*: $\mu(\varphi)=\int\varphi\,d\mu$.
@@ -21,6 +21,8 @@ tags: [section]
 > - **Partition of unity** (Theorem 11): on a locally compact space countable at infinity, every open cover has a subordinate, locally finite family $\alpha_i\ge0$ with $\sum\alpha_i=1$, of class $C^m$ on manifolds. It is built from *bump functions* $e^{-1/(\eta^2-|x-a|^2)}$ and an *exhaustion* by compact shells. Corollaries: Urysohn functions, normality, gluing of local extensions, density of finite-rank functions, and the Tietze extension theorem.
 > - The **support** of $\mu$ is the complement of the largest open set where $\mu$ vanishes (Theorem 13: vanishing is local). $\mu(\varphi)$ depends only on $\varphi|_{\operatorname{supp}\mu}$ (13₂). Measures with finite support are finite sums of Dirac masses. The support of $\sum c_\nu\delta_{(a_\nu)}$ is the closure of the atoms — it can be a whole interval.
 > - A measure can be applied to $\varphi$ with non-compact support if $\operatorname{supp}\mu\cap\operatorname{supp}\varphi$ is compact (Theorem 16); e.g. the total mass $\mu(1)$. Measures **glue** from local pieces that agree on overlaps (Theorem 17, a sheaf property).
+> - **Real** measures satisfy $\mu=\bar\mu$; every complex measure splits as $\mu_1+i\mu_2$. A **positive** measure has $|\mu(\varphi)|\le\mu(|\varphi|)$, and its norm is a sup over $0\le\varphi\le1$.
+> - **Theorem 18:** real measures form a *Dedekind complete vector lattice*. $\mu^+(\varphi)=\sup_{0\le\psi\le\varphi}\mu(\psi)$ (the Jordan decomposition $\mu=\mu^+-\mu^-$), $|\mu|=\mu^++\mu^-$, $\|\mu\|=\||\mu|\|$. Continuous functions are *not* a complete lattice; their dual is. A measure with values in an infinite-dimensional Banach space may have no absolute majorant (no total variation).
 
 ## Навіщо цей розділ
 
@@ -42,6 +44,11 @@ tags: [section]
 
 6. Носій — доповнення до найбільшої відкритої множини, де $\mu=0$; $\mu(\varphi)$ залежить лише від $\varphi$ на носії. Носій топологічний: у атомарної міри це може бути відрізок.
 7. Розбиття одиниці робить «бути нулем» і «бути рівними» локальними властивостями. Звідси продовження на некомпактні носії і склеювання мір з локальних шматків.
+
+І з частини 4:
+
+8. Дійсні міри впорядковані: $\mu\ge0$ означає $\mu(\varphi)\ge0$ для $\varphi\ge0$. Для додатної міри норму видно на функціях $0\le\varphi\le1$.
+9. Кожна дійсна міра — різниця двох додатних, $\mu=\mu^+-\mu^-$, мінімальним способом (розклад Жордана), і $\|\mu\|=\|\mu^+\|+\|\mu^-\|$. Простір мір — повна решітка, хоча простір неперервних функцій — ні.
 
 ## Розбір
 
@@ -699,6 +706,181 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 
 ^verify-p473-extension
 
+### Комплексні й дійсні міри (с. 476–478)
+
+Досі поле скалярів $\mathbb K$ було «будь-яким з двох». Тепер $\mathbb K=\mathbb C$, $\mathscr C(X)=\mathscr C(X;\mathbb C)$, і серед комплексних мір виділяємо дійсні — аналог дійсних чисел серед комплексних.
+
+> [!def] Дійсна міра; спряжена міра · с. 476–477 · *Real measure; conjugate measure*
+> Комплексна міра $\mu\in\mathscr C'(X)$ **дійсна**, якщо $\mu(\varphi)\in\mathbb R$ для кожної дійсної $\varphi$. **Спряжена міра**:
+> $$\bar\mu(\varphi)=\overline{\mu(\bar\varphi)},\qquad\text{тобто}\qquad\overline{\mu(\varphi)}=\bar\mu(\bar\varphi).\tag{IV, 2; 35}$$
+>
+> *Спирається на:* [[#^def-radon|міра Радона]]
+
+^def-real-measure
+
+> [!thm] Дійсні міри й розклад $\mu=\mu_1+i\mu_2$ · с. 476–478 · *Real and imaginary parts*
+> 1. $\mu$ дійсна ⇔ $\mu(\bar\varphi)=\overline{\mu(\varphi)}$ для всіх комплексних $\varphi$ (34) ⇔ $\mu=\bar\mu$.
+> 2. $\bar\mu$ — міра; $\bar{\bar\mu}=\mu$; $\mu\mapsto\bar\mu$ — напівлінійна бієкція: $\overline{\mu_1+\mu_2}=\bar\mu_1+\bar\mu_2$, $\overline{k\mu}=\bar k\bar\mu$ (37).
+> 3. Кожна $\mu$ єдиним чином записується як $\mu=\mu_1+i\mu_2$ з дійсними $\mu_1$, $\mu_2$: $\mu_1=\frac{\mu+\bar\mu}2$, $\mu_2=\frac{\mu-\bar\mu}{2i}$ (38). При цьому $\bar\mu=\mu_1-i\mu_2$.
+>
+> *Спирається на:* [[#^def-real-measure|означення]]
+
+^thm-real-parts
+
+> [!proof]- Доведення (с. 477–478)
+> 1. **(34).** Пишемо $\varphi=\varphi_1+i\varphi_2$ — єдиним чином, $\varphi_1,\varphi_2$ дійсні, неперервні, з компактним носієм. Якщо $\mu$ дійсна, то $\mu(\varphi)=\mu(\varphi_1)+i\mu(\varphi_2)$ і $\mu(\bar\varphi)=\mu(\varphi_1)-i\mu(\varphi_2)$ — спряжені. — *чому можна: лінійність; $\mu(\varphi_k)\in\mathbb R$.* Навпаки, для дійсної $\varphi$ з (34) $\mu(\varphi)=\overline{\mu(\varphi)}$.
+> 2. **$\bar\mu$ лінійна:** $\bar\mu(k\varphi)=\overline{\mu(\bar k\bar\varphi)}=\overline{\bar k}\,\overline{\mu(\bar\varphi)}=k\bar\mu(\varphi)$ (36). — *чому можна: спряження в (35) стоїть **двічі**. Кожне окремо дає напівлінійне відображення: $\varphi\mapsto\overline{\mu(\varphi)}$ і $\varphi\mapsto\mu(\bar\varphi)$ напівлінійні (виноска с. 477), а їх композиція лінійна.* Неперервність на $\mathscr C_K(X)$ — бо $|\bar\mu(\varphi)|=|\mu(\bar\varphi)|$.
+> 3. **(38).** Якщо $\mu=\mu_1+i\mu_2$ з дійсними $\mu_k$, то з (37) і $\bar\mu_k=\mu_k$ маємо $\bar\mu=\mu_1-i\mu_2$. Звідси $\mu_1$, $\mu_2$ однозначні. Навпаки, міри (38) збігаються зі своїми спряженими, тобто дійсні. ∎
+
+^proof-real-parts
+
+![[an.04.02-conjugate.svg]]
+
+**Приклад (с. 480).** Для $\mu=\sum c_\nu\delta_{(a_\nu)}+p\,dx$ маємо $\bar\mu=\sum\bar c_\nu\delta_{(a_\nu)}+\bar p\,dx$ (40). Міра дійсна ⇔ $\sum(c_\nu-\bar c_\nu)\delta_{(a_\nu)}+(p-\bar p)\,dx=0$. Для неперервної $p$ це означає, що всі $c_\nu$ дійсні і $p$ дійсна ([[#^ex-density-support|приклад 3]]: носій нульової міри порожній). Для розривної $p$ — ні. Наприклад, $p=1+i\chi_{\{1/2\}}$ не дійсна, але $p\,dx=\operatorname{Re}p\,dx$, бо $(p-\operatorname{Re}p)\,dx=\frac{p-\bar p}2dx=0$. Тест `test_example_p480_discontinuous_imaginary_part`.
+
+### Додатні міри (с. 478–481)
+
+> [!def] Додатна міра; порядок · с. 478 · *Positive measure; order*
+> Комплексна міра $\mu$ **додатна**, $\mu\ge0$, якщо $\mu(\varphi)\ge0$ для кожної $\varphi\ge0$ з $\mathscr C(X)$. Тоді $\mu$ дійсна і монотонна: $\varphi_1\le\varphi_2\Rightarrow\mu(\varphi_1)\le\mu(\varphi_2)$. Для дійсних мір $\mu\ge\nu$ означає $\mu-\nu\ge0$.
+>
+> *Спирається на:* [[#^def-real-measure|дійсна міра]]
+
+^def-positive
+
+Чому додатна міра дійсна: кожна дійсна $\varphi$ — різниця двох невід'ємних, $\varphi=|\varphi|-(|\varphi|-\varphi)$, тож $\mu(\varphi)\in\mathbb R$. Монотонність: $\mu(\varphi_2)-\mu(\varphi_1)=\mu(\varphi_2-\varphi_1)\ge0$. Lean: `Atlas.An0402.positive_monotone`.
+
+> [!thm] Оцінки для додатних мір · с. 478–479 · *Estimates for positive measures*
+> Для $\mu\ge0$ і будь-якої (дійсної чи комплексної) $\varphi\in\mathscr C(X)$:
+> $$|\mu(\varphi)|\le\mu(|\varphi|).\tag{IV, 2; 39₂}$$
+> Тому норму додатної міри можна рахувати на функціях $0\le\varphi\le1$:
+> $$\|\mu\|_K=\sup_{\substack{\varphi\in\mathscr C_K(X)\\0\le\varphi\le1}}\mu(\varphi),\qquad\|\mu\|=\sup_{\substack{\varphi\in\mathscr C(X)\\0\le\varphi\le1}}\mu(\varphi).\tag{IV, 2; 39₇}$$
+>
+> *Спирається на:* [[#^def-positive|додатна міра]] · [[#^cor-decomposable|наслідок 8 теореми 11]]
+
+^thm-positive-estimates
+
+> [!proof]- Доведення (с. 478–479)
+> 1. **Дійсна $\varphi$:** $-|\varphi|\le\varphi\le|\varphi|$, тож $-\mu(|\varphi|)\le\mu(\varphi)\le\mu(|\varphi|)$. — *чому можна: монотонність (Lean: `Atlas.An0402.positive_abs_le`).*
+> 2. **Комплексна $\varphi$** — складніше: $|\varphi|$ нелінійно залежить від $\varphi_1$, $\varphi_2$. Нехай $K=\operatorname{supp}\varphi$, $\mathcal V$ — компактний окіл $K$. За [[#^cor-decomposable|наслідком 8]] є розкладна $\psi=\sum_{i=1}^Ng_i\psi_i$, $g_i\in\mathbb C$, $\psi_i\ge0$ з носіями в $\mathcal V$ (39₃), така що
+> $$\Bigl|\varphi(x)-\sum g_i\psi_i(x)\Bigr|\le\frac{\varepsilon}{2\|\mu\|_{\mathcal V}}\ (39_4),\qquad\Bigl||\varphi(x)|-\sum|g_i|\psi_i(x)\Bigr|\le\frac{\varepsilon}{2\|\mu\|_{\mathcal V}}\ (39_5).$$
+> 3. **Оцінка:** $|\mu(\varphi)|\le\bigl|\sum g_i\mu(\psi_i)\bigr|+\frac\varepsilon2\le\sum|g_i|\mu(\psi_i)+\frac\varepsilon2\le\mu(|\varphi|)+\varepsilon$ (39₆). — *чому можна: (39₄) і (2); нерівність трикутника для чисел $g_i\mu(\psi_i)$ з $\mu(\psi_i)\ge0$; (39₅) і (2).*
+> 4. **$\varepsilon$ довільне.** (39₇): для $|\varphi|\le1$ маємо $|\mu(\varphi)|\le\mu(|\varphi|)$, і $0\le|\varphi|\le1$ з тим самим носієм. ∎
+
+^proof-positive-estimates
+
+Через (39₇) додатна $\mathbb C$-міра має ту саму норму, що й її $\mathbb R$-версія $\mu_{\mathbb R}$ (на дійсних функціях). Для довільної комплексної міри це хибно — приклад $\delta_{(a)}+i\delta_{(b)}$ ([[#^ex-complex-real|частина 1]]). Норма — це sup по всіх комплексних $\varphi$; для дійсної міри досить дійсних $\varphi$ (доведемо нижче), для додатної — $\varphi\ge0$. Тест `test_positive_norm39_7`.
+
+**Порядок.** $\mu\le\nu$ — справжній порядок на дійсних мірах: з $\mu\le\nu\le\mu$ випливає $\mu(\varphi)=\nu(\varphi)$ для $\varphi\ge0$, а отже для всіх. Він узгоджений з лінійною структурою (39₈): $\mu_1\le\nu_1$, $\mu_2\le\nu_2\Rightarrow\mu_1+\mu_2\le\nu_1+\nu_2$; $\mu\le\nu$, $k\ge0\Rightarrow k\mu\le k\nu$. Векторний простір з таким порядком Шварц називає **напівупорядкованим векторним простором** (*ordered vector space*).
+
+**Критерій додатності (с. 481).** Міра (15) з $c_\nu\ge0$, $p\ge0$ додатна. Для неперервної $p$ — і навпаки. Якщо $c_j<0$ або $p(a)<0$, то функції $\varphi\ge0$ з прикладів 1–3 (с. 468–471) дають $\mu(\varphi)<0$. Тест `test_positivity_criterion_p481`.
+
+### Решітки (с. 481–489)
+
+> [!def] Решітка; повна решітка · с. 481–482 · *Lattice; complete lattice*
+> Упорядкована множина $E$ — **решітка**, якщо кожні два елементи мають точну верхню й точну нижню грані. **Повна решітка** (у Шварца; сучасна назва — *умовно повна*, *Dedekind complete*): кожна непорожня обмежена зверху частина має sup (тоді обмежена знизу має inf). $\mathbb R$, $\mathbb R^X$ — повні решітки. $(\mathbb R^X)_c$ (дійсні неперервні функції) — решітка, але **не повна**. Многочлени на $\mathbb R$ з поточковим порядком — навіть не решітка (вправа 12).
+>
+> *Спирається на:* [[an.01.04 Order relations|відношення порядку]]
+
+^def-lattice
+
+> [!thm] Решітка в упорядкованому векторному просторі · с. 481–482 · *Lattice calculus*
+> Упорядкований векторний простір $E$ — решітка ⇔ для кожного $e$ існує $e^+=\sup(e,0)$. Тоді:
+> - $\sup(e,f)=e+(f-e)^+$, $\inf(e,f)=-\sup(-e,-f)$, $\sup(e,f)+\inf(e,f)=e+f$;
+> - $e=e^+-e^-$, $e^-=(-e)^+\ge0$; серед усіх розкладів $e=e_1-e_2$, $e_i\ge0$, частини $e^\pm$ найменші: $e_1=e^++a$, $e_2=e^-+a$, $a\ge0$;
+> - $\inf(e^+,e^-)=0$ (диз'юнктність); $|e|=\sup(e,-e)=e^++e^-=\sup(e^+,e^-)$.
+>
+> *Спирається на:* [[#^def-lattice|решітка]]
+
+^thm-lattice-calculus
+
+> [!proof]- Доведення (с. 481–482)
+> 1. **$e+(f-e)^+$ — найменша мажоранта $e$, $f$.** Вона мажорує $e+0=e$ і $e+(f-e)=f$. Якщо $g\ge e$, $g\ge f$, то $g-e\ge0$ і $g-e\ge f-e$, отже $g-e\ge(f-e)^+$. — *чому можна: означення $(f-e)^+$; порядок узгоджений з додаванням.*
+> 2. **$\sup(e,f)+\inf(e,f)=e+f$.** $\sup(e-h,f-h)=\sup(e,f)-h$; з $h=e+f$: $\sup(-f,-e)=\sup(e,f)-(e+f)$, тобто $-\inf(e,f)=\sup(e,f)-e-f$. — *чому можна: зсув — ізоморфізм порядку.*
+> 3. **$e=e^+-e^-$:** $e=e+0=\sup(e,0)+\inf(e,0)=e^+-\sup(-e,0)$. — *крок 2.*
+> 4. **Мінімальність:** якщо $e=e_1-e_2$, $e_i\ge0$, то $e_1\ge e$ і $e_1\ge0$, тож $e_1\ge e^+$; $e_2=e_1-e\ge-e$ і $\ge0$, тож $e_2\ge e^-$. І $e_1-e^+=e_2-e^-=:a\ge0$.
+> 5. **$\inf(e^+,e^-)=e^++\inf(0,e^--e^+)=e^++\inf(0,-e)=e^+-\sup(0,e)=0$.**
+> 6. **$|e|$:** $|e|+e=\sup(2e,0)=2e^+$, отже $|e|=2e^+-e=e^++e^-$. Оскільки $\inf(e^+,e^-)=0$, з кроку 2 $e^++e^-=\sup(e^+,e^-)$. ∎
+>
+> Lean: `Atlas.An0402.pos_sub_neg`, `Atlas.An0402.abs_eq_pos_add_neg`, `Atlas.An0402.sup_add_inf'`, `Atlas.An0402.sup_eq_add_posPart`, `Atlas.An0402.pos_inf_neg`.
+
+^proof-lattice-calculus
+
+Аналогія Шварца (виноска с. 481): $e^-\ge0$, і «від'ємною частиною» краще називати $-e^-$. Так само уявна частина $a+bi$ — це $b$, хоча цієї назви більше заслуговує $bi$.
+
+> [!thm] Теорема 18 (міри — повна решітка) · с. 482–487 · *Real measures form a complete lattice*
+> Дійсні міри Радона на локально компактному $X$ утворюють повну решітку. Для дійсної $\mu$ і $\varphi\ge0$:
+> $$\mu^+(\varphi)=\sup_{\substack{0\le\psi\le\varphi\\\psi\in\mathscr C(X)}}\mu(\psi)\ (41),\qquad|\mu|(\varphi)=\sup_{\substack{|\psi|\le\varphi\\\psi\in\mathscr C(X)}}\mu(\psi)\ (41_3),$$
+> $$\|\mu\|=\|\mu^+\|+\|\mu^-\|=\||\mu|\|\quad(41_2)$$
+> на $X$ і на кожному компакті. Отже, $\mu(\varphi)\le\mu^+(\varphi)$, $-\mu(\varphi)\le\mu^-(\varphi)$ для $\varphi\ge0$, і $|\mu(\varphi)|\le|\mu|(|\varphi|)$ для будь-якої $\varphi$.
+>
+> *Спирається на:* [[#^thm-lattice-calculus|решітка у векторному просторі]] · [[#^thm-positive-estimates|(39₇)]] · [[#^cor-urysohn|наслідок 1 теореми 11]]
+
+^thm-lattice-measures
+
+> [!proof]- Доведення: $\mu^+$ існує (с. 483–485)
+> 1. **Означимо $\mu^+$ на $\mathscr C^+(X)=\{\varphi\ge0\}$ формулою (41).** Значення скінченне: $|\mu(\psi)|\le\|\mu\|_K|||\psi|||\le\|\mu\|_K|||\varphi|||$, $K=\operatorname{supp}\varphi$. І $\mu^+(\varphi)\ge0$ (бо $\psi=0$ допустима). — *чому можна: (2).*
+> 2. **Адитивність на $\mathscr C^+$ (41₄).** «$\ge$»: якщо $0\le\psi_k\le\varphi_k$, то $0\le\psi_1+\psi_2\le\varphi_1+\varphi_2$ і $\mu(\psi_1)+\mu(\psi_2)\le\mu^+(\varphi_1+\varphi_2)$. «$\le$»: для $0\le\psi\le\varphi_1+\varphi_2$ покладемо $\psi_1=\inf(\psi,\varphi_1)$, $\psi_2=\psi-\psi_1$. Тоді $0\le\psi_k\le\varphi_k$ (перевірити окремо, де $\psi\le\varphi_1$ і де $\psi>\varphi_1$), і $\mu(\psi)=\mu(\psi_1)+\mu(\psi_2)\le\mu^+(\varphi_1)+\mu^+(\varphi_2)$. — *чому можна: $\inf$ неперервних неперервний; лінійність $\mu$.*
+> 3. **Продовження на дійсні $\varphi$:** $\varphi=\varphi_1-\varphi_2$, $\varphi_k\ge0$, і $\mu^+(\varphi)=\mu^+(\varphi_1)-\mu^+(\varphi_2)$. Від розкладу не залежить: з $\varphi_1-\varphi_2=\varphi_3-\varphi_4$ маємо $\varphi_1+\varphi_4=\varphi_2+\varphi_3$, і (41₄) дає потрібне. Лінійність — так само. — *чому можна: (41₄). Брати лише $\varphi^\pm$ не можна, бо $(\varphi+\psi)^+\ne\varphi^++\psi^+$ (виноска с. 484).*
+> 4. **Неперервність на $\mathscr C_K(X;\mathbb R)$:** беремо $\alpha\in\mathscr C(X)$, $\alpha=1$ біля $K$, $k=\mu^+(\alpha)$. Тоді $-|||\varphi|||\alpha\le\varphi\le|||\varphi|||\alpha$ (41₅), звідки $|\mu^+(\varphi)|\le k|||\varphi|||$. — *чому можна: [[#^cor-urysohn|наслідок 1]]; монотонність $\mu^+$ (крок 1: $\mu^+\ge0$).* Попутно доведено загальне: **лінійна форма на $\mathscr C(X)$, невід'ємна на $\mathscr C^+(X)$, автоматично є мірою** (виноска с. 485).
+> 5. **$\mu^+=\sup(\mu,0)$.** $\mu^+\ge\mu$ (взяти $\psi=\varphi$) і $\mu^+\ge0$. Якщо $\nu\ge0$, $\nu\ge\mu$, то для $0\le\psi\le\varphi$: $\nu(\varphi)\ge\nu(\psi)\ge\mu(\psi)$, отже $\nu(\varphi)\ge\mu^+(\varphi)$. — *[[#^thm-lattice-calculus|досить $e^+$]].*
+
+^proof-lattice-plus
+
+> [!proof]- Доведення: норми (41₂), (41₃) і повнота (с. 485–487)
+> 1. **(41₂).** $\|\mu\|_K\le\|\mu^+\|_K+\|\mu^-\|_K$ очевидно. Навпаки, для $\varepsilon>0$ за (39₇) є $\varphi_1\in\mathscr C_K$, $0\le\varphi_1\le1$, з $\mu^+(\varphi_1)\ge\|\mu^+\|_K-\frac\varepsilon4$. За (41) є $0\le\psi_1\le\varphi_1$ з $\mu(\psi_1)\ge\|\mu^+\|_K-\frac\varepsilon2$. Так само $\psi_2$ з $-\mu(\psi_2)\ge\|\mu^-\|_K-\frac\varepsilon2$. Тоді $\theta=\psi_1-\psi_2\in\mathscr C_K$, $|\theta|\le1$, $\mu(\theta)\ge\|\mu^+\|_K+\|\mu^-\|_K-\varepsilon$.
+> 2. **(41₃).** Для $|\psi|\le\varphi$: $\mu(\psi)=\mu(\psi^+)-\mu(\psi^-)\le\mu^+(\psi^+)+\mu^-(\psi^-)\le\mu^+(\varphi)+\mu^-(\varphi)=|\mu|(\varphi)$. Навпаки, ті самі $\psi_1$, $\psi_2$ з кроку 1 (тепер $\le\varphi$) дають $\theta$ з $|\theta|\le\varphi$ і $\mu(\theta)\ge|\mu|(\varphi)-\varepsilon$. Звідси $\||\mu|\|_K=\|\mu\|_K$.
+> 3. **Наслідок для $\mathbb C$-мір:** $\mu^\pm$, $|\mu|$ продовжуються на комплексні функції ($\mu^+(\varphi_1+i\varphi_2)=\mu^+(\varphi_1)+i\mu^+(\varphi_2)$) як додатні $\mathbb C$-міри. Тому $\|\mu\|=\||\mu|\|=\|\mu^+\|+\|\mu^-\|$ і для **дійсної $\mathbb C$-міри**: її норму можна рахувати на дійсних $\varphi$. І $|\mu(\varphi)|\le|\mu^+(\varphi)|+|\mu^-(\varphi)|\le|\mu|(|\varphi|)$ для комплексних $\varphi$. — *[[#^thm-positive-estimates|(39₂)]] для $\mu^\pm$.*
+> 4. **Повнота.** Нехай $(\mu_i)_{i\in I}$ мажоровано: $\mu_i\le\nu$. Для скінченних $J\subset I$ нехай $\mu_J=\sup_{i\in J}\mu_i$ (решітка). Покладемо для $\varphi\ge0$
+> $$\mu_0(\varphi)=\sup_J\mu_J(\varphi)\le\nu(\varphi).\tag{IV, 2; 41₆}$$
+> **Увага:** це не $\sup_i\mu_i(\varphi)$! Вже для двох мір $(\sup(\mu_1,\mu_2))(\varphi)\ne\sup(\mu_1(\varphi),\mu_2(\varphi))$: $\mu^+(\varphi)\ne(\mu(\varphi))^+$.
+> 5. **Адитивність $\mu_0$:** «$\le$» з $\mu_J(\varphi_1+\varphi_2)=\mu_J(\varphi_1)+\mu_J(\varphi_2)$. «$\ge$»: є $J$, $K$ з $\mu_J(\varphi_1)\ge\mu_0(\varphi_1)-\frac\varepsilon2$, $\mu_K(\varphi_2)\ge\mu_0(\varphi_2)-\frac\varepsilon2$. Для $L=J\cup K$: $\mu_0(\varphi_1+\varphi_2)\ge\mu_L(\varphi_1)+\mu_L(\varphi_2)\ge\mu_0(\varphi_1)+\mu_0(\varphi_2)-\varepsilon$. — *$\mu_L\ge\mu_J,\mu_K$.*
+> 6. **Неперервність:** фіксуємо $i$; для $J\ni i$: $\mu_J^+\le\nu^+$, $\mu_J^-\le\mu_i^-$. Тому $|\mu_J(\varphi)|\le(\nu^++\mu_i^-)(|\varphi|)$, і після sup $|\mu_0(\varphi)|\le(\nu^++\mu_i^-)(|\varphi|)$, $\|\mu_0\|_K\le\|\nu^+\|_K+\|\mu_i^-\|_K$. — *[[#^thm-lattice-calculus|мінімальність $e^\pm$]]; sup по $J\ni i$ той самий, бо $\mu_{J\cup\{i\}}\ge\mu_J$.*
+> 7. **$\mu_0=\sup\mu_J=\sup\mu_i$.** Мажорує всі $\mu_J$ і за (41₆) найменша з таких. ∎
+
+^proof-lattice-complete
+
+![[an.04.02-plus-witness.webp]]
+
+![[an.04.02-complete-lattice.svg]]
+
+Варто зупинитися на контрасті, який Шварц називає «чудовим». Простір $\mathscr C(X;\mathbb R)$ **не** є повною решіткою: трапеції $f_n\uparrow\chi_{[-1,1]}$ не мають неперервного супремуму. А двоїстий до нього простір мір — **є**: $\sup f_n\,dx=\chi_{[-1,1]}\,dx$. Дуальний простір «добудовує» те, чого бракує вихідному, — як у теорії Лебега (§04.03), де міра множини $\chi_{[-1,1]}$ з'явиться саме як такий супремум. Тест `test_complete_lattice_sup_of_trapezoids`.
+
+> [!def] Абсолютна мажоранта · с. 488 · *Absolute majorant*
+> Векторна міра $\vec\mu$ **абсолютно мажорується** дійсною мірою $\lambda\ge0$, якщо $\|\vec\mu(\varphi)\|\le\lambda(\varphi)$ для всіх дійсних $\varphi\ge0$ (42). Тоді $\|\vec\mu(\varphi)\|\le\lambda(|\varphi|)$ для дійсних $\varphi$ будь-якого знака (42₂), а розбиттям одиниці — і для комплексних. Для дійсної $\mathbb C$-міри найменша абсолютна мажоранта — $|\mu|$.
+>
+> *Спирається на:* [[#^def-vector-measure|векторна міра]] · [[#^thm-lattice-measures|теорема 18]]
+
+^def-majorant
+
+> [!thm] Існування найменшої абсолютної мажоранти · с. 488–489 · *Least absolute majorant; counterexample*
+> 1. Якщо $\dim\vec E<\infty$ (базис $\vec e_1,\dots,\vec e_n$ над $\mathbb R$), то $\vec\mu(\varphi)=\sum\mu_i(\varphi)\vec e_i$ зі скалярними $\mathbb R$-мірами $\mu_i$, і $\vec\mu$ мажорується $\max\|\vec e_i\|\sum|\mu_i|$. Тому має **найменшу** абсолютну мажоранту $|\vec\mu|$ — inf непорожньої, обмеженої знизу нулем множини мажорант (повнота решітки). Тоді $\|\vec\mu(\varphi)\|\le|\vec\mu|(|\varphi|)$ і $\|\vec\mu\|\le\||\vec\mu|\|$. Рівність — для скалярних мір, але не для векторних ([[#^thm-summary|виноска до теореми 15]]).
+> 2. Те саме для будь-якої міри в банаховому $\vec E$, яка має хоч одну абсолютну мажоранту.
+> 3. **Але** міра зі значеннями в нескінченновимірному $\vec E$ може не мати жодної. $X$ компактний нескінченний, $\vec E=\mathscr C(X)$, $\vec\mu(\varphi)=\varphi$.
+>
+> *Спирається на:* [[#^def-majorant|абсолютна мажоранта]] · [[#^cor-separation|наслідок 6 теореми 11]] · [[#^lemma-bump|лема 1]]
+
+^thm-majorant
+
+> [!proof]- Доведення пункту 3 (с. 489)
+> 1. **Нехай $\lambda$ — абсолютна мажоранта.** Тоді для $\varphi\ge0$: $|||\varphi|||=\|\vec\mu(\varphi)\|\le\lambda(\varphi)$.
+> 2. **Для кожного $n$ є $n$ попарно неперетинних відкритих множин.** — *чому можна: $X$ нескінченний; [[#^cor-separation|наслідок 6]] для $n$ одноточкових (замкнених) множин.*
+> 3. **У кожній — неперервна $\alpha_i$, $0\le\alpha_i\le1$, з носієм у ній і значенням 1 у точці.** — *[[#^lemma-bump|лема 1]].*
+> 4. **$n\le\sum\lambda(\alpha_i)=\lambda(\sum\alpha_i)\le\lambda(1)$** — неможливо для всіх $n$, бо $\lambda(1)<\infty$ ($X$ компактний). — *чому можна: крок 1 з $|||\alpha_i|||=1$; лінійність; $\sum\alpha_i\le1$ (носії не перетинаються) і монотонність $\lambda$.* ∎
+
+![[an.04.02-no-majorant.svg]]
+
+**Зауваження (с. 489).** $|\mu|$ досі було означене лише для дійсних мір. Тепер його можна означити і для комплексної $\mathbb C$-міри та будь-якої міри зі значеннями в скінченновимірному $\vec E$ — як найменшу абсолютну мажоранту. Наприклад, для $\vec p\,dx$ це $\|\vec p\|\,dx$ (повна варіація з [[#^gap-vector|прогалини про напівваріацію]]). Тест `test_absolute_majorant_vector_density`.
+
+> [!gap] Повна варіація як найменша мажоранта
+> Шварц не обчислює $|\vec\mu|$ для мір з густиною. Для $\vec\mu=\vec p\,dx$ з неперервною $\vec p$ і евклідовою нормою в $\mathbb R^n$ маємо $|\vec\mu|=\|\vec p\|\,dx$. Мажоранта: $\|\int\varphi\vec p\|\le\int\varphi\|\vec p\|$ для $\varphi\ge0$. Найменша: якщо $\lambda\ge0$ мажорує, то для $\varphi\ge0$ з малим носієм біля $x_0$ маємо $\lambda(\varphi)\ge\|\int\varphi\vec p\|\approx\|\vec p(x_0)\|\int\varphi$. Розбиттям одиниці склеюємо: $\lambda\ge\|\vec p\|\,dx$. Звідси $\|\vec\mu\|$ (напівваріація) $\le\||\vec\mu|\|$ (повна варіація) $=\int\|\vec p\|$. Приклад $(\cos x,\sin x)$ — 4 проти $2\pi$.
+
+^gap-total-variation
+
+> [!verify] с. 476–489: дійсні, додатні міри; решітки
+> Звірте: (34)–(40) і таблицю (39); виноску с. 477 про подвійне спряження; означення додатної міри; (39₂)–(39₈); критерій додатності с. 481 і виноску (теореми 52–54); означення решітки й повної решітки; формули для $e^\pm$, $|e|$; теорему 18: (41), (41₂)–(41₆), «Увага» на с. 486; (42), (42₂); контрприклад с. 489 з $\vec E=\mathscr C(X)$; останнє зауваження про $|\vec\mu|$.
+
+^verify-p476-lattice
+
 ## Приклади й контрприклади
 
 | Твердження | Умова | Що ламається без неї |
@@ -740,6 +922,19 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 | $\mu(\varphi)=\mu(\alpha\varphi)$ не залежить від $\alpha$ | $A\cap B$ компактний | $dx$ на $[0,\infty[$, $\varphi\equiv1$: $\mu(\alpha_L)\approx L$ |
 | склеєна міра не залежить від розбиття | $\mu_i=\mu_j$ на $\Omega_i\cap\Omega_j$ | $dx$ і $2dx$: відповідь залежить від $\alpha_i$ |
 
+Контрприклади до частини 4:
+
+| Твердження | Умова | Що ламається без неї |
+|---|---|---|
+| $p\,dx$ дійсна ⇔ $p$ дійсна | $p$ неперервна | $p=1+i\chi_{\{1/2\}}$: міра дійсна, $p$ — ні |
+| $\lVert\mu\rVert=\sup_{0\le\varphi\le1}\lvert\mu(\varphi)\rvert$ (39₇) | $\mu\ge0$ | $\mu=\delta_{(0)}-\delta_{(1)}$: sup дорівнює 1, норма — 2 |
+| $\lvert\mu(\varphi)\rvert\le\mu(\lvert\varphi\rvert)$ (39₂) | $\mu\ge0$ | $\mu=-\delta_{(0)}$: $1\le-1$ хибне |
+| $(\sup(\mu,\nu))(\varphi)=\max(\mu(\varphi),\nu(\varphi))$ | лише для $\varphi$, зосереджених «на одному боці» | $\mu=\delta_{(0)}-\delta_{(1)}$, $\nu=0$, $\varphi\equiv1$: 1 проти 0 |
+| точна верхня грань сімейства існує | сімейство мажороване | $\delta_{(1/n)}$ на $\mathbb R$: $\sum_n\varphi(1/n)=\infty$ |
+| sup неперервних функцій неперервний | скінченне сімейство | трапеції $f_n\uparrow\chi_{[-1,1]}$ |
+| існує абсолютна мажоранта | $\dim\vec E<\infty$ | $\vec\mu(\varphi)=\varphi\in\mathscr C(X)$ |
+| $\lVert\vec\mu\rVert=\lVert\lvert\vec\mu\rvert\rVert$ | скалярна міра | $(\cos x,\sin x)\,dx$ на $[0,2\pi]$: 4 проти $2\pi$ |
+
 ## Застосування
 
 ### Machine learning / deep learning
@@ -750,7 +945,13 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 > [!ml] Дані — атомарні міри
 > Вибірка $x_1,\dots,x_N$ — це емпірична міра $\frac1N\sum\delta_{(x_i)}$, а функція втрат — значення міри на функції: $\frac1N\sum\ell(x_i)=\hat\mu(\ell)$. Kernel mean embedding — це $\hat\mu$, застосована до $k(\cdot,y)$. Атомарні міри зі змінними вагами й точками — основа методів частинок (Stein variational gradient descent, частинкові фільтри). Mixture density networks — змішування атомів і густин, як (15).
 
+> [!ml] Розклад Жордана: TV-відстань, оптимальний дискримінатор, ReLU
+> Для ймовірностей $P$, $Q$ різниця $P-Q$ — дійсна міра з повною масою 0. Тоді $\mathrm{TV}(P,Q)=(P-Q)^+(1)=(P-Q)^-(1)=\frac12\|P-Q\|$ ([[#^thm-lattice-measures|(41₂)]]). Множина, де живе $(P-Q)^+$ (для густин — $\{p>q\}$, *множина Хана*), — це **оптимальний дискримінатор**: тест «$x\in\{p>q\}$» розрізняє $P$ і $Q$ з перевагою рівно TV (лема Шеффе, задача 9). Формула (41) $\mu^+(\varphi)=\sup_{0\le\psi\le\varphi}\mu(\psi)$ — це варіаційне формулювання: дискримінатор GAN шукає $\psi$ серед неперервних, і супремум **не досягається**, бо $\chi_{\{p>q\}}$ розривна (анімація до формули (41)). Решітковий апарат $e=e^+-e^-$, $|e|=e^++e^-$ — це також $x=\operatorname{ReLU}(x)-\operatorname{ReLU}(-x)$, $|x|=\operatorname{ReLU}(x)+\operatorname{ReLU}(-x)$. Будь-яку кусково-лінійну функцію можна записати через $\sup$ та $\inf$ афінних, тобто ReLU-мережі — це обчислення в решітці.
+
 ### Scientific ML і чисельні методи
+
+> [!ml] Додатність як обмеження: схеми, що зберігають знак
+> Густина, концентрація, ймовірність — додатні міри, і чисельна схема чи нейромережа, що їх наближає, має зберігати $\mu\ge0$. Нерівність (39₂) $|\mu(\varphi)|\le\mu(|\varphi|)$ — причина, чому для додатних квадратур (Гаусс, Кленшоу — Кертіс) похибка контролюється $\sum w_i=\mu(1)$, а для формул з від'ємними вагами (Ньютон — Котс високих порядків) $\sum|w_i|=\||\mu|\|$ росте і схема нестійка. Те саме в нейрооператорах для рівнянь Фоккера — Планка й кінетики: вихід пропускають через softplus або exp, щоб отримати додатну міру; знакозмінні «міри» дають від'ємні ймовірності.
 
 > [!ml] Точкові джерела, функція Гріна, квадратури
 > Права частина PDE часто — міра, а не функція: точкове джерело $-\Delta u=\delta_{(a)}$ (функція Гріна), сила, прикладена в точці балки (задача 3), лінійний заряд. Слабке формулювання FEM — це саме «$\mu(\varphi)$ для пробних $\varphi$». Тому FEM з δ-джерелами коректний, а «сильна» постановка PINN з δ — ні: нейромережа має наблизити функцію з особливістю, і втрату рахують у точках, де $\delta$ «не видно». Квадратура (Гаусс, Сімпсон, Монте-Карло) — атомарна міра, що наближає $dx$ у широкому сенсі (§04.07), але ніколи за нормою (16).
@@ -775,6 +976,12 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 > [!app] Функції Урисона в теорії ймовірностей
 > Слабка збіжність мір визначається на неперервних обмежених функціях, а ймовірності множин отримують наближенням індикаторів функціями Урисона $\alpha$: $\chi_F\le\alpha\le\chi_\Omega$ ([[#^cor-urysohn|наслідок 1]]). Так доводиться теорема Портманто ($\limsup\mu_n(F)\le\mu(F)$ для замкнених $F$). Сама міра Радона на неперервних функціях визначає значення на множинах лише через такі наближення — це наступний крок Шварца (§04.03).
 
+> [!app] Теорема Ріса і розклад Хана: від додатних форм до ймовірностей
+> Виноска с. 485 — «лінійна форма, невід'ємна на $\mathscr C^+(X)$, автоматично неперервна» — це половина теореми Ріса: **кожне** додатне середнє на неперервних функціях є інтегралом за мірою. У ймовірності це означає, що досить задати узгоджене «очікування» $E[\varphi]\ge0$ для $\varphi\ge0$, $E[1]=1$, і розподіл існує. Так будують міри в стохастичному аналізі (Даніель, Колмогоров). Розклад Хана — Жордана $\mu=\mu^+-\mu^-$ використовують у статистиці для різниці розподілів, у теорії ризику — для поділу виграшів і втрат, а в теорії ігор — для знакозмінних мір, що задають ціну коаліцій.
+
+> [!app] CS: повні решітки й нерухомі точки
+> «Повна решітка» — та сама структура, що лежить в основі **абстрактної інтерпретації** й аналізу потоків даних у компіляторах: теорема Кнастера — Тарського гарантує найменшу нерухому точку монотонного оператора на повній решітці. Решітка неперервних функцій не повна, і нерухома точка може «втекти» в розривні функції. Решітка мір повна, тому граничні об'єкти існують — це аргумент Шварца на с. 486, і саме він дозволить у §04.03 означити міру множини як супремум.
+
 ### Фізика й сигнали
 
 > [!app] Заряди, маси, гребінка Дірака
@@ -788,6 +995,9 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 
 > [!app] Геометрія, графіка, фізика
 > **Інтегрування на многовидах.** $\int_M\omega$ визначають як $\sum_i\int\alpha_i\omega$ у картах — саме для цього Шварц доводить версію $C^m$. Формула Стокса, рівняння Максвелла в диференціальних формах, ОТО — усе використовує цей крок. **Графіка й анімація:** B-сплайни утворюють розбиття одиниці (звідси властивість опуклої оболонки), а вага кісток у *linear blend skinning* — теж $\sum w_i=1$. **Квантова теорія поля:** гладкі зрізні функції (*smooth cutoffs*) з компактним носієм — шапочки леми 1. Те, що вони не аналітичні ([[#^gap-bump|прогалина]]), — фізично важливий факт: локалізоване збурення не може мати аналітичного профілю.
+
+> [!app] Додатні й від'ємні заряди; економіка
+> Розподіл заряду — дійсна міра. $\mu^+$ і $\mu^-$ — розподіли додатного й від'ємного заряду, $|\mu|$ — «скільки заряду взагалі», а повний заряд $\mu(1)=\mu^+(1)-\mu^-(1)$ (задача 8). Диз'юнктність $\inf(\mu^+,\mu^-)=0$ означає, що в жодній точці немає одночасно і додатного, і від'ємного заряду: розклад «скорочує» все, що можна. В економіці впорядковані векторні простори (*Riesz spaces*) — мова теорії рівноваги: простір товарів упорядкований, ціна — додатний функціонал, а $e^+$, $e^-$ — купівля й продаж.
 
 > [!app] Фізика: де є заряд і скільки його
 > Носій розподілу заряду — множина, поза якою поле створюється «ззовні». Потенціал $U(y)=\mu(\ln\frac1{|x-y|})$ визначений поза носієм за [[#^thm-extension|теоремою 16]] і гармонічний там. **Повний заряд** $\mu(1)$ — монопольний момент мультипольного розкладу, дипольний момент — $\vec\mu(x)$. Склеювання — так задають джерела в задачах з декомпозицією області: кожна підобласть знає свої джерела, а на перекриттях вони мають збігатися.
@@ -821,9 +1031,16 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 | носій міри | support of a measure | носитель меры | support d'une mesure |
 | повна маса | total mass | полная масса | masse totale |
 | принцип склеювання мір | gluing (sheaf) principle | принцип кусочной склейки мер | principe de recollement |
+| дійсна міра; спряжена міра | real measure; conjugate measure | вещественная мера; сопряженная мера | mesure réelle; mesure conjuguée |
+| додатна міра | positive measure | мера ≥ 0, положительная мера | mesure positive |
+| напівупорядкований векторний простір | ordered vector space | полуупорядоченное векторное пространство | espace vectoriel ordonné |
+| решітка; повна решітка | (vector) lattice; Dedekind complete lattice | решетка; полная решетка | treillis; treillis complet |
+| точна верхня грань | supremum, least upper bound | точная верхняя грань | borne supérieure |
+| розклад Жордана | Jordan decomposition | — | décomposition de Jordan |
+| абсолютна мажоранта | absolute majorant | абсолютная мажоранта | majorante absolue |
 
 > [!verify] Терміни
-> Зі скану: «мерами Радона», «сопряженное», «мерой Дирака», «единичной массой в точке», «атомической», «рассеянными», «плотностью», «интегралом от функции $\varphi$ по мере $\mu$», «компактный носитель», «локально сходящимся», «канонической мерой прямой», «мерой Лебега», «локально интегрируемой по Риману», «мерой … со значениями в $\vec E$», «разложением единицы», «счетное в бесконечности», «локально конечна», «паракомпактным», «нормальным», «разложима», «конечного ранга», «мера равна нулю в Ω», «носителем μ», «полной массой», «принцип кусочной склейки мер». «Шапочка» — наш термін. «Напівваріація» у Шварца не згадана — наше доповнення.
+> Зі скану: «мерами Радона», «сопряженное», «мерой Дирака», «единичной массой в точке», «атомической», «рассеянными», «плотностью», «интегралом от функции $\varphi$ по мере $\mu$», «компактный носитель», «локально сходящимся», «канонической мерой прямой», «мерой Лебега», «локально интегрируемой по Риману», «мерой … со значениями в $\vec E$», «разложением единицы», «счетное в бесконечности», «локально конечна», «паракомпактным», «нормальным», «разложима», «конечного ранга», «мера равна нулю в Ω», «носителем μ», «полной массой», «принцип кусочной склейки мер», «вещественной», «сопряженной», «мера ≥ 0», «полуупорядоченным векторным пространством», «решеткой», «полной решеткой», «абсолютно мажорируема». «Шапочка» і «розклад Жордана» — наші терміни. «Напівваріація» у Шварца не згадана — наше доповнення.
 
 ^verify-terms-radon
 
@@ -847,6 +1064,9 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 - Частина 3 (у `radon.py`): `apply_fn` (міра на довільній неперервній функції з носієм у відрізку), `cutoff` і `smooth_step` (α з наслідку 1), `extend_apply` (33), `tent`, `recover_atoms` (27₂–27₄), `atom_witness` (свідок (28)–(29)), `glue_measures` (33₃).
 - Тести частини 3: `tests/theorems/test_an_04_02_support_gluing.py` (19 тестів: теореми 13, 13₂, наслідок, приклади 1–3, виноска с. 472, теорема 16 і повна маса, теорема 17; контрприклади на компактність перетину й узгодженість на перекриттях).
 - Рисунки частини 3: `src/mathkit/figures/analysis/an_04_integral_support.py` (7 рисунків; анімація — атоми, щільні у відрізку).
+- Частина 4 (у `radon.py`): `conj_measure` (35), `re_im_parts` (38), `jordan` ($\mu^\pm$), `abs_measure` ($|\mu|$), `plus_witness` (свідки формули (41)), `sup_family_density`.
+- Тести частини 4: `tests/theorems/test_an_04_02_real_positive.py` (19 тестів: (34)–(38), приклад с. 480, (39₂), (39₇), критерій додатності, теорема 18 — (41), (41₂), (41₃), sup ≠ max, повнота на трапеціях, немажороване сімейство, абсолютна мажоранта, міра без мажоранти; задачі 8–9).
+- Рисунки частини 4: `src/mathkit/figures/analysis/an_04_integral_lattice.py` (6 рисунків; анімація — свідки формули (41)).
 
 > [!lean] Формалізація: `lean/MathAtlas/Analysis/Ch04/RadonMeasures.lean`
 > - міра Дірака на $C(X,\mathbb C)$, $X$ компактний: `Atlas.An0402.dirac`, `Atlas.An0402.dirac_apply`, `Atlas.An0402.dirac_bound`;
@@ -858,7 +1078,9 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 > - теорема 11 (з mathlib `PartitionOfUnity.exists_isSubordinate`; σ-компактний локально компактний гаусдорфів простір паракомпактний і нормальний): `Atlas.An0402.partition_of_unity`;
 > - наслідки 2 і 6: `Atlas.An0402.urysohn`, `Atlas.An0402.separate`; теорема 12 для дійсних функцій зі збереженням меж: `Atlas.An0402.tietze`;
 > - носій (мірнотеоретичний, `Measure.support` з mathlib): `Atlas.An0402.support_isClosed`, теорема 14 — `Atlas.An0402.mem_support_iff`, `Atlas.An0402.support_eq_empty`, `Atlas.An0402.support_add` (для додатних мір — рівність), `Atlas.An0402.support_dirac`;
-> - теорема 13₂: `Atlas.An0402.integral_eq_of_eqOn_support`; (27₃): `Atlas.An0402.finite_support_decomp`.
+> - теорема 13₂: `Atlas.An0402.integral_eq_of_eqOn_support`; (27₃): `Atlas.An0402.finite_support_decomp`;
+> - решітки (с. 481–482), у будь-якій решітково впорядкованій групі: `Atlas.An0402.pos_sub_neg`, `Atlas.An0402.abs_eq_pos_add_neg`, `Atlas.An0402.sup_add_inf'`, `Atlas.An0402.sup_eq_add_posPart`, `Atlas.An0402.pos_inf_neg`;
+> - додатні форми на $C(X,\mathbb R)$: монотонність `Atlas.An0402.positive_monotone`, (39₂) для дійсних $\varphi$ — `Atlas.An0402.positive_abs_le`.
 
 ## Вправи
 
@@ -954,6 +1176,32 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 > 1. **Носій.** Атоми $n$ і $n+\frac1n$ різні (для $n\ge2$; при $n=1$ атом $1+1=2$ збігається з атомом $n=2$ — коефіцієнти додаються: $-1+\frac14=-\frac34$). Множина атомів замкнена й дискретна (на кожному компакті скінченно атомів). Тому $\operatorname{supp}\mu=\{1\}\cup\{2\}\cup\{n,\,n+\frac1n:n\ge2\}$ — *[[#^ex-atomic-support|приклад 1]]*.
 > 2. **Повна маса за теоремою 16** вимагає компактного $\operatorname{supp}\mu\cap\operatorname{supp}1=\operatorname{supp}\mu$ — а він некомпактний. Отже, $\mu(1)$ не визначене — *[[#^thm-extension|теорема 16]]*.
 > 3. **Зрізки.** Якщо $\alpha_L=1$ на $[0,L]$ і спадає до 0 на $[L,L+\delta]$, то $\mu(\alpha_L)$ залежить від того, чи потрапляє $n+\frac1n$ у зону спаду. Наприклад, $L=n+\frac1{2n}$, $\delta<\frac1{2n}$: атом $n$ врахований з вагою 1, а $n+\frac1n$ — ні. $\mu(\alpha_L)$ відрізняється від «наївної» суми на $\frac1{n^2}$ — це прямує до 0, тож у цьому прикладі границя все ж існує: $\sum$ збігається абсолютно. Висновок: для мір зі скінченною **загальною** нормою $\|\mu\|=\sum|c|<\infty$ повну масу можна визначити граничним переходом — це крок §04.03 (інтегровні функції), але не теорема 16.
+
+**11.** Нехай $\mu\ge0$. Доведіть: $a\in\operatorname{supp}\mu$ ⇔ для кожного околу $V\ni a$ є $\varphi\ge0$ з носієм у $V$ і $\mu(\varphi)>0$. (Це закриває крок 3 вправи 9.)
+
+> [!solution]-
+> 1. **⇐.** Якщо такі $\varphi$ є для всіх $V$, то $\mu$ не дорівнює нулю в жодному околі $a$, тобто $a\in\operatorname{supp}\mu$ — *[[#^def-support|означення носія]]*.
+> 2. **⇒.** $a\in\operatorname{supp}\mu$, $V$ — відкритий окіл. Тоді $\mu\ne0$ у $V$: є $\varphi\in\mathscr C(X)$ з носієм у $V$ і $\mu(\varphi)\ne0$.
+> 3. **Розкладаємо:** $\varphi=\varphi_1+i\varphi_2$, $\varphi_k=\varphi_k^+-\varphi_k^-$. Усі чотири частини $\ge0$, неперервні, з носіями в $\operatorname{supp}\varphi\subset V$ — *$t\mapsto t^\pm$ неперервні й зберігають нуль*.
+> 4. **$\mu(\varphi)$ — лінійна комбінація $\mu(\varphi_k^\pm)$**, отже хоч одне з цих чисел ненульове. Воно $\ge0$, бо $\mu\ge0$, тому $>0$. ∎
+
+**12.** Доведіть, що многочлени на $\mathbb R$ з поточковим порядком не утворюють решітки: у них немає $\sup(x,0)$.
+
+> [!solution]-
+> 1. **Нехай $S$ — найменша многочленна мажоранта $x$ і $0$.** Для кожного $x_0>0$ многочлен $P(x)=x+\lambda(x-x_0)^2$ з $\lambda=\frac1{4x_0}$ теж мажорує обидва: $P\ge x$ очевидно, а $\min P=x_0-\frac1{4\lambda}=0$ (у точці $x_0-\frac1{2\lambda}$). — *пряма перевірка.*
+> 2. **Тоді $S\le P$**, і в $x_0$: $S(x_0)\le P(x_0)=x_0$. Разом з $S\ge x$ маємо $S(x_0)=x_0$ для всіх $x_0>0$. — *$S$ найменша.*
+> 3. **Многочлен, що збігається з $x$ на $]0,\infty[$, дорівнює $x$** (різниця має нескінченно багато коренів). Але $S(-1)=-1<0$ — суперечність з $S\ge0$. ∎
+>
+> Решітку утворюють, наприклад, неперервні кусково-лінійні функції: $\max(x,0)$ — серед них. Саме на цьому стоять ReLU-мережі.
+
+**13.** Нехай $\mu=\sum_{\nu=1}^Nc_\nu\delta_{(a_\nu)}+p\,dx$ — дійсна міра на $\mathbb R$ з неперервною $p$. Доведіть, що $\mu^+=\sum c_\nu^+\delta_{(a_\nu)}+p^+dx$.
+
+> [!solution]-
+> 1. **$\nu:=\sum c_\nu^+\delta+p^+dx$ — мажоранта $\mu$ і $0$:** $\nu\ge0$ і $\nu-\mu=\sum c_\nu^-\delta+p^-dx\ge0$ — *критерій додатності с. 481*. Отже, $\mu^+\le\nu$ — *[[#^thm-lattice-measures|теорема 18]]: $\mu^+$ найменша.*
+> 2. **$\nu\le\mu^+$:** для $\varphi\ge0$ будуємо $\psi_n$ як у `plus_witness`: $\psi_n=\varphi\cdot\min\bigl(1,\operatorname{clip}(np,0,1)+\sum_{c_\nu>0}T_\nu\bigr)\cdot\prod_{c_\nu<0}(1-T_\nu)$ з наметами $T_\nu$ радіуса $r_n\to0$. Маємо $0\le\psi_n\le\varphi$, $\psi_n(a_\nu)=\varphi(a_\nu)$ для $c_\nu>0$ і $0$ для $c_\nu<0$ (при малому $r_n$ і різних $a_\nu$).
+> 3. **Збіжність.** Нехай $K=\operatorname{supp}\varphi$. Поза наметами $\psi_n=\varphi$ на $\{p\ge\frac1n\}$ і $\psi_n=0$ на $\{p\le0\}$, тобто там $p\psi_n=p^+\varphi$. Решта — множина $\{0<p<\frac1n\}$, де $|p\varphi|\le\frac1n|||\varphi|||$, і намети сумарної довжини $\le2Nr_n$, де підінтегральні вирази не більші за $\|p\|_K|||\varphi|||$. Тому $\bigl|\int p\psi_n-\int p^+\varphi\bigr|\le|||\varphi|||\bigl(\frac{|K|}n+4Nr_n\|p\|_K\bigr)\to0$. Отже, $\mu(\psi_n)\to\nu(\varphi)$, і $\mu^+(\varphi)\ge\nu(\varphi)$ — *(41)*. ∎
+>
+> Тести `test_jordan_decomposition_and_norm41_2`, `test_mu_plus_as_supremum41`.
 
 ## Задачі
 
@@ -1055,6 +1303,36 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 >
 > ![[an.04.02-task-shards.svg]]
 
+### Задача 8. Додатний і від'ємний заряд
+
+На відрізку $[0,1]$ розподілено заряд: точкові $+3$ у $0{,}2$ і $-2$ у $0{,}7$ та лінійна густина $\sin2\pi x$. Знайдіть розподіли додатного й від'ємного заряду, $|\mu|$, норму $\|\mu\|$ і повний заряд. Чому $\|\mu\|\ne|\mu(1)|$?
+
+> [!solution]- Розв'язок
+> 1. **Модель:** $\mu=3\delta_{(0,2)}-2\delta_{(0,7)}+\sin(2\pi x)\chi_{[0,1]}\,dx$ — дійсна міра з компактним носієм $[0,1]$. Повний заряд $\mu(1)$ визначений — *[[#^thm-extension|теорема 16]]*.
+> 2. **Розклад Жордана** (вправа 13; густина розривна лише в точках 0 і 1, де вона дорівнює 0, тож неперервна): $\mu^+=3\delta_{(0,2)}+(\sin2\pi x)^+dx$, $\mu^-=2\delta_{(0,7)}+(\sin2\pi x)^-dx$. Носії: $[0,\frac12]$ і $[\frac12,1]$.
+> 3. **Заряди:** $\mu^+(1)=3+\int_0^{1/2}\sin2\pi x\,dx=3+\frac1\pi$, $\mu^-(1)=2+\frac1\pi$.
+> 4. **Норма** — *[[#^thm-lattice-measures|(41₂)]]*: $\|\mu\|=\|\mu^+\|+\|\mu^-\|=\mu^+(1)+\mu^-(1)=5+\frac2\pi\approx5{,}637$. Для додатної міри з компактним носієм $\|\nu\|=\nu(1)$ — *(39₇)*.
+> 5. **Повний заряд** $\mu(1)=\mu^+(1)-\mu^-(1)=1$. Норма рахує заряди обох знаків, а $\mu(1)$ їх компенсує: $|\mu(1)|\le\||\mu|\|$, і рівність буває лише для мір сталого знака.
+>
+> **Відповідь:** $Q^+=3+\frac1\pi$, $Q^-=2+\frac1\pi$, $\|\mu\|=5+\frac2\pi$, $\mu(1)=1$. Тест `test_task8_charges_jordan`.
+>
+> ![[an.04.02-jordan.svg]]
+
+### Задача 9. Повна варіація двох гауссіан і оптимальний тест
+
+$P=N(0,1)$, $Q=N(1,1)$. Знайдіть $\mathrm{TV}(P,Q)=\sup_A|P(A)-Q(A)|$ через розклад Жордана міри $P-Q$ і вкажіть множину, на якій супремум досягається. Яку найбільшу точність має класифікатор, що за одним спостереженням вгадує, з $P$ чи з $Q$ воно взяте (апріорі навпіл)?
+
+> [!solution]- Розв'язок
+> 1. **$P-Q=(p-q)\,dx$** — дійсна міра, $(P-Q)(1)=0$. Отже, $(P-Q)^+(1)=(P-Q)^-(1)$ — *$\mu=\mu^+-\mu^-$*.
+> 2. **$p>q$** ⇔ $e^{-x^2/2}>e^{-(x-1)^2/2}$ ⇔ $x<\frac12$. Тому $(P-Q)^+=(p-q)^+dx$ живе на $]-\infty,\frac12]$ — *вправа 13 (для неперервної густини)*.
+> 3. **Обчислення:** $(P-Q)^+(1)=\int_{-\infty}^{1/2}(p-q)=\Phi(\tfrac12)-\Phi(-\tfrac12)=2\Phi(\tfrac12)-1\approx0{,}3829$.
+> 4. **Супремум по множинах:** для будь-якої $A$ маємо $P(A)-Q(A)\le(P-Q)^+(A)\le(P-Q)^+(1)$, з рівністю для $A=]-\infty,\frac12[$ — множини Хана. Шварц поки не має мір множин; тут $P(A)$ — у сенсі §04.03, а в його мові — $\sup$ у (41) по $0\le\psi\le1$, що не досягається на неперервних $\psi$.
+> 5. **Класифікатор:** правило «$x<\frac12\Rightarrow P$» вгадує з імовірністю $\frac12P(A)+\frac12(1-Q(A))=\frac12+\frac12\mathrm{TV}\approx0{,}691$, і краще не можна (лема Шеффе / тест Неймана — Пірсона).
+>
+> **Відповідь:** $\mathrm{TV}=2\Phi(\frac12)-1\approx0{,}383=\frac12\|P-Q\|$; оптимальна точність $\approx69{,}1\%$. Тест `test_task9_total_variation_gaussians`.
+>
+> ![[an.04.02-task-tv.svg]]
+
 ## Перевірка
 
 *Що варто пройти очима, щоб поставити `verified`. Галочки — прямо тут; зведення — [[_verify]].*
@@ -1068,7 +1346,10 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 - [ ] Частина 3, звірка: [[#^verify-p465-support|носій, (27)–(32₇)]], [[#^verify-p473-extension|(33)–(33₅)]].
 - [ ] Частина 3, доведення: [[#^proof-local-zero|теорема 13]], [[#^proof-support-values|теорема 13₂]], [[#^cor-finite-support|скінченний носій]], [[#^proof-atomic-support|приклад 1]], [[#^ex-density-support|приклади 2–3]], [[#^proof-extension|теорема 16]], [[#^proof-gluing-measures|теорема 17]].
 - [ ] Частина 3, прогалини: [[#^gap-dense-atoms|носій-відрізок]], [[#^gap-extension|оцінка (33₂)]].
-- [ ] Наші доповнення: вправи 1–10, задачі 1–7, застосування.
+- [ ] Частина 4, звірка: [[#^verify-p476-lattice|(34)–(42₂), теорема 18, контрприклад с. 489]].
+- [ ] Частина 4, доведення: [[#^proof-real-parts|дійсні частини]], [[#^proof-positive-estimates|(39₂), (39₇)]], [[#^proof-lattice-calculus|решітки]], [[#^proof-lattice-plus|існування μ⁺]], [[#^proof-lattice-complete|норми й повнота]], [[#^thm-majorant|міра без мажоранти]].
+- [ ] Частина 4, прогалини: [[#^gap-total-variation|повна варіація як найменша мажоранта]].
+- [ ] Наші доповнення: вправи 1–13, задачі 1–9, застосування.
 
 ## Відкриті питання
 
@@ -1078,3 +1359,6 @@ $$\mu(\varphi)=\int_L\varphi(x)p(x)\,ds\qquad(p\,ds).\tag{IV, 2; 21}$$
 - #q Шварц формулює теорему 11 для «локально компактного» простору, не згадуючи аксіому Гаусдорфа, а mathlib її вимагає (`T2Space`). У Шварца гаусдорфовість входить в означення топологічного простору (гл. II)? Варто звірити й записати в [[an.02.04 Metric spaces and topological spaces|§02.04]].
 - #q Теорема 17 у Шварца доведена для $X$, зліченного на нескінченності, з посиланням на «модифіковану теорему 11» для загального випадку. Як саме? Мабуть, через локальну скінченність лише на компактах: для кожної $\varphi$ досить розбиття одиниці біля $\operatorname{supp}\varphi$ (лема 2), а незалежність від вибору — з умови на перетинах.
 - #q Теорема 12 сформульована для метричного $X$, а наша Lean-версія `tietze` — для нормального. Чи потрібна окремо версія Дюгунджі (нескінченновимірний $\vec E$, опукла множина значень)?
+- #q «Повна решітка» у Шварца — це *умовно повна* (Dedekind complete): sup існує лише в мажорованих сімейств. У сучасній термінології «повна решітка» вимагає sup у **кожної** частини. Чи варто перейменувати в нотатці й у [[_glossary]]?
+- #q Зауваження с. 489: $\|\mu\|=\||\mu|\|$ для **комплексних** $\mathbb C$-мір, де $|\mu|$ — найменша абсолютна мажоранта. Доведення Шварц не наводить; ймовірно, через розбиття одиниці, як у (39₂). Дописати як прогалину?
+- #q mathlib має розклад Жордана для знакових мір (`MeasureTheory.SignedMeasure.toJordanDecomposition`) і теорему Ріса — Маркова для додатних функціоналів (`RealRMK`). Чи формалізувати теорему 18 через них, а не лише алгебру решіток?

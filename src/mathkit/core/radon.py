@@ -370,3 +370,65 @@ def glue_measures(
 
         total = total + apply_fn(mu_i, piece, max(lo, a), min(hi, b))
     return total
+
+
+# ── Частина 4: комплексні, дійсні, додатні міри; решітка мір (с. 476–489) ──────
+
+
+def conj_measure(mu: Measure) -> Measure:
+    """(IV, 2; 35), (40): μ̄(φ) = conj μ(φ̄); для μ = Σcδ + p dx — це Σc̄δ + p̄ dx."""
+    dens = None if mu.density is None else (lambda x, f=mu.density: np.conj(f(x)))
+    return Measure(tuple((a, np.conj(c)) for a, c in mu.atoms), dens, mu.kinks)
+
+
+def re_im_parts(mu: Measure) -> tuple[Measure, Measure]:
+    """(IV, 2; 38): μ₁ = (μ + μ̄)/2, μ₂ = (μ − μ̄)/2i — дійсні міри, μ = μ₁ + iμ₂."""
+    mb = conj_measure(mu)
+    return 0.5 * (mu + mb), (-0.5j) * (mu - mb)
+
+
+def _real_density(f):
+    return lambda x: np.real(f(x))
+
+
+def jordan(mu: Measure) -> tuple[Measure, Measure]:
+    """μ⁺ = sup(μ, 0), μ⁻ = sup(−μ, 0) для дійсної μ = Σcδ + p dx з неперервною p:
+    μ⁺ = Σc⁺δ + p⁺dx, μ⁻ = Σc⁻δ + p⁻dx (теорема 18)."""
+    pos_atoms = tuple((a, max(float(np.real(c)), 0.0)) for a, c in mu.atoms if np.real(c) > 0)
+    neg_atoms = tuple((a, max(-float(np.real(c)), 0.0)) for a, c in mu.atoms if np.real(c) < 0)
+    if mu.density is None:
+        return Measure(pos_atoms), Measure(neg_atoms)
+    p = _real_density(mu.density)
+    return (
+        Measure(pos_atoms, lambda x: np.maximum(p(x), 0.0), mu.kinks),
+        Measure(neg_atoms, lambda x: np.maximum(-p(x), 0.0), mu.kinks),
+    )
+
+
+def abs_measure(mu: Measure) -> Measure:
+    """|μ| = μ⁺ + μ⁻ (теорема 18)."""
+    mp, mm = jordan(mu)
+    return mp + mm
+
+
+def plus_witness(mu: Measure, phi: Callable, n: float, r: float) -> Callable:
+    """Неперервна ψ, 0 ≤ ψ ≤ φ, з μ(ψ) → μ⁺(φ) при n → ∞, r → 0 (формула (41)):
+    ψ = φ·min(1, clip(n·p, 0, 1) + Σ_{c>0} намет(a, r))·Π_{c<0}(1 − намет(a, r))."""
+    pos = [a for a, c in mu.atoms if np.real(c) > 0]
+    neg = [a for a, c in mu.atoms if np.real(c) < 0]
+
+    def psi(x):
+        x = np.asarray(x, dtype=float)
+        dens = 0.0 if mu.density is None else np.clip(n * np.real(mu.density(x)), 0.0, 1.0)
+        bump_pos = sum((np.maximum(0.0, 1 - np.abs(x - a) / r) for a in pos), np.zeros_like(x))
+        g = np.minimum(1.0, dens + bump_pos)
+        for a in neg:
+            g = g * (1 - np.maximum(0.0, 1 - np.abs(x - a) / r))
+        return phi(x) * g
+
+    return psi
+
+
+def sup_family_density(densities: Sequence[Callable]) -> Callable:
+    """Супремум скінченного сімейства мір pᵢ dx з неперервними pᵢ — це (max pᵢ) dx."""
+    return lambda x: np.max(np.stack([np.asarray(p(x), dtype=float) for p in densities]), axis=0)

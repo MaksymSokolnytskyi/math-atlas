@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Шварц, гл. IV §2 — міри Радона (частини 1–3: означення, норми; розбиття одиниці; носій)
+# Шварц, гл. IV §2 — міри Радона (означення, норми; розбиття одиниці; носій; решітки)
 
 * міра Дірака на 𝒞(X) для компактного X (IV, 2; 5): `dirac`, `dirac_apply`, `dirac_bound`;
 * (IV, 2; 2): `radon_bound` — |μ(φ)| ≤ ‖μ‖ |||φ|||;
@@ -12,7 +12,9 @@ import Mathlib
 * лема 1, гладка шапочка (IV, 2; 23): `capG`, `capG_contDiff`, `capG_eq_zero`, `capG_pos`;
 * теорема 11: `partition_of_unity`; наслідки 2, 6: `urysohn`, `separate`; теорема 12: `tietze`;
 * носій міри: `support_isClosed`, `mem_support_iff` (теорема 14), `support_eq_empty`, `support_add`,
-  `support_dirac`, `integral_eq_of_eqOn_support` (теорема 13₂), `finite_support_decomp` (27₃).
+  `support_dirac`, `integral_eq_of_eqOn_support` (теорема 13₂), `finite_support_decomp` (27₃);
+* решітки (с. 481–482): `pos_sub_neg`, `abs_eq_pos_add_neg`, `sup_add_inf'`, `sup_eq_add_posPart`,
+  `pos_inf_neg`; додатні форми: `positive_monotone`, `positive_abs_le` (39₂).
 -/
 
 namespace Atlas.An0402
@@ -196,5 +198,58 @@ theorem finite_support_decomp {X : Type*} {n : ℕ} (a : Fin n → X) (θ : Fin 
     (hθ : ∀ i j, θ i (a j) = if i = j then 1 else 0) (φ : X → ℝ) (j : Fin n) :
     φ (a j) - ∑ i, φ (a i) * θ i (a j) = 0 := by
   simp [hθ]
+
+end Atlas.An0402
+
+namespace Atlas.An0402
+
+/-! ### Частина 4: дійсні, додатні міри; решітки -/
+
+section Lattice
+
+variable {α : Type*} [Lattice α] [AddCommGroup α] [IsOrderedAddMonoid α]
+
+/-- `e = e⁺ − e⁻` (с. 481). -/
+theorem pos_sub_neg (e : α) : e⁺ - e⁻ = e := posPart_sub_negPart e
+
+/-- `|e| = e⁺ + e⁻` (с. 482). -/
+theorem abs_eq_pos_add_neg (e : α) : |e| = e⁺ + e⁻ := (posPart_add_negPart e).symm
+
+/-- `sup(e, f) + inf(e, f) = e + f` (с. 481). -/
+theorem sup_add_inf' (e f : α) : e ⊔ f + e ⊓ f = e + f := by
+  rw [add_comm]; exact inf_add_sup e f
+
+/-- `sup(e, f) = e + (f − e)⁺` — у впорядкованому векторному просторі досить уміти брати `⁺`. -/
+theorem sup_eq_add_posPart (e f : α) : e ⊔ f = e + (f - e)⁺ := by
+  rw [posPart_def, add_sup]
+  simp [sup_comm]
+
+/-- `e⁺` і `e⁻` «диз'юнктні»: `inf(e⁺, e⁻) = 0` (с. 482). -/
+theorem pos_inf_neg (e : α) : e⁺ ⊓ e⁻ = 0 := posPart_inf_negPart_eq_zero e
+
+end Lattice
+
+section Positive
+
+variable {X : Type*} [TopologicalSpace X]
+
+/-- Додатна лінійна форма монотонна: `φ₁ ≤ φ₂ ⇒ μ(φ₁) ≤ μ(φ₂)` (с. 478). -/
+theorem positive_monotone (μ : C(X, ℝ) →ₗ[ℝ] ℝ) (hμ : ∀ f, 0 ≤ f → 0 ≤ μ f)
+    {f g : C(X, ℝ)} (h : f ≤ g) : μ f ≤ μ g := by
+  have := hμ (g - f) (sub_nonneg.mpr h)
+  rw [map_sub] at this
+  linarith
+
+/-- (IV, 2; 39₂) для дійсних `φ`: `|μ(φ)| ≤ μ(|φ|)`. -/
+theorem positive_abs_le (μ : C(X, ℝ) →ₗ[ℝ] ℝ) (hμ : ∀ f, 0 ≤ f → 0 ≤ μ f) (f : C(X, ℝ)) :
+    |μ f| ≤ μ |f| := by
+  rw [abs_le]
+  constructor
+  · have := positive_monotone μ hμ (neg_le.mp (neg_le_abs f))
+    rw [map_neg] at this
+    linarith
+  · exact positive_monotone μ hμ (le_abs_self f)
+
+end Positive
 
 end Atlas.An0402
