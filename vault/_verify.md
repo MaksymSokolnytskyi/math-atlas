@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 334 з 334 пунктів.**
+**Відкрито 337 з 337 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -85,6 +85,7 @@ tags: [moc, generated]
 | [[al.05.03 The dual space#Перевірка\|§05.03]] | чернетка | 4 / 4 | с. 205, 206, 207, 208, 209 |
 | [[al.05.04 Bilinear and quadratic functions#Перевірка\|§05.04]] | чернетка | 4 / 4 | с. 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221 |
 | [[al.05.05 Euclidean space#Перевірка\|§05.05]] | чернетка | 4 / 4 | с. 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 |
+| [[al.05.06 Hermitian spaces#Перевірка\|§05.06]] | чернетка | 3 / 3 | с. 230, 231, 232, 233 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -777,3 +778,11 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.05.05 Euclidean space#^proof-prop-1|пропозиція 1]], [[al.05.05 Euclidean space#^proof-1|теорема 1]], [[al.05.05 Euclidean space#^proof-projection|формули (28)–(29)]], [[al.05.05 Euclidean space#^proof-qr|задача 2 (QR)]], [[al.05.05 Euclidean space#^proof-2|теорема 2]], [[al.05.05 Euclidean space#^proof-3|теорема 3]], [[al.05.05 Euclidean space#^proof-4-5|теореми 4–5]], [[al.05.05 Euclidean space#^proof-6|теорема 6]].
 - ☐ Прогалини й доповнення: [[al.05.05 Euclidean space#^gap-binet-cauchy|Біне — Коші]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 3–4 (МНК, симплекс), застосування.
+
+## §05.06 Ермітові простори
+
+Сторінки скану: с. 230, 231, 232, 233 · `uv run mathkit review al.05.06 --render`
+
+- ☐ Звірка: [[al.05.06 Hermitian spaces#^verify-p230-hermitian|с. 230–233]], [[al.05.06 Hermitian spaces#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.05.06 Hermitian spaces#^proof-matrix|(33)–(34)]], [[al.05.06 Hermitian spaces#^proof-polarization|поляризація]], [[al.05.06 Hermitian spaces#^proof-normal-form|нормальний вигляд]], [[al.05.06 Hermitian spaces#^proof-jacobi|$\det A^*$]], [[al.05.06 Hermitian spaces#^proof-projection|проєкція]].
+- ☐ Наші доповнення: таблиця контрприкладів, реалізація $\mathbb C^n\cong\mathbb R^{2n}$, вправи 1–3, задачі 2–4, застосування.

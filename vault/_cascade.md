@@ -1021,6 +1021,18 @@ flowchart TB
     al_05_05_thm_4_5["теорема: Теореми 4–5"]:::thm
     al_05_05_thm_6["теорема: Означення 6 і теорема 6"]:::thm
   end
+  subgraph al_05_06["al.05.06 Ермітові простори"]
+    al_05_06_def_sesq["озн.: Означення 1"]:::def
+    al_05_06_prop_matrix["твердж.: Матриця і заміна базису"]:::prop
+    al_05_06_def_hermitian["озн.: Ермітові й косоермітові функції"]:::def
+    al_05_06_thm_polarization["теорема: Поляризація"]:::thm
+    al_05_06_thm_normal_form["теорема: Нормальний вигляд і закон інерції"]:::thm
+    al_05_06_thm_jacobi["теорема: Метод Якобі і критерій Сильвестра"]:::thm
+    al_05_06_def_hermitian_space["озн.: Ермітів простір"]:::def
+    al_05_06_thm_cb["теорема: Коші — Буняковський і трикутник"]:::thm
+    al_05_06_def_unitary["озн.: Ортонормований базис, унітарні матриці"]:::def
+    al_05_06_thm_projection["теорема: Проєкція"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2971,6 +2983,24 @@ flowchart TB
   al_02_04_thm_product --> al_05_05_thm_4_5
   al_02_02_thm_classification --> al_05_05_thm_6
   al_05_05_def_orthonormal --> al_05_05_thm_6
+  al_05_04_def_bilinear --> al_05_06_def_sesq
+  al_05_06_def_sesq --> al_05_06_prop_matrix
+  al_05_04_prop_matrix --> al_05_06_prop_matrix
+  al_05_06_prop_matrix --> al_05_06_def_hermitian
+  al_05_06_def_hermitian --> al_05_06_thm_polarization
+  al_05_04_thm_1 --> al_05_06_thm_normal_form
+  al_05_04_thm_3 --> al_05_06_thm_normal_form
+  al_05_04_thm_4 --> al_05_06_thm_jacobi
+  al_02_04_thm_product --> al_05_06_thm_jacobi
+  al_05_06_thm_normal_form --> al_05_06_def_hermitian_space
+  al_05_05_def_euclidean --> al_05_06_def_hermitian_space
+  al_05_05_prop_1 --> al_05_06_thm_cb
+  al_05_06_thm_jacobi --> al_05_06_thm_cb
+  al_05_06_prop_matrix --> al_05_06_def_unitary
+  al_05_05_def_orthonormal --> al_05_06_def_unitary
+  al_05_05_thm_projection --> al_05_06_thm_projection
+  al_05_05_thm_2 --> al_05_06_thm_projection
+  al_05_05_thm_3 --> al_05_06_thm_projection
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -3923,7 +3953,7 @@ flowchart TB
 | [[al.02.04 Determinants#^thm-block\|Теорема 4]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] |
 | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] | теорема | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
 | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | теорема | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | [[al.02.05 Some applications of determinants#^thm-adjugate\|Теорема 2]] |
-| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]] |
+| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]] |
 
 ## [[al.02.05 Some applications of determinants\|al.02.05 Деякі застосування визначників]]
 
@@ -4172,18 +4202,18 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | озн. | [[al.05.03 The dual space#^def-linear-function\|Означення 1]] | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] |
-| [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | твердж. | [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]], [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] |
+| [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | озн. | [[al.05.03 The dual space#^def-linear-function\|Означення 1]] | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.06 Hermitian spaces#^def-sesq\|Означення 1]] |
+| [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | твердж. | [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]], [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]], [[al.05.06 Hermitian spaces#^prop-matrix\|Матриця і заміна базису]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] |
 | [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] | — |
 | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] |
-| [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]], [[al.05.06 Hermitian spaces#^thm-normal-form\|Нормальний вигляд і закон інерції]] |
 | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] |
-| [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] |
-| [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]], [[al.05.06 Hermitian spaces#^thm-normal-form\|Нормальний вигляд і закон інерції]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]] |
 | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] |
 | [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] | теорема | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | — |
 | [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | — |
@@ -4192,15 +4222,30 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] |
-| [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | [[al.05.05 Euclidean space#^def-angle\|Кут]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] |
+| [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.06 Hermitian spaces#^def-hermitian-space\|Ермітів простір]] |
+| [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | [[al.05.05 Euclidean space#^def-angle\|Кут]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.06 Hermitian spaces#^thm-cb\|Коші — Буняковський і трикутник]] |
 | [[al.05.05 Euclidean space#^def-angle\|Кут]] | озн. | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]] | — |
 | [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | теорема | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] |
-| [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.05 Euclidean space#^thm-6\|Означення 6 і теорема 6]] |
-| [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]] |
+| [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.05 Euclidean space#^thm-6\|Означення 6 і теорема 6]], [[al.05.06 Hermitian spaces#^def-unitary\|Ортонормований базис, унітарні матриці]] |
+| [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]] |
 | [[al.05.05 Euclidean space#^thm-qr\|Задача 2 Вінберга]] | теорема | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | — |
-| [[al.05.05 Euclidean space#^thm-2\|Теорема 2]] | теорема | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] | [[al.05.05 Euclidean space#^thm-3\|Теорема 3]], [[al.05.05 Euclidean space#^def-volume\|Означення 5]] |
-| [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]] |
+| [[al.05.05 Euclidean space#^thm-2\|Теорема 2]] | теорема | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]] | [[al.05.05 Euclidean space#^thm-3\|Теорема 3]], [[al.05.05 Euclidean space#^def-volume\|Означення 5]], [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]] |
+| [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]] |
 | [[al.05.05 Euclidean space#^def-volume\|Означення 5]] | озн. | [[al.05.05 Euclidean space#^thm-2\|Теорема 2]] | — |
 | [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]] | теорема | [[al.05.05 Euclidean space#^thm-3\|Теорема 3]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] | — |
 | [[al.05.05 Euclidean space#^thm-6\|Означення 6 і теорема 6]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | — |
+
+## [[al.05.06 Hermitian spaces\|al.05.06 Ермітові простори]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.05.06 Hermitian spaces#^def-sesq\|Означення 1]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.05.06 Hermitian spaces#^prop-matrix\|Матриця і заміна базису]] |
+| [[al.05.06 Hermitian spaces#^prop-matrix\|Матриця і заміна базису]] | твердж. | [[al.05.06 Hermitian spaces#^def-sesq\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | [[al.05.06 Hermitian spaces#^def-hermitian\|Ермітові й косоермітові функції]], [[al.05.06 Hermitian spaces#^def-unitary\|Ортонормований базис, унітарні матриці]] |
+| [[al.05.06 Hermitian spaces#^def-hermitian\|Ермітові й косоермітові функції]] | озн. | [[al.05.06 Hermitian spaces#^prop-matrix\|Матриця і заміна базису]] | [[al.05.06 Hermitian spaces#^thm-polarization\|Поляризація]] |
+| [[al.05.06 Hermitian spaces#^thm-polarization\|Поляризація]] | теорема | [[al.05.06 Hermitian spaces#^def-hermitian\|Ермітові й косоермітові функції]] | — |
+| [[al.05.06 Hermitian spaces#^thm-normal-form\|Нормальний вигляд і закон інерції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | [[al.05.06 Hermitian spaces#^def-hermitian-space\|Ермітів простір]] |
+| [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] | [[al.05.06 Hermitian spaces#^thm-cb\|Коші — Буняковський і трикутник]] |
+| [[al.05.06 Hermitian spaces#^def-hermitian-space\|Ермітів простір]] | озн. | [[al.05.06 Hermitian spaces#^thm-normal-form\|Нормальний вигляд і закон інерції]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | — |
+| [[al.05.06 Hermitian spaces#^thm-cb\|Коші — Буняковський і трикутник]] | теорема | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]] | — |
+| [[al.05.06 Hermitian spaces#^def-unitary\|Ортонормований базис, унітарні матриці]] | озн. | [[al.05.06 Hermitian spaces#^prop-matrix\|Матриця і заміна базису]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | — |
+| [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]] | теорема | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] | — |

@@ -4003,6 +4003,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.05.06-jacobi": {
+    "file": "al.05.06-jacobi.svg",
+    "node": "al.05.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a91897f74f4b6baa",
+    "source": "src/mathkit/figures/algebra/al_05_hermitian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.06-realification": {
+    "file": "al.05.06-realification.svg",
+    "node": "al.05.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c407ecdecbf357b5",
+    "source": "src/mathkit/figures/algebra/al_05_hermitian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.06-spectra": {
+    "file": "al.05.06-spectra.svg",
+    "node": "al.05.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6bc49e9d1100086c",
+    "source": "src/mathkit/figures/algebra/al_05_hermitian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.06-task-bloch": {
+    "file": "al.05.06-task-bloch.webp",
+    "node": "al.05.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "522717778274b012",
+    "source": "src/mathkit/figures/algebra/al_05_hermitian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.06-task-fourier": {
+    "file": "al.05.06-task-fourier.svg",
+    "node": "al.05.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8b00263b3c49a2b7",
+    "source": "src/mathkit/figures/algebra/al_05_hermitian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.06-why-sesquilinear": {
+    "file": "al.05.06-why-sesquilinear.svg",
+    "node": "al.05.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1f17eb3488590e82",
+    "source": "src/mathkit/figures/algebra/al_05_hermitian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

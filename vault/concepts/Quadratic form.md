@@ -3,7 +3,7 @@ type: def
 uk: "Квадратична форма"
 ru: "Квадратичная форма"
 fr: "Forme quadratique"
-nodes: [al.05.04]
+nodes: [al.05.04, al.05.06]
 aliases: [Квадратична форма, квадратична функція, білінійна форма, сигнатура, закон інерції, критерій Сильвестра]
 ---
 
@@ -24,6 +24,7 @@ aliases: [Квадратична форма, квадратична функці
 
 - Вінберг, [[al.05.04 Bilinear and quadratic functions|§05.04]] (с. 209–221) — [[al.05.04 Bilinear and quadratic functions#^thm-1|ортогональний базис]], [[al.05.04 Bilinear and quadratic functions#^thm-3|закон інерції]], [[al.05.04 Bilinear and quadratic functions#^thm-4|Якобі й Сильвестр]], [[al.05.04 Bilinear and quadratic functions#^thm-5|форми над 𝔽ₚ]], [[al.05.04 Bilinear and quadratic functions#^thm-6|симплектичний базис]].
 - Шварц, [[an.03.01 Affine spaces#^thm-inertia|§03.01, теорема 2₆]] — закон інерції для ермітових форм; другий диференціал і екстремуми.
+- Вінберг, [[al.05.06 Hermitian spaces#^thm-normal-form|§05.06]] — ермітові квадратичні функції $q(x)=x^*Ax$: дійсні, мають нормальний вигляд $\sum\pm|x_i|^2$ і закон інерції, на відміну від комплексних симетричних форм.
 - mathlib: `QuadraticForm`, `LinearMap.BilinForm`, `QuadraticForm.equivalent_weightedSumSquares`, `Matrix.PosDef`.
 
 ## Ідея доведення

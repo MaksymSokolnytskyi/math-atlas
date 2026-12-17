@@ -27,4 +27,4 @@ aliases: [Евклідів простір, скалярний добуток, м
 
 ## Пов'язане
 
-- [[Quadratic form]] · [[Cauchy-Schwarz inequality]] · [[Vector space]] · [[Norm]] · [[Lp space]]
+- [[Hermitian space]] · [[Quadratic form]] · [[Cauchy-Schwarz inequality]] · [[Vector space]] · [[Norm]] · [[Lp space]]
