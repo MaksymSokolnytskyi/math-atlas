@@ -14,5 +14,7 @@ def test_finds_across_tracks_and_concepts():
 
 
 def test_finds_future_nodes_and_filters_by_track():
-    assert [h.where for h in find.search("grassmann")] == ["al.08.04"]
+    assert "al.08.04" in [
+        h.where for h in find.search("grassmann")
+    ]  # майбутній вузол (алгебра Грассмана)
     assert all(h.where.startswith("an.") for h in find.search("sup", track="an"))

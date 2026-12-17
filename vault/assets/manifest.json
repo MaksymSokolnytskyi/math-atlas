@@ -3387,6 +3387,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.05.01-compatible-2d": {
+    "file": "al.05.01-compatible-2d.svg",
+    "node": "al.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5bf017c5d489d922",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.01-even-odd": {
+    "file": "al.05.01-even-odd.svg",
+    "node": "al.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3b141b7bd5d83701",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.01-matrix-grading": {
+    "file": "al.05.01-matrix-grading.svg",
+    "node": "al.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d3a31939a84a0c50",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.01-oblique-projection": {
+    "file": "al.05.01-oblique-projection.svg",
+    "node": "al.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2039ad20022e4007",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.01-sym-skew": {
+    "file": "al.05.01-sym-skew.svg",
+    "node": "al.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3b0a7289d0022b9c",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.01-task-f2-planes": {
+    "file": "al.05.01-task-f2-planes.svg",
+    "node": "al.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1ba1ff4171ebeff6",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.01-task-shear-flow": {
+    "file": "al.05.01-task-shear-flow.svg",
+    "node": "al.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5d32af5bdac00cca",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.01-theorem1-3d": {
+    "file": "al.05.01-theorem1-3d.webp",
+    "node": "al.05.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8543eb7a0aa0a0a9",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.01-three-lines": {
+    "file": "al.05.01-three-lines.svg",
+    "node": "al.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "47ccfb132c901aad",
+    "source": "src/mathkit/figures/algebra/al_05_subspaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

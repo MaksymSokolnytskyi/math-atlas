@@ -75,7 +75,7 @@ chapters:
     uk: Векторні простори
     en: Vector spaces
     sections:
-      - {n: 1, slug: subspaces, uk: "Підпростори", en: "Subspaces", src: ["vinberg:5.1"], status: todo}
+      - {n: 1, slug: subspaces, uk: "Підпростори", en: "Subspaces", src: ["vinberg:5.1"], status: drafted}
       - {n: 2, slug: linear-maps, uk: "Лінійні відображення", en: "Linear maps", src: ["vinberg:5.2"], status: todo}
       - {n: 3, slug: dual-space, uk: "Спряжений простір", en: "The dual space", src: ["vinberg:5.3"], status: todo}
       - {n: 4, slug: bilinear-quadratic, uk: "Білінійні й квадратичні функції", en: "Bilinear and quadratic functions", src: ["vinberg:5.4"], status: todo}

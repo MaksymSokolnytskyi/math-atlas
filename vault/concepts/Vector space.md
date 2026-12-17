@@ -3,7 +3,7 @@ type: def
 uk: "Векторний простір"
 ru: "Векторное (линейное) пространство"
 fr: "Espace vectoriel"
-nodes: [al.01.06, an.02.13]
+nodes: [al.01.06, an.02.13, al.05.01]
 aliases: [Векторний простір, лінійний простір, підпростір, базис, координати]
 ---
 
@@ -22,7 +22,7 @@ aliases: [Векторний простір, лінійний простір, п
 
 ## Де зустрічається
 
-- Вінберг, [[al.01.06 Vector spaces#^def-vector-space|§01.06, означення 1]]; базис і розмірність — [[al.02.02 Basis and dimension of a vector space|al.02.02]].
+- Вінберг, [[al.01.06 Vector spaces#^def-vector-space|§01.06, означення 1]]; базис і розмірність — [[al.02.02 Basis and dimension of a vector space|al.02.02]]. Підпростори, сума, перетин, пряма сума, формула Грассмана — [[al.05.01 Subspaces|al.05.01]].
 - Шварц: нормовані й банахові простори ([[an.02.13 Normed vector spaces and Banach spaces|an.02.13]]), фактопростір ([[an.01.03 Equivalence relations. Quotient set#^def-quotient-space|an.01.03]]), топологічні векторні простори ([[an.02.06 Product topology#^def-tvs|an.02.06]]).
 
 ## Пов'язане

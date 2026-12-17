@@ -895,6 +895,17 @@ flowchart TB
     al_04_06_thm_first_iso["теорема: Теорема 1"]:::thm
     al_04_06_thm_sym_perm["теорема: Приклади 14, 15, 19: симетрії й підстановки"]:::thm
   end
+  subgraph al_05_01["al.05.01 Підпростори"]
+    al_05_01_def_compatible["озн.: Означення 1"]:::def
+    al_05_01_def_sum["озн.: Означення 2"]:::def
+    al_05_01_thm_1["теорема: Теорема 1"]:::thm
+    al_05_01_cor_grassmann["теорема: Наслідок"]:::thm
+    al_05_01_def_independent["озн.: Означення 3"]:::def
+    al_05_01_def_sum_k["озн.: Означення 4"]:::def
+    al_05_01_prop_1["теорема: Пропозиція 1"]:::thm
+    al_05_01_def_direct_sum["озн.: Означення 5"]:::def
+    al_05_01_def_grading["озн.: Градуювання"]:::def
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2541,6 +2552,23 @@ flowchart TB
   al_04_04_thm_transpositions --> al_04_06_thm_sym_perm
   al_04_05_thm_orbit_stabilizer --> al_04_06_thm_sym_perm
   al_04_02_thm_motions --> al_04_06_thm_sym_perm
+  al_01_06_def_subspace --> al_05_01_def_compatible
+  al_02_02_def_basis --> al_05_01_def_compatible
+  al_01_06_def_subspace --> al_05_01_def_sum
+  al_05_01_def_compatible --> al_05_01_thm_1
+  al_02_02_thm_extend --> al_05_01_thm_1
+  al_02_02_def_dependence --> al_05_01_thm_1
+  al_05_01_thm_1 --> al_05_01_cor_grassmann
+  al_02_02_def_dependence --> al_05_01_def_independent
+  al_05_01_def_sum --> al_05_01_def_sum_k
+  al_05_01_def_independent --> al_05_01_prop_1
+  al_02_02_def_basis --> al_05_01_prop_1
+  al_02_02_thm_dimension --> al_05_01_prop_1
+  al_05_01_def_independent --> al_05_01_def_direct_sum
+  al_05_01_def_sum_k --> al_05_01_def_direct_sum
+  al_03_07_def_homogeneous --> al_05_01_def_grading
+  al_05_01_def_direct_sum --> al_05_01_def_grading
+  al_01_07_def_algebra --> al_05_01_def_grading
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -3333,7 +3361,7 @@ flowchart TB
 |---|---|---|---|
 | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] |
 | [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] | твердж. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | — |
-| [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]] |
+| [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]] | [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.05.01 Subspaces#^def-sum\|Означення 2]] |
 | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | озн. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]] |
 | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] |
 | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | теорема | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]] |
@@ -3342,7 +3370,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] |
+| [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.05.01 Subspaces#^def-grading\|Градуювання]] |
 | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]] | твердж. | [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | — |
 | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] |
 | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]] | озн. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]] |
@@ -3377,16 +3405,16 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] |
+| [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.01 Subspaces#^def-independent\|Означення 3]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] |
 | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | теорема | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]] |
-| [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | озн. | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]] |
+| [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | озн. | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | — |
-| [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]] |
+| [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]] |
-| [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] |
+| [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]] | теорема | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | — |
 | [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | — |
@@ -3517,7 +3545,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | озн. | — | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] |
-| [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] | озн. | [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | — |
+| [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] | озн. | [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]] |
 | [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
 | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
 | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] | теорема | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]], [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | — |
@@ -3627,3 +3655,17 @@ flowchart TB
 | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | — |
 | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
 | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |
+
+## [[al.05.01 Subspaces\|al.05.01 Підпростори]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] |
+| [[al.05.01 Subspaces#^def-sum\|Означення 2]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] |
+| [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | теорема | [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] |
+| [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | теорема | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | — |
+| [[al.05.01 Subspaces#^def-independent\|Означення 3]] | озн. | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] |
+| [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] |
+| [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]] | теорема | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | — |
+| [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | озн. | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]] |
+| [[al.05.01 Subspaces#^def-grading\|Градуювання]] | озн. | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | — |
