@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 299 з 299 пунктів.**
+**Відкрито 303 з 303 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -49,6 +49,7 @@ tags: [moc, generated]
 | [[an.04.01 Riemann integral on the line#Перевірка\|§04.01]] | чернетка | 3 / 3 | с. 425, 426, 436, 437, 438 |
 | [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | чернетка | 13 / 13 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489 |
 | [[an.04.03 Extension of a positive measure. Lebesgue theory#Перевірка\|§04.03]] | чернетка | 10 / 10 | с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533 |
+| [[an.04.04 Lebesgue convergence theorem. The space L1#Перевірка\|§04.04]] | читаю | 4 / 4 | с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -449,6 +450,15 @@ tags: [moc, generated]
 - ☐ Частина 3, доведення: [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-upper|зрізки]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-24|теорема 24]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-25|теорема 25]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-26|теорема 26]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-27|теорема 27]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-28|теорема 28]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-lemma-30-1|лема 1]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-lemma-30-2|лема 2]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-30|теорема 30]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-cor-30|наслідки]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-31|теорема 31]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^proof-32|теорема 32]].
 - ☐ Частина 3, прогалини: [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-strict-convexity|строга опуклість]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-cor-additivity|(IV, 3; 26)]], [[an.04.03 Extension of a positive measure. Lebesgue theory#^gap-thm30|загублений μ(β)]].
 - ☐ Наші доповнення: вправи 1–13, задачі 1–9, застосування.
+
+## §04.04 Теорема Лебега про збіжність. Простір L¹
+
+Сторінки скану: с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551 · `uv run mathkit review an.04.04 --render`
+
+- ☐ Звірка: [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p534-egorov|с. 534–536]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p536-lusin|с. 536–538]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p538-lebesgue|с. 538–542]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p542-fatou|с. 542–547]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-p547-series|с. 547–551]], [[an.04.04 Lebesgue convergence theorem. The space L1#^verify-terms|термінологія]].
+- ☐ Доведення: [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-33|теорема 33]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-lusin|Лузін]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-34|теорема 34]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-35|теорема 35]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-lemma-36|лема]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-36|теорема 36]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-cor-36|наслідки 0–2]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-cor-36-series|наслідки 3–4]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-37|теорема 37]], [[an.04.04 Lebesgue convergence theorem. The space L1#^proof-38|теорема 38]].
+- ☐ Прогалини: [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-lusin-def|остаточне означення вимірності]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-thm34|м. в. у теоремі 34]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-families|сім'ї]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-fatou-name|назва «Фату»]], [[an.04.04 Lebesgue convergence theorem. The space L1#^gap-thm37|«=» в (IV, 4; 34)]].
+- ☐ Наші доповнення: контрприклади в таблиці (зокрема телескопічний ряд), вправи 1–5, задачі 1–5, застосування.
 
 ## §01.01 Вступ
 

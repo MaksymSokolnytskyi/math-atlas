@@ -9379,5 +9379,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.04-egorov": {
+    "file": "an.04.04-egorov.webp",
+    "node": "an.04.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "636f9962a2ae3ac8",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-egorov-remarks": {
+    "file": "an.04.04-egorov-remarks.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "abdfff94b98215f9",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-lusin": {
+    "file": "an.04.04-lusin.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "84326323137bceff",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-monotone": {
+    "file": "an.04.04-monotone.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ec9386b2915dbcd8",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-series": {
+    "file": "an.04.04-series.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "65cf35ace781f372",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-spikes": {
+    "file": "an.04.04-spikes.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7851554daa697599",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-task-gauss-fourier": {
+    "file": "an.04.04-task-gauss-fourier.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "75528dbfa7ba454d",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-task-threshold": {
+    "file": "an.04.04-task-threshold.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "14de520418578830",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-typewriter": {
+    "file": "an.04.04-typewriter.webp",
+    "node": "an.04.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "028ccd4ec00f6a4f",
+    "source": "src/mathkit/figures/analysis/an_04_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
