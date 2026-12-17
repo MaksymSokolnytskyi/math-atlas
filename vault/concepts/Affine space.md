@@ -29,4 +29,4 @@ aliases: [Афінний простір, афінні простори, площ
 
 ## Пов'язане
 
-- [[Affine group]] · [[Vector space]]
+- [[Affine group]] · [[Affine map]] · [[Vector space]]

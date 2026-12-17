@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 373 з 373 пунктів.**
+**Відкрито 377 з 377 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -53,7 +53,7 @@ tags: [moc, generated]
 | [[an.04.05 Multiplying a measure by a function (densities)#Перевірка\|§04.05]] | чернетка | 5 / 5 | с. 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617 |
 | [[an.04.06 Image (push-forward) of a measure#Перевірка\|§04.06]] | чернетка | 4 / 4 | с. 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630 |
 | [[an.04.07 Narrow convergence of Radon measures#Перевірка\|§04.07]] | чернетка | 5 / 5 | с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657 |
-| [[an.04.08 Product of measures. Multiple integrals#Перевірка\|§04.08]] | читаю | 4 / 4 | с. 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673 |
+| [[an.04.08 Product of measures. Multiple integrals#Перевірка\|§04.08]] | чернетка | 4 / 4 | с. 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -95,6 +95,7 @@ tags: [moc, generated]
 | [[al.06.04 Jordan normal form#Перевірка\|§06.04]] | чернетка | 4 / 4 | с. 258, 259, 260, 261, 262, 263, 264, 265 |
 | [[al.06.05 Functions of a linear operator#Перевірка\|§06.05]] | чернетка | 4 / 4 | с. 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276 |
 | [[al.07.01 Affine spaces#Перевірка\|§07.01]] | чернетка | 4 / 4 | с. 277, 278, 279, 280, 281, 282, 283 |
+| [[al.07.02 Affine maps#Перевірка\|§07.02]] | чернетка | 4 / 4 | с. 283, 284, 285, 286, 287, 288, 289 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -518,12 +519,12 @@ tags: [moc, generated]
 
 ## §04.08 Тензорний добуток мір. Кратні інтеграли
 
-Сторінки скану: с. 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673 · `uv run mathkit review an.04.08 --render`
+Сторінки скану: с. 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682 · `uv run mathkit review an.04.08 --render`
 
-- ☐ Звірка: [[an.04.08 Product of measures. Multiple integrals#^verify-p657|с. 657–662]], [[an.04.08 Product of measures. Multiple integrals#^verify-p662|с. 662–664]], [[an.04.08 Product of measures. Multiple integrals#^verify-p664|с. 664–670]], [[an.04.08 Product of measures. Multiple integrals#^verify-p670|с. 670–673]], [[an.04.08 Product of measures. Multiple integrals#^verify-terms|термінологія]].
-- ☐ Доведення: [[an.04.08 Product of measures. Multiple integrals#^proof-74|теорема 74]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-74|єдиність]], [[an.04.08 Product of measures. Multiple integrals#^proof-75|теорема 75]], [[an.04.08 Product of measures. Multiple integrals#^proof-76|теорема 76]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-77-1|лема 1]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-77-2|лема 2]], [[an.04.08 Product of measures. Multiple integrals#^proof-77|теорема 77]], [[an.04.08 Product of measures. Multiple integrals#^proof-78|теорема 78]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-78-2|наслідок 2]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-78-4|наслідок 4]].
+- ☐ Звірка: [[an.04.08 Product of measures. Multiple integrals#^verify-p657|с. 657–662]], [[an.04.08 Product of measures. Multiple integrals#^verify-p662|с. 662–664]], [[an.04.08 Product of measures. Multiple integrals#^verify-p664|с. 664–670]], [[an.04.08 Product of measures. Multiple integrals#^verify-p670|с. 670–673]], [[an.04.08 Product of measures. Multiple integrals#^verify-p673|с. 673–682]], [[an.04.08 Product of measures. Multiple integrals#^verify-terms|термінологія]].
+- ☐ Доведення: [[an.04.08 Product of measures. Multiple integrals#^proof-74|теорема 74]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-74|єдиність]], [[an.04.08 Product of measures. Multiple integrals#^proof-75|теорема 75]], [[an.04.08 Product of measures. Multiple integrals#^proof-76|теорема 76]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-77-1|лема 1]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-77-2|лема 2]], [[an.04.08 Product of measures. Multiple integrals#^proof-77|теорема 77]], [[an.04.08 Product of measures. Multiple integrals#^proof-78|теорема 78]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-78-2|наслідок 2]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-78-4|наслідок 4]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-79|лема с. 674]], [[an.04.08 Product of measures. Multiple integrals#^proof-79|теорема 79]], [[an.04.08 Product of measures. Multiple integrals#^proof-80|теорема 80]], [[an.04.08 Product of measures. Multiple integrals#^proof-80-2|теорема 80₂]].
 - ☐ Прогалини: [[an.04.08 Product of measures. Multiple integrals#^gap-scalar|чому скалярні міри]], [[an.04.08 Product of measures. Multiple integrals#^gap-nonmetric|неметричний випадок]], [[an.04.08 Product of measures. Multiple integrals#^gap-norm-equality|рівність норм]], [[an.04.08 Product of measures. Multiple integrals#^gap-sigma-finite|σ-скінченність]]; «теорема 50₃» у лемі 2 — описка замість 39₃?
-- ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 1–8.
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 1–9.
 
 ## §01.01 Вступ
 
@@ -876,3 +877,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.07.01 Affine spaces#^proof-1|теорема 1]], [[al.07.01 Affine spaces#^proof-2|теорема 2]], [[al.07.01 Affine spaces#^proof-3|теорема 3]], [[al.07.01 Affine spaces#^proof-4|теорема 4]].
 - ☐ Прогалини: [[al.07.01 Affine spaces#^gap-f2|поле $\mathbb F_2$]], [[al.07.01 Affine spaces#^gap-ceva|«⇔» у теоремі Чеви]].
 - ☐ Наші доповнення: таблиця контрприкладів, критерій над $\mathbb F_2$, задачі 7–10.
+
+## §07.02 Афінні відображення
+
+Сторінки скану: с. 283, 284, 285, 286, 287, 288, 289 · `uv run mathkit review al.07.02 --render`
+
+- ☐ Звірка: [[al.07.02 Affine maps#^verify-p283|с. 283–289]], [[al.07.02 Affine maps#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.07.02 Affine maps#^proof-prop-1|пропозиція 1]], [[al.07.02 Affine maps#^proof-prop-2|пропозиція 2]], [[al.07.02 Affine maps#^proof-prop-3|пропозиція 3]], [[al.07.02 Affine maps#^proof-prop-4|пропозиція 4]], [[al.07.02 Affine maps#^proof-prop-5|пропозиція 5]], [[al.07.02 Affine maps#^proof-ex-2|приклад 2]], [[al.07.02 Affine maps#^proof-thm-1|теорема 1]] (крок 3 — наш), [[al.07.02 Affine maps#^proof-ratio|інваріантність відношення]] (у Вінберга «ясно»).
+- ☐ Прогалина: [[al.07.02 Affine maps#^gap-converse|обернене до пропозиції 3]].
+- ☐ Наші доповнення: таблиця контрприкладів, розв'язки вправ 1–6, задачі 1–4.

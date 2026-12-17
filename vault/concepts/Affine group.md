@@ -3,7 +3,7 @@ type: def
 uk: "Афінна група"
 ru: "Аффинная группа"
 fr: "Groupe affine"
-nodes: [al.04.02, an.03.01]
+nodes: [al.04.02, an.03.01, al.07.02]
 aliases: [Афінна група, афінна група, повна афінна група]
 ---
 
@@ -25,7 +25,8 @@ aliases: [Афінна група, афінна група, повна афін�
 
 - Вінберг, [[al.04.02 Groups in geometry and physics#^def-affine-group|§04.02]] (с. 163–165): пропозиції 1–2, Ерлангенська програма, задачі про трикутники й відношення поділу.
 - Шварц, [[an.03.01 Affine spaces#^def-affine-map|§03.01]]: афінні відображення без координат, лінійна частина $\vec u$.
+- Вінберг, [[al.07.02 Affine maps#^prop-5|§07.02]] (с. 286–289): $\mathrm{GA}(S)$ без координат, $d\colon\mathrm{GA}(S)\to\mathrm{GL}(V)$ з ядром $\operatorname{Trans}(S)$, гомотетії, [[al.07.02 Affine maps#^thm-1|теорема 1]] про симплекси.
 
 ## Пов'язане
 
-- [[Affine space]] · [[Group]] · [[Subgroup]] · [[Equivalence relation]]
+- [[Affine space]] · [[Affine map]] · [[Group]] · [[Subgroup]] · [[Equivalence relation]]

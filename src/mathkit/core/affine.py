@@ -1,7 +1,9 @@
 """Афінні й евклідові (ермітові) простори: барицентри, афінні відображення, гіперплощини,
 Грам — Шмідт, Ріс, псевдоевклідові форми й закон інерції (Шварц, гл. III §1);
 афінна група GAₙ, групи Галілея й Лоренца (Вінберг, гл. 4 §2); евклідів простір — Коші — Буняковський,
-матриця Грама, проєкції, відстань до підпростору, об'єми паралелепіпедів, QR (Вінберг, гл. 5 §5)."""
+матриця Грама, проєкції, відстань до підпростору, об'єми паралелепіпедів, QR (Вінберг, гл. 5 §5);
+площини, барицентричні координати, скінченні афінні геометрії (гл. 7 §1); афінні відображення,
+гомотетії, просте відношення (гл. 7 §2)."""
 
 from __future__ import annotations
 
@@ -674,3 +676,211 @@ def is_set_triple(a, b, c) -> bool:
     """Гра SET: три карти з 𝔽₃⁴ утворюють «сет» ⇔ a + b + c = 0 по кожній ознаці ⇔ вони на прямій
     (над 𝔽₃ c = −a − b — третя точка прямої ab, бо 2 = −1)."""
     return all((x + y + z) % 3 == 0 for x, y, z in zip(a, b, c, strict=True))
+
+
+# ── Афінні відображення, гомотетії, просте відношення (Вінберг, гл. 7 §2) ─────────────────────
+
+
+def affine_from_points_map(f, n: int, origin=None) -> tuple[np.ndarray, np.ndarray]:
+    """Диференціал φ = df і зсув b = f(o) для f: ℝⁿ → ℝᵐ, заданої як функція (формули (5)–(6)):
+    φ(eⱼ) = f(o + eⱼ) − f(o). Перевірки афінності не робить — див. `is_affine`."""
+    o = np.zeros(n) if origin is None else np.asarray(origin, dtype=float)
+    b = np.asarray(f(o), dtype=float)
+    cols = [np.asarray(f(o + e), dtype=float) - b for e in np.eye(n)]
+    return np.column_stack(cols), b
+
+
+def shift_origin(lin, b, a) -> np.ndarray:
+    """Задача 1, (14): при переході до початку o′ = o + a зсув b стає b′ = b + φ(a) − a."""
+    lin = np.asarray(lin, dtype=float)
+    return (
+        np.asarray(b, dtype=float) + lin @ np.asarray(a, dtype=float) - np.asarray(a, dtype=float)
+    )
+
+
+def homothety(center, lam: float) -> np.ndarray:
+    """Гомотетія f(o + x) = o + λx як однорідна матриця."""
+    c = np.asarray(center, dtype=float)
+    n = len(c)
+    return affine_hom(lam * np.eye(n), (1 - lam) * c)
+
+
+def fixed_point(m, tol: float = 1e-12) -> np.ndarray | None:
+    """Нерухома точка афінного перетворення: розв'язок (E − φ)x = b; None, якщо E − φ вироджене."""
+    lin, b = affine_split(m)
+    a = np.eye(len(b)) - lin
+    if abs(np.linalg.det(a)) < tol:
+        return None
+    return np.linalg.solve(a, b)
+
+
+def classify_scalar(m, tol: float = 1e-9) -> tuple[str, np.ndarray | float, np.ndarray | None]:
+    """Приклад 2: df = λE. λ ≠ 1 → ('homothety', λ, центр); λ = 1 → ('translation', 1, вектор);
+    інакше ('other', ...)."""
+    lin, b = affine_split(m)
+    lam = lin[0, 0]
+    if not np.allclose(lin, lam * np.eye(len(b)), atol=tol):
+        return "other", np.nan, None
+    if abs(lam - 1) < tol:
+        return "translation", 1.0, b
+    return "homothety", float(lam), fixed_point(m)
+
+
+def simple_ratio(p1, p2, p3):
+    """Просте відношення (p₁, p₂, p₃) = c: p₁p₃ = c·p₃p₂; ∞ при p₁ ≠ p₂ = p₃; None при p₁ = p₂ = p₃.
+    Числа (int, Fraction, float) — точки прямої; масиви — колінеарні точки простору."""
+    if np.ndim(p1) == 0:
+        if p2 == p3:
+            return None if p1 == p2 else np.inf
+        return (p3 - p1) / (p2 - p3)
+    a, b, c = (np.asarray(x, dtype=float) for x in (p1, p2, p3))
+    if np.allclose(b, c):
+        return None if np.allclose(a, b) else np.inf
+    return division_ratio(a, b, c)
+
+
+def ratio_orbit(c, p: int | None = None) -> set:
+    """Задача 5: значення простого відношення при всіх 6 перестановках трьох різних точок
+    (p₁, p₂, p₃) = c: {c, 1/c, −(1+c), −1/(1+c), −(1+c)/c, −c/(1+c)}. Над 𝔽_p — p простий."""
+    if p is None:
+        c = Fraction(c) if not isinstance(c, complex) else c
+        vals = [c, 1 / c, -(1 + c), -1 / (1 + c), -(1 + c) / c, -c / (1 + c)]
+        if isinstance(c, complex):
+            return {complex(round(v.real, 12), round(v.imag, 12)) for v in vals}
+        return set(vals)
+
+    def inv(x):
+        return pow(x % p, p - 2, p)
+
+    c %= p
+    vals = [c, inv(c), -(1 + c), -inv(1 + c), -(1 + c) * inv(c), -c * inv(1 + c)]
+    return {v % p for v in vals}
+
+
+def ratio_by_permutation(c: float) -> dict:
+    """Ті самі шість значень, але чесно: точки 0, 1, t = c/(1 + c) на прямій і всі перестановки."""
+    import itertools
+
+    pts = (0.0, 1.0, c / (1 + c))
+    return {
+        perm: simple_ratio(*(pts[i] for i in perm)) for perm in itertools.permutations(range(3))
+    }
+
+
+def triangle_from_ratios(u, v, w, lam: float, mu: float, nu: float):
+    """Задача 6: трикутник pqr за точками u ∈ qr, v ∈ rp, w ∈ pq, що ділять сторони у відношеннях
+    λ:1, μ:1, ν:1 (тобто (q, r, u) = λ, (r, p, v) = μ, (p, q, w) = ν). Гомотетії H_u = (u, −λ): r ↦ q,
+    H_v = (v, −μ): p ↦ r, H_w = (w, −ν): q ↦ p, тож q — нерухома точка H_u H_v H_w (коефіцієнт
+    −λμν). Розв'язок єдиний при λμν ≠ −1; інакше (Менелай) — None."""
+    h = homothety(u, -lam) @ homothety(v, -mu) @ homothety(w, -nu)
+    q = fixed_point(h)
+    if q is None:
+        return None
+    p = apply_hom(homothety(w, -nu), q[None])[0]
+    r = apply_hom(homothety(v, -mu), p[None])[0]
+    return p, q, r
+
+
+def _adapted_frame(f1, f2, n: int, tol: float = 1e-9):
+    """Початок і базис ℝⁿ, пристосовані до пари площин (P₁, P₂) (задача 4): o ∈ P₁ ∩ P₂ (або o ∈ P₁ і
+    додатковий вектор p₁p₂); базис — W = U₁ ∩ U₂, доповнення до U₁, до U₂, [p₁p₂], решта ℝⁿ."""
+    (p1, u1), (p2, u2) = f1, f2
+    b1, b2 = _basis(u1, n), _basis(u2, n)
+    w = _null(np.hstack([b1, -b2]), b1.shape[1] + b2.shape[1])
+    w_vecs = b1 @ w[: b1.shape[1]] if w.size else np.zeros((n, 0))
+    w_vecs = _basis(w_vecs, n)
+
+    def extend(base, extra):
+        cur = base
+        for v in extra.T:
+            cand = np.column_stack([cur, v])
+            if np.linalg.matrix_rank(cand, tol=tol) > cur.shape[1]:
+                cur = cand
+        return cur
+
+    a1 = extend(w_vecs, b1)
+    a12 = extend(a1, b2)
+    meet = flat_intersection(f1, f2)
+    if meet is not None:
+        o = meet[0]
+        frame = a12
+    else:
+        o = np.asarray(p1, dtype=float)
+        frame = np.column_stack([a12, np.asarray(p2, float) - np.asarray(p1, float)])
+    full = extend(frame, np.eye(n))
+    return o, full, (w_vecs.shape[1], a1.shape[1], a12.shape[1], frame.shape[1])
+
+
+def map_plane_pair(f1, f2, g1, g2, n: int):
+    """Задача 4: f ∈ GA(ℝⁿ) з f(P₁) = P₁′, f(P₂) = P₂′, якщо dim Pᵢ = dim Pᵢ′, dim U₁ ∩ U₂ =
+    dim U₁′ ∩ U₂′ і перетини одночасно порожні чи ні; інакше None. Повертає однорідну матрицю."""
+    o, e, sig = _adapted_frame(f1, f2, n)
+    o2, e2, sig2 = _adapted_frame(g1, g2, n)
+    if sig != sig2 or flat_dim(f1) != flat_dim(g1) or flat_dim(f2) != flat_dim(g2):
+        return None
+    if (flat_intersection(f1, f2) is None) != (flat_intersection(g1, g2) is None):
+        return None
+    # P₁ = o + ⟨W, доповнення до U₁⟩, P₂ = o (+ p₁p₂) + ⟨W, доповнення до U₂⟩ — рамки узгоджені
+    lin = e2 @ np.linalg.inv(e)
+    return affine_hom(lin, o2 - lin @ o)
+
+
+def maps_flat_onto(m, f, g, tol: float = 1e-8) -> bool:
+    """f(P) = P′: образ точки P лежить на P′, а df(U) = U′ (рівні ранги U′, df(U) і U′ + df(U))."""
+    lin, b = affine_split(m)
+    p, u = f
+    _q, w = g
+    img_u = lin @ np.asarray(u, float).reshape(len(b), -1)
+    w = np.asarray(w, float).reshape(len(b), -1)
+    r = np.linalg.matrix_rank
+    same = r(img_u, tol=tol) == r(w, tol=tol) == r(np.hstack([w, img_u]), tol=tol)
+    return bool(same and on_flat(g, np.asarray(p, float) @ lin.T + b, tol))
+
+
+def mean_shift_equivariance(points, m) -> float:
+    """Пропозиція 3 у статистиці: центр мас афінно еквіваріантний, ‖f(x̄) − mean f(xᵢ)‖."""
+    pts = np.asarray(points, dtype=float)
+    return float(
+        np.linalg.norm(apply_hom(m, pts.mean(axis=0)[None])[0] - apply_hom(m, pts).mean(axis=0))
+    )
+
+
+def median_equivariance_defect(points, m) -> float:
+    """Покоординатна медіана НЕ афінно еквіваріантна (лише щодо зсувів і діагональних розтягів)."""
+    pts = np.asarray(points, dtype=float)
+    return float(
+        np.linalg.norm(
+            apply_hom(m, np.median(pts, axis=0)[None])[0] - np.median(apply_hom(m, pts), axis=0)
+        )
+    )
+
+
+def central_symmetry(center) -> np.ndarray:
+    """Центральна симетрія — гомотетія з коефіцієнтом −1."""
+    return homothety(center, -1.0)
+
+
+def element_integral_linear(vertices, coeffs) -> float:
+    """∫_T (c·x + c₀) dA по трикутнику T через афінну заміну з еталонного трикутника: якобіан
+    сталий (|det df| = 2·площа), а середнє афінно-лінійної функції — її значення в центрі мас."""
+    v = np.asarray(vertices, dtype=float)
+    area = abs(signed_area(*v))
+    c = np.asarray(coeffs, dtype=float)
+    return float(area * (c[:-1] @ v.mean(axis=0) + c[-1]))
+
+
+def newton_path(grad, hess, x0, steps: int) -> np.ndarray:
+    """Метод Ньютона x ↦ x − H(x)⁻¹∇f(x) — афінно інваріантний."""
+    xs = [np.asarray(x0, dtype=float)]
+    for _ in range(steps):
+        x = xs[-1]
+        xs.append(x - np.linalg.solve(hess(x), grad(x)))
+    return np.array(xs)
+
+
+def gd_path(grad, x0, lr: float, steps: int) -> np.ndarray:
+    """Градієнтний спуск x ↦ x − η∇f(x) — інваріантний лише щодо рухів (ортогональних замін)."""
+    xs = [np.asarray(x0, dtype=float)]
+    for _ in range(steps):
+        xs.append(xs[-1] - lr * grad(xs[-1]))
+    return np.array(xs)
