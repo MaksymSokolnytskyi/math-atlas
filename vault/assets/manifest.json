@@ -5011,6 +5011,146 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.07.04-cube-group": {
+    "file": "al.07.04-cube-group.webp",
+    "node": "al.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a5bd95dd2a8c3515",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-distance": {
+    "file": "al.07.04-distance.webp",
+    "node": "al.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2f6e8ef872a36134",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-flags": {
+    "file": "al.07.04-flags.svg",
+    "node": "al.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "486cd25671316f35",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-minkowski": {
+    "file": "al.07.04-minkowski.svg",
+    "node": "al.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1b13daf4660fbe98",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-plane-motions": {
+    "file": "al.07.04-plane-motions.svg",
+    "node": "al.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "326ba5774d965c78",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-platonic": {
+    "file": "al.07.04-platonic.webp",
+    "node": "al.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "847ce1d5bba1ad8a",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-reflection-decomposition": {
+    "file": "al.07.04-reflection-decomposition.svg",
+    "node": "al.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ac8bbe7646cd9766",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-rotation-composition": {
+    "file": "al.07.04-rotation-composition.svg",
+    "node": "al.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1d79dc92a17acaba",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-screw-axis": {
+    "file": "al.07.04-screw-axis.webp",
+    "node": "al.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a8992c77d1bed157",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.04-two-reflections": {
+    "file": "al.07.04-two-reflections.svg",
+    "node": "al.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d57d7af8c4e63c10",
+    "source": "src/mathkit/figures/algebra/al_07_euclidean_affine.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

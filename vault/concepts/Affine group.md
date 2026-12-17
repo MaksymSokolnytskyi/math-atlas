@@ -29,4 +29,4 @@ aliases: [Афінна група, афінна група, повна афін�
 
 ## Пов'язане
 
-- [[Affine space]] · [[Affine map]] · [[Group]] · [[Subgroup]] · [[Equivalence relation]]
+- [[Affine space]] · [[Affine map]] · [[Group]] · [[Subgroup]] · [[Equivalence relation]] · [[Isometry]]

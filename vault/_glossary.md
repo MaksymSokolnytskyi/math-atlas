@@ -75,6 +75,7 @@ tags: [moc, generated]
 | [[Subgroup\|Підгрупа]] | *Subgroup* | Подгруппа | Sous-groupe | def |
 | [[Partition of unity\|Розбиття одиниці]] | *Partition of unity* | Разложение единицы | Partition de l'unité | def |
 | [[Hahn decomposition\|Розклад Гана]] | *Hahn decomposition* | Разложение Хана | Décomposition de Hahn | thm |
+| [[Isometry\|Рух (ізометрія)]] | *Isometry* | Движение | Isométrie, déplacement | def |
 | [[Uniform convergence\|Рівномірна збіжність]] | *Uniform convergence* | Равномерная сходимость | Convergence uniforme | def |
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
 | [[Spectral theorem\|Спектральна теорема]] | *Spectral theorem* | Теорема о приведении к главным осям | Théorème spectral | thm |
