@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 352 з 352 пунктів.**
+**Відкрито 356 з 356 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -52,6 +52,7 @@ tags: [moc, generated]
 | [[an.04.04 Lebesgue convergence theorem. The space L1#Перевірка\|§04.04]] | чернетка | 16 / 16 | с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590 |
 | [[an.04.05 Multiplying a measure by a function (densities)#Перевірка\|§04.05]] | чернетка | 5 / 5 | с. 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617 |
 | [[an.04.06 Image (push-forward) of a measure#Перевірка\|§04.06]] | чернетка | 4 / 4 | с. 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630 |
+| [[an.04.07 Narrow convergence of Radon measures#Перевірка\|§04.07]] | читаю | 4 / 4 | с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -500,6 +501,15 @@ tags: [moc, generated]
 - ☐ Доведення: [[an.04.06 Image (push-forward) of a measure#^proof-55|теорема 55]], [[an.04.06 Image (push-forward) of a measure#^proof-56|теорема 56]], [[an.04.06 Image (push-forward) of a measure#^proof-57|теорема 57]], [[an.04.06 Image (push-forward) of a measure#^proof-58|теорема 58]], [[an.04.06 Image (push-forward) of a measure#^proof-59|теорема 59]], [[an.04.06 Image (push-forward) of a measure#^proof-cor-60|наслідки 1–2]], [[an.04.06 Image (push-forward) of a measure#^proof-61|теорема 61]], [[an.04.06 Image (push-forward) of a measure#^proof-notation|(17₃)]].
 - ☐ Прогалини: [[an.04.06 Image (push-forward) of a measure#^gap-thm-60|теорема 60 без доведення]], [[an.04.06 Image (push-forward) of a measure#^gap-vector-image|векторні міри з базою]], [[an.04.06 Image (push-forward) of a measure#^gap-forward-27|посилання вперед у (27)]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 1–5, застосування.
+
+## §04.07 Широка збіжність мір Радона
+
+Сторінки скану: с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645 · `uv run mathkit review an.04.07 --render`
+
+- ☐ Звірка: [[an.04.07 Narrow convergence of Radon measures#^verify-p630-narrow|с. 630–645]], [[an.04.07 Narrow convergence of Radon measures#^verify-terms|термінологія]].
+- ☐ Доведення: [[an.04.07 Narrow convergence of Radon measures#^proof-ex-densities|густини]], [[an.04.07 Narrow convergence of Radon measures#^proof-ex-1-4|приклади 1°–4°]], [[an.04.07 Narrow convergence of Radon measures#^proof-62|теорема 62]], [[an.04.07 Narrow convergence of Radon measures#^proof-63|теорема 63]], [[an.04.07 Narrow convergence of Radon measures#^proof-cor-62-63|наслідки 1–3]], [[an.04.07 Narrow convergence of Radon measures#^proof-baire|лема Бера]], [[an.04.07 Narrow convergence of Radon measures#^proof-65|теорема 65]], [[an.04.07 Narrow convergence of Radon measures#^proof-cor-65|наслідки 1–2]].
+- ☐ Прогалина: [[an.04.07 Narrow convergence of Radon measures#^gap-ex-3|норма в прикладі 3°]].
+- ☐ Наші доповнення: вправа 1 (теорема 64), таблиця контрприкладів, задачі 1–4.
 
 ## §01.01 Вступ
 

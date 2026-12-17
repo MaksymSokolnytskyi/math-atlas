@@ -11115,5 +11115,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.07-baire": {
+    "file": "an.04.07-baire.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d83ed3e4bf980c05",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-banach-steinhaus": {
+    "file": "an.04.07-banach-steinhaus.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cc5d3aea23e37f06",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-boundary": {
+    "file": "an.04.07-boundary.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "860a2e71886588a3",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-dirac-norm-vs-narrow": {
+    "file": "an.04.07-dirac-norm-vs-narrow.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4e5f9ebebf9f1d22",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-oscillation": {
+    "file": "an.04.07-oscillation.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ab5028b0be897e85",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-riemann-sums-anim": {
+    "file": "an.04.07-riemann-sums-anim.webp",
+    "node": "an.04.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9f3e566e3e0e0737",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-task-empirical": {
+    "file": "an.04.07-task-empirical.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7b599222ebe25ca9",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-task-mollifier": {
+    "file": "an.04.07-task-mollifier.webp",
+    "node": "an.04.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9821cca057e094dc",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-task-polya": {
+    "file": "an.04.07-task-polya.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8eb09656f2048ba3",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-uniform-compact": {
+    "file": "an.04.07-uniform-compact.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6c3158e112663860",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.07-upper-riemann": {
+    "file": "an.04.07-upper-riemann.svg",
+    "node": "an.04.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1a57884045266667",
+    "source": "src/mathkit/figures/analysis/an_04_narrow_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

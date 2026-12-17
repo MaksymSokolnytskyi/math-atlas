@@ -3,7 +3,7 @@ type: def
 uk: "Банахів простір"
 ru: "Банахово пространство"
 fr: "Espace de Banach"
-nodes: [an.02.13, an.02.14, an.02.15]
+nodes: [an.02.13, an.02.14, an.02.15, an.04.07]
 aliases: [Банахів простір, банахові простори, банахова алгебра, нормована алгебра]
 ---
 
@@ -23,8 +23,9 @@ aliases: [Банахів простір, банахові простори, ба
 ## Де зустрічається
 
 - Шварц, [[an.02.13 Normed vector spaces and Banach spaces#^def-banach|§02.13]]; ряди — §02.14; функціональні простори — §02.15.
+- Шварц, [[an.04.07 Narrow convergence of Radon measures#^thm-65|§04.07, теорема 65]] — [[Banach-Steinhaus theorem|Банах — Штейнгауз]]: повнота вихідного простору дає рівномірну обмеженість поточково збіжних операторів.
 - Нейрооператори (FNO, DeepONet), теорія ОДР і PDE, квантова механіка ($C^*$-алгебри), обернені задачі.
 
 ## Пов'язане
 
-- [[Complete metric space]] · [[Norm]] · [[Bounded linear operator]] · [[Contraction mapping]]
+- [[Complete metric space]] · [[Norm]] · [[Bounded linear operator]] · [[Contraction mapping]] · [[Banach-Steinhaus theorem]]

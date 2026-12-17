@@ -3,7 +3,7 @@ type: def
 uk: "Інтеграл Рімана"
 ru: "Интеграл Римана"
 fr: "Intégrale de Riemann"
-nodes: [an.04.01]
+nodes: [an.04.01, an.04.07]
 aliases: [Інтеграл Рімана, інтегровна за Ріманом]
 ---
 
@@ -23,9 +23,10 @@ aliases: [Інтеграл Рімана, інтегровна за Рімано�
 ## Де зустрічається
 
 - Шварц, [[an.04.01 Riemann integral on the line|§04.01]] (с. 416–439) — одразу для банахових значень, через ступінчасті функції. Суми Коші — Рімана — теорема, а не означення.
+- Шварц, [[an.04.07 Narrow convergence of Radon measures#^def-upper-riemann|§04.07]] — інтеграл Рімана відносно довільної міри $\mu\ge0$ через **неперервні** мажоранти; [[an.04.07 Narrow convergence of Radon measures#^thm-63|критерій Лебега]]: інтегровна ⇔ розриви мають $\mu$-міру нуль.
 - Зорич, Фіхтенгольц — через суми Дарбу для дійсних функцій.
 - mathlib — інтеграл Бохнера `∫ x in a..b, f x`; для інтегровних за Ріманом функцій він збігається з інтегралом Рімана.
 
 ## Пов'язане
 
-- [[Uniform continuity]] · [[Uniform convergence]] · [[Banach space]] · [[Lebesgue integral]]
+- [[Uniform continuity]] · [[Uniform convergence]] · [[Banach space]] · [[Lebesgue integral]] · [[Vague convergence of measures]]

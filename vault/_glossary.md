@@ -72,6 +72,7 @@ tags: [moc, generated]
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
 | [[Spectral theorem\|Спектральна теорема]] | *Spectral theorem* | Теорема о приведении к главным осям | Théorème spectral | thm |
 | [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
+| [[Banach-Steinhaus theorem\|Теорема Банаха — Штейнгауза]] | *Banach-Steinhaus theorem* | Теорема Банаха — Штейнгауза | Théorème de Banach-Steinhaus | thm |
 | [[Cantor's theorem\|Теорема Кантора]] | *Cantor's theorem* | Теорема Кантора | Théorème de Cantor | thm |
 | [[Cantor-Bernstein theorem\|Теорема Кантора–Бернштейна]] | *Cantor-Bernstein theorem* | Теорема Кантора–Бернштейна | Théorème de Cantor–Bernstein | thm |
 | [[Radon-Nikodym theorem\|Теорема Радона — Нікодима]] | *Radon-Nikodym theorem* | Теорема Лебега — Никодима | Théorème de Lebesgue–Nikodym | thm |
@@ -83,5 +84,6 @@ tags: [moc, generated]
 | [[Quotient vector space\|Фактопростір]] | *Quotient vector space* | Факторпространство | Espace vectoriel quotient | def |
 | [[Quotient set\|Фактормножина]] | *Quotient set* | Фактормножество | Ensemble quotient | thm |
 | [[Cyclic group\|Циклічна група]] | *Cyclic group* | Циклическая группа | Groupe cyclique | def |
+| [[Vague convergence of measures\|Широка збіжність мір]] | *Vague convergence of measures* | Широкая сходимость мер | Convergence vague | def |
 | [[Dense set\|Щільна множина]] | *Dense set* | Плотное множество | Partie dense | def |
 | [[Euler-Lagrange equation\|рівняння Ейлера — Лагранжа]] | *Euler-Lagrange equation* | уравнение Эйлера | équation d'Euler-Lagrange | thm |
