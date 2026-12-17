@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# an.04.09 Міри Радона на прямій, частини 1–2 (Шварц, гл. IV §9, с. 682–706)
+# an.04.09 Міри Радона на прямій, частини 1–3 (Шварц, гл. IV §9, с. 682–720)
 
 * теорема 81 (співвідношення Шаля) для мір з густиною (`chasles`);
 * наслідок 1 теореми 83 — невизначений інтеграл від `p dx` неперервний (`cor1`);
@@ -13,7 +13,11 @@ import Mathlib
 * теорема 87 / наслідок — невизначений інтеграл від `p dx` має обмежену варіацію (`thm87_bv`);
 * довжина шляху не залежить від монотонної репараметризації (`length_reparam`);
 * натуральна параметризація: `M = M₀ ∘ s` і `M₀` має одиничну швидкість (`natural_param`,
-  `natural_param_unit_speed`).
+  `natural_param_unit_speed`);
+* теорема 89 — невизначений інтеграл неперервної функції є первісною (`thm89`), (IV, 9; 38₃) (`eq38_3`);
+* наслідок 1 теореми 90, п. 1 — обмежена похідна ⇒ ліпшицевість (`cor90_1`);
+* теорема 91 при `m = 2` (`thm91_two`); теорема 92, 1° — інтегрування частинами (`thm92`);
+* заміна змінної в простому інтегралі (`change_of_var`, теорема 93).
 -/
 
 namespace Atlas.An0409
@@ -92,5 +96,53 @@ theorem natural_param_unit_speed {E : Type*} [PseudoEMetricSpace E] {M : ℝ →
     (hM : LocallyBoundedVariationOn M S) {a : ℝ} (ha : a ∈ S) :
     HasUnitSpeedOn (naturalParameterization M S a) (variationOnFromTo M S a '' S) :=
   has_unit_speed_naturalParameterization M hM ha
+
+/-- Теорема 89 (неперервна `f`): невизначений інтеграл має похідну `f x`. -/
+theorem thm89 {f : ℝ → ℝ} (hf : Continuous f) (c x : ℝ) :
+    HasDerivAt (fun x => ∫ t in c..x, f t) (f x) x :=
+  (hf.integral_hasStrictDerivAt c x).hasDerivAt
+
+/-- Зауваження 1° (IV, 9; 38₃): `F(b) - F(a) = ∫ₐᵇ f` для первісної `F`. -/
+theorem eq38_3 {F f : ℝ → ℝ} {a b : ℝ} (hF : ∀ x ∈ uIcc a b, HasDerivAt F (f x) x)
+    (hf : IntervalIntegrable f volume a b) : ∫ x in a..b, f x = F b - F a :=
+  intervalIntegral.integral_eq_sub_of_hasDerivAt hF hf
+
+/-- Наслідок 1 теореми 90, п. 1: похідна з нормою `≤ C` скрізь ⇒ `C`-ліпшицева. -/
+theorem cor90_1 {F : ℝ → ℝ} {C : NNReal} (hF : Differentiable ℝ F)
+    (h : ∀ x, ‖deriv F x‖₊ ≤ C) : LipschitzWith C F :=
+  lipschitzWith_of_nnNorm_deriv_le hF h
+
+/-- Теорема 91 при `m = 2`: `F₂(x) = ∫_c^x (x - ξ) f(ξ) dξ` має похідну `F₁(x) = ∫_c^x f`. -/
+theorem thm91_two {f : ℝ → ℝ} (hf : Continuous f) (c x : ℝ) :
+    HasDerivAt (fun x => ∫ ξ in c..x, (x - ξ) * f ξ) (∫ ξ in c..x, f ξ) x := by
+  have h1 : (fun x => ∫ ξ in c..x, (x - ξ) * f ξ) =
+      fun x => x * (∫ ξ in c..x, f ξ) - ∫ ξ in c..x, ξ * f ξ := by
+    funext y
+    rw [← intervalIntegral.integral_const_mul, ← intervalIntegral.integral_sub]
+    · congr 1
+      funext ξ
+      ring
+    · exact (continuous_const.mul hf).intervalIntegrable _ _
+    · exact (continuous_id.mul hf).intervalIntegrable _ _
+  rw [h1]
+  have hF := (hf.integral_hasStrictDerivAt c x).hasDerivAt
+  have hG := ((continuous_id.mul hf).integral_hasStrictDerivAt c x).hasDerivAt
+  have := ((hasDerivAt_id x).mul hF).sub hG
+  simp only [id, Pi.mul_apply, one_mul, add_sub_cancel_right] at this
+  exact this
+
+/-- Теорема 92, 1° (IV, 9; 54) для дійсних функцій і `B(u, v) = u v`. -/
+theorem thm92 {u v u' v' : ℝ → ℝ} {a b : ℝ} (hu : ∀ x ∈ uIcc a b, HasDerivAt u (u' x) x)
+    (hv : ∀ x ∈ uIcc a b, HasDerivAt v (v' x) x) (hu' : IntervalIntegrable u' volume a b)
+    (hv' : IntervalIntegrable v' volume a b) :
+    ∫ x in a..b, u x * v' x = u b * v b - u a * v a - ∫ x in a..b, u' x * v x :=
+  intervalIntegral.integral_mul_deriv_eq_deriv_mul hu hv hu' hv'
+
+/-- Теорема 93 (заміна змінної, наступна частина) — тут лише формула для неперервних `f`, `ξ ∈ C¹`. -/
+theorem change_of_var {f ξ ξ' : ℝ → ℝ} {α β : ℝ} (hf : Continuous f)
+    (hξ : ∀ t ∈ uIcc α β, HasDerivAt ξ (ξ' t) t) (hξ' : ContinuousOn ξ' (uIcc α β)) :
+    ∫ t in α..β, f (ξ t) * ξ' t = ∫ x in ξ α..ξ β, f x := by
+  rw [← intervalIntegral.integral_comp_mul_deriv hξ hξ' hf]
+  rfl
 
 end Atlas.An0409

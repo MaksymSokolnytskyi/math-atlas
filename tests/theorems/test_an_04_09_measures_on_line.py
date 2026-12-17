@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import itertools
+import math
 
 import numpy as np
 from hypothesis import given, settings
@@ -578,3 +579,331 @@ def test_exercise4_graph_of_non_bv_is_not_rectifiable():
         cuts = sorted([0.0, 1.0] + [1 / (np.pi / 2 + j * np.pi) for j in range(k)])
         lens.append(B.partition_sum(graph, cuts))
     assert lens[2] > lens[1] + 1.0 > lens[0] + 2.0
+
+
+# ── Частина 3 (с. 706–720) ──
+
+
+def test_thm89_derivative_at_continuity_points():
+    """Теорема 89: F′(c) = f(c), де f неперервна; (IV, 9; 38₂) — оцінка через коливання f."""
+    f = np.cos
+    mu = B.LineMeasure(density=f)
+    big_f = B.indefinite(mu, 0.0)
+    for c in (0.3, 1.1, 2.0):
+        for h in (1e-1, 1e-2, 1e-3):
+            q = B.difference_quotient(big_f, c, h)
+            assert abs(float(q) - f(c)) <= B.quotient_bound(f, c, h) + 1e-9
+
+
+def test_thm89_one_sided_at_jump():
+    """У точці стрибку f лише односторонні похідні: F′(c ± 0) = f(c ± 0)."""
+
+    def f(x):
+        return 1.0 if x > 1.0 else -1.0
+
+    mu = B.LineMeasure(density=f, kinks=(1.0,))
+    big_f = B.indefinite(mu, 0.0)
+    assert np.isclose(float(B.difference_quotient(big_f, 1.0, 1e-4)), 1.0, atol=1e-6)
+    assert np.isclose(float(B.difference_quotient(big_f, 1.0, -1e-4)), -1.0, atol=1e-6)
+
+
+def test_eq38_3_and_eq39():
+    """(38₃): F(b) − F(a) = ∫ f; (39): F(x, y) = ∫_x^y f має dF = f(y)dy − f(x)dx."""
+    mu = B.LineMeasure(density=np.exp)
+    for a, b in ((0.0, 1.0), (2.0, -1.0)):
+        assert np.isclose(B.chasles_integral(mu, a, b), np.exp(b) - np.exp(a))
+
+    def big_f(x, y):
+        return B.chasles_integral(mu, x, y)
+
+    x, y, h = 0.4, 1.3, 1e-5
+    assert np.isclose((big_f(x, y + h) - big_f(x, y - h)) / (2 * h), np.exp(y), rtol=1e-6)
+    assert np.isclose((big_f(x + h, y) - big_f(x - h, y)) / (2 * h), -np.exp(x), rtol=1e-6)
+
+
+def test_remark3_derivative_not_integrable():
+    """Зауваження 3°: F(x) = x² sin(1/x²) диференційовна всюди, але F′ не інтегровна за Лебегом
+    на [0, 1]: ∫ |F′| по [1/√((k+1)π), 1/√(kπ)] не прямує до нуля достатньо швидко."""
+
+    def dfun(x):
+        return 2 * x * np.sin(1 / x**2) - 2 / x * np.cos(1 / x**2)
+
+    # |F′| ≥ (2/x)|cos(1/x²)| − 2x; інтеграл від 2/x · |cos(1/x²)| розходиться логарифмічно
+    pieces = []
+    for k in (10, 100, 1000):
+        lo, hi = 1 / np.sqrt((10 * k) * np.pi), 1 / np.sqrt(k * np.pi)
+        xs = np.linspace(lo, hi, 400_001)
+        pieces.append(np.trapezoid(np.abs(dfun(xs)), xs))
+    # кожна «декада» дає приблизно однаковий внесок ⇒ сума розходиться
+    assert min(pieces) > 0.5 and max(pieces) / min(pieces) < 1.5
+
+
+@settings(max_examples=25, deadline=None)
+@given(SEEDS)
+def test_cor2_arc_length_c1(seed):
+    """Наслідок 2 теореми 89 (40₂): s = ∫‖M′‖ збігається з повною варіацією (довжиною)."""
+    rng = np.random.default_rng(seed)
+    w = rng.uniform(1, 4, size=2)
+
+    def m(t):
+        return np.array([np.cos(w[0] * t), np.sin(w[1] * t), 0.3 * t])
+
+    def dm(t):
+        return np.array([-w[0] * np.sin(w[0] * t), w[1] * np.cos(w[1] * t), 0.3])
+
+    assert np.isclose(B.arc_length_c1(dm, 0, 2), B.path_length(m, 0, 2, n=20001), rtol=1e-6)
+
+
+def test_thm89_2_tangent_and_chord():
+    """Теорема 89₂: dM₀/ds = M′/‖M′‖; хорда ~ дуга (40₇)."""
+
+    def m(t):
+        return np.array([t**2, t**3])
+
+    def dm(t):
+        return np.array([2 * t, 3 * t**2])
+
+    s_grid, p0 = B.natural_parametrization(m, 0.5, 1.5, n=20001)
+    i = len(s_grid) // 2
+    num = (p0[i + 1] - p0[i - 1]) / (s_grid[i + 1] - s_grid[i - 1])
+    ts = np.linspace(0.5, 1.5, 20001)
+    s_t = B.arc_length_function(m, ts, n=20001)
+    t_mid = float(np.interp(s_grid[i], s_t, ts))
+    assert np.allclose(num, B.unit_tangent(dm, t_mid), atol=1e-3)
+    ratios = [B.chord_arc_ratio(m, dm, 1.0, h) for h in (0.3, 0.1, 0.01)]
+    assert ratios[0] < ratios[1] < ratios[2] <= 1.0 and ratios[2] > 0.9999
+
+
+def test_thm89_2_cusp_no_tangent_direction_from_derivative():
+    """Умова M′(t₀) ≠ 0 достатня, але не необхідна: M(t) = (t², t³) у 0 — вістря, M′(0) = 0.
+    Обидві півхорди (до t = ±h) прямують до напрямку (1, 0): шлях приходить і йде назад по
+    тому самому променю — дотична пряма є, але похідна її не дає, а одиничного вектора
+    «вздовж руху» немає (напівдотичні не протилежні)."""
+
+    def m(t):
+        return np.array([t**2, t**3])
+
+    for h in (1e-2, 1e-3):
+        right = m(h) - m(0)
+        left = m(-h) - m(0)
+        assert np.allclose(right / np.linalg.norm(right), [1, 0], atol=2e-2)
+        assert np.allclose(left / np.linalg.norm(left), [1, 0], atol=2e-2)
+
+
+def test_thm90_lebesgue_differentiation():
+    """Теорема 90: F′ = f майже скрізь; у точці стрибку симетричне частка → середнє."""
+
+    def f(x):
+        return float(np.floor(3 * x) % 2)  # ступінчаста, стрибки в k/3
+
+    mu = B.LineMeasure(density=f, kinks=(1 / 3, 2 / 3, 1.0, 4 / 3))
+    big_f = B.indefinite(mu, 0.0)
+    rng = np.random.default_rng(0)
+    for x in rng.uniform(0.05, 1.3, size=20):
+        if min(abs(x - k / 3) for k in range(5)) > 1e-3:
+            assert np.isclose(float(B.difference_quotient(big_f, x, 1e-4)), f(x), atol=1e-6)
+    h = 1e-4
+    sym = (float(big_f(1 / 3 + h)) - float(big_f(1 / 3 - h))) / (2 * h)
+    assert np.isclose(sym, 0.5, atol=1e-6)
+
+
+def test_cor1_thm90_lipschitz_counterexamples():
+    """Зауваження до наслідку 1: |x| — 1-ліпшицева без похідної в 0; Хевісайд має
+    похідну 0 майже скрізь, але не ліпшицева."""
+    q_right = (abs(1e-6) - 0) / 1e-6
+    q_left = (abs(-1e-6) - 0) / -1e-6
+    assert q_right == 1 and q_left == -1
+    assert B.heaviside(1e-9) - B.heaviside(0.0) == 1.0  # стрибок на відстані 1e-9
+
+
+@settings(max_examples=30, deadline=None)
+@given(SEEDS)
+def test_thm91_repeated_primitive(seed):
+    """Теорема 91 (41): F_m(x) = ∫_c^x (x − ξ)^{m−1}/(m − 1)! f(ξ) dξ = m-кратна первісна."""
+    rng = np.random.default_rng(seed)
+    m = int(rng.integers(1, 5))
+    w = rng.uniform(0.5, 3)
+
+    def f(x):
+        return np.cos(w * x) + x
+
+    xs = np.linspace(0.0, 1.5, 6001)
+    it = B.iterated_primitive(f, 0.0, m, xs)[:, 0]
+    for k in (1500, 3000, 6000):
+        assert np.isclose(float(B.repeated_primitive(f, 0.0, m, xs[k])[0]), it[k], atol=1e-6)
+
+
+def test_thm91_example_exp():
+    """Для f = eˣ, c = 0: F_m(x) = eˣ − Σ_{k<m} xᵏ/k!."""
+    for m in (1, 2, 3, 5):
+        for x in (-1.0, 0.7, 2.0):
+            exact = np.exp(x) - sum(x**k / math.factorial(k) for k in range(m))
+            assert np.isclose(float(B.repeated_primitive(np.exp, 0.0, m, x)[0]), exact, atol=1e-10)
+
+
+@settings(max_examples=30, deadline=None)
+@given(SEEDS)
+def test_cor2_taylor_integral_remainder(seed):
+    """(47)–(48): f(x) = многочлен Тейлора + інтегральний залишок; дві форми залишку рівні."""
+    rng = np.random.default_rng(seed)
+    m = int(rng.integers(0, 6))
+    c, x = rng.uniform(-1, 1, size=2)
+    derivs = [np.sin, np.cos, lambda t: -np.sin(t), lambda t: -np.cos(t)] * 3
+    poly, rem = B.taylor_integral(derivs, c, x, m)
+    assert np.isclose(float(poly) + float(rem[0]), np.sin(x), atol=1e-10)
+    rem2 = B.taylor_remainder_unit(derivs, c, x - c, m)
+    assert np.isclose(float(rem[0]), float(rem2[0]), atol=1e-12)
+
+
+def test_cor2_vector_valued():
+    """Формула Тейлора (47) для векторної f(t) = (eᵗ, cos t) — без теореми про середнє."""
+    derivs = [
+        lambda t: np.array([np.exp(t), np.cos(t)]),
+        lambda t: np.array([np.exp(t), -np.sin(t)]),
+        lambda t: np.array([np.exp(t), -np.cos(t)]),
+        lambda t: np.array([np.exp(t), np.sin(t)]),
+    ]
+    poly, rem = B.taylor_integral(derivs, 0.0, 1.2, 2)
+    assert np.allclose(poly + rem, [np.exp(1.2), np.cos(1.2)], atol=1e-10)
+
+
+def test_cor3_multivariate_taylor():
+    """Наслідок 3 (49): f(x, y) = e^{x+2y}, f^{(k)}(x)h^k = (h₁ + 2h₂)^k e^{x+2y}."""
+
+    def f(z):
+        return np.exp(z[0] + 2 * z[1])
+
+    def dk(z, k, h):
+        return (h[0] + 2 * h[1]) ** k * np.exp(z[0] + 2 * z[1])
+
+    for m in (0, 1, 3):
+        lhs, poly, rem = B.taylor_multivariate(f, dk, [0.1, -0.2], [0.3, 0.25], m)
+        assert np.isclose(lhs, poly + rem, atol=1e-12)
+
+
+def test_eq50_lagrange_and_eq51_bound():
+    """(50): θ ∈ ]0, 1[ для дійсних функцій; (51): |залишок| ≤ sup|f^{(m+1)}| |h|^{m+1}/(m+1)!."""
+    derivs = [np.exp] * 6
+    for m in (0, 1, 2, 4):
+        theta = B.lagrange_theta(derivs, 0.0, 1.0, m)
+        assert theta is not None and 0 < theta < 1
+        rem = float(B.taylor_remainder_unit(derivs, 0.0, 1.0, m)[0])
+        assert rem <= np.e / math.factorial(m + 1) + 1e-12
+
+
+def test_eq50_fails_for_vector_values():
+    """Теорема про середнє — лише для дійсних значень: для f(t) = (cos t, sin t), m = 0, h = 2π
+    залишок f(2π) − f(0) = 0, але f′(θh)·h ≠ 0 для кожного θ."""
+
+    def d1(t):
+        return np.array([-np.sin(t), np.cos(t)])
+
+    rem = B.taylor_remainder_unit(
+        [lambda t: np.array([np.cos(t), np.sin(t)]), d1], 0.0, 2 * np.pi, 0
+    )
+    assert np.allclose(rem, 0, atol=1e-10)
+    assert all(np.linalg.norm(d1(t) * 2 * np.pi) > 1 for t in np.linspace(0, 2 * np.pi, 50))
+
+
+@settings(max_examples=25, deadline=None)
+@given(SEEDS)
+def test_thm92_by_parts_c1(seed):
+    """Теорема 92, 1° (54): з B — скалярним добутком у ℝ² і з B — множенням матриці на вектор."""
+    rng = np.random.default_rng(seed)
+    a, b = rng.uniform(-1, 2, size=2)
+    w = rng.uniform(0.5, 2, size=2)
+
+    def u(x):
+        return np.array([np.sin(w[0] * x), x**2])
+
+    def du(x):
+        return np.array([w[0] * np.cos(w[0] * x), 2 * x])
+
+    def v(x):
+        return np.array([np.exp(-x), np.cos(w[1] * x)])
+
+    def dv(x):
+        return np.array([-np.exp(-x), -w[1] * np.sin(w[1] * x)])
+
+    lhs, rhs = B.by_parts_c1(u, du, v, dv, a, b)
+    assert np.isclose(lhs, rhs, atol=1e-9)
+
+
+def test_thm92_by_parts_measures():
+    """Теорема 92, 2° (55): атоми в різних точках — формула правильна."""
+    mu = B.LineMeasure([0.3, 0.8], [1.0, -0.5], density=lambda x: x, kinks=())
+    nu = B.LineMeasure([0.5], [2.0], density=lambda x: np.cos(x), kinks=())
+    lhs, rhs = B.by_parts_measures(mu, nu, 0.0, 1.0)
+    assert np.isclose(lhs, rhs, atol=1e-9)
+
+
+def test_thm92_common_atom_breaks_formula():
+    """Контрприклад до умови «немає спільних точкових мас»: μ = ν = δ₀.₅ на [0, 1]: ліва частина
+    ∫ M dν = M(0.5) = 0, права — M(1)N(1) − ∫ N dμ = 1 − 0 = 1; різниця — μ({c})ν({c})."""
+    mu = B.LineMeasure([0.5], [1.0])
+    nu = B.LineMeasure([0.5], [1.0])
+    lhs, rhs = B.by_parts_measures(mu, nu, 0.0, 1.0)
+    assert np.isclose(lhs, 0.0) and np.isclose(rhs, 1.0)
+
+
+def test_exercise5_leibniz_rule():
+    """Вправа 5: d/dx ∫_{a(x)}^{b(x)} f = f(b)b′ − f(a)a′ — з (IV, 9; 39) і похідної композиції."""
+    mu = B.LineMeasure(density=np.cos)
+
+    def g(x):
+        return B.chasles_integral(mu, x**2, np.sin(x))
+
+    x, h = 0.7, 1e-5
+    num = (g(x + h) - g(x - h)) / (2 * h)
+    exact = np.cos(np.sin(x)) * np.cos(x) - np.cos(x**2) * 2 * x
+    assert np.isclose(num, exact, rtol=1e-6)
+
+
+def test_exercise7_wallis_recursion():
+    """Вправа 7: Iₙ = ∫₀^{π/2} sinⁿ = (n − 1)/n · I_{n−2} — інтегрування частинами (54)."""
+
+    def wallis(n):
+        return float(B._quad_vec(lambda x: np.sin(x) ** n, 0.0, np.pi / 2)[0])
+
+    for n in range(2, 12):
+        assert np.isclose(wallis(n), (n - 1) / n * wallis(n - 2), rtol=1e-10)
+    # n = 2 напряму через (54): u = sin, v = −cos, v′ = sin
+    lhs, rhs = B.by_parts_c1(np.sin, np.cos, lambda x: -np.cos(x), np.sin, 0.0, np.pi / 2)
+    assert np.isclose(lhs, rhs)
+
+
+def test_problem7_cauchy_problem():
+    """Задача 7: y″ = cos x, y(0) = 1, y′(0) = 2 ⇒ y = 1 + 2x + (1 − cos x) — формула (46)."""
+    for x in (-1.0, 0.5, 2.0):
+        y = 1 + 2 * x + float(B.repeated_primitive(np.cos, 0.0, 2, x)[0])
+        assert np.isclose(y, 2 + 2 * x - np.cos(x), atol=1e-10)
+
+
+def test_problem8_exp_taylor_degree():
+    """Задача 8: найменше m з e/(m + 1)! < 10⁻⁶ — m = 9; фактична похибка в x = 1 менша за оцінку."""
+    m = next(k for k in range(30) if np.e / math.factorial(k + 1) < 1e-6)
+    assert m == 9
+    derivs = [np.exp] * 12
+    poly, rem = B.taylor_integral(derivs, 0.0, 1.0, m)
+    assert abs(np.e - float(poly)) < 1e-6 and abs(float(rem[0])) < np.e / math.factorial(m + 1)
+    poly8, _ = B.taylor_integral(derivs, 0.0, 1.0, 8)
+    assert abs(np.e - float(poly8)) > 1e-6
+
+
+def test_problem9_stieltjes_by_parts():
+    """Задача 9: μ = dx, ν = δ₁ + δ₂ на [0, 3]: ∫ x dν = 3 = M(3)N(3) − ∫ N dx = 6 − 3."""
+    mu = B.LineMeasure(density=lambda x: 1.0)
+    nu = B.LineMeasure([1.0, 2.0], [1.0, 1.0])
+    lhs, rhs = B.by_parts_measures(mu, nu, 0.0, 3.0)
+    assert np.isclose(lhs, 3.0) and np.isclose(rhs, 3.0)
+
+
+def test_problem10_astroid_length():
+    """Задача 10: астроїда (cos³t, sin³t): довжина 6; у t = kπ/2 M′ = 0 (вістря)."""
+
+    def dm(t):
+        return np.array([-3 * np.cos(t) ** 2 * np.sin(t), 3 * np.sin(t) ** 2 * np.cos(t)])
+
+    assert np.isclose(B.arc_length_c1(dm, 0, 2 * np.pi), 6.0, atol=1e-8)
+    for k in range(4):
+        assert np.allclose(dm(k * np.pi / 2), 0, atol=1e-12)

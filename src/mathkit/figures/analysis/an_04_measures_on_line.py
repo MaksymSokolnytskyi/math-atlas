@@ -5,14 +5,19 @@
 (теорема 85) і контрприклад, функція розподілу змішаної випадкової величини, задачі.
 Частина 2 (с. 694–706): варіація невизначеного інтеграла = ∫‖p‖ (теорема 87), похідна міра dM (теорема 88), довжина шляху й
 вписані ламані, криволінійна абсциса й натуральна параметризація, нульова міра образу
-спрямлюваного шляху (теорема 88₂)."""
+спрямлюваного шляху (теорема 88₂).
+Частина 3 (с. 706–720): похідна невизначеного інтеграла й теорема Лебега (теореми 89–90),
+дотична до шляху і хорда ~ дуга (теорема 89₂), послідовні первісні (теорема 91), формула
+Тейлора з інтегральним залишком, інтегрування частинами для мір (теорема 92, рис. 19)."""
 
 from __future__ import annotations
 
 import itertools
+import math
 
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.patches import Polygon
 
 from mathkit.core import bounded_variation as B
 from mathkit.figures import figure
@@ -500,5 +505,250 @@ def thm88_2(rng: np.random.Generator) -> plt.Figure:
     axs[2].set(xlabel=r"$\eta$", ylabel="covering area", title=r"area $\to 0$ as $\eta\to 0$")
     axs[2].legend(frameon=False)
     _spines(axs[2])
+    fig.tight_layout()
+    return fig
+
+
+# ── Частина 3 ───────────────────────────────────────────────────────────────────────────
+
+
+def _step3(x):
+    return float(np.floor(3 * x) % 2)
+
+
+@figure(
+    f"{NODE}-thm89",
+    node=NODE,
+    caption="Теореми 89 і 90. Ліворуч: f — ступінчаста (0 і 1 по черзі на [k/3, (k+1)/3[) і її невизначений інтеграл F (ламана). Різницеві частки (F(c + h) − F(c))/h при h → 0 прямують до f(c) там, де f неперервна (зелені точки), а у точках стрибку — праві до f(c + 0), ліві до f(c − 0): F має лише односторонні похідні. Праворуч: |F′| для F(x) = x² sin(1/x²) — функція диференційовна всюди (F′(0) = 0), але її похідна необмежена й не інтегровна за Лебегом (зауваження 3°): F не є невизначеним інтегралом своєї похідної.",
+)
+def thm89(rng: np.random.Generator) -> plt.Figure:
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(13.0, 4.8))
+    mu = B.LineMeasure(density=_step3, kinks=(1 / 3, 2 / 3, 1.0, 4 / 3))
+    big_f = B.indefinite(mu, 0.0)
+    xs = np.linspace(0, 1.5, 301)
+    a1.plot(
+        xs,
+        [_step3(x) for x in xs],
+        color=GREY,
+        lw=4,
+        alpha=0.6,
+        label="$f$",
+        drawstyle="steps-post",
+    )
+    a1.plot(xs, [float(big_f(x)) for x in xs], color=BLUE, lw=2, label="$F=\\int_0^x f$")
+    for c in (0.15, 0.5, 0.85, 1.2):
+        q = float(B.difference_quotient(big_f, c, 1e-4))
+        a1.plot(c, q, "o", color=GREEN, ms=7)
+    for c in (1 / 3, 2 / 3, 1.0):
+        a1.plot(c, float(B.difference_quotient(big_f, c, 1e-4)), ">", color=RUST, ms=8)
+        a1.plot(c, float(B.difference_quotient(big_f, c, -1e-4)), "<", color=PURPLE, ms=8)
+    a1.plot([], [], "o", color=GREEN, label="$F'(c)=f(c)$")
+    a1.plot([], [], ">", color=RUST, label="right quotient")
+    a1.plot([], [], "<", color=PURPLE, label="left quotient")
+    a1.set(xlabel="$x$", title="derivative of an indefinite integral")
+    a1.legend(frameon=False, loc="upper left", fontsize=9)
+    _spines(a1)
+    x2 = np.linspace(0.02, 0.6, 20000)
+    d = 2 * x2 * np.sin(1 / x2**2) - 2 / x2 * np.cos(1 / x2**2)
+    a2.plot(x2, np.abs(d), color=RUST, lw=0.6)
+    a2.plot(x2, 2 / x2, color=INK, lw=1.2, ls="--", label="$2/x$ envelope")
+    a2.set(
+        xlabel="$x$",
+        ylabel="$|F'(x)|$",
+        title=r"$F=x^2\sin(1/x^2)$: $F'$ exists, $\int|F'|=\infty$",
+        yscale="log",
+        ylim=(1e-2, 2e2),
+    )
+    a2.legend(frameon=False, loc="upper right")
+    _spines(a2)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-repeated-primitive",
+    node=NODE,
+    caption="Теорема 91. Ліворуч: f(x) = cos 3x + x і її послідовні первісні F₁, F₂, F₃ з нулями похідних у c = 0, обчислені одним інтегралом (IV, 9; 41) F_m(x) = ∫₀ˣ (x − ξ)^{m−1}/(m − 1)! f(ξ) dξ (лінії) і повторним інтегруванням (точки). Праворуч — доведення: подвійний інтеграл по трикутнику A = {c ≤ ξ ≤ t ≤ x} (IV, 9; 44); інтегруючи спершу по t (горизонтальні відрізки від ξ до x), отримуємо ядро (x − ξ)^{m−1}/(m − 1)! (теорема Фубіні, (IV, 9; 45)).",
+)
+def repeated_primitive(rng: np.random.Generator) -> plt.Figure:
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(13.0, 5.0), gridspec_kw={"width_ratios": [1.3, 1]})
+
+    def f(x):
+        return np.cos(3 * x) + x
+
+    xs = np.linspace(0, 2, 801)
+    a1.plot(xs, f(xs), color=GREY, lw=3, alpha=0.7, label="$f$")
+    it = [B.iterated_primitive(f, 0.0, m, xs)[:, 0] for m in (1, 2, 3)]
+    for m, col in zip((1, 2, 3), (BLUE, GREEN, RUST), strict=True):
+        vals = [float(B.repeated_primitive(f, 0.0, m, x)[0]) for x in xs[::40]]
+        a1.plot(xs[::40], vals, "o", color=col, ms=5)
+        a1.plot(xs, it[m - 1], color=col, lw=1.8, label=f"$F_{m}$")
+    a1.set(xlabel="$x$", title=r"$F_m(x)=\int_0^x\frac{(x-\xi)^{m-1}}{(m-1)!}f(\xi)\,d\xi$")
+    a1.legend(frameon=False, loc="upper left")
+    _spines(a1)
+    x = 1.0
+    a2.add_patch(Polygon([[0, 0], [x, x], [0, x]], closed=True, fc=BLUE, alpha=0.18, ec=BLUE))
+    for xi in np.linspace(0.05, 0.95, 10):
+        a2.annotate(
+            "",
+            xy=(xi, x),
+            xytext=(xi, xi),
+            arrowprops={"arrowstyle": "-|>", "color": RUST, "lw": 1},
+        )
+    a2.plot([0, 1.1], [0, 1.1], color=GREY, lw=1)
+    a2.text(0.12, 0.8, "$A$", fontsize=15, color=BLUE)
+    a2.text(0.78, 0.66, r"$\xi=t$", fontsize=11, color=INK, rotation=45)
+    a2.set(
+        xlabel=r"$\xi$",
+        ylabel="$t$",
+        xlim=(-0.05, 1.15),
+        ylim=(-0.05, 1.15),
+        title=r"$c\leq\xi\leq t\leq x$: integrate $t$ first",
+    )
+    a2.set_aspect("equal")
+    _spines(a2)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-taylor",
+    node=NODE,
+    caption="Наслідок 2 (IV, 9; 47): формула Тейлора з інтегральним залишком для sin навколо c = 0. Ліворуч: многочлени Тейлора степенів 1, 3, 5, 7 і sin. Праворуч: залишок R_m(x) = ∫₀ˣ (x − ξ)^m/m! sin^{(m+1)}(ξ) dξ, обчислений квадратурою (лінії), збігається з sin x − P_m(x) (точки), а сіра штрихова — оцінка (IV, 9; 51) |x|^{m+1}/(m + 1)!. Для дійсних функцій залишок можна записати у формі Лагранжа (50) з θ ∈ ]0, 1[; для векторних — лише інтегральна форма або оцінка.",
+)
+def taylor(rng: np.random.Generator) -> plt.Figure:
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(13.0, 4.8))
+    derivs = [np.sin, np.cos, lambda t: -np.sin(t), lambda t: -np.cos(t)] * 3
+    xs = np.linspace(-4, 4, 401)
+    a1.plot(xs, np.sin(xs), color=INK, lw=2.5, label=r"$\sin$")
+    cols = [GOLD, GREEN, BLUE, RUST]
+    for m, col in zip((1, 3, 5, 7), cols, strict=True):
+        poly = [float(B.taylor_integral(derivs, 0.0, x, m)[0]) for x in xs]
+        a1.plot(xs, poly, color=col, lw=1.6, label=f"$P_{m}$")
+    a1.set(ylim=(-2.5, 2.5), xlabel="$x$", title="Taylor polynomials")
+    a1.legend(frameon=False, loc="lower right", ncol=2)
+    _spines(a1)
+    xr = np.linspace(0.05, 4, 40)
+    for m, col in zip((1, 3, 5, 7), cols, strict=True):
+        rem = [abs(float(B.taylor_integral(derivs, 0.0, x, m)[1][0])) for x in xr]
+        true = [abs(np.sin(x) - float(B.taylor_integral(derivs, 0.0, x, m)[0])) for x in xr[::4]]
+        a2.semilogy(xr, rem, color=col, lw=1.6, label=f"$|R_{m}|$")
+        a2.semilogy(xr[::4], true, "o", color=col, ms=4)
+        a2.semilogy(xr, xr ** (m + 1) / math.factorial(m + 1), color=col, lw=1, ls="--", alpha=0.6)
+    a2.set(xlabel="$x$", title="integral remainder vs bound (51)")
+    a2.legend(frameon=False, loc="lower right", ncol=2)
+    _spines(a2)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-by-parts",
+    node=NODE,
+    caption="Теорема 92, 2° — інтегрування частинами для мір (рис. 19). Квадрат [a, b[ × [a, b[ з мірою λ₀ ⊗ λ₀ розбито на трикутник 1 (y < x), трикутник 2 (x < y) і діагональ 3. Інтеграл B(f(x), g(y)) по квадрату — це B(M(b) − M(a), N(b) − N(a)) (59); по 1 і 2 — два доданки формули (55); по діагоналі — Σ B(μ({x}), ν({x})) (64). Ліворуч — μ і ν без спільних атомів: діагональ нічого не дає. Праворуч — спільний атом у c: діагональ дає μ({c})ν({c}), і формула ламається (тест `test_thm92_common_atom_breaks_formula`).",
+)
+def by_parts(rng: np.random.Generator) -> plt.Figure:
+    fig, axs = plt.subplots(1, 2, figsize=(12.0, 5.6))
+    for ax, common in zip(axs, (False, True), strict=True):
+        ax.add_patch(Polygon([[0, 0], [1, 0], [1, 1]], closed=True, fc=BLUE, alpha=0.15, ec="none"))
+        ax.add_patch(
+            Polygon([[0, 0], [0, 1], [1, 1]], closed=True, fc=GREEN, alpha=0.15, ec="none")
+        )
+        ax.plot([0, 1], [0, 1], color=RUST, lw=2.5)
+        ax.plot([0, 1, 1, 0, 0], [0, 0, 1, 1, 0], color=INK, lw=1)
+        ax.text(0.7, 0.25, "1", fontsize=18, color=BLUE)
+        ax.text(0.25, 0.7, "2", fontsize=18, color=GREEN)
+        ax.text(0.52, 0.42, "3", fontsize=16, color=RUST)
+        mu_atoms = [0.3, 0.55]
+        nu_atoms = [0.75] if not common else [0.55]
+        for x in mu_atoms:
+            ax.axvline(x, color=BLUE, lw=1, ls=":")
+            ax.plot(x, -0.04, "^", color=BLUE, ms=8, clip_on=False)
+        for y in nu_atoms:
+            ax.axhline(y, color=GREEN, lw=1, ls=":")
+            ax.plot(-0.04, y, ">", color=GREEN, ms=8, clip_on=False)
+        for x in mu_atoms:
+            for y in nu_atoms:
+                on_diag = abs(x - y) < 1e-9
+                ax.plot(x, y, "o", color=RUST if on_diag else GREY, ms=11 if on_diag else 6)
+        ax.set(
+            xlim=(-0.08, 1.05),
+            ylim=(-0.08, 1.05),
+            xlabel="$x$ (measure $\\mu$)",
+            ylabel="$y$ (measure $\\nu$)",
+        )
+        ax.set_aspect("equal")
+        ax.set_title(
+            "no common atoms: diagonal = 0"
+            if not common
+            else r"common atom $c$: diagonal $=\mu(\{c\})\nu(\{c\})$",
+            fontsize=11,
+        )
+        _spines(ax)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-tangent",
+    node=NODE,
+    caption="Теорема 89₂. Ліворуч: шлях M(t) = (cos t + 0.4 cos 3t, sin t − 0.4 sin 3t) класу C¹ і одиничні вектори дотичної M′/‖M′‖ = dM₀/ds (IV, 9; 40₃). Дотична — до шляху в точці t, а не до образу: у точці самоперетину образ має дві дотичні (дві «гілки»). Посередині: вістря M(t) = (t², t³), де M′(0) = 0 — обидві півхорди прямують до одного й того самого напрямку (1, 0). Праворуч: відношення хорда/дуга → 1 при t′, t″ → t₀ (40₇) для гладкої точки.",
+)
+def tangent(rng: np.random.Generator) -> plt.Figure:
+    fig, axs = plt.subplots(1, 3, figsize=(15.0, 4.8), gridspec_kw={"width_ratios": [1.1, 1, 1]})
+
+    def m(t):
+        return np.array([np.cos(t) + 0.4 * np.cos(3 * t), np.sin(t) - 0.4 * np.sin(3 * t)])
+
+    def dm(t):
+        return np.array([-np.sin(t) - 1.2 * np.sin(3 * t), np.cos(t) - 1.2 * np.cos(3 * t)])
+
+    ts = np.linspace(0, 2 * np.pi, 600)
+    cur = np.array([m(t) for t in ts])
+    ax = axs[0]
+    ax.plot(*cur.T, color=INK, lw=2)
+    for t in np.linspace(0, 2 * np.pi, 18, endpoint=False):
+        p, u = m(t), B.unit_tangent(dm, t)
+        ax.annotate(
+            "",
+            xy=p + 0.35 * u,
+            xytext=p,
+            arrowprops={"arrowstyle": "-|>", "color": RUST, "lw": 1.4},
+        )
+    ax.set_aspect("equal")
+    ax.set_axis_off()
+    ax.set_title("unit tangent $M'/\\|M'\\|=dM_0/ds$", fontsize=11)
+    ax = axs[1]
+    tt = np.linspace(-1, 1, 400)
+    cusp = np.array([[t**2, t**3] for t in tt])
+    ax.plot(*cusp.T, color=INK, lw=2)
+    for h, col in ((0.6, GOLD), (0.3, GREEN), (0.1, BLUE)):
+        for sg in (1, -1):
+            p = np.array([h**2, (sg * h) ** 3])
+            ax.plot([0, p[0]], [0, p[1]], color=col, lw=2.2)
+    ax.plot([0, 1.05], [0, 0], color=RUST, lw=1.2, ls="--")
+    ax.text(0.62, 0.03, "half-tangents\n(both $\\to(1,0)$)", fontsize=9, color=RUST)
+    ax.plot(0, 0, "o", color=RUST, ms=7)
+    ax.set_title(r"cusp $(t^2,t^3)$: $M'(0)=0$", fontsize=11)
+    ax.set_aspect("equal")
+    ax.set_axis_off()
+    ax = axs[2]
+    hs = np.geomspace(1e-3, 1.0, 30)
+
+    def mm(t):
+        return np.array([t, np.sin(2 * t)])
+
+    def dmm(t):
+        return np.array([1.0, 2 * np.cos(2 * t)])
+
+    ax.semilogx(hs, [B.chord_arc_ratio(mm, dmm, 0.6, h) for h in hs], "o-", color=BLUE, ms=4)
+    ax.axhline(1, color=GREY, ls="--")
+    ax.set(
+        xlabel="$h$ ($t'=t_0-h$, $t''=t_0+h$)",
+        ylabel="chord / arc",
+        title="(40$_7$): chord ~ arc",
+        ylim=(0.85, 1.01),
+    )
+    _spines(ax)
     fig.tight_layout()
     return fig
