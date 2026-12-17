@@ -76,6 +76,7 @@ tags: [moc, generated]
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
 | [[Spectral theorem\|Спектральна теорема]] | *Spectral theorem* | Теорема о приведении к главным осям | Théorème spectral | thm |
 | [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
+| [[Product measure\|Тензорний добуток мір]] | *Product measure* | Тензорное произведение мер | Mesure produit | def |
 | [[Banach-Steinhaus theorem\|Теорема Банаха — Штейнгауза]] | *Banach-Steinhaus theorem* | Теорема Банаха — Штейнгауза | Théorème de Banach-Steinhaus | thm |
 | [[Cantor's theorem\|Теорема Кантора]] | *Cantor's theorem* | Теорема Кантора | Théorème de Cantor | thm |
 | [[Cantor-Bernstein theorem\|Теорема Кантора–Бернштейна]] | *Cantor-Bernstein theorem* | Теорема Кантора–Бернштейна | Théorème de Cantor–Bernstein | thm |

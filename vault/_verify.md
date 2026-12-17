@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 369 з 369 пунктів.**
+**Відкрито 373 з 373 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -53,6 +53,7 @@ tags: [moc, generated]
 | [[an.04.05 Multiplying a measure by a function (densities)#Перевірка\|§04.05]] | чернетка | 5 / 5 | с. 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617 |
 | [[an.04.06 Image (push-forward) of a measure#Перевірка\|§04.06]] | чернетка | 4 / 4 | с. 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630 |
 | [[an.04.07 Narrow convergence of Radon measures#Перевірка\|§04.07]] | чернетка | 5 / 5 | с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657 |
+| [[an.04.08 Product of measures. Multiple integrals#Перевірка\|§04.08]] | читаю | 4 / 4 | с. 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -514,6 +515,15 @@ tags: [moc, generated]
 - ☐ Доведення (частина 2): [[an.04.07 Narrow convergence of Radon measures#^proof-66|теорема 66]], [[an.04.07 Narrow convergence of Radon measures#^proof-67|теорема 67]], [[an.04.07 Narrow convergence of Radon measures#^proof-ex-dirac|приклади 1, 2]], [[an.04.07 Narrow convergence of Radon measures#^proof-68|теорема 68]], [[an.04.07 Narrow convergence of Radon measures#^proof-69|теорема 69]], [[an.04.07 Narrow convergence of Radon measures#^proof-71|теорема 71]], [[an.04.07 Narrow convergence of Radon measures#^proof-72|теорема 72]].
 - ☐ Прогалини: [[an.04.07 Narrow convergence of Radon measures#^gap-ex-3|норма в прикладі 3°]], [[an.04.07 Narrow convergence of Radon measures#^gap-norm-dirac|‖μₖ − δ‖_K → 2]].
 - ☐ Наші доповнення: вправи 1 (теорема 64), 5–7, таблиця контрприкладів, задачі 1–7.
+
+## §04.08 Тензорний добуток мір. Кратні інтеграли
+
+Сторінки скану: с. 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673 · `uv run mathkit review an.04.08 --render`
+
+- ☐ Звірка: [[an.04.08 Product of measures. Multiple integrals#^verify-p657|с. 657–662]], [[an.04.08 Product of measures. Multiple integrals#^verify-p662|с. 662–664]], [[an.04.08 Product of measures. Multiple integrals#^verify-p664|с. 664–670]], [[an.04.08 Product of measures. Multiple integrals#^verify-p670|с. 670–673]], [[an.04.08 Product of measures. Multiple integrals#^verify-terms|термінологія]].
+- ☐ Доведення: [[an.04.08 Product of measures. Multiple integrals#^proof-74|теорема 74]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-74|єдиність]], [[an.04.08 Product of measures. Multiple integrals#^proof-75|теорема 75]], [[an.04.08 Product of measures. Multiple integrals#^proof-76|теорема 76]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-77-1|лема 1]], [[an.04.08 Product of measures. Multiple integrals#^proof-lem-77-2|лема 2]], [[an.04.08 Product of measures. Multiple integrals#^proof-77|теорема 77]], [[an.04.08 Product of measures. Multiple integrals#^proof-78|теорема 78]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-78-2|наслідок 2]], [[an.04.08 Product of measures. Multiple integrals#^proof-cor-78-4|наслідок 4]].
+- ☐ Прогалини: [[an.04.08 Product of measures. Multiple integrals#^gap-scalar|чому скалярні міри]], [[an.04.08 Product of measures. Multiple integrals#^gap-nonmetric|неметричний випадок]], [[an.04.08 Product of measures. Multiple integrals#^gap-norm-equality|рівність норм]], [[an.04.08 Product of measures. Multiple integrals#^gap-sigma-finite|σ-скінченність]]; «теорема 50₃» у лемі 2 — описка замість 39₃?
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 1–8.
 
 ## §01.01 Вступ
 

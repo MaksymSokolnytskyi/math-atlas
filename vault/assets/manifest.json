@@ -11731,5 +11731,173 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.08-atomic-mixed": {
+    "file": "an.04.08-atomic-mixed.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8a93dcd1c739c4a2",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-cavalieri": {
+    "file": "an.04.08-cavalieri.webp",
+    "node": "an.04.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5381b81caabbad63",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-decomposable": {
+    "file": "an.04.08-decomposable.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ee43614ead9b0676",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-density": {
+    "file": "an.04.08-density.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4f73c713329d6ccd",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-frullani": {
+    "file": "an.04.08-frullani.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "53a67bf2ac056da7",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-fubini-counter": {
+    "file": "an.04.08-fubini-counter.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7e8616f55e8931f8",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-gaussian-product": {
+    "file": "an.04.08-gaussian-product.webp",
+    "node": "an.04.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "724d09bfdc46dea6",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-iterated": {
+    "file": "an.04.08-iterated.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1b215323c6c85855",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-non-integrable": {
+    "file": "an.04.08-non-integrable.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ab2b4a2b63d4dd21",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-sections": {
+    "file": "an.04.08-sections.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "eb84cb238b38f7ec",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-support": {
+    "file": "an.04.08-support.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4e856caf8aa83905",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.08-task-svd": {
+    "file": "an.04.08-task-svd.svg",
+    "node": "an.04.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b2a72e9575f08afb",
+    "source": "src/mathkit/figures/analysis/an_04_product_measures.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
