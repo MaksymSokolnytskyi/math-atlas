@@ -4857,6 +4857,160 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.07.03-cube-section": {
+    "file": "al.07.03-cube-section.webp",
+    "node": "al.07.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "dc37939fe5d8ad5e",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-extreme": {
+    "file": "al.07.03-extreme.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c241b7be091449fd",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-gale": {
+    "file": "al.07.03-gale.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "98f5190bb42d0c47",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-hull": {
+    "file": "al.07.03-hull.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b9faf4b812c301e4",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-interior": {
+    "file": "al.07.03-interior.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "60d25ad67abfa9af",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-lp-production": {
+    "file": "al.07.03-lp-production.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "dc3ce77b61abe4d1",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-minkowski-weyl": {
+    "file": "al.07.03-minkowski-weyl.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bfc9d2256dcc2cae",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-separation": {
+    "file": "al.07.03-separation.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bf67c6c574361d28",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-simplex-method": {
+    "file": "al.07.03-simplex-method.webp",
+    "node": "al.07.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "669988bc09bd0987",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-steinitz": {
+    "file": "al.07.03-steinitz.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6340addbdd0e4fb5",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.03-support": {
+    "file": "al.07.03-support.svg",
+    "node": "al.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "776ca9737d772abe",
+    "source": "src/mathkit/figures/algebra/al_07_convex_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

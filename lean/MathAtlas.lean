@@ -81,3 +81,4 @@ import MathAtlas.Algebra.Ch06.JordanForm
 import MathAtlas.Algebra.Ch06.OperatorFunctions
 import MathAtlas.Algebra.Ch07.AffineSpaces
 import MathAtlas.Algebra.Ch07.AffineMaps
+import MathAtlas.Algebra.Ch07.ConvexSets

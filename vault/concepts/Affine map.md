@@ -29,4 +29,4 @@ aliases: [Афінне відображення, афінне відображе
 
 ## Пов'язане
 
-- [[Affine space]] · [[Affine group]] · [[Linear operator]] · [[Vector space]]
+- [[Affine space]] · [[Affine group]] · [[Convex set]] · [[Linear operator]] · [[Vector space]]

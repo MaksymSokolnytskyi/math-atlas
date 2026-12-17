@@ -1192,6 +1192,27 @@ flowchart TB
     al_07_02_def_ratio["озн.: Просте відношення"]:::def
     al_07_02_thm_ratio["теорема: Інваріантність простого відношення"]:::thm
   end
+  subgraph al_07_03["al.07.03 Опуклі множини"]
+    al_07_03_def_1["озн.: Означення 1–3"]:::def
+    al_07_03_prop_1["теорема: Пропозиція 1"]:::thm
+    al_07_03_prop_2["теорема: Пропозиція 2"]:::thm
+    al_07_03_def_simplex["озн.: Симплекс"]:::def
+    al_07_03_prop_3["теорема: Пропозиція 3"]:::thm
+    al_07_03_prop_4["теорема: Пропозиція 4"]:::thm
+    al_07_03_cor_1["теорема: Наслідки 1–2"]:::thm
+    al_07_03_def_4["озн.: Означення 4"]:::def
+    al_07_03_prop_5["теорема: Пропозиція 5"]:::thm
+    al_07_03_thm_1["теорема: Теорема 1"]:::thm
+    al_07_03_thm_2["теорема: Теорема 2"]:::thm
+    al_07_03_def_5["озн.: Означення 5"]:::def
+    al_07_03_def_6["озн.: Означення 6"]:::def
+    al_07_03_thm_3["теорема: Теорема 3"]:::thm
+    al_07_03_thm_4["теорема: Теорема 4"]:::thm
+    al_07_03_def_7["озн.: Означення 7"]:::def
+    al_07_03_thm_5["теорема: Теорема 5"]:::thm
+    al_07_03_prop_6["теорема: Пропозиція 6"]:::thm
+    al_07_03_thm_6["теорема: Теорема 6"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -3488,6 +3509,33 @@ flowchart TB
   al_07_01_thm_1 --> al_07_02_thm_1
   al_07_01_def_barycentric --> al_07_02_def_ratio
   al_07_02_def_1 --> al_07_02_thm_ratio
+  al_07_01_def_barycentric --> al_07_03_def_1
+  al_07_03_def_1 --> al_07_03_prop_1
+  al_07_03_prop_1 --> al_07_03_prop_2
+  al_07_03_prop_2 --> al_07_03_def_simplex
+  al_07_01_def_barycentric --> al_07_03_def_simplex
+  al_07_03_def_simplex --> al_07_03_prop_3
+  al_07_01_thm_1 --> al_07_03_prop_3
+  al_07_03_def_1 --> al_07_03_prop_4
+  al_07_03_prop_4 --> al_07_03_cor_1
+  al_07_03_cor_1 --> al_07_03_def_4
+  al_07_03_cor_1 --> al_07_03_prop_5
+  al_07_03_prop_5 --> al_07_03_thm_1
+  al_07_03_prop_4 --> al_07_03_thm_1
+  al_07_03_thm_1 --> al_07_03_thm_2
+  al_07_03_prop_4 --> al_07_03_thm_2
+  al_07_03_thm_2 --> al_07_03_def_5
+  al_07_03_thm_1 --> al_07_03_thm_3
+  al_07_03_def_6 --> al_07_03_thm_3
+  al_07_03_thm_3 --> al_07_03_thm_4
+  al_07_03_thm_2 --> al_07_03_thm_4
+  al_07_03_prop_5 --> al_07_03_thm_5
+  al_07_03_def_7 --> al_07_03_thm_5
+  al_07_03_thm_5 --> al_07_03_prop_6
+  al_07_03_def_6 --> al_07_03_prop_6
+  al_07_03_thm_3 --> al_07_03_thm_6
+  al_07_03_prop_6 --> al_07_03_thm_6
+  al_07_02_prop_3 --> al_07_03_thm_6
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -4903,11 +4951,11 @@ flowchart TB
 |---|---|---|---|
 | [[al.07.01 Affine spaces#^def-1\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[an.03.01 Affine spaces#^def-affine\|Афінний простір]] | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]], [[al.07.02 Affine maps#^def-1\|Означення 1]] |
 | [[al.07.01 Affine spaces#^def-2\|Означення 2]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[an.03.01 Affine spaces#^def-affine-subspace\|Афінний многовид]] | [[al.07.01 Affine spaces#^thm-1\|Теорема 1]], [[al.07.01 Affine spaces#^thm-3\|Теорема 3]], [[al.07.01 Affine spaces#^thm-4\|Теорема 4]] |
-| [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | [[al.07.02 Affine maps#^thm-1\|Теорема 1]] |
+| [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | [[al.07.02 Affine maps#^thm-1\|Теорема 1]], [[al.07.03 Convex sets#^prop-3\|Пропозиція 3]] |
 | [[al.07.01 Affine spaces#^thm-2\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] | — |
 | [[al.07.01 Affine spaces#^thm-3\|Теорема 3]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.07.01 Affine spaces#^def-parallel\|Паралельні й мимобіжні площини]] |
 | [[al.07.01 Affine spaces#^def-parallel\|Паралельні й мимобіжні площини]] | озн. | [[al.07.01 Affine spaces#^thm-3\|Теорема 3]] | — |
-| [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]] | [[al.07.01 Affine spaces#^thm-4\|Теорема 4]], [[al.07.02 Affine maps#^prop-3\|Пропозиція 3]], [[al.07.02 Affine maps#^prop-4\|Пропозиція 4]], [[al.07.02 Affine maps#^def-ratio\|Просте відношення]] |
+| [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | озн. | [[al.07.01 Affine spaces#^def-1\|Означення 1]], [[an.03.01 Affine spaces#^def-barycenter\|Барицентр]] | [[al.07.01 Affine spaces#^thm-4\|Теорема 4]], [[al.07.02 Affine maps#^prop-3\|Пропозиція 3]], [[al.07.02 Affine maps#^prop-4\|Пропозиція 4]], [[al.07.02 Affine maps#^def-ratio\|Просте відношення]], [[al.07.03 Convex sets#^def-1\|Означення 1–3]], [[al.07.03 Convex sets#^def-simplex\|Симплекс]] |
 | [[al.07.01 Affine spaces#^thm-4\|Теорема 4]] | теорема | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | — |
 
 ## [[al.07.02 Affine maps\|al.07.02 Афінні відображення]]
@@ -4918,10 +4966,34 @@ flowchart TB
 | [[al.07.02 Affine maps#^prop-1\|Пропозиція 1]] | теорема | [[al.07.02 Affine maps#^def-1\|Означення 1]] | — |
 | [[al.07.02 Affine maps#^prop-2\|Пропозиція 2]] | теорема | — | [[al.07.02 Affine maps#^cor-prop-2\|Наслідок]] |
 | [[al.07.02 Affine maps#^cor-prop-2\|Наслідок]] | теорема | [[al.07.02 Affine maps#^prop-2\|Пропозиція 2]] | — |
-| [[al.07.02 Affine maps#^prop-3\|Пропозиція 3]] | теорема | [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | — |
+| [[al.07.02 Affine maps#^prop-3\|Пропозиція 3]] | теорема | [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | [[al.07.03 Convex sets#^thm-6\|Теорема 6]] |
 | [[al.07.02 Affine maps#^def-2\|Означення 2]] | озн. | [[al.07.02 Affine maps#^def-1\|Означення 1]] | — |
 | [[al.07.02 Affine maps#^prop-4\|Пропозиція 4]] | теорема | [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | — |
 | [[al.07.02 Affine maps#^prop-5\|Пропозиція 5]] | теорема | [[al.07.02 Affine maps#^def-1\|Означення 1]], [[al.04.02 Groups in geometry and physics#^prop-conj\|Формула]] | — |
 | [[al.07.02 Affine maps#^thm-1\|Теорема 1]] | теорема | [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] | — |
 | [[al.07.02 Affine maps#^def-ratio\|Просте відношення]] | озн. | [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | — |
 | [[al.07.02 Affine maps#^thm-ratio\|Інваріантність простого відношення]] | теорема | [[al.07.02 Affine maps#^def-1\|Означення 1]] | — |
+
+## [[al.07.03 Convex sets\|al.07.03 Опуклі множини]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.07.03 Convex sets#^def-1\|Означення 1–3]] | озн. | [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | [[al.07.03 Convex sets#^prop-1\|Пропозиція 1]], [[al.07.03 Convex sets#^prop-4\|Пропозиція 4]] |
+| [[al.07.03 Convex sets#^prop-1\|Пропозиція 1]] | теорема | [[al.07.03 Convex sets#^def-1\|Означення 1–3]] | [[al.07.03 Convex sets#^prop-2\|Пропозиція 2]] |
+| [[al.07.03 Convex sets#^prop-2\|Пропозиція 2]] | теорема | [[al.07.03 Convex sets#^prop-1\|Пропозиція 1]] | [[al.07.03 Convex sets#^def-simplex\|Симплекс]] |
+| [[al.07.03 Convex sets#^def-simplex\|Симплекс]] | озн. | [[al.07.03 Convex sets#^prop-2\|Пропозиція 2]], [[al.07.01 Affine spaces#^def-barycentric\|Барицентрична комбінація]] | [[al.07.03 Convex sets#^prop-3\|Пропозиція 3]] |
+| [[al.07.03 Convex sets#^prop-3\|Пропозиція 3]] | теорема | [[al.07.03 Convex sets#^def-simplex\|Симплекс]], [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] | — |
+| [[al.07.03 Convex sets#^prop-4\|Пропозиція 4]] | теорема | [[al.07.03 Convex sets#^def-1\|Означення 1–3]] | [[al.07.03 Convex sets#^cor-1\|Наслідки 1–2]], [[al.07.03 Convex sets#^thm-1\|Теорема 1]], [[al.07.03 Convex sets#^thm-2\|Теорема 2]] |
+| [[al.07.03 Convex sets#^cor-1\|Наслідки 1–2]] | теорема | [[al.07.03 Convex sets#^prop-4\|Пропозиція 4]] | [[al.07.03 Convex sets#^def-4\|Означення 4]], [[al.07.03 Convex sets#^prop-5\|Пропозиція 5]] |
+| [[al.07.03 Convex sets#^def-4\|Означення 4]] | озн. | [[al.07.03 Convex sets#^cor-1\|Наслідки 1–2]] | — |
+| [[al.07.03 Convex sets#^prop-5\|Пропозиція 5]] | теорема | [[al.07.03 Convex sets#^cor-1\|Наслідки 1–2]] | [[al.07.03 Convex sets#^thm-1\|Теорема 1]], [[al.07.03 Convex sets#^thm-5\|Теорема 5]] |
+| [[al.07.03 Convex sets#^thm-1\|Теорема 1]] | теорема | [[al.07.03 Convex sets#^prop-5\|Пропозиція 5]], [[al.07.03 Convex sets#^prop-4\|Пропозиція 4]] | [[al.07.03 Convex sets#^thm-2\|Теорема 2]], [[al.07.03 Convex sets#^thm-3\|Теорема 3]] |
+| [[al.07.03 Convex sets#^thm-2\|Теорема 2]] | теорема | [[al.07.03 Convex sets#^thm-1\|Теорема 1]], [[al.07.03 Convex sets#^prop-4\|Пропозиція 4]] | [[al.07.03 Convex sets#^def-5\|Означення 5]], [[al.07.03 Convex sets#^thm-4\|Теорема 4]] |
+| [[al.07.03 Convex sets#^def-5\|Означення 5]] | озн. | [[al.07.03 Convex sets#^thm-2\|Теорема 2]] | — |
+| [[al.07.03 Convex sets#^def-6\|Означення 6]] | озн. | — | [[al.07.03 Convex sets#^thm-3\|Теорема 3]], [[al.07.03 Convex sets#^prop-6\|Пропозиція 6]] |
+| [[al.07.03 Convex sets#^thm-3\|Теорема 3]] | теорема | [[al.07.03 Convex sets#^thm-1\|Теорема 1]], [[al.07.03 Convex sets#^def-6\|Означення 6]] | [[al.07.03 Convex sets#^thm-4\|Теорема 4]], [[al.07.03 Convex sets#^thm-6\|Теорема 6]] |
+| [[al.07.03 Convex sets#^thm-4\|Теорема 4]] | теорема | [[al.07.03 Convex sets#^thm-3\|Теорема 3]], [[al.07.03 Convex sets#^thm-2\|Теорема 2]] | — |
+| [[al.07.03 Convex sets#^def-7\|Означення 7]] | озн. | — | [[al.07.03 Convex sets#^thm-5\|Теорема 5]] |
+| [[al.07.03 Convex sets#^thm-5\|Теорема 5]] | теорема | [[al.07.03 Convex sets#^prop-5\|Пропозиція 5]], [[al.07.03 Convex sets#^def-7\|Означення 7]] | [[al.07.03 Convex sets#^prop-6\|Пропозиція 6]] |
+| [[al.07.03 Convex sets#^prop-6\|Пропозиція 6]] | теорема | [[al.07.03 Convex sets#^thm-5\|Теорема 5]], [[al.07.03 Convex sets#^def-6\|Означення 6]] | [[al.07.03 Convex sets#^thm-6\|Теорема 6]] |
+| [[al.07.03 Convex sets#^thm-6\|Теорема 6]] | теорема | [[al.07.03 Convex sets#^thm-3\|Теорема 3]], [[al.07.03 Convex sets#^prop-6\|Пропозиція 6]], [[al.07.02 Affine maps#^prop-3\|Пропозиція 3]] | — |

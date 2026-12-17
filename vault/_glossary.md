@@ -65,6 +65,7 @@ tags: [moc, generated]
 | [[Bounded linear operator\|Обмежений лінійний оператор]] | *Bounded linear operator* | Линейное непрерывное отображение | Application linéaire continue | def |
 | [[Pushforward measure\|Образ міри]] | *Pushforward measure* | Образ меры | Mesure image | def |
 | [[Image and preimage\|Образ і прообраз]] | *Image and preimage* | Образ и прообраз | Image et image réciproque | def |
+| [[Convex set\|Опукла множина]] | *Convex set* | Выпуклое множество | Ensemble convexe | def |
 | [[Complete metric space\|Повний метричний простір]] | *Complete metric space* | Полное метрическое пространство | Espace métrique complet | def |
 | [[Field\|Поле]] | *Field* | Поле | Corps | def |
 | [[Extended real line\|Пополнена пряма]] | *Extended real line* | Пополненная прямая | Droite achevée | def |
