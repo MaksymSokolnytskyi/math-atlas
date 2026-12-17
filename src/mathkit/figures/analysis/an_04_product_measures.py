@@ -3,7 +3,8 @@
 порядку (теорема 75, (IV, 8; 16)), атомарні та змішані добутки (IV, 8; 17–18), носій A × B
 (теорема 76), обертова webp «Гаусс ⊗ Гаусс ізотропний, Лаплас ⊗ Лаплас — ні», контрприклад
 (x² − y²)/(x² + y²)²; задача — розкладні наближення ядер (SVD, DeepONet); частина 2 — принцип
-Кавальєрі (обертова webp), неінтегровність і подвійний ряд, Фрулані, перерізи множин."""
+Кавальєрі (обертова webp), неінтегровність і подвійний ряд, Фрулані, перерізи множин; частина 3 —
+нуль-міра прямої, об'єм конуса (webp), широка збіжність добутків, Вейєрштрасс у ℝ²."""
 
 from __future__ import annotations
 
@@ -314,6 +315,7 @@ def fubini_counter(rng: np.random.Generator) -> plt.Figure:
         cmap="RdBu_r",
         norm=SymLogNorm(1.0, vmin=-1e4, vmax=1e4),
         shading="auto",
+        rasterized=True,
     )
     fig.colorbar(im, ax=a1, shrink=0.85)
     a1.plot([0, 1], [0, 1], color=INK, lw=0.8, ls="--")
@@ -520,5 +522,142 @@ def sections(rng: np.random.Generator) -> plt.Figure:
     ax.set(title="graph of sin: measure 0")
     for a_ in axes:
         a_.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout()
+    return fig
+
+
+# ══ Частина 3: f(x)g(y), кратні інтеграли, теореми 80 і 80₂ ═════════════════════════════
+
+
+@figure(
+    f"{NODE}-null-strip",
+    node=NODE,
+    caption="Лема с. 674 і наслідок 1 теореми 79: якщо μ(A) = 0, то (μ ⊗ ν)(A × Y) = 0, навіть коли ν(Y) = ∞. Пряма {0} × ℝ на площині: смуга [k − 1, k] (і симетрична) накривається прямокутником ширини 2δₖ, δₖ = ε·2^{−k−3}, — що далі від нуля, то вужчий. Сумарна площа < ε/2 для будь-якого ε. Тому в (IV, 8; 45) приймають 0·∞ = 0: «площа» прямої дорівнює нулю, хоча вона нескінченно довга. Справа — графік сумарної площі покриття від ε.",
+)
+def null_strip(rng: np.random.Generator) -> plt.Figure:
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(12.0, 5.0), gridspec_kw={"width_ratios": [1.3, 1]})
+    eps = 0.8
+    for k in range(1, 7):
+        d = eps * 2.0 ** (-k - 3)
+        for lo in (k - 1, -k):
+            a1.add_patch(Rectangle((-d, lo), 2 * d, 1, color=BLUE, alpha=0.35))
+        a1.text(0.12, k - 0.6, rf"$\delta_{k}={d:.4f}$", fontsize=9, color=BLUE)
+    a1.axvline(0, color=RUST, lw=1.5)
+    a1.set(
+        xlim=(-0.3, 0.6),
+        ylim=(-6, 6),
+        title=r"$\{0\}\times\mathbb{R}$ covered, total area $<\varepsilon/2$",
+    )
+    a1.spines[["top", "right"]].set_visible(False)
+    es = np.logspace(-6, 0, 30)
+    a2.loglog(es, [P.null_strip_cover(e, 60) for e in es], color=RUST, lw=2)
+    a2.loglog(es, es, color=GREY, ls="--", lw=1)
+    a2.set(xlabel=r"$\varepsilon$", ylabel="total area", title=r"area $=\varepsilon/2\to0$")
+    a2.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-cone",
+    node=NODE,
+    caption="(IV, 8; 51)–(54): об'єм двома способами (задача 9). Конус радіуса r = 1 і висоти h = 2. Синім — горизонтальні перерізи A(z), круги площі S(z) = πr²(1 − z/h)²: V = ∫S(z)dz. Іржавим — вертикальні «стовпчики» над точками (x, y) основи, довжиною l(x, y) = h(1 − ρ/r): V = ∫∫l(x, y)dx dy. Обидва способи — теорема Фубіні — Фату для індикатора конуса на ℝ × ℝ × ℝ з мірою dx ⊗ dy ⊗ dz, згрупованою як (dx ⊗ dy) ⊗ dz чи dx ⊗ dy ⊗ (dz); відповідь πr²h/3.",
+    kind="webp",
+    fps=12,
+)
+def cone(rng: np.random.Generator) -> FuncAnimation:
+    r, h = 1.0, 2.0
+    t = np.linspace(0, 2 * np.pi, 60)
+    fig = plt.figure(figsize=(6.6, 6.2))
+    ax = fig.add_subplot(projection="3d", computed_zorder=False)
+    fig.subplots_adjust(0, 0, 1, 1)
+    sticks = [
+        (x, y)
+        for x in np.linspace(-0.8, 0.8, 5)
+        for y in np.linspace(-0.8, 0.8, 5)
+        if np.hypot(x, y) < 0.95
+    ]
+
+    def update(fr):
+        ax.clear()
+        for ang in np.linspace(0, 2 * np.pi, 13)[:-1]:
+            ax.plot([r * np.cos(ang), 0], [r * np.sin(ang), 0], [0, h], color=GREY, lw=0.6)
+        ax.plot(r * np.cos(t), r * np.sin(t), 0 * t, color=GREY, lw=1)
+        for z in np.linspace(0.2, 1.6, 5):
+            rr = r * (1 - z / h)
+            ax.plot(rr * np.cos(t), rr * np.sin(t), z + 0 * t, color=BLUE, lw=2)
+        for x, y in sticks:
+            ax.plot([x, x], [y, y], [0, h * (1 - np.hypot(x, y) / r)], color=RUST, lw=1.6)
+        ax.set(xlim=(-1, 1), ylim=(-1, 1), zlim=(0, 2))
+        ax.set_box_aspect((1, 1, 1))
+        ax.set_axis_off()
+        ax.view_init(elev=18, azim=-60 + 6 * fr)
+        ax.set_title(r"$V=\int S(z)\,dz=\iint l(x,y)\,dx\,dy=\pi r^2h/3$", fontsize=12)
+
+    return FuncAnimation(fig, update, frames=60)
+
+
+@figure(
+    f"{NODE}-tensor-narrow",
+    node=NODE,
+    caption="Теорема 80: широка збіжність тензорних добутків. ρₙ = (1/n)Σδ_{k/n} → dx на [0, 1] (суми Рімана), νₙ = N(½, 1/n²) dy → δ_{½}. Добуток ρₙ ⊗ νₙ — n «вертикальних гаусових штрихів» з масою 1/n кожен (кольором — густина за y); він широко збігається до dx ⊗ δ_{½} — рівномірного розподілу маси на відрізку [0, 1] × {½} (праворуч). Похибка на пробній функції спадає як O(1/n) (тест `test_thm80_narrow_convergence_of_products`).",
+)
+def tensor_narrow(rng: np.random.Generator) -> plt.Figure:
+    fig, axes = plt.subplots(1, 4, figsize=(15.0, 4.0), sharey=True)
+    ys = np.linspace(0, 1, 300)
+    for ax, n in zip(axes[:3], (4, 12, 40), strict=True):
+        img = np.zeros((len(ys), 400))
+        cols = (np.arange(n) / n * 399).astype(int)
+        dens = n * np.exp(-(((ys - 0.5) * n) ** 2) / 2) / np.sqrt(2 * np.pi) / n
+        for c in cols:
+            img[:, c : c + 3] = dens[:, None]
+        ax.imshow(img, extent=(0, 1, 0, 1), origin="lower", aspect="auto", cmap="Blues")
+        ax.set(title=rf"$\rho_{{{n}}}\otimes\nu_{{{n}}}$", xlabel="$x$")
+    axes[3].plot([0, 1], [0.5, 0.5], color=RUST, lw=4)
+    axes[3].set(xlim=(0, 1), ylim=(0, 1), title=r"$dx\otimes\delta_{1/2}$", xlabel="$x$")
+    axes[0].set_ylabel("$y$")
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-weierstrass",
+    node=NODE,
+    caption="Наслідок теореми 80 і теорема 80₂ (Вейєрштрасс у ℝⁿ). Ліворуч: ядро Ландау Pₙ(x)Pₙ(y) при n = 24 — добуток одновимірних ядер (IV, 7; 31), многочлен ≥ 0; за теоремою 80 він широко збігається до δ в ℝ². Посередині: переріз y = 0 функції g(x, y) = (1 − 4(x² + y²))₊·cos 3x з компактним носієм (чорний) і многочленів Q = g ∗ (Pₙ ⊗ Pₙ) при n = 6, 24, 96 (степінь 2n за кожною змінною, формула (56)). Праворуч: max |Q − g| на компакті K = [−0.4, 0.4]² від n. Тут eₙ = n^0.45 — теорема 68 дозволяє будь-які eₙ → ∞ з eₙ/√n → 0; ширина ядра ~ 1/eₙ, тож збіжність повільна: доведення конструктивне, але не оптимальне.",
+)
+def weierstrass(rng: np.random.Generator) -> plt.Figure:
+    from mathkit.core.narrow_convergence import landau_poly
+
+    ts = np.linspace(-1, 1, 201)
+    gx, gy = np.meshgrid(ts, ts, indexing="ij")
+
+    def g_fn(x, y):
+        return np.clip(1 - 4 * (x**2 + y**2), 0, None) * np.cos(3 * x)
+
+    g = g_fn(gx, gy)
+    fig, axes = plt.subplots(1, 3, figsize=(15.0, 4.6))
+    n0 = 24
+    w = landau_poly(ts, n0, n0**0.45)
+    im0 = axes[0].imshow(np.outer(w, w).T, extent=(-1, 1, -1, 1), origin="lower", cmap="Oranges")
+    axes[0].set_title(r"$P_{24}(x)P_{24}(y)$", fontsize=12)
+    fig.colorbar(im0, ax=axes[0], shrink=0.8)
+    xs = np.linspace(-0.8, 0.8, 81)
+    axes[1].plot(xs, g_fn(xs, 0.0), color=INK, lw=2.2, label="$g(x,0)$")
+    for n, col in ((6, GOLD), (24, BLUE), (96, RUST)):
+        e = n**0.45
+        q = [P.convolve_2d_direct(g, ts, n, e, x, 0.0) for x in xs]
+        axes[1].plot(xs, q, color=col, lw=1.6, label=f"$Q$, $n={n}$")
+    axes[1].legend(frameon=False, fontsize=10)
+    axes[1].set(title="slice $y=0$", xlabel="$x$")
+    k = np.linspace(-0.4, 0.4, 9)
+    ns = np.array([4, 8, 16, 32, 64, 128, 256])
+    errs = [
+        max(abs(P.convolve_2d_direct(g, ts, n, n**0.45, x, y) - g_fn(x, y)) for x in k for y in k)
+        for n in ns
+    ]
+    axes[2].loglog(ns, errs, "o-", color=RUST, lw=1.8)
+    axes[2].set(xlabel="$n$", title=r"$\max_K|Q-g|$")
+    for ax in axes[1:]:
+        ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()
     return fig

@@ -3,7 +3,8 @@
 повторним інтегруванням (теорема 75), перестановка порядку (IV, 8; 16), атомарні добутки
 (IV, 8; 17–18), оцінка норми (IV, 8; 13), носій A × B (теорема 76); контрприклад до перестановки
 без компактного носія, найкраще розкладне наближення (SVD); теореми Фубіні — Лебега і Фубіні — Фату:
-повторні інтеграли, неінтегровний контрприклад і подвійний ряд, Фрулані, Кавальєрі, нуль-міра графіка."""
+повторні інтеграли, неінтегровний контрприклад і подвійний ряд, Фрулані, Кавальєрі, нуль-міра графіка;
+теорема 79, міра прямокутника, кратні інтеграли й об'єми, теорема Вейєрштрасса в ℝ² через ядро Ландау."""
 
 from __future__ import annotations
 
@@ -251,3 +252,88 @@ def laplace_gaussian_trick() -> tuple[float, float]:
     i_val = integrate.quad(lambda x: np.exp(-(x**2)), 0, np.inf)[0]
     swapped = integrate.quad(lambda s: 1 / (2 * (1 + s * s)), 0, np.inf)[0]
     return i_val**2, swapped
+
+
+# ── Частина 3: f(x)g(y), кратні інтеграли, широка збіжність, Вейєрштрасс у ℝⁿ (с. 673–682) ──
+
+
+def product_integral(f: Callable, g: Callable, xlim, ylim) -> tuple[float, float]:
+    """(IV, 8; 37): ∫∫f(x)g(y) dx dy двовимірною квадратурою і як (∫f)(∫g)."""
+    double = integrate.dblquad(lambda y, x: f(x) * g(y), *xlim, *ylim, epsabs=1e-11)[0]
+    single = integrate.quad(f, *xlim, limit=200)[0] * integrate.quad(g, *ylim, limit=200)[0]
+    return double, single
+
+
+def null_strip_cover(eps: float, k_max: int) -> float:
+    """Лема с. 674 для A = {0}, μ = dx, Y = ℝ з ν = dy (ν(Y) = ∞): смуги
+    [−δₖ, δₖ] × ([k − 1, k] ∪ [−k, −k + 1]), δₖ = ε·2^{−k−3}, покривають {0} × [−k_max, k_max]
+    сумарною площею < ε/2."""
+    return float(sum(2 * (2 * eps * 2.0 ** (-k - 3)) for k in range(1, k_max + 1)))
+
+
+def rectangle_measure(mu_a: float, nu_b: float) -> float:
+    """(IV, 8; 45): (μ ⊗ ν)(A × B) = μ(A)ν(B) з умовою 0·∞ = 0."""
+    if mu_a == 0 or nu_b == 0:
+        return 0.0
+    return float(mu_a * nu_b)
+
+
+def triple_orders(f: Callable, box) -> dict:
+    """(IV, 8; 48)–(50): ∫∫∫f по паралелепіпеду трьома способами (повторні в різному порядку)."""
+    (x0, x1), (y0, y1), (z0, z1) = box
+    out = {}
+    out["xyz"] = integrate.tplquad(lambda z, y, x: f(x, y, z), x0, x1, y0, y1, z0, z1)[0]
+    out["zxy"] = integrate.tplquad(lambda y, x, z: f(x, y, z), z0, z1, x0, x1, y0, y1)[0]
+    out["yzx"] = integrate.tplquad(lambda x, z, y: f(x, y, z), y0, y1, z0, z1, x0, x1)[0]
+    return out
+
+
+def volume_by_slices(area: Callable, lo: float, hi: float) -> float:
+    """(IV, 8; 51): V = ∫S(z)dz."""
+    return integrate.quad(area, lo, hi, limit=200)[0]
+
+
+def volume_by_sticks(length: Callable, xlim, ylim) -> float:
+    """(IV, 8; 53): V = ∫∫l(x, y)dx dy, l — довжина вертикального перерізу."""
+    return integrate.dblquad(lambda y, x: length(x, y), *xlim, *ylim, epsabs=1e-10)[0]
+
+
+def landau_coeffs(n: int, e: float) -> np.ndarray:
+    """Коефіцієнти многочлена Ландау Pₙ(t) = e/√(2π)·(1 − e²t²/(2n))ⁿ за зростанням степенів."""
+    base = np.polynomial.polynomial.Polynomial([1.0, 0.0, -(e**2) / (2 * n)]) ** n
+    return e / np.sqrt(2 * np.pi) * base.coef
+
+
+def weierstrass_2d(g_grid: np.ndarray, ts: np.ndarray, n: int, e: float) -> np.ndarray:
+    """Теорема 80₂, (IV, 8; 55)–(56) у ℝ²: Q(x, y) = ∫∫g(t, s)Pₙ(x − t)Pₙ(y − s)dt ds — многочлен.
+    g задана на сітці ts × ts (носій усередині); повертає матрицю коефіцієнтів d[q, r] при xᵠyʳ.
+    Pₙ(x − t) = Σₖ aₖ(x − t)ᵏ = Σ_q x^q Σ_{k≥q} aₖ C(k, q)(−t)^{k−q}."""
+    from math import comb
+
+    a = landau_coeffs(n, e)
+    deg = len(a) - 1
+    h = ts[1] - ts[0]
+    # B[q, i] = Σ_{k≥q} aₖ C(k, q)(−tᵢ)^{k−q}: Pₙ(x − tᵢ) = Σ_q B[q, i] x^q
+    b = np.zeros((deg + 1, len(ts)))
+    for q in range(deg + 1):
+        for k in range(q, deg + 1):
+            if a[k] != 0.0:
+                b[q] += a[k] * comb(k, q) * (-ts) ** (k - q)
+    return b @ g_grid @ b.T * h * h
+
+
+def poly2_eval(d: np.ndarray, x, y) -> np.ndarray:
+    """Σ d[q, r] xᵠ yʳ."""
+    return np.polynomial.polynomial.polyval2d(x, y, d)
+
+
+def convolve_2d_direct(
+    g_grid: np.ndarray, ts: np.ndarray, n: int, e: float, x: float, y: float
+) -> float:
+    """Та сама згортка прямою квадратурою — для перевірки, що (56) справді її многочленний запис."""
+    from mathkit.core.narrow_convergence import landau_poly
+
+    h = ts[1] - ts[0]
+    px = landau_poly(x - ts, n, e)
+    py = landau_poly(y - ts, n, e)
+    return float(px @ g_grid @ py * h * h)

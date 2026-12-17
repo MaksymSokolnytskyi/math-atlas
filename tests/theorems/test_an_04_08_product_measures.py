@@ -1,7 +1,8 @@
 """Шварц, гл. IV §8 (с. 657–664): тензорний добуток мір Радона — розкладні функції, теорема
 густини 74, теореми 73 і 75 (існування й єдиність μ ⊗ ν), перестановка порядку (IV, 8; 16),
 атомарні добутки, білінійність і норма, носій A × B (теорема 76); с. 664–673: теореми Фубіні — Лебега
-(77) і Фубіні — Фату (78), зауваження 2°–3°, принцип Кавальєрі (IV, 8; 35₂), наслідок 3."""
+(77) і Фубіні — Фату (78), зауваження 2°–3°, принцип Кавальєрі (IV, 8; 35₂), наслідок 3; с. 673–682:
+теорема 79, лема про A × Y, (45), кратні інтеграли, теореми 80 і 80₂."""
 
 from __future__ import annotations
 
@@ -467,3 +468,178 @@ def test_task_exponential_race(lam, mu):
 
     val = integrate.quad(lambda x: integrate.quad(lambda y: dens(x, y), x, np.inf)[0], 0, np.inf)[0]
     assert np.isclose(val, lam / (lam + mu))
+
+
+# ══ Частина 3: теорема 79, кратні інтеграли, теореми 80 і 80₂ ══════════════════════════
+
+
+def test_thm79_37_product_of_integrable():
+    """(IV, 8; 37): ∫∫f(x)g(y) = (∫f)(∫g) для інтегровних f, g без компактних носіїв —
+    з (IV, 8; 4) це не випливає."""
+    double, single = P.product_integral(
+        lambda x: np.exp(-abs(x)), lambda y: 1 / (1 + y * y), (-40, 40), (-200, 200)
+    )
+    assert np.isclose(double, single, rtol=1e-6)
+    assert np.isclose(single, 2 * 2 * np.arctan(200) * (1 - np.exp(-40)), rtol=1e-8)
+
+
+def test_thm79_36_bilinear_matrix_product():
+    """(IV, 8; 36) для B = множення матриць: ∫∫A(x)C(y) = (∫A)(∫C)."""
+    from scipy import integrate
+
+    def amat(x):
+        return np.array([[np.exp(-x), x * np.exp(-x)], [0.0, np.exp(-2 * x)]])
+
+    def cmat(y):
+        return np.array([[1.0, y], [y * y, 1.0]]) * np.exp(-y)
+
+    ia = np.array(
+        [
+            [integrate.quad(lambda x, i=i, j=j: amat(x)[i, j], 0, np.inf)[0] for j in range(2)]
+            for i in range(2)
+        ]
+    )
+    ic = np.array(
+        [
+            [integrate.quad(lambda y, i=i, j=j: cmat(y)[i, j], 0, np.inf)[0] for j in range(2)]
+            for i in range(2)
+        ]
+    )
+    entry = integrate.dblquad(lambda y, x: (amat(x) @ cmat(y))[0, 1], 0, 30, 0, 30)[0]
+    assert np.isclose(entry, (ia @ ic)[0, 1], rtol=1e-6)
+
+
+def test_thm79_converse_needs_nonnull_factor():
+    """Обернене: fg інтегровна і жодна з f, g не нуль майже всюди ⇒ f і g інтегровні.
+    Виноска: при g = 0 функція f(x)g(y) = 0 інтегровна для будь-якої f (навіть f = 1 на ℝ)."""
+    from scipy import integrate
+
+    # f = 1/(1 + x²), g = e^{−|y|}: fg інтегровна, і ∫f, ∫g скінченні
+    f_int = integrate.quad(lambda x: 1 / (1 + x * x), -np.inf, np.inf)[0]
+    assert np.isclose(f_int, np.pi)
+    # f = 1 не інтегровна на ℝ, але 1·0 = 0 інтегровна
+    assert integrate.quad(lambda x: 1.0 * 0.0, -1e6, 1e6)[0] == 0.0
+
+
+def test_lemma_null_times_infinite():
+    """Лема с. 674: μ(A) = 0 ⇒ (μ ⊗ ν)(A × Y) = 0, навіть якщо ν(Y) = ∞: пряма {0} × ℝ
+    покривається смугами сумарної площі < ε."""
+    for eps in (1.0, 1e-3, 1e-9):
+        assert P.null_strip_cover(eps, 60) < eps
+
+
+def test_cor1_45_rectangles():
+    """(IV, 8; 45): (μ ⊗ ν)(A × B) = μ(A)ν(B), 0·∞ = 0."""
+    assert P.rectangle_measure(2.0, 3.5) == 7.0
+    assert P.rectangle_measure(0.0, np.inf) == 0.0
+    assert P.rectangle_measure(np.inf, 2.0) == np.inf
+
+
+def test_cor2_density_products():
+    """Наслідок 2: (p ⊗ q)(μ ⊗ ν) = pμ ⊗ qν — перевірка на нерозкладній φ, μ = dx + δ₀, ν = dy."""
+    from scipy import integrate
+
+    def p(x):
+        return 1 + x * x
+
+    def q(y):
+        return np.cos(y)
+
+    def phi(x, y):
+        return max(0.0, 1 - x * x - y * y) * (1 + x * y)
+
+    # ліва частина: ∫∫p(x)q(y)φ d(μ ⊗ ν) = ∫∫ p q φ dx dy + ∫ p(0) q(y) φ(0, y) dy
+    lhs = integrate.dblquad(lambda y, x: p(x) * q(y) * phi(x, y), -1, 1, -1, 1, epsabs=1e-10)[0]
+    lhs += integrate.quad(lambda y: p(0) * q(y) * phi(0, y), -1, 1)[0]
+
+    # права: повторний інтеграл за pμ (спершу за y з густиною q)
+    def inner(x):
+        return integrate.quad(lambda y: q(y) * phi(x, y), -1, 1)[0]
+
+    rhs = integrate.quad(lambda x: p(x) * inner(x), -1, 1)[0] + p(0) * inner(0)
+    assert np.isclose(lhs, rhs, atol=1e-8)
+
+
+def test_48_50_triple_orders():
+    """(IV, 8; 48)–(50): три порядки повторного інтегрування збігаються (f = xy²e^{z})."""
+    res = P.triple_orders(lambda x, y, z: x * y * y * np.exp(z), ((0, 1), (0, 2), (0, 1)))
+    exact = 0.5 * (8 / 3) * (np.e - 1)
+    assert all(np.isclose(v, exact) for v in res.values())
+
+
+@pytest.mark.parametrize(("r", "h"), [(1.0, 2.0), (0.5, 3.0)])
+def test_51_54_cone_volume_two_ways(r, h):
+    """Задача 9: об'єм конуса радіуса r, висоти h — шарами S(z) = π r²(1 − z/h)² і «стовпчиками»
+    l(x, y) = h(1 − ρ/r); обидва = πr²h/3."""
+    v1 = P.volume_by_slices(lambda z: np.pi * r * r * (1 - z / h) ** 2, 0, h)
+    v2 = P.volume_by_sticks(lambda x, y: h * max(0.0, 1 - np.hypot(x, y) / r), (-r, r), (-r, r))
+    assert np.isclose(v1, np.pi * r * r * h / 3)
+    assert np.isclose(v2, np.pi * r * r * h / 3, rtol=1e-5)
+
+
+def test_thm80_narrow_convergence_of_products():
+    """Теорема 80: ρₙ → dx на [0, 1] (суми Рімана), νₙ = N(½, 1/n²) → δ_{½} ⇒
+    ρₙ ⊗ νₙ → dx ⊗ δ_{½}: (ρₙ ⊗ νₙ)(φ) → ∫₀¹φ(x, ½)dx."""
+    from scipy import integrate
+
+    def phi(x, y):
+        return np.exp(-((x - 0.3) ** 2)) * np.cos(2 * y) * max(0.0, 1 - (y - 0.5) ** 2)
+
+    target = integrate.quad(lambda x: phi(x, 0.5), 0, 1)[0]
+    errs = []
+    for n in (2, 8, 256):
+        xs = np.arange(n) / n
+        val = 0.0
+        for x in xs:
+            val += (
+                integrate.quad(
+                    lambda y, x=x, n=n: (
+                        phi(x, y) * n * np.exp(-(((y - 0.5) * n) ** 2) / 2) / np.sqrt(2 * np.pi)
+                    ),
+                    -0.5,
+                    1.5,
+                    points=[0.5],
+                )[0]
+                / n
+            )
+        errs.append(abs(val - target))
+    # похибка — сума двох: суми Рімана O(1/n) і згладжування O(1/n²), різних знаків
+    assert errs[0] > errs[1] > errs[2] and errs[2] < 5e-4
+
+
+def test_cor80_landau_products_to_dirac():
+    """Наслідок теореми 80: Pₙ(x)Pₙ(y)dx dy → δ₀ в ℝ²."""
+    from mathkit.core.narrow_convergence import landau_poly
+
+    ts = np.linspace(-1, 1, 801)
+    h = ts[1] - ts[0]
+    gx, gy = np.meshgrid(ts, ts, indexing="ij")
+    phi = np.clip(1 - gx**2 - gy**2, 0, None) * (2 + np.sin(3 * gx + gy))  # φ(0) = 2
+    errs = []
+    for n in (8, 32, 128):
+        e = n**0.25
+        w = landau_poly(ts, n, e)
+        errs.append(abs(w @ phi @ w * h * h - 2.0))
+    assert errs[0] > errs[1] > errs[2]
+
+
+def test_thm80_2_weierstrass_is_polynomial_and_converges():
+    """Теорема 80₂, (IV, 8; 55)–(56): Q = g ∗ (Pₙ ⊗ Pₙ) — многочлен (коефіцієнти з (56) дають ту
+    саму функцію, що й пряма згортка), і max_K |Q − g| спадає зі зростанням n."""
+    ts = np.linspace(-1, 1, 401)
+    gx, gy = np.meshgrid(ts, ts, indexing="ij")
+    g = np.clip(1 - 4 * (gx**2 + gy**2), 0, None) * np.cos(3 * gx)  # носій — круг радіуса ½
+    k = np.linspace(-0.4, 0.4, 9)  # компакт K
+    errs = []
+    for n in (6, 12, 24):
+        e = n**0.25
+        d = P.weierstrass_2d(g, ts, n, e)
+        assert d.shape == (2 * n + 1, 2 * n + 1)
+        for x, y in ((0.1, -0.2), (0.3, 0.25)):
+            assert np.isclose(
+                P.poly2_eval(d, x, y), P.convolve_2d_direct(g, ts, n, e, x, y), atol=1e-9
+            )
+        kx, ky = np.meshgrid(k, k, indexing="ij")
+        exact = np.clip(1 - 4 * (kx**2 + ky**2), 0, None) * np.cos(3 * kx)
+        errs.append(np.abs(P.poly2_eval(d, kx, ky) - exact).max())
+    assert errs[0] > errs[1] > errs[2]

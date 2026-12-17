@@ -15,7 +15,9 @@ import Mathlib
   `‖μ ⊗ ν‖ = ‖μ‖‖ν‖` для мір `≥ 0` (`total_mass`);
 * частина 2 (с. 664–673): теорема 77 Фубіні — Лебега (`thm77`, інтегровність перерізів
   майже всюди — `thm77_sections`), теорема 78 Фубіні — Фату (`thm78`), формула (IV, 8; 35₂)
-  (`cavalieri`), наслідок 3 (`cor3`).
+  (`cavalieri`), наслідок 3 (`cor3`);
+* частина 3 (с. 673–682): теорема 79 (`thm79`), лема про `A × Y` (`null_times_univ`),
+  асоціативність (`assoc`).
 -/
 
 open MeasureTheory
@@ -99,5 +101,22 @@ theorem cor3 (μ : Measure X) (ν : Measure Y) [SFinite ν] {A : Set (X × Y)}
     (hA : MeasurableSet A) :
     μ.prod ν A = 0 ↔ (fun x => ν (Prod.mk x ⁻¹' A)) =ᵐ[μ] 0 :=
   Measure.measure_prod_null hA
+
+/-- Теорема 79, (IV, 8; 37): `∫∫ f(x) g(y) = (∫ f)(∫ g)` — без вимоги компактних носіїв. -/
+theorem thm79 (μ : Measure X) (ν : Measure Y) [SFinite μ] [SFinite ν] (f : X → ℝ) (g : Y → ℝ) :
+    ∫ z, f z.1 * g z.2 ∂(μ.prod ν) = (∫ x, f x ∂μ) * ∫ y, g y ∂ν :=
+  integral_prod_mul f g
+
+/-- Лема с. 674: `μ(A) = 0 ⇒ (μ ⊗ ν)(A × Y) = 0`, навіть якщо `ν(Y) = ∞` (тут `0 · ∞ = 0`). -/
+theorem null_times_univ (μ : Measure X) (ν : Measure Y) [SFinite ν] {A : Set X} (hA : μ A = 0) :
+    μ.prod ν (A ×ˢ Set.univ) = 0 := by
+  rw [Measure.prod_prod, hA, zero_mul]
+
+/-- Асоціативність тензорного добутку (с. 677): перестановка дужок `(X × Y) × Z ≃ X × (Y × Z)`
+переводить `(λ ⊗ μ) ⊗ ν` в `λ ⊗ (μ ⊗ ν)`. -/
+theorem assoc {Z : Type*} [MeasurableSpace Z] (l : Measure X) (μ : Measure Y) (ν : Measure Z)
+    [SFinite l] [SFinite μ] [SFinite ν] :
+    MeasurePreserving (MeasurableEquiv.prodAssoc) ((l.prod μ).prod ν) (l.prod (μ.prod ν)) :=
+  measurePreserving_prodAssoc l μ ν
 
 end Atlas.An0408

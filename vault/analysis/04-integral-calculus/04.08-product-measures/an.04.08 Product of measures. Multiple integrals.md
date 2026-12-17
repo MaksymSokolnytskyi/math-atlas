@@ -10,7 +10,7 @@ tags: [section]
 
 *Product of measures. Multiple integrals* · 4. Інтегральне числення · [[_progress|прогрес]] · [[_cascade|каскад]] · назад: [[an.04.07 Narrow convergence of Radon measures|§04.07]]
 
-Джерело: Шварц, «Анализ», т. 1, с. 657–682. Сторінки: `uv run mathkit pages schwartz-1 657 682`. Нотатка в кількох частинах. **Частина 1** (с. 657–664): постановка задачі, існування і єдиність $\mu\otimes\nu$ (теореми 73–75), приклади, елементарні властивості, носій (теорема 76). **Частина 2** (с. 664–673): теореми Фубіні — Лебега (77) і Фубіні — Фату (78), наслідки 1–4, принцип Кавальєрі. Далі — добуток $f(x)g(y)$ (теорема 79), кратні інтеграли й широка збіжність тензорних добутків (с. 673–682).
+Джерело: Шварц, «Анализ», т. 1, с. 657–682. Сторінки: `uv run mathkit pages schwartz-1 657 682`. Нотатка в трьох частинах. **Частина 1** (с. 657–664): постановка задачі, існування і єдиність $\mu\otimes\nu$ (теореми 73–75), приклади, елементарні властивості, носій (теорема 76). **Частина 2** (с. 664–673): теореми Фубіні — Лебега (77) і Фубіні — Фату (78), наслідки 1–4, принцип Кавальєрі. **Частина 3** (с. 673–682): добуток $B(\vec f(x),\vec g(y))$ (теорема 79), міра прямокутника, кратні інтеграли й об'єми, широка збіжність тензорних добутків (теорема 80) і теорема Вейєрштрасса в $\mathbb R^n$ (80₂).
 
 > [!en] In a nutshell
 > Given Radon measures $\mu$ on $X$ and $\nu$ on $Y$ (locally compact, countable at infinity), there is a **unique** Radon measure $\lambda=\mu\otimes\nu$ on $X\times Y$ with $\lambda(u\otimes v)=\mu(u)\,\nu(v)$ for $u\in\mathscr C(X)$, $v\in\mathscr C(Y)$, where $(u\otimes v)(x,y)=u(x)v(y)$ (Theorem 73).
@@ -19,6 +19,8 @@ tags: [section]
 > - **Examples and properties:** $\delta_{(a)}\otimes\delta_{(b)}=\delta_{(a,b)}$; atomic measures multiply atom by atom; $(\mu,\nu)\mapsto\mu\otimes\nu$ is bilinear (hence "tensor product"), preserves reality and positivity, and $\|\mu\otimes\nu\|\le\|\mu\|\|\nu\|$. **Theorem 76:** $\operatorname{supp}(\mu\otimes\nu)=\operatorname{supp}\mu\times\operatorname{supp}\nu$.
 > - **Fubini–Lebesgue** (Theorem 77): for positive $\mu,\nu$ and a $(\mu\otimes\nu)$-integrable Banach-valued $\vec f$, the section $\vec f_x$ is $\nu$-integrable for $\mu$-a.e. $x$, $x\mapsto\int\vec f_x\,d\nu$ is $\mu$-integrable, and the double integral equals the iterated one, in either order. Integrability is essential: $(x^2-y^2)/(x^2+y^2)^2$ on $[0,1]^2$ has iterated integrals $\pm\pi/4$.
 > - **Fubini–Tonelli** (Schwartz: *Fubini–Fatou*, Theorem 78): for measurable $f\ge0$ the iterated and double integrals agree in $[0,+\infty]$ with no integrability assumption. Corollaries: integrability can be tested on $\iint\|\vec f\|$ in any order; Cavalieri's principle $(\mu\otimes\nu)(A)=\int\nu(A(x))\,d\mu(x)$; a measurable set is null iff almost all its sections are null; sections of measurable functions are measurable.
+> - **Theorem 79:** $\iint B(\vec f(x),\vec g(y))=B(\int\vec f,\int\vec g)$ for integrable $\vec f,\vec g$; $(\mu\otimes\nu)(A\times B)=\mu(A)\nu(B)$ with $0\cdot\infty=0$. The product is associative, which gives multiple integrals and Lebesgue measure on $\mathbb R^n$.
+> - **Theorem 80:** $\mu_n\to\mu$, $\nu_n\to\nu$ narrowly ⇒ $\mu_n\otimes\nu_n\to\mu\otimes\nu$. With Landau polynomials this gives the **Weierstrass theorem** in $\mathbb R^n$ (80₂): continuous Banach-valued functions are uniform limits of polynomials on compacts, simultaneously with derivatives for $C^m$ functions.
 
 ## Навіщо цей розділ
 
@@ -26,11 +28,12 @@ tags: [section]
 
 Конструкція працює одразу для всіх мір Радона: атомарних, з густиною, змішаних, знакозмінних, комплексних. Ця загальність потрібна. У теорії ймовірностей $\mu\otimes\nu$ — закон пари *незалежних* величин. У фізиці добуток мір описує незалежні підсистеми і стани без кореляцій. У чисельному аналізі добуток квадратурних формул — двовимірна квадратура на сітці. В операторному навчанні (DeepONet) ідея «функція двох змінних ≈ сума добутків функцій однієї змінної» — це теорема густини 74.
 
-Що варто винести з частини 1:
+Що варто винести:
 1. $\mu\otimes\nu$ визначається значеннями на розкладних функціях $u\otimes v$. Їхні скінченні суми рівномірно щільні серед неперервних функцій з компактним носієм (теорема 74).
 2. Побудова — повторним інтегруванням (теорема 75). Для $\varphi\in\mathscr C(X\times Y)$ порядок інтегрування не важливий: обидва порядки дають ту саму міру, бо вона єдина.
 3. $\mu\otimes\nu$ білінійна за $(\mu,\nu)$, зберігає дійсність і додатність, $\|\mu\otimes\nu\|\le\|\mu\|\|\nu\|$, а носій — добуток носіїв.
 4. Для *інтегровних* функцій порядок інтегрування можна переставляти (Фубіні — Лебег), для *невід'ємних вимірних* — завжди (Фубіні — Фату). Робочий рецепт: спершу порахуй повторний інтеграл від $|f|$.
+5. Добуток асоціативний, тож $dx_1\otimes\dots\otimes dx_n$ — міра Лебега на $\mathbb R^n$, а об'єми рахуються перерізами. Широка збіжність переходить на добутки — і з одновимірного ядра Ландау виходить теорема Вейєрштрасса в $\mathbb R^n$.
 
 ## Розбір (частина 1, с. 657–664)
 
@@ -408,6 +411,164 @@ $$(\mu\otimes\nu)(A)=\int\nu(A(x))\,d\mu(x),\qquad\text{(IV, 8; 35}_2)$$
 
 ^verify-p670
 
+## Розбір (частина 3, с. 673–682): добутки функцій, кратні інтеграли, Вейєрштрасс
+
+### Коли підінтегральна функція — добуток функції від $x$ і функції від $y$ (с. 673–677)
+
+> [!thm] Теорема 79 · с. 673–674 · *Integral of $B(\vec f(x),\vec g(y))$*
+> Нехай $\mu,\nu\ge0$ — міри на локально компактних, зліченних на нескінченності $X$ і $Y$; $\vec f\colon X\to\vec F$, $\vec g\colon Y\to\vec G$ ($\vec F$, $\vec G$, $\vec H$ — банахові), $B\colon\vec F\times\vec G\to\vec H$ — неперервне білінійне. Якщо $\vec f$ $\mu$-інтегровна (відповідно, вимірна), а $\vec g$ $\nu$-інтегровна (вимірна), то $B(\vec f,\vec g)\colon(x,y)\mapsto B(\vec f(x),\vec g(y))$ $(\mu\otimes\nu)$-інтегровна (вимірна), і
+> $$\iint B(\vec f,\vec g)\,d(\mu\otimes\nu)=B\Big(\int\vec f\,d\mu,\int\vec g\,d\nu\Big).\qquad\text{(IV, 8; 36)}$$
+> Навпаки, якщо $\vec F=\vec G=\vec H$ — скалярне поле, $B$ — звичайний добуток, функція $fg$ $(\mu\otimes\nu)$-інтегровна і жодна з $f$, $g$ не дорівнює нулю майже всюди, то $f$ $\mu$-інтегровна, а $g$ $\nu$-інтегровна.
+>
+> *Спирається на:* [[#^lem-79|лема]] · [[#^thm-77|теорема 77]] · [[#^thm-78|теорема 78]] · [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-45|теорема 45]]
+
+^thm-79
+
+У скалярному випадку (IV, 8; 36) — це
+$$\iint f(x)g(y)\,d\mu(x)\,d\nu(y)=\Big(\int f\,d\mu\Big)\Big(\int g\,d\nu\Big).\qquad\text{(IV, 8; 37)}$$
+Шварц підкреслює: з означення (IV, 8; 4) це *не* випливає, бо $f$ і $g$ — не неперервні функції з компактним носієм. Теорема 79 відрізняється від теорем Фубіні напрямком: там вимірність за $\mu\otimes\nu$ була дана, а тут її треба *вивести* з вимірності за $\mu$ і за $\nu$ (виноска Шварца). Тести `test_thm79_37_product_of_integrable` (для $e^{-|x|}$ і $1/(1+y^2)$ на необмежених проміжках) і `test_thm79_36_bilinear_matrix_product` ($B$ — множення матриць); Lean `Atlas.An0408.thm79`.
+
+**Обернене твердження** доводять одразу. Якщо $fg$ інтегровна, то за теоремою Фубіні — Лебега для $\mu$-майже всіх $x$ функція $y\mapsto f(x)g(y)$ $\nu$-інтегровна. Оскільки $f$ не нуль майже всюди, знайдеться хоча б одне таке $x$ з $f(x)\ne0$ — тоді $g$ інтегровна. Так само для $f$. Шварц у виносці зауважує, що без умови «не нуль майже всюди» це хибно: при $g=0$ функція $f(x)g(y)=0$ інтегровна для будь-якої $f$ (тест `test_thm79_converse_needs_nonnull_factor`).
+
+> [!thm] Лема · с. 674–675 · *$A\times Y$ is null if $A$ is*
+> Якщо $A\subset X$ має $\mu$-міру нуль, то $A\times Y$ має $(\mu\otimes\nu)$-міру нуль.
+>
+> *Спирається на:* (IV, 8; 33) · [[an.04.03 Extension of a positive measure. Lebesgue theory#^def-outer-open|зовнішня міра через відкриті множини]]
+
+^lem-79
+
+Лема важлива тому, що при $\mu(A)=0$ міра $\nu(Y)$ може бути нескінченною. Ми вже бачили, що на площині пряма, паралельна осі, має $dx\,dy$-міру нуль.
+
+> [!proof]- Доведення
+> 1. **Компакт у $Y$:** нехай $\varepsilon>0$ і $K\subset Y$ — компакт. Він має скінченну міру, і є відкрите $\mathscr O'\supset K$ з $\nu(\mathscr O')\le\nu(K)+1$ — *зовнішня регулярність, §04.03*.
+> 2. **Окіл $A$:** є відкрите $\mathscr O\supset A$ з $\mu(\mathscr O)\le\varepsilon/(\nu(K)+1)$ — *$\mu(A)=0$ і означення зовнішньої міри*.
+> 3. **Добуток відкритих:** $\mathscr O\times\mathscr O'$ відкрите в $X\times Y$, а отже, $(\mu\otimes\nu)$-вимірне. Формула (IV, 8; 33) для його індикатора дає
+> $$(\mu\otimes\nu)(\mathscr O\times\mathscr O')=\mu(\mathscr O)\,\nu(\mathscr O')\le\varepsilon.\qquad\text{(IV, 8; 38)}$$
+> Тому $(\mu\otimes\nu)^*(A\times K)\le\varepsilon$, і, оскільки $\varepsilon$ довільне, $(\mu\otimes\nu)(A\times K)=0$.
+> 4. **Вичерпання:** $Y=\bigcup K_n$ — *зліченність на нескінченності*, тож $A\times Y=\bigcup A\times K_n$ — зліченне об'єднання нуль-множин. ∎ Тест `test_lemma_null_times_infinite`; Lean `Atlas.An0408.null_times_univ`.
+
+^proof-lem-79
+
+![[an.04.08-null-strip.svg]]
+
+> [!proof]- Доведення прямого твердження теореми 79 (с. 675–676)
+> 1. **Вимірність:** $\vec f$ (відповідно $\vec g$) вимірна, тож має апроксимуючу послідовність неперервних функцій — *[[an.04.03 Extension of a positive measure. Lebesgue theory#^thm-32|теорема 32]]*. З неї можна виділити підпослідовність $\vec f_n$ ($\vec g_n$), що збігається до $\vec f$ ($\vec g$) поза $\mu$-нуль-множиною $\complement A$ ($\nu$-нуль-множиною $\complement B$) — *[[an.04.04 Lebesgue convergence theorem. The space L1#^thm-38|теорема 38]]*. Функції $B(\vec f_n,\vec g_n)$ неперервні й збігаються до $B(\vec f,\vec g)$ на $A\times B$. Доповнення $\complement(A\times B)=(\complement A\times Y)\cup(X\times\complement B)$ — нуль-множина — *[[#^lem-79|лема]]*. Отже, $B(\vec f,\vec g)$ вимірна — *[[an.04.03 Extension of a positive measure. Lebesgue theory#^thm-23|теорема 23]]*.
+> 2. **Оцінка норми:**
+> $$\iint^*\|B(\vec f,\vec g)\|\,d(\mu\otimes\nu)\le\|B\|\iint^*\|\vec f(x)\|\,\|\vec g(y)\|\,d\mu(x)\,d\nu(y).\qquad\text{(IV, 8; 39)}$$
+> 3. **Фубіні — Фату для норм:** $(x,y)\mapsto\|\vec f(x)\|\|\vec g(y)\|\ge0$ вимірна, тож
+> $$\iint\|\vec f(x)\|\|\vec g(y)\|\,d\mu\,d\nu=\int d\mu(x)\int\|\vec f(x)\|\|\vec g(y)\|\,d\nu(y)\qquad\text{(IV, 8; 40)}$$
+> — *[[#^thm-78|теорема 78]]*. Внутрішній інтеграл дорівнює $\|\vec f(x)\|\int\|\vec g\|\,d\nu$, і весь вираз — $\big(\int\|\vec f\|d\mu\big)\big(\int\|\vec g\|d\nu\big)<\infty$. Вимірна функція зі скінченним верхнім інтегралом норми інтегровна — *[[an.04.04 Lebesgue convergence theorem. The space L1#^thm-39|теорема 39]]*.
+> 4. **Фубіні — Лебег:** $\iint B(\vec f,\vec g)\,d(\mu\otimes\nu)=\int d\mu(x)\int B(\vec f(x),\vec g(y))\,d\nu(y)$ (IV, 8; 41) — *[[#^thm-77|теорема 77]]*.
+> 5. **Лінійні неперервні відображення виносимо:** при фіксованому $x$ відображення $\vec g\mapsto B(\vec f(x),\vec g)$ лінійне неперервне з $\vec G$ в $\vec H$, тож $\int B(\vec f(x),\vec g(y))\,d\nu(y)=B\big(\vec f(x),\int\vec g\,d\nu\big)$ (IV, 8; 42) — *[[an.04.04 Lebesgue convergence theorem. The space L1#^thm-45|теорема 45]]*. Звідси (IV, 8; 43). Ще раз теорема 45 для $\vec f\mapsto B\big(\vec f,\int\vec g\,d\nu\big)$ дає (IV, 8; 44), тобто (IV, 8; 36). ∎
+
+^proof-79
+
+У скалярному випадку кінець доведення простіший (IV, 8; 44₂): досить знати, що $f(x)g(y)$ інтегровна, і тоді $\iint fg=\int d\mu(x)\int f(x)g(y)\,d\nu(y)=\int f\,d\mu\int g\,d\nu$.
+
+> [!thm] Наслідок 1 · с. 676–677, (IV, 8; 45) · *Measure of a rectangle*
+> Якщо $A\subset X$ $\mu$-вимірна, а $B\subset Y$ $\nu$-вимірна (з конечними чи нескінченними мірами), то $A\times B$ $(\mu\otimes\nu)$-вимірна і
+> $$(\mu\otimes\nu)(A\times B)=\mu(A)\,\nu(B)\le+\infty,\qquad\text{(IV, 8; 45)}$$
+> де добуток вважається нулем, якщо один з множників нуль, навіть коли другий $+\infty$. Зокрема, $(\mu\otimes\nu)(X\times Y)=\mu(X)\nu(Y)$. Навпаки, якщо $A\times B$ вимірна і жодна з $A$, $B$ не має міри нуль, то $A$ $\mu$-вимірна, а $B$ $\nu$-вимірна.
+>
+> *Спирається на:* [[#^thm-79|теорема 79]] для $f=1_A$, $g=1_B$
+
+^cor-79-1
+
+Тест `test_cor1_45_rectangles`; Lean `Atlas.An0408.rect`. Умова $0\cdot\infty=0$ — це лема вище.
+
+> [!thm] Наслідок 2 · с. 677 · *Product of densities*
+> Нехай $\mu,\nu\ge0$, $p$ — комплексна функція на $X$, локально $\mu$-інтегровна, $q$ — на $Y$, локально $\nu$-інтегровна. Тоді $p\otimes q\colon(x,y)\mapsto p(x)q(y)$ локально $(\mu\otimes\nu)$-інтегровна, і міра $(p\otimes q)(\mu\otimes\nu)$ збігається з $p\mu\otimes q\nu$.
+>
+> *Спирається на:* [[#^thm-79|теорема 79]] · [[an.04.05 Multiplying a measure by a function (densities)#^def-product|міра з густиною]] · [[#^cor-74|єдиність]]
+
+^cor-79-2
+
+Обидві міри мають на $u\otimes v$ одне й те саме значення $\big(\int pu\,d\mu\big)\big(\int qv\,d\nu\big)$ — далі єдиність (примітка на с. 661). Наприклад, закон пари незалежних величин з густинами $p_X$, $p_Y$ має густину $p_X(x)p_Y(y)$ (тест `test_cor2_density_products`).
+
+### Кратні інтеграли довільної кратності (с. 677–679)
+
+Для трьох локально компактних $X$, $Y$, $Z$ з мірами $\lambda$, $\mu$, $\nu$ теорема, аналогічна теоремі 73, одразу дає міру $\lambda\otimes\mu\otimes\nu$ на $X\times Y\times Z$ з
+$$(\lambda\otimes\mu\otimes\nu)(u\otimes v\otimes w)=\lambda(u)\mu(v)\nu(w).\qquad\text{(IV, 8; 46)}$$
+Інтеграли за нею — **потрійні**; так само означуються інтеграли будь-якої скінченної кратності. Можна також спершу побудувати $\lambda\otimes\mu$ на $X\times Y$, потім $(\lambda\otimes\mu)\otimes\nu$ на $(X\times Y)\times Z=X\times Y\times Z$. З (IV, 8; 46) і (IV, 8; 4) обидві міри збігаються на $u\otimes v\otimes w$, тож рівні — це **асоціативність тензорного добутку** (Lean `Atlas.An0408.assoc`).
+
+Метод теореми 75 і теореми Фубіні переносяться. Наприклад, якщо $\vec f$ інтегровна за $\lambda\otimes\mu\otimes\nu$ (або вимірна і $\ge0$), то інтеграл (IV, 8; 47) можна обчислити як
+$$\int d\mu(y)\iint\vec f\,d\lambda(x)\,d\nu(z),\qquad\iint d\mu(y)\,d\nu(z)\int\vec f\,d\lambda(x),\qquad\int d\mu(y)\int d\lambda(x)\int\vec f\,d\nu(z)\qquad\text{(IV, 8; 48–50)}$$
+— кожен внутрішній інтеграл має сенс майже всюди за рештою змінних, і **всі три результати збігаються** (тест `test_48_50_triple_orders`).
+
+**Об'єми.** Якщо $X=Y=Z=\mathbb R$ з мірою Лебега, то $dx\otimes dy\otimes dz$ — міра об'ємів у $\mathbb R^3$. Для вимірної $A\subset\mathbb R^3$ за (IV, 8; 35) і теоремою Фубіні — Фату
+$$V(A)=\int S(z)\,dz\le+\infty,\qquad S(z)=\iint_{A(z)}dx\,dy,\qquad\text{(IV, 8; 51–52)}$$
+де $S(z)$ — площа перерізу $A(z)$ площиною, перпендикулярною до осі $z$. Ту саму величину дає
+$$V(A)=\iint l(x,y)\,dx\,dy,\qquad l(x,y)=\int_{A(x,y)}dz,\qquad\text{(IV, 8; 53–54)}$$
+де $l(x,y)$ — «довжина» перерізу прямою, паралельною осі $z$. Нарешті, $\mathbb R^n$ — добуток $n$ екземплярів $\mathbb R$, і $dx_1\otimes\dots\otimes dx_n$ — **канонічна міра**, або **міра Лебега**, на $\mathbb R^n$; позначення $dx$ або $dx_1\dots dx_n$. Шварц у виносці зауважує, що запис $dx_1\otimes dx_2\otimes\dots$ некоректний: усі множники — та сама міра на тому самому $\mathbb R$. Правильно було б писати $1(x_1)dx_1$ тощо.
+
+![[an.04.08-cone.webp]]
+
+### Широка збіжність тензорних добутків і теорема Вейєрштрасса (с. 679–682)
+
+> [!thm] Теорема 80 · с. 679 · *Narrow convergence of tensor products*
+> Якщо $\mu_n\to\mu$ широко на $X$ і $\nu_n\to\nu$ широко на $Y$, то $\mu_n\otimes\nu_n\to\mu\otimes\nu$ широко на $X\times Y$.
+>
+> *Спирається на:* [[#^thm-75|теорема 75]] · [[an.04.07 Narrow convergence of Radon measures#^cor-66|наслідок 3 теореми 66]] · [[an.04.07 Narrow convergence of Radon measures#^cor-65|наслідок 2 теореми 65]]
+
+^thm-80
+
+> [!proof]- Доведення
+> 1. **Внутрішні інтеграли:** нехай $\varphi\in\mathscr C(X\times Y)$ з носієм у $H\times K$. Тоді $\psi_n(x)=\int\varphi(x,y)\,d\nu_n(y)\to\psi(x)=\int\varphi(x,y)\,d\nu(y)$ для кожного $x$ — *широка збіжність $\nu_n$*.
+> 2. **Рівномірність:** ця збіжність рівномірна за $x$ з компакта — *[[an.04.07 Narrow convergence of Radon measures#^cor-66|наслідок 3 теореми 66]]: частинні функції $\varphi_x$ утворюють компактну сім'ю в $\mathscr C_K(Y)$*. При $x\notin H$ усі $\psi_n(x)=0$. Отже, $\psi_n\to\psi$ рівномірно на $H$ з носіями в $H$.
+> 3. **Зовнішній інтеграл:** $\mu_n\to\mu$ широко, $\psi_n\to\psi$ рівномірно з носіями в одному компакті, тож $\mu_n(\psi_n)\to\mu(\psi)$ — *[[an.04.07 Narrow convergence of Radon measures#^cor-65|наслідок 2 теореми 65]] (рухомі пробні функції)*. Ліва частина — $(\mu_n\otimes\nu_n)(\varphi)$, права — $(\mu\otimes\nu)(\varphi)$ — *(IV, 8; 10)*. ∎ Тест `test_thm80_narrow_convergence_of_products`.
+
+^proof-80
+
+Приклад: суми Рімана $\rho_n=\frac1n\sum_k\delta_{(k/n)}\to dx$ на $[0,1]$, а гаусові $\nu_n=N(\frac12,n^{-2})\to\delta_{(1/2)}$. Тоді $\rho_n\otimes\nu_n\to dx\otimes\delta_{(1/2)}$ — рівномірна маса на відрізку $[0,1]\times\{\frac12\}$. Задача 2 вище — частинний випадок $\nu_n=\rho_n$.
+
+![[an.04.08-tensor-narrow.svg]]
+
+> [!thm] Наслідок · с. 679–680 · *Polynomial approximate identity in ℝⁿ*
+> Існує послідовність многочленів $P_l\ge0$ на $\mathbb R^n$, для якої $P_l\,dx\to\delta$ широко ($dx=dx_1\otimes\dots\otimes dx_n$).
+>
+> *Спирається на:* [[an.04.07 Narrow convergence of Radon measures#^thm-68|теорема 68]] · [[#^thm-80|теорема 80]]
+
+^cor-80
+
+Доведення: за [[an.04.07 Narrow convergence of Radon measures#^thm-68|теоремою 68]] є многочлени $Q_l\ge0$ на $\mathbb R$ з $Q_l\,dx\to\delta$. Тоді $P_l(x_1,\dots,x_n)=Q_l(x_1)\cdots Q_l(x_n)\ge0$ — многочлени, і $P_l\,dx=Q_l\,dx_1\otimes\dots\otimes Q_l\,dx_n\to\delta\otimes\dots\otimes\delta=\delta$ — *теорема 80 ($n-1$ разів) і (IV, 8; 17)* (тест `test_cor80_landau_products_to_dirac`).
+
+> [!thm] Теорема 80₂ (Вейєрштрасс) · с. 680 · *Weierstrass polynomial approximation*
+> Нехай $K$ — компакт у $\mathbb R^n$, $\vec f$ — неперервна функція на $K$ зі значеннями в банаховому $\vec F$. Тоді для кожного $\varepsilon>0$ є многочлен $\vec Q$ на $\mathbb R^n$ зі значеннями в $\vec F$ з $\max_{x\in K}\|\vec f(x)-\vec Q(x)\|\le\varepsilon$. Інакше: є послідовність многочленів $\vec Q_k$, що збігається до $\vec f$ рівномірно на $K$.
+>
+> *Спирається на:* [[an.04.02 Radon measures on a locally compact space#^cor-decomposable|наслідок 8 теореми 11]] · [[#^cor-80|наслідок теореми 80]] · [[an.04.07 Narrow convergence of Radon measures#^cor-66|наслідок 3 теореми 66]]
+
+^thm-80-2
+
+> [!proof]- Доведення (с. 680–681)
+> 1. **Розкладне наближення:** є неперервна розкладна функція з компактним носієм $\vec g=\sum_{i=1}^N\vec g_i\alpha_i$, $\alpha_i\in\mathscr C(\mathbb R^n)$, $\vec g_i\in\vec F$, з $\|\vec f-\vec g\|\le\varepsilon/2$ на $K$ — *[[an.04.02 Radon measures on a locally compact space#^cor-decomposable|наслідок 8 теореми 11]]* (виноска: там $\vec f$ була задана на всьому $X$ з компактним носієм, але важливі лише значення на $K$).
+> 2. **Згортка з ядром:** нехай $P_l$ — многочлени з [[#^cor-80|наслідку]]. Покладемо
+> $$\vec Q_l(x)=\int_{\mathbb R^n}\vec g(x-t)P_l(t)\,dt=\int_{\mathbb R^n}P_l(x-t)\vec g(t)\,dt\qquad\text{(IV, 8; 55)}$$
+> — інтеграли від неперервних функцій з компактним носієм.
+> 3. **$\vec Q_l$ — многочлен:** $P_l=\sum_pc_px^p$ (мультиіндекси $p\in\mathbb N^n$, $x^p=x_1^{p_1}\cdots x_n^{p_n}$). Біном дає $(x-t)^p=\sum_{q\le p}\binom pqx^q(-t)^{p-q}$, тож
+> $$\vec Q_l(x)=\sum_{p,q\le p}c_p\binom pqx^q\int(-t)^{p-q}\vec g(t)\,dt=\sum_q\vec d_qx^q\qquad\text{(IV, 8; 56)}$$
+> — *лінійність інтеграла*.
+> 4. **Рівномірна збіжність на $K$:** через розкладність $\vec g$ досить показати, що $\int\alpha_i(x-t)P_l(t)\,dt\to\alpha_i(x)=\int\alpha_i(x-t)\,d\delta(t)$ рівномірно за $x\in K$. Функція $(x,t)\mapsto\alpha_i(x-t)$ неперервна на $K\times\mathbb R^n$, і при $x\in K$ частинні функції $t\mapsto\alpha_i(x-t)$ мають носій у фіксованому компакті $K-T_i$ ($T_i=\operatorname{supp}\alpha_i$) — *[[an.04.07 Narrow convergence of Radon measures#^cor-66|наслідок 3 теореми 66]] з ролями $x$ і $t$ навпаки*. Тож $\|\vec Q_l-\vec g\|\le\varepsilon/2$ на $K$ при великих $l$, і $\|\vec Q_l-\vec f\|\le\varepsilon$. ∎ Тест `test_thm80_2_weierstrass_is_polynomial_and_converges` (коефіцієнти з (56) дають ту саму функцію, що й пряма згортка, і похибка на $K$ спадає).
+
+^proof-80-2
+
+![[an.04.08-weierstrass.svg]]
+
+Шварц зауважує, що є інші доведення теореми Вейєрштрасса, але це дає значно сильніші результати. Якщо $\vec f$ неперервна на всьому $\mathbb R^n$, то $\vec g$ з компактним носієм будується простіше: $\vec g=\alpha\vec f$, де $\alpha\in\mathscr C^\infty$ з компактним носієм і $\alpha=1$ в околі $K$. Тоді $\vec g=\vec f$ поблизу $K$, і $\vec Q_l\to\vec f$ рівномірно на $K$. Правда, тепер $\vec g$ не розкладна, і наслідок 3 теореми 66 напряму не застосувати. Легко перевірити, що розкладність потрібна була лише для векторних мір; для скалярних мір доведення працює й для векторних функцій.
+
+> [!thm] Наслідок: одночасне наближення похідних · с. 682 · *Simultaneous approximation of derivatives*
+> Якщо в околі компакта $K$ функція $\vec f$ класу $C^m$, а $\alpha\in C^m$ з носієм у цьому околі, то $\vec g=\alpha\vec f\in C^m(\mathbb R^n)$ і для кожного $|p|\le m$ похідні $D^p\vec Q_l\to D^p\vec f$ рівномірно на $K$. Тобто многочленне наближення можна здійснити **одночасно для $\vec f$ і її похідних**.
+>
+> *Спирається на:* [[#^thm-80-2|теорема 80₂]] · диференціювання під знаком інтеграла (наслідок теореми 115, §04.11)
+
+^cor-80-2
+
+Справді, $D^p\vec Q_l(x)=\int D^p\vec g(x-t)P_l(t)\,dt$ (IV, 8; 57) — найпростіший випадок диференціювання під знаком інтеграла, і ми повертаємося до вихідної задачі з $D^p\vec g$ замість $\vec g$.
+
+> [!verify] с. 673–682
+> Звірте: теорему 79 і (IV, 8; 36), виноску про вимірність; обернене твердження, (IV, 8; 37), виноску про $B=0$, $f=0$; доведення оберненого; лему і доведення ($\mathscr O'\supset K$, $\nu(\mathscr O')\le\nu(K)+1$, $\mu(\mathscr O)\le\varepsilon/(\nu(K)+1)$, (IV, 8; 38)); «Окончание доказательства прямого утверждения теоремы» (теореми 32, 38, 23, лема, (39)–(44), теорема 45; у номері (42) на скані «(VI, 8; 42)» — описка); зауваження (44₂); наслідок 1, (IV, 8; 45), «0·∞»; наслідок 2 і «примечание на стр. 661»; «Обобщение на произвольные кратные интегралы», (46)–(54), «ассоциативность тензорного произведения», виноску про $dx_1\otimes dx_2$; «Широкая сходимость тензорных произведений», теорему 80 і доведення (наслідок 3 теореми 66, наслідок 2 теореми 65); наслідок; теорему 80₂ («теорема Вейерштрасса о полиномиальной аппроксимации»), доведення, (55)–(56), «следствии 8 из теоремы 11», виноску; зауваження; абзац про $C^m$ і (57).
+
+^verify-p673
+
 ## Приклади й контрприклади
 
 | Твердження | Умова | Контрприклад без умови |
@@ -416,6 +577,10 @@ $$(\mu\otimes\nu)(A)=\int\nu(A(x))\,d\mu(x),\qquad\text{(IV, 8; 35}_2)$$
 | теорема 77 | $\vec f$ інтегровна за $\mu\otimes\nu$ | (IV, 8; 26): обидва повторні інтеграли існують, але $\pi/4\ne-\pi/4$; дискретно — $a_{ii}=1$, $a_{i,i+1}=-1$ |
 | теореми 77–78 | $X$, $Y$ зліченні на нескінченності (σ-скінченність) | $dx\otimes$ лічильна міра на $[0,1]^2$, діагональ: повторні інтеграли 1 і 0 |
 | теорема 78 | $f\ge0$ | див. (IV, 8; 26): знакозмінна $f$ — повторні інтеграли різні |
+| теорема 79, обернене | жодна з $f$, $g$ не нуль майже всюди | $g=0$: $f(x)\cdot0$ інтегровна для будь-якої $f$, навіть $f=1$ на $\mathbb R$ |
+| (IV, 8; 45) | — | $0\cdot\infty=0$ — не домовленість, а лема: $\{0\}\times\mathbb R$ має площу 0 |
+| (IV, 8; 37) з (IV, 8; 4) | $f$, $g$ неперервні з компактним носієм | для $e^{-|x|}$, $1/(1+y^2)$ потрібна теорема 79, а не означення |
+| теорема 80₂ | $K$ компактний | на $\mathbb R$ многочлен не наближає $\sin x$ рівномірно: $|Q(x)-\sin x|\to\infty$ при $\deg Q\ge1$ |
 | теорема 78, наслідок 3 | $f$ (множина $A$) вимірна | множина Серпінського: кожен вертикальний переріз — точка, але $A$ не нуль-множина |
 | теорема 77: $\vec f_x$ інтегровна | лише для майже всіх $x$ | $\vec f$, змінена на прямій $x=a$ на $1/|y|$ — інтеграл той самий |
 | $\mu\otimes\nu\ge0$ | обидві міри $\ge0$ | $\delta_{(0)}\otimes(-\delta_{(0)})=-\delta_{(0,0)}$ на $\varphi\ge0$ від'ємна |
@@ -449,6 +614,9 @@ $$(\mu\otimes\nu)(A)=\int\nu(A(x))\,d\mu(x),\qquad\text{(IV, 8; 35}_2)$$
 > - Мінібатчевий SGD: $E_{\text{batch}}E_{\text{data}}$ переставляються, бо функція втрат обмежена знизу (Тонеллі) або інтегровна.
 > - Подвійна сума $\sum_{i,j}$ у ядерних методах (MMD, $\sum_{i,j}k(x_i,y_j)$) — інтеграл за добутком емпіричних мір; незміщені оцінки будуються на перестановці сум.
 
+> [!app] Теорема Вейєрштрасса в $\mathbb R^n$ і універсальна апроксимація
+> Теорема 80₂ — прародичка теорем універсальної апроксимації: щільність многочленів у $\mathscr C(K)$ для $K\subset\mathbb R^n$ (а для $C^m$ — разом з похідними, наслідок). Звідси — поліноміальний хаос (UQ), спектральні методи і PINN-аргументи «мережа може наблизити розв'язок разом з похідними, що входять у рівняння». Конструкція через ядро Ландау — та сама, що згладжування згорткою (mollifier) у теорії розподілів і в доведеннях щільності для нейромереж.
+
 ### Фізика: моменти інерції і повторні інтеграли
 
 > [!app] Маса, центр мас, момент інерції
@@ -480,6 +648,10 @@ $$(\mu\otimes\nu)(A)=\int\nu(A(x))\,d\mu(x),\qquad\text{(IV, 8; 35}_2)$$
 | частинна функція | section, partial function | частная функция | fonction partielle |
 | переріз множини | section (slice) of a set | сечение множества | coupe d'un ensemble |
 | принцип Кавальєрі | Cavalieri's principle | — | principe de Cavalieri |
+| потрійний (кратний) інтеграл | triple (multiple) integral | тройной (кратный) интеграл | intégrale triple (multiple) |
+| асоціативність тензорного добутку | associativity of the product measure | ассоциативность тензорного произведения | associativité du produit tensoriel |
+| канонічна міра, міра Лебега на $\mathbb R^n$ | Lebesgue measure on $\mathbb R^n$ | каноническая мера, мера Лебега | mesure de Lebesgue |
+| теорема Вейєрштрасса | Weierstrass approximation theorem | теорема Вейерштрасса о полиномиальной аппроксимации | théorème d'approximation de Weierstrass |
 | білінійне відображення | bilinear map | билинейное отображение | application bilinéaire |
 | зліченний на нескінченності | countable at infinity, σ-compact | счетный в бесконечности | dénombrable à l'infini |
 
@@ -494,9 +666,10 @@ $$(\mu\otimes\nu)(A)=\int\nu(A(x))\,d\mu(x),\qquad\text{(IV, 8; 35}_2)$$
   - розкладні функції й густина: `tensor`, `support_box`, `tent_partition`, `partition_approx` (IV, 8; 7), `sup_error`, `modulus_of_continuity`;
   - побудова: `partial_integral` (IV, 8; 9), `tensor_apply` (обидва порядки, (IV, 8; 10), (15)), `tensor_atoms` (IV, 8; 18), `apply_atoms2`, `atomic_support`, `total_mass_abs`;
   - контрприклад і застосування: `fubini_counter_f`, `fubini_counter_inner_y`, `fubini_counter_iterated`, `separable_svd`, `separable_rank_r`, `gaussian`, `laplace`, `isotropy_defect`;
-  - частина 2: `iterated` (повторний інтеграл у заданому порядку), `polar_abs_mass`, `double_series_counter`, `frullani`, `cavalieri`, `graph_cover_area`, `laplace_gaussian_trick`.
-- Тести: `tests/theorems/test_an_04_08_product_measures.py` (36; hypothesis генерує змішані знакозмінні міри $\sum c\delta+p\,dx$ і нерозкладні пробні функції).
-- Рисунки: `src/mathkit/figures/analysis/an_04_product_measures.py` (12; обертові webp — поверхні $N\otimes N$ і Лаплас ⊗ Лаплас, перерізи кулі й тіла Штейнмеца).
+  - частина 2: `iterated` (повторний інтеграл у заданому порядку), `polar_abs_mass`, `double_series_counter`, `frullani`, `cavalieri`, `graph_cover_area`, `laplace_gaussian_trick`;
+  - частина 3: `product_integral` ((IV, 8; 37)), `null_strip_cover` (лема), `rectangle_measure` ((45)), `triple_orders` ((48)–(50)), `volume_by_slices`, `volume_by_sticks` ((51)–(54)), `landau_coeffs`, `weierstrass_2d` ((56) у $\mathbb R^2$), `poly2_eval`, `convolve_2d_direct`.
+- Тести: `tests/theorems/test_an_04_08_product_measures.py` (48; hypothesis генерує змішані знакозмінні міри $\sum c\delta+p\,dx$ і нерозкладні пробні функції).
+- Рисунки: `src/mathkit/figures/analysis/an_04_product_measures.py` (16; обертові webp — поверхні $N\otimes N$ і Лаплас ⊗ Лаплас, перерізи кулі й тіла Штейнмеца, об'єм конуса двома способами).
 
 > [!lean] Формалізація: `lean/MathAtlas/Analysis/Ch04/ProductMeasures.lean`
 > - (IV, 8; 4–5): `Atlas.An0408.formula5`, `Atlas.An0408.rect`;
@@ -505,7 +678,8 @@ $$(\mu\otimes\nu)(A)=\int\nu(A(x))\,d\mu(x),\qquad\text{(IV, 8; 35}_2)$$
 > - (IV, 8; 17): `Atlas.An0408.dirac_prod`;
 > - (IV, 8; 19), (19₂): `Atlas.An0408.add_left`, `Atlas.An0408.add_right`, `Atlas.An0408.smul_left`, `Atlas.An0408.total_mass`;
 > - теорема 77: `Atlas.An0408.thm77`, `Atlas.An0408.thm77_sections`; теорема 78: `Atlas.An0408.thm78`;
-> - (IV, 8; 35₂): `Atlas.An0408.cavalieri`; наслідок 3: `Atlas.An0408.cor3`.
+> - (IV, 8; 35₂): `Atlas.An0408.cavalieri`; наслідок 3: `Atlas.An0408.cor3`;
+> - теорема 79: `Atlas.An0408.thm79`; лема с. 674: `Atlas.An0408.null_times_univ`; асоціативність: `Atlas.An0408.assoc`.
 >
 > У mathlib добуток мір будується через міри множин (Measure.prod), а не через лінійні форми на $\mathscr C(X\times Y)$. Зв'язок між двома підходами дає теорема Ріса — Маркова — Какутані.
 
@@ -645,15 +819,29 @@ $X\sim\mathrm{Exp}(\lambda)$, $Y\sim\mathrm{Exp}(\mu)$ незалежні. Зн�
 
 ^task-race
 
+### Задача 9. Об'єм двома способами
+
+Обчисліть об'єм прямого кругового конуса радіуса $r$ і висоти $h$ за формулами (IV, 8; 51) і (IV, 8; 53).
+
+> [!solution]- Розв'язок
+> 1. **Шарами:** переріз на висоті $z$ — круг радіуса $r(1-z/h)$, $S(z)=\pi r^2(1-z/h)^2$; $V=\int_0^h\pi r^2(1-z/h)^2dz=\pi r^2h/3$ — *заміна $u=1-z/h$*.
+> 2. **Стовпчиками:** над точкою основи на відстані $\rho$ від осі $l(x,y)=h(1-\rho/r)$; $V=\iint_{\rho<r}h(1-\rho/r)\,dx\,dy=2\pi h\int_0^r(1-\rho/r)\rho\,d\rho=2\pi h\big(\frac{r^2}2-\frac{r^2}3\big)=\pi r^2h/3$ (полярні координати — §04.10).
+> 3. **Чому збігається:** обидва — повторні інтеграли індикатора конуса за $dx\otimes dy\otimes dz$, згрупованою по-різному — *асоціативність і [[#^thm-78|теорема 78]]*.
+>
+> **Відповідь:** $\pi r^2h/3$ — тест `test_51_54_cone_volume_two_ways`; анімація — біля (IV, 8; 54).
+
+^task-cone
+
 ## Перевірка
 
-- [ ] Звірка: [[#^verify-p657|с. 657–662]], [[#^verify-p662|с. 662–664]], [[#^verify-p664|с. 664–670]], [[#^verify-p670|с. 670–673]], [[#^verify-terms|термінологія]].
-- [ ] Доведення: [[#^proof-74|теорема 74]], [[#^proof-cor-74|єдиність]], [[#^proof-75|теорема 75]], [[#^proof-76|теорема 76]], [[#^proof-lem-77-1|лема 1]], [[#^proof-lem-77-2|лема 2]], [[#^proof-77|теорема 77]], [[#^proof-78|теорема 78]], [[#^proof-cor-78-2|наслідок 2]], [[#^proof-cor-78-4|наслідок 4]].
+- [ ] Звірка: [[#^verify-p657|с. 657–662]], [[#^verify-p662|с. 662–664]], [[#^verify-p664|с. 664–670]], [[#^verify-p670|с. 670–673]], [[#^verify-p673|с. 673–682]], [[#^verify-terms|термінологія]].
+- [ ] Доведення: [[#^proof-74|теорема 74]], [[#^proof-cor-74|єдиність]], [[#^proof-75|теорема 75]], [[#^proof-76|теорема 76]], [[#^proof-lem-77-1|лема 1]], [[#^proof-lem-77-2|лема 2]], [[#^proof-77|теорема 77]], [[#^proof-78|теорема 78]], [[#^proof-cor-78-2|наслідок 2]], [[#^proof-cor-78-4|наслідок 4]], [[#^proof-lem-79|лема с. 674]], [[#^proof-79|теорема 79]], [[#^proof-80|теорема 80]], [[#^proof-80-2|теорема 80₂]].
 - [ ] Прогалини: [[#^gap-scalar|чому скалярні міри]], [[#^gap-nonmetric|неметричний випадок]], [[#^gap-norm-equality|рівність норм]], [[#^gap-sigma-finite|σ-скінченність]]; «теорема 50₃» у лемі 2 — описка замість 39₃?
-- [ ] Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 1–8.
+- [ ] Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 1–9.
 
 ## Відкриті питання
 
 - #q Теорема 74 дає наближення рангу $\sim(1/\eta)^2$ (кількість клітинок сітки). Для гладких $\varphi$ SVD дає експоненціально менший ранг. Чи можна отримати оцінку рангу через модуль неперервності чи гладкість $\varphi$ без SVD — як у теорії $n$-поперечників Колмогорова?
 - #q Теорема 77 вимагає мір $\ge0$. Чи правдива вона для комплексних $\mu$, $\nu$ з $|\mu|\otimes|\nu|$-інтегровною $\vec f$ — через полярний розклад $\mu=h|\mu|$ (див. [[#^gap-norm-equality|прогалину про норми]])? Шварц, здається, повертається до цього пізніше.
+- #q Конструкція теореми 80₂ дає похибку порядку $1/e_n^2\sim n^{-0.9}$ при степені $2n$, тобто дуже повільно. Чебишовські наближення дають для гладких $f$ експоненційну збіжність. Чи можна модифікувати ядро (не $\ge0$?) так, щоб доведення Шварца давало оптимальний порядок Джексона?
 - #q Добуток $\mu\otimes\nu$ визначений для мір Радона на будь-яких локально компактних (зліченних на нескінченності) $X$, $Y$. Що змінюється для зліченного добутку ймовірнісних мір $\bigotimes_n\mu_n$ на $\prod X_n$ (теорема Колмогорова) — і чому там без $\mu_n(X_n)=1$ не обійтися?
