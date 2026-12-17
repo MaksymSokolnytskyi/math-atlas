@@ -21,6 +21,7 @@ tags: [moc, generated]
 | [[Banach space\|Банахів простір]] | *Banach space* | Банахово пространство | Espace de Banach | def |
 | [[Unconditional convergence\|Безумовна збіжність]] | *Unconditional convergence* | Безусловная сходимость | Convergence commutative | def |
 | [[Vector space\|Векторний простір]] | *Vector space* | Векторное (линейное) пространство | Espace vectoriel | def |
+| [[Eigenvector\|Власний вектор]] | *Eigenvector* | Собственный вектор | Vecteur propre | def |
 | [[Open and closed sets\|Відкриті й замкнені множини]] | *Open and closed sets* | Открытые и замкнутые множества | Ouverts et fermés | def |
 | [[Equivalence relation\|Відношення еквівалентності]] | *Equivalence relation* | Отношение эквивалентности | Relation d'équivalence | def |
 | [[Partial order\|Відношення порядку (частковий порядок)]] | *Partial order* | Отношение порядка | Relation d'ordre | def |

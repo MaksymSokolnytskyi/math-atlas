@@ -4092,7 +4092,7 @@
     "node": "al.06.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "874763a9849cc4d6",
+    "hash": "d54a9e6933865283",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4106,7 +4106,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "5df8f61fa5b5f820",
+    "hash": "299901d59c80e3cc",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4120,7 +4120,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "41c0629efe617b2b",
+    "hash": "785e44d7cd61f577",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4134,7 +4134,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "278fef8a06bdf463",
+    "hash": "6276d4477a6cd3c4",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4148,7 +4148,7 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "34da4d05f72ba094",
+    "hash": "329b3fd73bc04693",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
     "versions": {
       "python": "3.12.12",
@@ -4162,8 +4162,106 @@
     "node": "al.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "a9f7993500f88005",
+    "hash": "a41f5bb42b2a3f50",
     "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.02-char-poly": {
+    "file": "al.06.02-char-poly.svg",
+    "node": "al.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3dc469abf8d3ab32",
+    "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.02-complexification": {
+    "file": "al.06.02-complexification.webp",
+    "node": "al.06.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2c9a09e188c8a61a",
+    "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.02-eigenlines": {
+    "file": "al.06.02-eigenlines.svg",
+    "node": "al.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d09d567285653db8",
+    "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.02-multiplicities": {
+    "file": "al.06.02-multiplicities.svg",
+    "node": "al.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bc2ab96bba210e63",
+    "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.02-projector": {
+    "file": "al.06.02-projector.svg",
+    "node": "al.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "df556c7ec283ac22",
+    "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.02-task-fibonacci": {
+    "file": "al.06.02-task-fibonacci.svg",
+    "node": "al.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8579845db1e8cecb",
+    "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.02-task-markov": {
+    "file": "al.06.02-task-markov.svg",
+    "node": "al.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6f8bf6d886816598",
+    "source": "src/mathkit/figures/algebra/al_06_eigenvectors.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",

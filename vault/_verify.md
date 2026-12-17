@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 341 з 341 пунктів.**
+**Відкрито 344 з 344 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -87,6 +87,7 @@ tags: [moc, generated]
 | [[al.05.05 Euclidean space#Перевірка\|§05.05]] | чернетка | 4 / 4 | с. 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 |
 | [[al.05.06 Hermitian spaces#Перевірка\|§05.06]] | чернетка | 3 / 3 | с. 230, 231, 232, 233 |
 | [[al.06.01 The matrix of a linear operator#Перевірка\|§06.01]] | чернетка | 3 / 3 | с. 234, 235, 236, 237, 238, 239, 240 |
+| [[al.06.02 Eigenvectors#Перевірка\|§06.02]] | чернетка | 3 / 3 | с. 240, 241, 242, 243, 244, 245, 246 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -796,3 +797,11 @@ tags: [moc, generated]
 - ☐ Звірка: [[al.06.01 The matrix of a linear operator#^verify-p234-operators|с. 234–240]], [[al.06.01 The matrix of a linear operator#^verify-terms|термінологія]].
 - ☐ Доведення: [[al.06.01 The matrix of a linear operator#^proof-matrix-determines|(3)]], [[al.06.01 The matrix of a linear operator#^proof-5|(5)]], [[al.06.01 The matrix of a linear operator#^proof-blocks|(6)–(8)]], [[al.06.01 The matrix of a linear operator#^proof-algebra|алгебра L(V)]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–3, задачі 2–4, застосування.
+
+## §06.02 Власні вектори
+
+Сторінки скану: с. 240, 241, 242, 243, 244, 245, 246 · `uv run mathkit review al.06.02 --render`
+
+- ☐ Звірка: [[al.06.02 Eigenvectors#^verify-p240-eigen|с. 240–246]], [[al.06.02 Eigenvectors#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.06.02 Eigenvectors#^proof-minors|задача 1]], [[al.06.02 Eigenvectors#^proof-1|теорема 1]], [[al.06.02 Eigenvectors#^proof-prop-1|пропозиція 1]], [[al.06.02 Eigenvectors#^proof-2|теорема 2]], [[al.06.02 Eigenvectors#^proof-3|теорема 3]], [[al.06.02 Eigenvectors#^proof-prop-2|пропозиція 2]], [[al.06.02 Eigenvectors#^proof-4|теорема 4]].
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 1–3, задачі 4–7, застосування.
