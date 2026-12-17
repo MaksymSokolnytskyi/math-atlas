@@ -8862,6 +8862,34 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.03-dense-null": {
+    "file": "an.04.03-dense-null.webp",
+    "node": "an.04.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b88788dd8602b2c7",
+    "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-devil-staircase": {
+    "file": "an.04.03-devil-staircase.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5aa4e0ff91b1f7ea",
+    "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.03-hierarchy": {
     "file": "an.04.03-hierarchy.svg",
     "node": "an.04.03",
@@ -8904,6 +8932,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.03-sandwich": {
+    "file": "an.04.03-sandwich.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c0bba6b889d51704",
+    "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.03-sigma-lattice": {
     "file": "an.04.03-sigma-lattice.svg",
     "node": "an.04.03",
@@ -8932,6 +8974,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.03-step-approx": {
+    "file": "an.04.03-step-approx.webp",
+    "node": "an.04.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c415eaf3ebb8e55f",
+    "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.03-subadditivity": {
     "file": "an.04.03-subadditivity.webp",
     "node": "an.04.03",
@@ -8939,6 +8995,20 @@
     "seed": 0,
     "hash": "de2c509905e4de77",
     "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-task-cantor-moments": {
+    "file": "an.04.03-task-cantor-moments.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "839af16e70da1f67",
+    "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
@@ -8974,6 +9044,34 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.03-task-quantize": {
+    "file": "an.04.03-task-quantize.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "dce9a0cf7623fd87",
+    "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-task-relu": {
+    "file": "an.04.03-task-relu.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "841c6c1bc4dbe999",
+    "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.03-task-windows": {
     "file": "an.04.03-task-windows.svg",
     "node": "an.04.03",
@@ -8981,6 +9079,20 @@
     "seed": 0,
     "hash": "df22fe6d0b3265af",
     "source": "src/mathkit/figures/analysis/an_04_lebesgue_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.03-thomae-dirichlet": {
+    "file": "an.04.03-thomae-dirichlet.svg",
+    "node": "an.04.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "196ab6c423680e29",
+    "source": "src/mathkit/figures/analysis/an_04_measurable_functions.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
