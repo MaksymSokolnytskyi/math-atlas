@@ -321,3 +321,146 @@ def test_task3_gaussian_likelihood_ratio(m):
     rng = np.random.default_rng(0)
     xs = rng.standard_normal(400_000)
     assert float(np.mean(xs * p(xs))) == pytest.approx(m, abs=0.03)
+
+
+# ── частина 2: ∫ B(dμ⃗, f⃗), теореми 54₂–54₄ ─────────────────────────────────
+
+
+@settings(max_examples=60, deadline=None)
+@given(pos_weights, pos_weights)
+def test_thm54_2_independent_of_representation(m1, m2):
+    """Теорема 54₂: μ⃗ = p⃗₁μ₁ = p⃗₂μ₂ ⇒ ∫ B(dμ⃗, f⃗) за (13) однаковий; через θ = μ₁ + μ₂
+    обидві щільності p⃗ᵢgᵢ збігаються θ-м. с."""
+    pts = sorted(set(m1) & set(m2))
+    mu1 = {x: m1[x] for x in pts if m1[x] > 0 and m2[x] > 0}
+    mu2 = {x: m2[x] for x in mu1}
+    if not mu1:
+        return
+    nu = {x: np.array([x + 1.0, (-1.0) ** x]) for x in mu1}  # μ⃗({x})
+    p1 = {x: nu[x] / mu1[x] for x in mu1}
+    p2 = {x: nu[x] / mu2[x] for x in mu2}
+    f = {x: np.array([1.0, x, 2.0]) for x in mu1}
+    b = np.outer  # білінійне ℝ² × ℝ³ → ℝ^{2×3}
+    i1 = D.bilinear_integral_atomic(p1, mu1, f, b)
+    i2 = D.bilinear_integral_atomic(p2, mu2, f, b)
+    assert np.allclose(i1, i2)
+    theta = {x: mu1[x] + mu2[x] for x in mu1}
+    r1, r2 = D.rebase(p1, mu1, theta), D.rebase(p2, mu2, theta)
+    assert all(np.allclose(r1[x], r2[x]) for x in theta)
+
+
+@settings(max_examples=60, deadline=None)
+@given(pos_weights, pos_weights, st.dictionaries(st.integers(0, 7), st.floats(-3, 3)))
+def test_thm54_3_sum_of_measures(mu, nu, f):
+    """Теорема 54₃: μ = p(μ + ν), ν = q(μ + ν), p + q = 1; ∫ f d(μ + ν) = ∫ f dμ + ∫ f dν."""
+    p, q = D.split_densities(mu, nu)
+    assert all(abs(p[x] + q[x] - 1) < 1e-12 and 0 <= p[x] <= 1 for x in p)
+    s = {x: mu.get(x, 0.0) + nu.get(x, 0.0) for x in set(mu) | set(nu)}
+    lhs = sum(f.get(x, 0.0) * v for x, v in s.items())
+    rhs = sum(f.get(x, 0.0) * v for x, v in mu.items()) + sum(
+        f.get(x, 0.0) * v for x, v in nu.items()
+    )
+    assert lhs == pytest.approx(rhs, abs=1e-9)
+    via_p = sum(f.get(x, 0.0) * p[x] * s[x] for x in p)  # (IV, 5; 17)
+    assert via_p == pytest.approx(sum(f.get(x, 0.0) * v for x, v in mu.items()), abs=1e-9)
+
+
+@pytest.mark.parametrize("r", [0.5, 1.0, 2.0])
+def test_example_wedge_integral(r):
+    """Приклад с. 613–614: ∫ x⃗ ∧ dℓ⃗ по колу = (0, 0, 2πr²) = 2·площа·e_z; заміна порядку в
+    B(X, Y) = X ∧ Y дає протилежний вектор."""
+    v = D.curve_wedge_integral(r)
+    assert v == pytest.approx([0, 0, 2 * math.pi * r * r], abs=1e-9)
+
+
+@settings(max_examples=80, deadline=None)
+@given(
+    st.lists(
+        st.complex_numbers(max_magnitude=5, allow_nan=False, allow_infinity=False),
+        min_size=2,
+        max_size=8,
+    ),
+    st.sampled_from([1.0, 1.5, 2.0, 3.0, math.inf]),
+    st.integers(0, 10_000),
+)
+def test_thm54_4_isometry_and_norming_function(h, p, seed):
+    """Теорема 54₄: ‖u_h‖ = N_{p′}(h). Екстремальна f = |h|^{p′−2}h̄ (p = ∞: h̄/|h|) дає рівність у
+    Гельдері, а будь-яка інша f — не більше (IV, 5; 20)."""
+    h = np.array(h)
+    if np.max(np.abs(h)) < 1e-3:
+        return
+    rng = np.random.default_rng(seed)
+    w = rng.uniform(0.1, 2.0, size=len(h))
+    pp = D.conjugate_exponent(p)
+    target = D.lp_norm_discrete(h, w, pp)
+    f = D.norming_function(h, p)
+    assert D.dual_norm_ratio(h, f, w, p) == pytest.approx(target, rel=1e-9)
+    for _ in range(20):
+        g = rng.normal(size=len(h)) + 1j * rng.normal(size=len(h))
+        assert D.dual_norm_ratio(h, g, w, p) <= target * (1 + 1e-9)
+
+
+def test_conjugate_exponents():
+    """1/p + 1/p′ = 1; 1′ = ∞, ∞′ = 1, 2′ = 2."""
+    assert D.conjugate_exponent(1) == math.inf and D.conjugate_exponent(math.inf) == 1
+    for p in (1.5, 2, 3, 7):
+        assert 1 / p + 1 / D.conjugate_exponent(p) == pytest.approx(1)
+
+
+def test_truncations_increase_to_dual_norm():
+    """(IV, 5; 23)–(24): N_{p′}(h_M) ↑ N_{p′}(h) — тут h = x^{−1/4} на ]0, 1], p = 2: N₂(h) = √2."""
+    h = lambda x: x**-0.25 if x > 0 else 0.0  # noqa: E731
+    vals = D.truncated_dual_norms(h, 2.0, [1, 2, 4, 16, 256], 0, 1, cut=lambda m: [m**-4])
+    assert vals == sorted(vals)
+    exact = [math.sqrt(2 - 2 * m**-2) for m in (1, 2, 4, 16, 256)]  # ∫_{M⁻⁴}^1 x^{-1/2}
+    assert vals == pytest.approx(exact, rel=1e-5, abs=1e-9)
+
+
+def test_l1_not_dual_of_linf():
+    """Негативна частина 54₄: «значення в нулі» на неперервних функціях не задається h ∈ L¹ —
+    для кожної інтегровної h ∫_0^ε h → 0, а u(χ_[0,ε]) = 1 мало б бути при всіх ε."""
+    for h in (
+        lambda x: 1.0,
+        lambda x: 1 / (2 * math.sqrt(x)) if x > 0 else 0.0,
+        lambda x: 50 * math.exp(-50 * x),
+    ):
+        masses = [D.integral(h, 0, eps, [0]) for eps in (1e-2, 1e-4, 1e-8)]
+        assert masses[-1] < 1e-3
+
+
+@pytest.mark.parametrize(
+    ("alpha", "p", "expected"),
+    [
+        (1 / 3, 2.0, math.sqrt(3)),  # p′ = 2: (1 − 2/3)^{−1/2}
+        (1 / 3, 1.5, math.inf),  # p′ = 3: αp′ = 1 — межа
+        (1 / 3, 4.0, (1 - 4 / 9) ** -0.75),  # p′ = 4/3
+        (0.0, 1.0, 1.0),
+        (0.2, 1.0, math.inf),  # p = 1: потрібна обмежена x^{−α}
+    ],
+)
+def test_task_power_functional(alpha, p, expected):
+    """Задача 4: u(f) = ∫ x^{−α} f неперервна на Lᵖ ⇔ x^{−α} ∈ L^{p′} ⇔ αp′ < 1; ‖u‖ = N_{p′}."""
+    got = D.power_functional_norm(alpha, p)
+    if math.isinf(expected):
+        assert math.isinf(got)
+    else:
+        assert got == pytest.approx(expected)
+        pp = D.conjugate_exponent(p)
+        num = D.integral(lambda x: x ** (-alpha * pp), 0, 1, [0]) ** (1 / pp)
+        assert num == pytest.approx(expected, rel=1e-6)
+
+
+@settings(max_examples=50, deadline=None)
+@given(st.floats(0.2, 4), st.floats(-5, 5))
+def test_task_posterior_is_sigmoid(m, x):
+    """Задача 5: dμ/d(μ + ν) для N(0, 1), N(m, 1) — сигмоїда; p + q = 1 (теорема 54₃)."""
+    p = D.posterior_split(x, m)
+    direct = D.gauss_pdf(x) / (D.gauss_pdf(x) + D.gauss_pdf(x, m))
+    assert p == pytest.approx(direct, rel=1e-9, abs=1e-12)
+    assert D.posterior_split(m / 2, m) == pytest.approx(0.5)
+
+
+@pytest.mark.parametrize("r", [0.5, 1.0, 3.0])
+def test_task_circulation(r):
+    """Задача 6: робота поля (−y, x) по колу = ∫ (dℓ⃗|F⃗) = 2πr² = 2·площа."""
+    assert D.circulation_circle(r) == pytest.approx(2 * math.pi * r * r)

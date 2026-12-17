@@ -1,5 +1,6 @@
 """Множення міри на функцію за Шварцем (гл. IV §5): pμ, щільності, теореми Лебега — Нікодима
-(52–54), розклад Лебега ν = ν₁ + ν₂, абсолютна неперервність (наслідки 3–4).
+(52–54), розклад Лебега ν = ν₁ + ν₂, абсолютна неперервність (наслідки 3–4); частина 2 —
+∫ B(dμ⃗, f⃗) за мірою з базою (54₂), сума мір (54₃), двоїстість Lᵖ–L^{p′} (54₄).
 
 Три моделі мір:
 - ``radon.Measure`` на прямій (атоми + густина): добуток pμ для неперервної p (IV, 5; 1)–(5);
@@ -224,3 +225,114 @@ def max_law_parts(c: float) -> tuple[float, float]:
     """Закон X = max(U, c), U ~ U[0, 1]: атом c у точці c і густина 1 на ]c, 1]. (маса атома,
     маса абсолютно неперервної частини)."""
     return c, 1 - c
+
+
+# ── частина 2: інтеграли ∫ B(dμ⃗, f⃗), кілька мір, двоїстість Lᵖ (с. 610–617) ─────
+
+
+def bilinear_integral_atomic(p: dict, mu0: dict, f: dict, b: Callable) -> np.ndarray:
+    """(IV, 5; 13) для μ⃗ = p⃗μ₀ на скінченній множині: ∫ B(dμ⃗, f⃗) = Σ B(p⃗(x), f⃗(x)) μ₀({x})."""
+    return sum(np.asarray(b(np.asarray(p[x]), np.asarray(f[x]))) * m for x, m in mu0.items())
+
+
+def rebase(p: dict, mu1: dict, theta: dict) -> dict:
+    """Доведення теореми 54₂: μ₁ = g₁θ (g₁ = μ₁/θ), p⃗₁μ₁ = (p⃗₁g₁)θ — щільність відносно θ."""
+    return {x: np.asarray(p[x]) * (mu1.get(x, 0.0) / t) for x, t in theta.items() if t > 0}
+
+
+def split_densities(mu: dict, nu: dict) -> tuple[dict, dict]:
+    """Теорема 54₃: μ = p(μ + ν), ν = q(μ + ν), 0 ≤ p, q ≤ 1, p + q = 1 (μ + ν)-м. с."""
+    s = {x: mu.get(x, 0.0) + nu.get(x, 0.0) for x in set(mu) | set(nu)}
+    p = {x: mu.get(x, 0.0) / v for x, v in s.items() if v > 0}
+    q = {x: nu.get(x, 0.0) / v for x, v in s.items() if v > 0}
+    return p, q
+
+
+def curve_wedge_integral(r: float, n: int = 2000) -> np.ndarray:
+    """Приклад с. 614: ∫ x⃗ ∧ dℓ⃗ по колу радіуса r (dℓ⃗ = t⃗ ds — векторна міра з базою ds)
+    = 2·площа·e_z = (0, 0, 2πr²); ∫ dℓ⃗ ∧ x⃗ — протилежний вектор."""
+    t = (np.arange(n) + 0.5) * 2 * np.pi / n
+    x = np.stack([r * np.cos(t), r * np.sin(t), 0 * t], axis=1)
+    tang = np.stack([-np.sin(t), np.cos(t), 0 * t], axis=1)
+    ds = 2 * np.pi * r / n
+    return np.cross(x, tang).sum(axis=0) * ds
+
+
+def lp_norm_discrete(h: np.ndarray, w: np.ndarray, p: float) -> float:
+    """N_p(h) для міри Σ wᵢ δᵢ (p = ∞ — істотний супремум на {w > 0})."""
+    h, w = np.abs(np.asarray(h, dtype=complex)), np.asarray(w, dtype=float)
+    if math.isinf(p):
+        return float(h[w > 0].max(initial=0.0))
+    return float((h**p @ w) ** (1 / p))
+
+
+def conjugate_exponent(p: float) -> float:
+    """p′ = p/(p − 1): 1/p + 1/p′ = 1; 1′ = ∞, ∞′ = 1."""
+    if p == 1:
+        return math.inf
+    if math.isinf(p):
+        return 1.0
+    return p / (p - 1)
+
+
+def norming_function(h: np.ndarray, p: float) -> np.ndarray:
+    """f = |h|^{p′−2} h̄ (с. 616; при p = ∞ — f = h̄/|h|, с. 615; при p = 1 для атомарної міри —
+    одиничний атом у точці максимуму |h|): ⟨u_h, f⟩ = N_{p′}(h)·N_p(f)."""
+    h = np.asarray(h, dtype=complex)
+    pp = conjugate_exponent(p)
+    a = np.abs(h)
+    out = np.zeros_like(h)
+    nz = a > 0
+    if math.isinf(p):
+        out[nz] = np.conj(h[nz]) / a[nz]
+        out[~nz] = 1.0
+        return out
+    if p == 1:  # p′ = ∞: «дельта» в точці, де |h| максимальна
+        i = int(np.argmax(a))
+        out[i] = np.conj(h[i]) / a[i] if a[i] > 0 else 1.0
+        return out
+    out[nz] = a[nz] ** (pp - 2) * np.conj(h[nz])
+    return out
+
+
+def dual_norm_ratio(h: np.ndarray, f: np.ndarray, w: np.ndarray, p: float) -> float:
+    """|⟨u_h, f⟩|/N_p(f) = |Σ hᵢ fᵢ wᵢ|/N_p(f) ≤ N_{p′}(h) (IV, 5; 20)."""
+    num = abs(complex(np.sum(np.asarray(h) * np.asarray(f) * np.asarray(w))))
+    return num / lp_norm_discrete(f, w, p)
+
+
+def truncated_dual_norms(
+    h: Callable, p: float, ms: Sequence[float], a: float, b: float, cut: Callable | None = None
+) -> list[float]:
+    """N_{p′}(h_M) для зрізок h_M = h·χ{|h| ≤ M} на [a, b] (IV, 5; 23) — зростають до N_{p′}(h).
+    cut(M) — точки розриву h_M (для квадратури)."""
+    pp = conjugate_exponent(p)
+    out = []
+    for m in ms:
+        pts = list(cut(m)) if cut else []
+        val = integral(lambda x, m=m: abs(h(x)) ** pp if abs(h(x)) <= m else 0.0, a, b, pts)
+        out.append(val ** (1 / pp))
+    return out
+
+
+def power_functional_norm(alpha: float, p: float) -> float:
+    """Задача: норма форми u(f) = ∫₀¹ x^{−α} f(x) dx на Lᵖ(]0, 1[) — це N_{p′}(x^{−α}) (теорема 54₄):
+    (1 − αp′)^{−1/p′} при αp′ < 1, інакше ∞ (форма не неперервна)."""
+    pp = conjugate_exponent(p)
+    if math.isinf(pp):
+        return 1.0 if alpha <= 0 else math.inf
+    return (1 - alpha * pp) ** (-1 / pp) if alpha * pp < 1 else math.inf
+
+
+def posterior_split(x: np.ndarray, m: float) -> np.ndarray:
+    """Задача: μ = N(0, 1), ν = N(m, 1); p = dμ/d(μ + ν) = 1/(1 + e^{mx − m²/2}) — логістична
+    сигмоїда, апостеріорна ймовірність класу μ при рівних апріорних (теорема 54₃)."""
+    return 1 / (1 + np.exp(m * np.asarray(x, dtype=float) - m * m / 2))
+
+
+def circulation_circle(r: float, n: int = 2000) -> float:
+    """Задача: ∫ (dℓ⃗ | F⃗) для F⃗ = (−y, x) по колу радіуса r — робота поля = 2πr² (приклад с. 613)."""
+    t = (np.arange(n) + 0.5) * 2 * np.pi / n
+    field = np.stack([-r * np.sin(t), r * np.cos(t)], axis=1)
+    tang = np.stack([-np.sin(t), np.cos(t)], axis=1)
+    return float(np.sum(field * tang) * 2 * np.pi * r / n)

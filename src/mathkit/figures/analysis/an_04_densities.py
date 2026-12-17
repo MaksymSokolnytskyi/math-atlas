@@ -1,7 +1,9 @@
-"""Гл. IV §5 Шварца, частина 1 — множення міри на функцію: pμ і xδ = 0, побудова щільності
+"""Гл. IV §5 Шварца — множення міри на функцію: pμ і xδ = 0, побудова щільності
 Лебега — Нікодима через множини Гана (сходинки pₙ, анімація), розклад Лебега ν = ν₁ + ν₂ і формула
 ν₁ = sup inf(ν, nμ), конус K(a, ε) з пункту C, векторна щільність і найменша абсолютна мажоранта,
-ε–δ (наслідки 3–4); задачі — max(U, c) у двох базах і відношення правдоподібності двох гауссіан."""
+ε–δ (наслідки 3–4); задачі — max(U, c) у двох базах і відношення правдоподібності двох гауссіан.
+Частина 2: два представлення векторної міри (54₂), щільності відносно μ + ν (54₃), ∮ x ∧ dℓ,
+двоїстість Lᵖ–L^{p′} (54₄): кулі ℓᵖ і екстремальна функція, зрізки h_M, L¹ ⊊ (L^∞)′; задача про x^{−α}."""
 
 from __future__ import annotations
 
@@ -433,5 +435,290 @@ def task_gauss_rn(rng: np.random.Generator) -> plt.Figure:
     ax1.set_xlabel("$N$")
     ax1.legend(frameon=False, loc="lower right")
     ax1.set_title(r"importance sampling: $\int f\,d\nu=\int f\,p\,d\mu$", fontsize=12)
+    fig.tight_layout()
+    return fig
+
+
+# ── частина 2 (с. 610–617) ─────────────────────────────────────────────────
+
+
+@figure(
+    f"{NODE}-two-representations",
+    node=NODE,
+    caption="Теорема 54₂: одна векторна міра μ⃗ = p⃗₁μ₁ = p⃗₂μ₂ з двома різними базами. Ліворуч — бази μ₁, μ₂ і їхня сума θ (щільності відносно dx). Праворуч — компоненти щільностей p⃗₁, p⃗₂ (тонкі, дуже різні) і після переходу до спільної бази θ: p⃗₁g₁ і p⃗₂g₂ (товсті) збігаються θ-м. с. — тому інтеграл ∫B(dμ⃗, f⃗) за (IV, 5; 13) не залежить від представлення.",
+)
+def two_representations(rng: np.random.Generator) -> plt.Figure:
+    x = np.linspace(0.001, 1, 600)
+    a = 1 + 0.8 * np.cos(3 * np.pi * x)  # dμ₁/dx
+    b = 0.3 + 2.5 * x**2  # dμ₂/dx
+    th = a + b
+    m = np.stack([np.sin(2 * np.pi * x), 0.6 + 0.5 * x], axis=1)  # dμ⃗/dx
+    p1, p2 = m / a[:, None], m / b[:, None]
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 4.6))
+    for ax in (ax0, ax1):
+        _spines(ax)
+    ax0.plot(x, a, color=BLUE, lw=2, label=r"$d\mu_1/dx$")
+    ax0.plot(x, b, color=RUST, lw=2, label=r"$d\mu_2/dx$")
+    ax0.plot(x, th, color=INK, lw=1.4, ls="--", label=r"$d\theta/dx$, $\theta=\mu_1+\mu_2$")
+    ax0.legend(frameon=False)
+    ax0.set_title("two bases of the same vector measure", fontsize=12)
+    for k, c in enumerate((GREEN, PURPLE)):
+        ax1.plot(x, p1[:, k], color=c, lw=1, alpha=0.55, ls=":")
+        ax1.plot(x, p2[:, k], color=c, lw=1, alpha=0.55, ls="-.")
+        ax1.plot(x, p1[:, k] * (a / th), color=c, lw=4.5, alpha=0.35)
+        ax1.plot(x, p2[:, k] * (b / th), color=c, lw=1.6, label=rf"component {k + 1}")
+    ax1.set_ylim(-3, 3)
+    ax1.legend(frameon=False, loc="lower left")
+    ax1.set_title(
+        r"thin: $\vec p_1$ (dotted), $\vec p_2$ (dash-dot); thick: $\vec p_1g_1=\vec p_2g_2$",
+        fontsize=12,
+    )
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-sum-of-measures",
+    node=NODE,
+    caption="Теорема 54₃ на прикладі μ = N(0, 1), ν = N(2, 1) + 0,15·δ₋₁. Ліворуч — μ, ν і μ + ν. Праворуч — щільності p = dμ/d(μ + ν), q = dν/d(μ + ν): вони між 0 і 1 і в сумі дають 1 (μ + ν)-м. с.; в атомі x = −1 вся маса належить ν, тож p(−1) = 0. Для двох гауссіан p — логістична сигмоїда (задача 5).",
+)
+def sum_of_measures(rng: np.random.Generator) -> plt.Figure:
+    x = np.linspace(-4, 6, 800)
+    mu, nu = D.gauss_pdf(x), D.gauss_pdf(x, 2.0)
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 4.6))
+    for ax in (ax0, ax1):
+        _spines(ax)
+    ax0.plot(x, mu, color=BLUE, lw=2, label=r"$\mu$")
+    ax0.plot(x, nu, color=RUST, lw=2, label=r"$\nu$ (+ atom $0.15\,\delta_{-1}$)")
+    ax0.plot(x, mu + nu, color=INK, lw=1.2, ls="--", label=r"$\mu+\nu$")
+    _atom(ax0, -1.0, 0.15, RUST)
+    ax0.legend(frameon=False)
+    p = D.posterior_split(x, 2.0)
+    ax1.fill_between(x, 0, p, color=BLUE, alpha=0.3, label=r"$p=d\mu/d(\mu+\nu)$")
+    ax1.fill_between(x, p, 1, color=RUST, alpha=0.3, label=r"$q=d\nu/d(\mu+\nu)$")
+    ax1.plot([-1, -1], [0, 1], color=RUST, lw=3)
+    ax1.plot([-1], [0], "o", color=BLUE, ms=6, mfc="white")
+    ax1.annotate(
+        r"atom: $p(-1)=0,\ q(-1)=1$",
+        xy=(-1, 0.6),
+        xytext=(-3.9, 0.75),
+        arrowprops={"arrowstyle": "->", "color": INK},
+    )
+    ax1.set_ylim(0, 1.05)
+    ax1.legend(frameon=False, loc="center right")
+    ax1.set_title(r"$p+q=1$ $(\mu+\nu)$-a.e.", fontsize=12)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-wedge",
+    node=NODE,
+    caption="Приклад с. 613–614: векторна міра dℓ⃗ = t⃗ ds на кривій (база — довжина ds, щільність — одинична дотична t⃗) і білінійне B(X, Y) = X ∧ Y. Інтеграл ∫ x⃗ ∧ dℓ⃗ по замкненій кривій = 2·площа·e_z (тут — кардіоїда, площа 3πa²/2); при B(X, Y) = Y ∧ X виходить протилежний вектор. Праворуч — внесок кожного елемента: x⃗ ∧ t⃗ ds — подвоєна площа трикутника з вершиною в нулі.",
+)
+def wedge(rng: np.random.Generator) -> plt.Figure:
+    a = 1.0
+    t = np.linspace(0, 2 * np.pi, 1201)
+    r = a * (1 + np.cos(t))
+    xs, ys = r * np.cos(t), r * np.sin(t)
+    dx, dy = np.gradient(xs, t), np.gradient(ys, t)
+    integrand = xs * dy - ys * dx
+    total = float(np.sum((integrand[:-1] + integrand[1:]) / 2 * np.diff(t)))
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 5.2))
+    ax0.plot(xs, ys, color=INK, lw=1.6)
+    ax0.fill(xs, ys, color=BLUE, alpha=0.08)
+    for k in range(40, 1200, 150):
+        ax0.plot([0, xs[k]], [0, ys[k]], color=GREY, lw=0.8)
+        ax0.add_patch(
+            Polygon(
+                [[0, 0], [xs[k], ys[k]], [xs[k + 40], ys[k + 40]]], color=GOLD, alpha=0.45, lw=0
+            )
+        )
+        sp = math.hypot(dx[k], dy[k])
+        ax0.annotate(
+            "",
+            xy=(xs[k] + 0.35 * dx[k] / sp, ys[k] + 0.35 * dy[k] / sp),
+            xytext=(xs[k], ys[k]),
+            arrowprops={"arrowstyle": "-|>", "color": RUST, "lw": 1.6},
+        )
+    ax0.plot([0], [0], "o", color=INK, ms=4)
+    ax0.set_aspect("equal")
+    ax0.axis("off")
+    ax0.set_title(
+        rf"$\oint \vec x\wedge d\vec\ell={total:.4f}\,e_z$, $3\pi a^2={3 * math.pi * a * a:.4f}$",
+        fontsize=12,
+    )
+    _spines(ax1)
+    ax1.plot(t, integrand, color=PURPLE, lw=2)
+    ax1.fill_between(t, 0, integrand, color=PURPLE, alpha=0.15)
+    ax1.set_xlabel(r"parameter $t$")
+    ax1.set_ylabel(r"$(\vec x\wedge \dot{\vec x})_z$")
+    ax1.set_title(
+        r"$\int B(d\vec\mu,\vec f)=\int B(\vec p,\vec f)\,d\mu_0$ (IV, 5; 13)", fontsize=12
+    )
+    fig.tight_layout()
+    return fig
+
+
+def _unit_sphere_lp(p, n=400):
+    th = np.linspace(0, 2 * np.pi, n)
+    c, s = np.cos(th), np.sin(th)
+    if math.isinf(p):
+        k = np.maximum(np.abs(c), np.abs(s))
+    else:
+        k = (np.abs(c) ** p + np.abs(s) ** p) ** (1 / p)
+    return c / k, s / k
+
+
+@figure(
+    f"{NODE}-holder-duality",
+    node=NODE,
+    caption="Теорема 54₄ у двовимірному ℓᵖ (міра — два одиничні атоми). Одинична куля Lᵖ і вектор h ∈ L^{p′}: максимум ⟨u_h, f⟩ = Σ hᵢfᵢ на кулі — дотична пряма ⟨h, f⟩ = N_{p′}(h); точка дотику — екстремальна функція f = |h|^{p′−2}h / N_{p′}(h)^{p′−1} зі с. 616 (при p = ∞ — sign h, с. 615). Тому ‖u_h‖ = N_{p′}(h): двоїста норма — це «опорна функція» кулі.",
+)
+def holder_duality(rng: np.random.Generator) -> plt.Figure:
+    h = np.array([0.8, 0.45])
+    fig, axes = plt.subplots(1, 4, figsize=(15, 4.3))
+    for ax, p, c in zip(axes, (1.0, 1.5, 2.0, math.inf), (RUST, GOLD, GREEN, BLUE), strict=True):
+        bx, by = _unit_sphere_lp(p)
+        ax.fill(bx, by, color=c, alpha=0.15)
+        ax.plot(bx, by, color=c, lw=2)
+        pp = D.conjugate_exponent(p)
+        norm = D.lp_norm_discrete(h, np.ones(2), pp)
+        f = D.norming_function(h, p).real
+        f = f / D.lp_norm_discrete(f, np.ones(2), p)
+        d = np.array([-h[1], h[0]]) / np.hypot(*h)
+        base = h * norm / (h @ h)
+        line = base[None, :] + np.linspace(-2.2, 2.2, 2)[:, None] * d[None, :]
+        ax.plot(line[:, 0], line[:, 1], color=INK, lw=1, ls="--")
+        ax.annotate(
+            "", xy=h, xytext=(0, 0), arrowprops={"arrowstyle": "-|>", "color": PURPLE, "lw": 2}
+        )
+        ax.text(h[0] + 0.05, h[1] + 0.1, "$h$", color=PURPLE, fontsize=12)
+        ax.plot(*f, "o", color=INK, ms=7)
+        ax.text(f[0] + 0.07, f[1] - 0.22, r"$f^*$", fontsize=12)
+        lab = r"\infty" if math.isinf(p) else f"{p:g}"
+        labp = r"\infty" if math.isinf(pp) else f"{pp:g}"
+        ax.set_title(
+            rf"$p={lab}$, $p'={labp}$: $\langle h,f^*\rangle={h @ f:.3f}=N_{{p'}}(h)$",
+            fontsize=10.5,
+        )
+        ax.set_xlim(-1.5, 1.7)
+        ax.set_ylim(-1.5, 1.7)
+        ax.set_aspect("equal")
+        ax.axhline(0, color=GREY, lw=0.6)
+        ax.axvline(0, color=GREY, lw=0.6)
+        ax.set_xticks([])
+        ax.set_yticks([])
+        for s in ax.spines.values():
+            s.set_visible(False)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-truncation",
+    node=NODE,
+    caption="Доведення сюр'єктивності в теоремі 54₄, (IV, 5; 23)–(24): щільність h форми u може бути необмеженою (тут h = x^{−1/4} на ]0, 1], p = p′ = 2), тому Шварц тестує u на зрізках h_{M,K} = h·χ{|h| ≤ M}: вони обмежені, отже лежать у Γ(X) ⊂ ℒᵖ, і ‖u‖ ≥ N_{p′}(h_{M,K}). Праворуч — N_{p′}(h_M) = √(2 − 2M⁻²) зростає до N_{p′}(h) = √2 ≤ ‖u‖, звідки h ∈ ℒ^{p′}.",
+)
+def truncation(rng: np.random.Generator) -> plt.Figure:
+    x = np.linspace(1e-5, 1, 2000)
+    h = x**-0.25
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 4.6))
+    for ax in (ax0, ax1):
+        _spines(ax)
+    ax0.plot(x, h, color=INK, lw=1.4, label=r"$h=x^{-1/4}$")
+    for m, c in zip((1.3, 2.0, 3.0), (BLUE, GREEN, RUST), strict=True):
+        hm = np.where(h <= m, h, 0.0)
+        ax0.fill_between(x, 0, hm, color=c, alpha=0.18, step="mid")
+        ax0.plot(x, hm, color=c, lw=1.6, label=rf"$h_M$, $M={m:g}$")
+    ax0.set_xscale("log")
+    ax0.set_ylim(0, 3.6)
+    ax0.legend(frameon=False, loc="upper right")
+    ax0.set_title(r"bounded truncations $h_M=h\,\chi_{\{|h|\leq M\}}\in\Gamma(X)$", fontsize=12)
+    ms = np.geomspace(1, 30, 30)
+    vals = D.truncated_dual_norms(
+        lambda s: s**-0.25 if s > 0 else 0.0, 2.0, ms, 0, 1, cut=lambda m: [m**-4]
+    )
+    ax1.semilogx(ms, vals, "o-", color=PURPLE, ms=4, lw=1.4, label=r"$N_{p'}(h_M)\leq\|u\|$")
+    ax1.axhline(math.sqrt(2), color=RUST, ls="--", lw=1.2, label=r"$N_{p'}(h)=\sqrt{2}$")
+    ax1.set_xlabel("$M$")
+    ax1.legend(frameon=False, loc="lower right")
+    ax1.set_title(r"(IV, 5; 24): $\sup_M N_{p'}(h_M)=N_{p'}(h)\leq\|u\|$", fontsize=12)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-linf-dual",
+    node=NODE,
+    caption="Негативна частина теореми 54₄: L¹ ⊊ (L^∞)′. Функції hₙ = n·χ[0, 1/n] мають N₁(hₙ) = 1 і ∫hₙf → f(0) для неперервних f, але «границя» — міра Дірака δ₀, якої немає в L¹: для будь-якої інтегровної h маса ∫₀^ε |h| → 0 (праворуч). Форма «значення в нулі», продовжена з C на L^∞ за Ганом — Банахом, — неперервна лінійна форма на L^∞, яку не задає жодна h ∈ L¹.",
+)
+def linf_dual(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 4.6))
+    for ax in (ax0, ax1):
+        _spines(ax)
+    for n, c in zip((2, 4, 8, 16), (BLUE, GREEN, GOLD, RUST), strict=True):
+        ax0.plot([0, 0, 1 / n, 1 / n, 1], [0, n, n, 0, 0], color=c, lw=1.8, label=rf"$h_{{{n}}}$")
+    xs = np.linspace(0, 1, 400)
+    f = np.cos(3 * xs) + 0.5 * xs
+    ax0b = ax0.twinx()
+    ax0b.plot(xs, f, color=INK, lw=1, ls=":")
+    ax0b.set_ylabel(r"$f$ (dotted), $f(0)=1$")
+    ax0b.spines[["top"]].set_visible(False)
+    ax0.set_xlim(-0.02, 1)
+    ax0.legend(frameon=False)
+    ax0.set_title(r"$N_1(h_n)=1$, $\int h_n f\to f(0)$: limit $\delta_0\notin L^1$", fontsize=12)
+    eps = np.geomspace(1e-8, 1, 200)
+    for lab, mass, c in (
+        (r"$h=1$", eps, BLUE),
+        (r"$h=1/(2\sqrt{x})$", np.sqrt(eps), GREEN),
+        (r"$h=50e^{-50x}$", 1 - np.exp(-50 * eps), RUST),
+        (r"$h_n$ (n = 1e4)", np.minimum(1e4 * eps, 1), GOLD),
+    ):
+        ax1.loglog(eps, mass, color=c, lw=1.8, label=lab)
+    ax1.axhline(1, color=INK, ls="--", lw=1, label=r"$\delta_0([0,\varepsilon])=1$")
+    ax1.set_xlabel(r"$\varepsilon$")
+    ax1.set_ylabel(r"$\int_0^\varepsilon |h|$")
+    ax1.legend(frameon=False, loc="lower right", fontsize=9)
+    ax1.set_title(r"every $h\in L^1$: $\int_0^\varepsilon|h|\to0$", fontsize=12)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-task-power",
+    node=NODE,
+    caption="Задача 4: форма u(f) = ∫₀¹ x^{−α} f(x) dx неперервна на Lᵖ(]0, 1[) ⇔ x^{−α} ∈ L^{p′} ⇔ α < 1/p′ = 1 − 1/p, і тоді ‖u‖ = (1 − αp′)^{−1/p′} (теорема 54₄). Тепло-карта — ‖u‖ на площині (1/p, α); над діагоналлю α = 1 − 1/p форма розривна (норма нескінченна). Кривa — розріз α = 1/3: норма вибухає при p ↓ 3/2.",
+)
+def task_power(rng: np.random.Generator) -> plt.Figure:
+    inv_p = np.linspace(0.01, 0.99, 240)
+    al = np.linspace(0, 0.99, 240)
+    z = np.array([[D.power_functional_norm(a, 1 / ip) for ip in inv_p] for a in al])
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 4.8))
+    im = ax0.pcolormesh(
+        inv_p,
+        al,
+        np.log10(np.where(np.isfinite(z), z, np.nan)),
+        cmap="viridis",
+        vmax=1.0,
+        rasterized=True,
+    )
+    ax0.plot(inv_p, 1 - inv_p, color=RUST, lw=2, label=r"$\alpha=1-1/p$")
+    ax0.fill_between(inv_p, 1 - inv_p, 1, color=GREY, alpha=0.6, label=r"$\|u\|=\infty$")
+    ax0.set_xlabel("$1/p$")
+    ax0.set_ylabel(r"$\alpha$")
+    ax0.set_ylim(0, 0.99)
+    ax0.legend(frameon=False, loc="upper right")
+    fig.colorbar(im, ax=ax0, label=r"$\log_{10}\|u\|$")
+    _spines(ax1)
+    ps = np.linspace(1.52, 8, 300)
+    ax1.plot(ps, [D.power_functional_norm(1 / 3, p) for p in ps], color=PURPLE, lw=2)
+    ax1.axvline(1.5, color=RUST, ls="--", lw=1.2, label=r"$p=3/2$: $\alpha p'=1$")
+    ax1.axhline(1.5, color=GREY, lw=0.8)
+    ax1.set_xlabel("$p$")
+    ax1.set_ylabel(r"$\|u\|$, $\alpha=1/3$")
+    ax1.set_ylim(0, 8)
+    ax1.legend(frameon=False)
+    ax1.set_title(r"$\|u\|=N_{p'}(x^{-1/3})\to\infty$ as $p\downarrow 3/2$", fontsize=12)
     fig.tight_layout()
     return fig

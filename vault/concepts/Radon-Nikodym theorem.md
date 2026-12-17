@@ -19,10 +19,12 @@ aliases: [Теорема Радона — Нікодима, теорема Ле�
 - **ε–δ:** $\nu\ll\mu$ ⇔ на компактах $\mu(A)\le\delta\Rightarrow\|\nu(A)\|\le\varepsilon$.
 - **Векторні щільності:** найменша абсолютна мажоранта $\vec p\mu$ — це $\|\vec p\|\mu$; $\|\vec p\mu\|$ як функціонал може бути строго менше за $\int\|\vec p\|d\mu$.
 - $\delta\not\ll dx$: «$\delta(x)\,dx$» — не міра з щільністю.
+- **Застосування в самій теорії:** незалежність $\int B(d\vec\mu,\vec f)$ від бази (54₂), $\int f\,d(\mu+\nu)=\int f\,d\mu+\int f\,d\nu$ (54₃) і опис $(L^p)'=L^{p'}$ (54₄) — усі через перехід до спільної бази і щільність.
 
 ## Де зустрічається
 
 - Шварц, [[an.04.05 Multiplying a measure by a function (densities)#^thm-52-54|§04.05]] (с. 594–609): [[an.04.05 Multiplying a measure by a function (densities)#^thm-51|теорема 51]], [[an.04.05 Multiplying a measure by a function (densities)#^cor-lebesgue|розклад Лебега]], [[an.04.05 Multiplying a measure by a function (densities)#^cor-eps-delta|ε–δ]].
+- Там само, частина 2 (с. 610–617): [[an.04.05 Multiplying a measure by a function (densities)#^thm-54-2|теорема 54₂]], [[an.04.05 Multiplying a measure by a function (densities)#^thm-54-3|54₃]], [[an.04.05 Multiplying a measure by a function (densities)#^thm-54-4|54₄ — двоїстість $L^p$]].
 - Побудова щільності спирається на [[Hahn decomposition]] мір $\nu-\frac k{2^n}\mu$.
 - Застосування: вибірка за значущістю, KL-дивергенція, відношення правдоподібності, умовне сподівання, нормалізаційні потоки.
 - mathlib: `Measure.withDensity`, `Measure.rnDeriv`, `withDensity_rnDeriv_eq`, `Measure.singularPart`, `lintegral_withDensity_eq_lintegral_mul`.

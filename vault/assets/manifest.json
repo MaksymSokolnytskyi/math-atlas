@@ -4087,6 +4087,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.06.01-axis-rotation": {
+    "file": "al.06.01-axis-rotation.webp",
+    "node": "al.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "874763a9849cc4d6",
+    "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.01-basis-change": {
+    "file": "al.06.01-basis-change.svg",
+    "node": "al.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5df8f61fa5b5f820",
+    "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.01-blocks": {
+    "file": "al.06.01-blocks.svg",
+    "node": "al.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "41c0629efe617b2b",
+    "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.01-derivative": {
+    "file": "al.06.01-derivative.svg",
+    "node": "al.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "278fef8a06bdf463",
+    "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.01-left-mult": {
+    "file": "al.06.01-left-mult.svg",
+    "node": "al.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "34da4d05f72ba094",
+    "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.06.01-shift": {
+    "file": "al.06.01-shift.svg",
+    "node": "al.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a9f7993500f88005",
+    "source": "src/mathkit/figures/algebra/al_06_operator_matrix.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
@@ -10435,7 +10519,7 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "67228126fe91f38b",
+    "hash": "dab959510a0ba3b7",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10449,7 +10533,7 @@
     "node": "an.04.05",
     "kind": "webp",
     "seed": 0,
-    "hash": "027d7681f24418d0",
+    "hash": "4fdebd1a37f4130d",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10463,7 +10547,7 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "ee7ff14f3ae212e0",
+    "hash": "9b3cdda90dcd8210",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10477,7 +10561,21 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "09a62e4e79f03c3a",
+    "hash": "31cecfd8348f6ee8",
+    "source": "src/mathkit/figures/analysis/an_04_densities.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.05-holder-duality": {
+    "file": "an.04.05-holder-duality.svg",
+    "node": "an.04.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7e00fa5ccb99d7ba",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10491,7 +10589,21 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "05b2459f7e3748cf",
+    "hash": "e8ad1fc90a4df347",
+    "source": "src/mathkit/figures/analysis/an_04_densities.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.05-linf-dual": {
+    "file": "an.04.05-linf-dual.svg",
+    "node": "an.04.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9fb635d9c6d2066f",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10505,7 +10617,21 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "9933166e16e1270d",
+    "hash": "4305c3deea201b60",
+    "source": "src/mathkit/figures/analysis/an_04_densities.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.05-sum-of-measures": {
+    "file": "an.04.05-sum-of-measures.svg",
+    "node": "an.04.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "796f0bf35a391b44",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10519,7 +10645,7 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "154ea0abeaac372d",
+    "hash": "c83529474e5a505a",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10533,7 +10659,7 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "e33074652fa7e346",
+    "hash": "0a77e8a15cc85e79",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10547,7 +10673,49 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "a69ba5447daf0f73",
+    "hash": "ff1cd4982a29c586",
+    "source": "src/mathkit/figures/analysis/an_04_densities.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.05-task-power": {
+    "file": "an.04.05-task-power.svg",
+    "node": "an.04.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "83c10800df23d1d9",
+    "source": "src/mathkit/figures/analysis/an_04_densities.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.05-truncation": {
+    "file": "an.04.05-truncation.svg",
+    "node": "an.04.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9c6f3ce83670bb46",
+    "source": "src/mathkit/figures/analysis/an_04_densities.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.05-two-representations": {
+    "file": "an.04.05-two-representations.svg",
+    "node": "an.04.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e5a13a7090e01f57",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",
@@ -10561,7 +10729,21 @@
     "node": "an.04.05",
     "kind": "svg",
     "seed": 0,
-    "hash": "71e22e18b66ee9fc",
+    "hash": "badd19d9a708f659",
+    "source": "src/mathkit/figures/analysis/an_04_densities.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.05-wedge": {
+    "file": "an.04.05-wedge.svg",
+    "node": "an.04.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "db65451e035bb322",
     "source": "src/mathkit/figures/analysis/an_04_densities.py",
     "versions": {
       "python": "3.12.12",

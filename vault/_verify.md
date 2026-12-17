@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 337 з 337 пунктів.**
+**Відкрито 338 з 338 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -50,7 +50,7 @@ tags: [moc, generated]
 | [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | чернетка | 13 / 13 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489 |
 | [[an.04.03 Extension of a positive measure. Lebesgue theory#Перевірка\|§04.03]] | чернетка | 10 / 10 | с. 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533 |
 | [[an.04.04 Lebesgue convergence theorem. The space L1#Перевірка\|§04.04]] | чернетка | 16 / 16 | с. 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590 |
-| [[an.04.05 Multiplying a measure by a function (densities)#Перевірка\|§04.05]] | читаю | 4 / 4 | с. 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609 |
+| [[an.04.05 Multiplying a measure by a function (densities)#Перевірка\|§04.05]] | чернетка | 5 / 5 | с. 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -480,12 +480,13 @@ tags: [moc, generated]
 
 ## §04.05 Множення міри на функцію
 
-Сторінки скану: с. 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609 · `uv run mathkit review an.04.05 --render`
+Сторінки скану: с. 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617 · `uv run mathkit review an.04.05 --render`
 
 - ☐ Звірка: [[an.04.05 Multiplying a measure by a function (densities)#^verify-p590-densities|с. 590–609]], [[an.04.05 Multiplying a measure by a function (densities)#^verify-terms|термінологія]].
 - ☐ Доведення: [[an.04.05 Multiplying a measure by a function (densities)#^proof-product-cont|pμ — міра]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-product|pμ для μ ≥ 0]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-52-a|A]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-52-b|B]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-52-c|C]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-52-de|D–E]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-52-fi|F–I]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-lebesgue|наслідок 1]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-vector-lebesgue|наслідок 2]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-eps-delta|наслідок 3]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-continuous-test|наслідок 4]].
 - ☐ Прогалини: [[an.04.05 Multiplying a measure by a function (densities)#^gap-thm-51|доведення теореми 51]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–4, задачі 1–4, застосування.
+- ☐ Частина 2 — звірка: [[an.04.05 Multiplying a measure by a function (densities)#^verify-p610-duality|с. 610–617]]; доведення: [[an.04.05 Multiplying a measure by a function (densities)#^proof-54-2|54₂]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-cor-54-2|наслідок]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-54-3|54₃]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-54-4-inf|54₄ при p = ∞]], [[an.04.05 Multiplying a measure by a function (densities)#^proof-54-4|54₄ при p < ∞]]; прогалини: [[an.04.05 Multiplying a measure by a function (densities)#^gap-54-4|54₄]]; вправи 5–7, задачі 5–7.
 
 ## §01.01 Вступ
 

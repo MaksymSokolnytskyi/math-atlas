@@ -72,4 +72,31 @@ theorem dirac_not_abs_cont : ¬ (Measure.dirac (0 : ℝ) ≪ (volume : Measure �
   rw [dirac_apply_of_mem (Set.mem_singleton 0)] at h1
   exact one_ne_zero h1
 
+section Part2
+
+/-- Теорема 54₃, (IV, 5; 16): `∫ f d(μ + ν) = ∫ f dμ + ∫ f dν`. -/
+theorem thm54_3 {G : Type*} [NormedAddCommGroup G] [NormedSpace ℝ G] {μ ν : Measure α}
+    {f : α → G} (hμ : Integrable f μ) (hν : Integrable f ν) :
+    ∫ x, f x ∂(μ + ν) = ∫ x, f x ∂μ + ∫ x, f x ∂ν :=
+  integral_add_measure hμ hν
+
+/-- (IV, 5; 19)–(20): `h ∈ L^{p'}` задає неперервну форму на `L^p` через інтеграл добутку
+(`lpPairing` з білінійним множенням), і вона дорівнює `∫ h f dμ`. -/
+theorem pairing_eq_integral {μ : Measure α} {p q : ENNReal} [Fact (1 ≤ p)] [Fact (1 ≤ q)]
+    [p.HolderConjugate q] (h : Lp ℝ p μ) (f : Lp ℝ q μ) :
+    (ContinuousLinearMap.mul ℝ ℝ).lpPairing μ p q h f = ∫ x, h x * f x ∂μ :=
+  (ContinuousLinearMap.mul ℝ ℝ).lpPairing_eq_integral h f
+
+/-- Теорема 54₄ при `p = 2`: кожна неперервна лінійна форма на `L²` має вигляд `f ↦ (h, f)`. -/
+theorem dual_L2 {μ : Measure α} (u : StrongDual ℝ (Lp ℝ 2 μ)) :
+    ∃ h : Lp ℝ 2 μ, ∀ f, u f = @inner ℝ _ _ h f :=
+  ⟨(InnerProductSpace.toDual ℝ (Lp ℝ 2 μ)).symm u, fun _ => InnerProductSpace.toDual_symm_apply.symm⟩
+
+/-- Ізометричність при `p = 2`: `‖u_h‖ = ‖h‖`. -/
+theorem dual_L2_isometry {μ : Measure α} (h : Lp ℝ 2 μ) :
+    ‖InnerProductSpace.toDual ℝ (Lp ℝ 2 μ) h‖ = ‖h‖ :=
+  (InnerProductSpace.toDual ℝ (Lp ℝ 2 μ)).norm_map h
+
+end Part2
+
 end Atlas.An0405

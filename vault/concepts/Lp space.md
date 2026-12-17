@@ -3,7 +3,7 @@ type: def
 uk: "Простір Lᵖ"
 ru: "Пространство Lᵖ"
 fr: "Espace Lᵖ"
-nodes: [an.04.04]
+nodes: [an.04.04, an.04.05]
 aliases: [Простір Lᵖ, простори Лебега, функції з інтегровним p-м степенем, нерівність Гельдера, нерівність Мінковського, теорема Фішера — Ріса, істотний супремум, L∞]
 ---
 
@@ -21,11 +21,13 @@ aliases: [Простір Lᵖ, простори Лебега, функції з 
 - **Повнота (Фішер — Рісс).** $L^p$ — банахів простір; це головна перевага інтеграла Лебега над інтегралом Рімана. Неперервні функції з компактним носієм щільні в $L^p$ ($p<\infty$), тому $(\mathcal C[0,1],N_p)$ не повний.
 - **$L^\infty$.** $N_\infty$ — істотний супремум; збіжність в $L^\infty$ — рівномірна поза нуль-множиною; неперервні функції в $L^\infty$ не щільні. При $\|\mu\|=1$ $N_p\uparrow N_\infty$ (теорема 50); для лічильної міри — навпаки, $\ell^p\subset\ell^q$ при $p\le q$.
 - **Нееквівалентність.** На $C[0,1]$ норми $N_p$ при різних $p$ не еквівалентні («намети» $n(1-nx)^+$).
+- **Двоїстість (Ріс).** При $1\le p<\infty$ $(L^p)'=L^{p'}$ ізометрично через $h\mapsto\int h\,\cdot\,d\mu$; $(L^\infty)'\supsetneq L^1$. Норму досягає $f=|h|^{p'-2}\bar h$ — рівність у Гельдері.
 
 ## Де зустрічається
 
 - Шварц, [[an.04.04 Lebesgue convergence theorem. The space L1#^def-lp|§04.04, частина 3]] (с. 561–572) — [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-40|Мінковський]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-44|характеристика]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-46|Гельдер]], [[an.04.04 Lebesgue convergence theorem. The space L1#^cor-46-4|інтерполяція]].
 - Там само, частина 4 (с. 572–578): [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-47|Фішер — Рісс]], [[an.04.04 Lebesgue convergence theorem. The space L1#^def-linf|$L^\infty$]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-50|теорема 50]].
+- Шварц, [[an.04.05 Multiplying a measure by a function (densities)#^thm-54-4|§04.05, теорема 54₄]] (с. 614–617) — спряжений до $L^p$; доведення через Лебега — Нікодима.
 - Скінченновимірний прообраз — $p$-норми векторів, [[an.03.10 Constrained extrema#^thm-minkowski|§03.10]].
 - mathlib: `MemLp f p μ`, `eLpNorm f p μ`, `MeasureTheory.Lp E p μ` (фактор-простір).
 
@@ -35,4 +37,4 @@ aliases: [Простір Lᵖ, простори Лебега, функції з 
 
 ## Пов'язане
 
-- [[Lebesgue integral]] · [[Norm]] · [[Banach space]] · [[Cauchy-Schwarz inequality]] · [[Equivalent norms]]
+- [[Lebesgue integral]] · [[Norm]] · [[Banach space]] · [[Cauchy-Schwarz inequality]] · [[Equivalent norms]] · [[Radon-Nikodym theorem]]
