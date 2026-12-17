@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 264 з 264 пунктів.**
+**Відкрито 274 з 274 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -47,6 +47,7 @@ tags: [moc, generated]
 | [[an.03.10 Constrained extrema#Перевірка\|§03.10]] | чернетка | 4 / 4 | с. 360, 364, 368 |
 | [[an.03.11 Calculus of variations#Перевірка\|§03.11]] | чернетка | 3 / 3 | с. 384, 393, 399, 413 |
 | [[an.04.01 Riemann integral on the line#Перевірка\|§04.01]] | чернетка | 3 / 3 | с. 425, 426, 436, 437, 438 |
+| [[an.04.02 Radon measures on a locally compact space#Перевірка\|§04.02]] | читаю | 10 / 10 | с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -411,6 +412,21 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[an.04.01 Riemann integral on the line#^verify-p425-eq13|(IV, 1; 13)]], [[an.04.01 Riemann integral on the line#^verify-p436-thm10|сталі теореми 10]], [[an.04.01 Riemann integral on the line#^verify-terms-riemann|терміни]].
 - ☐ Доведення: [[an.04.01 Riemann integral on the line#^proof-integral|теорема 3]] (де повнота), [[an.04.01 Riemann integral on the line#^proof-bilinear|теорема 7]] (крок 1 з $3|||\vec g|||$), [[an.04.01 Riemann integral on the line#^proof-regulated|теорема 8]], [[an.04.01 Riemann integral on the line#^proof-sums|теорема 10]].
 - ☐ Наші доповнення: [[an.04.01 Riemann integral on the line#^gap-equivalent|рівносильність означень]], [[an.04.01 Riemann integral on the line#^gap-lebesgue-criterion|критерій Лебега й функція Тома]], контрприклад до повноти в таблиці, вправи 4–5, задачі 2–3.
+
+## §04.02 Міри Радона на локально компактному просторі
+
+Сторінки скану: с. 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476 · `uv run mathkit review an.04.02 --render`
+
+- ☐ Звірка зі сканом: [[an.04.02 Radon measures on a locally compact space#^verify-p440-def|(1)–(4)]], [[an.04.02 Radon measures on a locally compact space#^verify-p441-norms|(5)–(17)]], [[an.04.02 Radon measures on a locally compact space#^verify-p447-locally-compact|означення на локально компактному X, (18)–(19)]], [[an.04.02 Radon measures on a locally compact space#^verify-p450-physics|(20)–(21)]], [[an.04.02 Radon measures on a locally compact space#^verify-p451-vector|векторні міри й поле скалярів]], [[an.04.02 Radon measures on a locally compact space#^verify-terms-radon|терміни]].
+- ☐ Доведення: [[an.04.02 Radon measures on a locally compact space#^proof-atomic|(7)]], [[an.04.02 Radon measures on a locally compact space#^proof-norm-sum|(16)]].
+- ☐ Прогалини: [[an.04.02 Radon measures on a locally compact space#^gap-atomic|існування φ]], [[an.04.02 Radon measures on a locally compact space#^gap-topology|чому не sup-норма на 𝒞(X)]], [[an.04.02 Radon measures on a locally compact space#^gap-boundary|атом на межі; sup не досягається]], [[an.04.02 Radon measures on a locally compact space#^gap-vector|напівваріація]].
+- ☐ Частина 2, звірка: [[an.04.02 Radon measures on a locally compact space#^verify-p452-partition|(22)–(27), теорема 11, леми]], [[an.04.02 Radon measures on a locally compact space#^verify-p458-shells|виноска про $U_n$]], [[an.04.02 Radon measures on a locally compact space#^verify-p464-cor8|умова наслідку 8]].
+- ☐ Частина 2, доведення: [[an.04.02 Radon measures on a locally compact space#^proof-bump|лема 1]], [[an.04.02 Radon measures on a locally compact space#^proof-compact-sum|лема 2]], [[an.04.02 Radon measures on a locally compact space#^proof-exhaustion|лема 3]], [[an.04.02 Radon measures on a locally compact space#^proof-partition|теорема 11]], [[an.04.02 Radon measures on a locally compact space#^cor-urysohn|наслідки 1–2]], [[an.04.02 Radon measures on a locally compact space#^cor-gluing|наслідки 4–5]], [[an.04.02 Radon measures on a locally compact space#^proof-decomposable|наслідок 8]].
+- ☐ Частина 2, прогалини: [[an.04.02 Radon measures on a locally compact space#^gap-paracompact|паракомпактність]], [[an.04.02 Radon measures on a locally compact space#^gap-bump|η ≤ 1; C^∞ ≠ аналітична]], [[an.04.02 Radon measures on a locally compact space#^gap-compact-nbhd|компактний окіл компакта]], [[an.04.02 Radon measures on a locally compact space#^gap-locally-finite|локально скінченне об'єднання]], [[an.04.02 Radon measures on a locally compact space#^gap-tietze|доведення Тітце]].
+- ☐ Частина 3, звірка: [[an.04.02 Radon measures on a locally compact space#^verify-p465-support|носій, (27)–(32₇)]], [[an.04.02 Radon measures on a locally compact space#^verify-p473-extension|(33)–(33₅)]].
+- ☐ Частина 3, доведення: [[an.04.02 Radon measures on a locally compact space#^proof-local-zero|теорема 13]], [[an.04.02 Radon measures on a locally compact space#^proof-support-values|теорема 13₂]], [[an.04.02 Radon measures on a locally compact space#^cor-finite-support|скінченний носій]], [[an.04.02 Radon measures on a locally compact space#^proof-atomic-support|приклад 1]], [[an.04.02 Radon measures on a locally compact space#^ex-density-support|приклади 2–3]], [[an.04.02 Radon measures on a locally compact space#^proof-extension|теорема 16]], [[an.04.02 Radon measures on a locally compact space#^proof-gluing-measures|теорема 17]].
+- ☐ Частина 3, прогалини: [[an.04.02 Radon measures on a locally compact space#^gap-dense-atoms|носій-відрізок]], [[an.04.02 Radon measures on a locally compact space#^gap-extension|оцінка (33₂)]].
+- ☐ Наші доповнення: вправи 1–10, задачі 1–7, застосування.
 
 ## §01.01 Вступ
 

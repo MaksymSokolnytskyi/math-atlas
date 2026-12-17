@@ -43,6 +43,7 @@ tags: [moc, generated]
 | [[Metric space\|Метричний простір]] | *Metric space* | Метрическое пространство | Espace métrique | def |
 | [[Power set\|Множина всіх частин]] | *Power set* | Множество всех частей | Ensemble des parties | def |
 | [[Lagrange multipliers\|Множники Лагранжа]] | *Lagrange multipliers* | Множители Лагранжа | Multiplicateurs de Lagrange | thm |
+| [[Radon measure\|Міра Радона]] | *Radon measure* | Мера Радона | Mesure de Radon | def |
 | [[Continuous map\|Неперервне відображення]] | *Continuous map* | Непрерывное отображение | Application continue | def |
 | [[Cauchy-Schwarz inequality\|Нерівність Коші — Буняковського — Шварца]] | *Cauchy-Schwarz inequality* | Неравенство Коши — Буняковского — Шварца | Inégalité de Cauchy–Schwarz | thm |
 | [[Infinite product\|Нескінченний добуток]] | *Infinite product* | Бесконечное произведение | Produit infini | def |
@@ -54,6 +55,7 @@ tags: [moc, generated]
 | [[Extended real line\|Пополнена пряма]] | *Extended real line* | Пополненная прямая | Droite achevée | def |
 | [[Cardinality\|Потужність (кардинальне число)]] | *Cardinality* | Мощность (кардинальное число) | Cardinal (puissance) | def |
 | [[Subgroup\|Підгрупа]] | *Subgroup* | Подгруппа | Sous-groupe | def |
+| [[Partition of unity\|Розбиття одиниці]] | *Partition of unity* | Разложение единицы | Partition de l'unité | def |
 | [[Uniform convergence\|Рівномірна збіжність]] | *Uniform convergence* | Равномерная сходимость | Convergence uniforme | def |
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
 | [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
