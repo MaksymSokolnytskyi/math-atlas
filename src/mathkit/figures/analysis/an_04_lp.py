@@ -192,3 +192,191 @@ def task_student(rng: np.random.Generator) -> plt.Figure:
     ax.legend(frameon=False)
     fig.tight_layout()
     return fig
+
+
+# ── частина 4 (с. 572–578) ────────────────────────────────────────────────────
+
+
+@figure(
+    f"{NODE}-ess-sup",
+    node=NODE,
+    caption="Істотний супремум і класи еквівалентності. Синя f = 4x(1 − x) на [0, 1] і руда f̃, що відрізняється від неї лише в скінченній кількості точок (нуль-множина): це той самий елемент Lᵖ і L^∞. Звичайний супремум f̃ дорівнює 3, а істотний N_∞(f̃) = N_∞(f) = 1 — значення на множині міри нуль не враховуються (властивості 1°–2°, с. 574). Пунктир — Nₚ(f) для p = 1, 2, 4, 16: на ймовірнісній мірі вони зростають і прямують до N_∞ (теорема 50).",
+)
+def ess_sup_fig(rng: np.random.Generator) -> plt.Figure:
+    fig, ax = plt.subplots(figsize=(8.5, 5))
+    _spines(ax)
+    x = np.linspace(0, 1, 2001)
+    f = 4 * x * (1 - x)
+    ax.plot(x, f, color=BLUE, lw=2, label=r"$f=4x(1-x)$")
+    pts = np.array([0.13, 0.31, 0.62, 0.85])
+    ax.scatter(
+        pts, [3.0, 2.2, 2.6, 1.7], color=RUST, s=40, zorder=3, label=r"$\tilde f\ne f$ лише тут"
+    )
+    ax.scatter(pts, 4 * pts * (1 - pts), facecolors="white", edgecolors=BLUE, s=40, zorder=3)
+    dx = x[1] - x[0]
+    for p, c in ((1, GREEN), (2, PURPLE), (4, GOLD), (16, INK)):
+        v = L.grid_norm(f, dx, p)
+        ax.axhline(v, color=c, ls="--", lw=1.2, label=rf"$N_{{{p}}}$ = {v:.3f}")
+    ax.axhline(1, color=BLUE, ls=":", lw=1.2, label=r"$N_\infty$ = 1")
+    ax.set_ylim(0, 3.3)
+    ax.legend(frameon=False, loc="upper right", ncol=2, fontsize=10)
+    ax.set_title(r"$\sup\tilde f=3$, але $N_\infty(\tilde f)=N_\infty(f)=1$", fontsize=12)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-fischer-riesz",
+    node=NODE,
+    caption="Теорема 47 (Фішер — Рісс) у дії. Часткові суми Sₘ = Σ_{n≤m} sin(nx)/n — послідовність Коші в L²[0, 2π]: доданки ортогональні, і N₂(Sₘ′ − Sₘ)² = π Σ_{m<n≤m′} 1/n². Повнота L² гарантує границю — це «пилка» (π − x)/2 (чорна). Ряд не абсолютно збіжний в L² (Σ N₂ = Σ √π/n = ∞), і рівномірно Sₘ не збігаються (Гіббс біля 0 і 2π), а в L² — так: праворуч N₂(S − Sₘ) = √(π ψ′(m + 1)) ~ √(π/m).",
+)
+def fischer_riesz(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 4.8))
+    for ax in (ax0, ax1):
+        _spines(ax)
+    x = np.linspace(1e-4, 2 * np.pi - 1e-4, 3000)
+    ax0.plot(x, L.sawtooth(x), color=INK, lw=2, label=r"$(\pi-x)/2$")
+    for m, c in ((1, GOLD), (3, GREEN), (10, PURPLE), (40, BLUE)):
+        ax0.plot(x, L.sawtooth_partial(m, x), color=c, lw=1.3, label=rf"$S_{{{m}}}$")
+    ax0.legend(frameon=False, ncol=2, fontsize=10)
+    ms = np.arange(1, 400)
+    ax1.loglog(
+        ms, [L.sawtooth_tail_l2(int(m)) for m in ms], color=RUST, lw=2, label=r"$N_2(S-S_m)$"
+    )
+    ax1.loglog(ms, np.sqrt(np.pi / ms), color=GREY, ls="--", label=r"$\sqrt{\pi/m}$")
+    ax1.set_xlabel("m")
+    ax1.legend(frameon=False)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-c-not-complete",
+    node=NODE,
+    caption="Зауваження після теореми 49. Неперервні «сходинки» fₙ збігаються в Lᵖ до розривної χ_{[1/2, 1]}: Nₚ(fₙ − χ) = ½(n(p + 1))^{−1/p} → 0. Отже, вони утворюють послідовність Коші в (C[0, 1], Nₚ) без границі в цьому просторі: C[0, 1] з нормою Nₚ не повний, а в Lᵖ щільний і не замкнений. У L^∞ картина протилежна: N_∞(fₙ − χ) = ½ для всіх n. Неперервні функції в L^∞ не щільні (теорема 49 там хибна), бо N_∞ на неперервних — це звичайний sup.",
+)
+def c_not_complete(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 4.6))
+    for ax in (ax0, ax1):
+        _spines(ax)
+    x = np.linspace(0, 1, 2001)
+    ax0.plot(x, (x >= 0.5).astype(float), color=INK, lw=2.4, label=r"$\chi_{[1/2,1]}$")
+    for n, c in ((2, GOLD), (5, GREEN), (20, PURPLE)):
+        ax0.plot(x, L.ramp(n, x), color=c, lw=1.6, label=rf"$f_{{{n}}}$")
+    ax0.legend(frameon=False)
+    ns = np.logspace(0, 4, 50)
+    for p, c in ((1, BLUE), (2, GREEN), (4, PURPLE)):
+        ax1.loglog(
+            ns,
+            [L.ramp_distance(n, p) for n in ns],
+            color=c,
+            lw=1.8,
+            label=rf"$N_{{{p}}}(f_n-\chi)$",
+        )
+    ax1.loglog(ns, [0.5] * len(ns), color=RUST, lw=2, label=r"$N_\infty(f_n-\chi)=1/2$")
+    ax1.set_xlabel("n")
+    ax1.legend(frameon=False)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-thm50",
+    node=NODE,
+    caption="Теорема 50: p ↦ Nₚ(f) неперервна на всьому інтервалі [p₁, p₂] ⊂ [1, ∞], включно з p = ∞ (вісь стиснута: ξ = 1 − 1/p). Ліворуч — f = (1 + x)^{−b} на ]0, ∞[ (міра нескінченна): f ∈ 𝓛ᵖ ⇔ p > 1/b, при p ↓ 1/b норма → ∞, а при p → ∞ — до N_∞ = 1; монотонності немає. Праворуч — ймовірнісна міра (рівномірна на [0, 1]): Nₚ зростає до N_∞ = ess sup |f| і стала лише для |f| = const.",
+)
+def thm50(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 4.8))
+    for ax in (ax0, ax1):
+        _spines(ax)
+    xi = np.linspace(0, 0.999, 400)
+    ps = 1 / (1 - xi)
+    for b, c in ((0.6, BLUE), (1.0, GREEN), (2.0, PURPLE)):
+        ok = b * ps > 1 + 1e-9
+        ax0.plot(
+            xi[ok], [L.bounded_tail_norm(b, p) for p in ps[ok]], color=c, lw=2, label=rf"$b$ = {b}"
+        )
+        ax0.scatter([1.0], [1.0], color=c, s=25, zorder=3)
+    ax0.set_ylim(0, 6)
+    ax0.set_title(r"$(1+x)^{-b}$ на $]0,\infty[$", fontsize=12)
+    x = np.linspace(0, 1, 4001)
+    dx = x[1] - x[0]
+    for f, c, lab in (
+        (np.sqrt(x), BLUE, r"$\sqrt{x}$"),
+        (np.abs(np.sin(6 * x)), GREEN, r"$|\sin 6x|$"),
+        (np.full_like(x, 0.7), RUST, r"$0.7$"),
+    ):
+        ax1.plot(xi, [L.grid_norm(f, dx, p) for p in ps], color=c, lw=2, label=lab)
+        ax1.scatter([1.0], [np.abs(f).max()], color=c, s=25, zorder=3)
+    ax1.set_title("рівномірна ймовірнісна міра на [0, 1]", fontsize=12)
+    for ax in (ax0, ax1):
+        ax.set_xticks([0, 0.5, 2 / 3, 0.9, 1], ["1", "2", "3", "10", r"$\infty$"])
+        ax.set_xlabel("p")
+        ax.legend(frameon=False)
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-task-step-distance",
+    node=NODE,
+    caption="Задача 10: у L^∞[0, 1] відстань від χ_{[a,b]} до неперервних функцій дорівнює ½. Біля точки стрибка a неперервна g має майже те саме значення g(a) зліва і справа, а χ стрибає з 0 на 1. Тому з одного боку |χ − g| ≥ ½ на множині додатної міри. Руда g — оптимальна: дорівнює ½ у точках стрибка, і N_∞(χ − g) = ½ рівно; сіра — довільна неперервна, і для неї відстань більша.",
+)
+def task_step_distance(rng: np.random.Generator) -> plt.Figure:
+    fig, ax = plt.subplots(figsize=(8.5, 4.8))
+    _spines(ax)
+    a, b = 0.3, 0.7
+    x = np.linspace(0, 1, 4001)
+    chi = ((x >= a) & (x <= b)).astype(float)
+    best = np.clip(0.5 + 12 * np.minimum(x - a, b - x), 0, 1)
+    ax.plot(x, chi, color=INK, lw=2.4, label=r"$\chi_{[a,b]}$")
+    knots, vals = [0, 0.25, 0.4, 0.6, 0.8, 1], [0.1, 0.2, 0.9, 1.1, 0.3, 0]
+    d_best = L.step_linf_distance(
+        lambda t: np.clip(0.5 + 12 * np.minimum(t - a, b - t), 0, 1), a, b
+    )
+    d_other = L.step_linf_distance(lambda t: np.interp(t, knots, vals), a, b)
+    ax.plot(x, best, color=RUST, lw=2, label=rf"$g^*$: $N_\infty$ = {d_best:.2f}")
+    other = np.interp(x, knots, vals)
+    ax.plot(x, other, color=GREY, lw=1.8, label=rf"$g$: $N_\infty$ = {d_other:.2f}")
+    ax.fill_between(x, chi - 0.5, chi + 0.5, color=GOLD, alpha=0.12)
+    ax.axvline(a, color=GREY, ls=":", lw=1)
+    ax.axvline(b, color=GREY, ls=":", lw=1)
+    ax.set_ylim(-0.6, 1.6)
+    ax.legend(frameon=False, loc="upper right")
+    fig.tight_layout()
+    return fig
+
+
+@figure(
+    f"{NODE}-task-sequence-spaces",
+    node=NODE,
+    caption="Задача 11: простори послідовностей ℓᵖ = 𝓛ᵖ(ℕ, лічильна міра). Ліворуч — одиничні кулі ℓᵖ на площині (дві координати): з ростом p куля росте, тобто Nₚ спадає, і ℓᵖ ⊂ ℓ^q при p ≤ q — вкладення в протилежний бік порівняно зі скінченною мірою (наслідок 3). Праворуч — Nₚ(n^{−s}) = ζ(sp)^{1/p}: множина p — ]1/s, ∞], при p ↓ 1/s норма → ∞, при p → ∞ — до N_∞ = 1 (теорема 50).",
+)
+def task_sequence_spaces(rng: np.random.Generator) -> plt.Figure:
+    fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(13, 5))
+    t = np.linspace(0, 2 * np.pi, 800)
+    for p, c in ((1, BLUE), (1.5, GREEN), (2, PURPLE), (4, GOLD), (np.inf, RUST)):
+        if np.isinf(p):
+            sq = np.array([[1, 1], [-1, 1], [-1, -1], [1, -1], [1, 1]])
+            ax0.plot(sq[:, 0], sq[:, 1], color=c, lw=1.8, label=r"$p=\infty$")
+            continue
+        u, v = np.cos(t), np.sin(t)
+        r = (np.abs(u) ** p + np.abs(v) ** p) ** (-1 / p)
+        ax0.plot(r * u, r * v, color=c, lw=1.8, label=rf"$p$ = {p:g}")
+    ax0.set_aspect("equal")
+    ax0.axis("off")
+    ax0.legend(frameon=False, loc="center left", bbox_to_anchor=(1.0, 0.5))
+    _spines(ax1)
+    xi = np.linspace(0, 0.999, 500)
+    ps = 1 / (1 - xi)
+    for s, c in ((0.6, BLUE), (1.0, GREEN), (2.0, PURPLE)):
+        ok = s * ps > 1 + 1e-6
+        ax1.plot(xi[ok], [L.zeta_norm(s, p) for p in ps[ok]], color=c, lw=2, label=rf"$s$ = {s}")
+        ax1.scatter([1.0], [1.0], color=c, s=25, zorder=3)
+    ax1.set_ylim(0.8, 4)
+    ax1.set_xticks([0, 0.5, 2 / 3, 0.9, 1], ["1", "2", "3", "10", r"$\infty$"])
+    ax1.set_xlabel("p")
+    ax1.set_ylabel(r"$N_p(n^{-s})=\zeta(sp)^{1/p}$")
+    ax1.legend(frameon=False)
+    fig.tight_layout()
+    return fig

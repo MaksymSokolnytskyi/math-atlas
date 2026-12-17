@@ -31,6 +31,12 @@ import Mathlib
 * теорема 45: `memLp_comp_clm`, `integral_clm`;
 * теорема 46 (Гельдер): `holder`, `memLp_mul`; наслідок 3 (скінченна міра):
   `norm_le_of_finite`, `memLp_of_le_exponent`.
+
+Частина 4 (с. 572–578): простори `Lᵖ`, `L^∞`.
+
+* теорема 47 (Фішер — Рісс): `fischer_riesz`; теорема 48: `norm_integral_le`,
+  `norm_integral_clm_le_one`; теорема 49: `dense_continuous`;
+* `𝓛^∞`: `norm_le_essSup`, `eLpNorm_top`; теорема 50 при `‖μ‖ = 1`: `norm_mono_exponent`.
 -/
 
 namespace Atlas.An0404
@@ -216,5 +222,44 @@ theorem integral_clm {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ E] [Nor
   L.integral_comp_comm hf
 
 end Part3
+
+section Part4
+
+variable {E : Type*} [NormedAddCommGroup E]
+
+/-- Теорема 47 (Фішер — Рісс): `Lᵖ(X, μ; F)` — банахів простір при `p ≥ 1` і банаховому `F`. -/
+theorem fischer_riesz {p : ℝ≥0∞} [Fact (1 ≤ p)] [CompleteSpace E] : CompleteSpace (Lp E p μ) :=
+  inferInstance
+
+/-- Теорема 48 (IV, 4; 62): `‖∫ f‖ ≤ N₁(f)`. -/
+theorem norm_integral_le [NormedSpace ℝ E] (f : α → E) : ‖∫ x, f x ∂μ‖ ≤ ∫ x, ‖f x‖ ∂μ :=
+  norm_integral_le_integral_norm f
+
+/-- Теорема 48: інтеграл — неперервне лінійне відображення `L¹(F) → F` з нормою `≤ 1`. -/
+theorem norm_integral_clm_le_one [NormedSpace ℝ E] [CompleteSpace E] :
+    ‖L1.integralCLM (α := α) (E := E) (μ := μ)‖ ≤ 1 :=
+  L1.norm_Integral_le_one
+
+/-- Теорема 49: неперервні функції з компактним носієм щільні в `𝓛ᵖ`, `p < ∞`. -/
+theorem dense_continuous [TopologicalSpace α] [NormalSpace α] [R1Space α]
+    [WeaklyLocallyCompactSpace α] [BorelSpace α] [μ.Regular] [NormedSpace ℝ E] {p : ℝ≥0∞}
+    (hp : p ≠ ∞) {f : α → E} (hf : MemLp f p μ) {ε : ℝ≥0∞} (hε : ε ≠ 0) :
+    ∃ g : α → E, HasCompactSupport g ∧ eLpNorm (f - g) p μ ≤ ε ∧ Continuous g ∧ MemLp g p μ :=
+  hf.exists_hasCompactSupport_eLpNorm_sub_le hp hε
+
+/-- `𝓛^∞`: `N_∞` — істотний супремум, і `‖f‖ ≤ N_∞(f)` майже всюди (властивість 2°). -/
+theorem norm_le_essSup (f : α → E) : ∀ᵐ x ∂μ, ‖f x‖ₑ ≤ eLpNormEssSup f μ :=
+  ae_le_eLpNormEssSup
+
+theorem eLpNorm_top {f : α → E} (hf : AEStronglyMeasurable f μ) :
+    eLpNorm f ∞ μ = eLpNormEssSup f μ :=
+  eLpNorm_exponent_top hf
+
+/-- Теорема 50 при `‖μ‖ = 1`: `p ↦ Nₚ(f)` неспадна (на `[1, ∞]`, включно з `∞`). -/
+theorem norm_mono_exponent [IsProbabilityMeasure μ] {p q : ℝ≥0∞} (hpq : p ≤ q) (f : α → E) :
+    eLpNorm f p μ ≤ eLpNorm f q μ :=
+  eLpNorm_le_eLpNorm_of_exponent_le hpq
+
+end Part4
 
 end Atlas.An0404

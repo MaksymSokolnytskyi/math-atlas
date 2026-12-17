@@ -9758,12 +9758,26 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.04-c-not-complete": {
+    "file": "an.04.04-c-not-complete.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ee0ab6fdf75e52b5",
+    "source": "src/mathkit/figures/analysis/an_04_lp.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.04-cauchy-schwarz": {
     "file": "an.04.04-cauchy-schwarz.svg",
     "node": "an.04.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "b1c88bf524887c1f",
+    "hash": "6a1b538a1ae863ac",
     "source": "src/mathkit/figures/analysis/an_04_lp.py",
     "versions": {
       "python": "3.12.12",
@@ -9800,12 +9814,40 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.04-ess-sup": {
+    "file": "an.04.04-ess-sup.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e1b4b2727375ae52",
+    "source": "src/mathkit/figures/analysis/an_04_lp.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-fischer-riesz": {
+    "file": "an.04.04-fischer-riesz.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d851dc2aba1463a5",
+    "source": "src/mathkit/figures/analysis/an_04_lp.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.04-lp-no-inclusion": {
     "file": "an.04.04-lp-no-inclusion.svg",
     "node": "an.04.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "a61090ceda15600f",
+    "hash": "3a9039ba4f710798",
     "source": "src/mathkit/figures/analysis/an_04_lp.py",
     "versions": {
       "python": "3.12.12",
@@ -9917,7 +9959,7 @@
     "node": "an.04.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "2a9c8138a9183d6e",
+    "hash": "8b32d68cf1300225",
     "source": "src/mathkit/figures/analysis/an_04_lp.py",
     "versions": {
       "python": "3.12.12",
@@ -9940,12 +9982,40 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.04-task-sequence-spaces": {
+    "file": "an.04.04-task-sequence-spaces.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f5358146d82e6d7a",
+    "source": "src/mathkit/figures/analysis/an_04_lp.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.04-task-step-distance": {
+    "file": "an.04.04-task-step-distance.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "08810a8d47766c8f",
+    "source": "src/mathkit/figures/analysis/an_04_lp.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.04-task-student": {
     "file": "an.04.04-task-student.svg",
     "node": "an.04.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "d7f17bbd19c31aed",
+    "hash": "ac98db9a70ac156f",
     "source": "src/mathkit/figures/analysis/an_04_lp.py",
     "versions": {
       "python": "3.12.12",
@@ -9973,7 +10043,7 @@
     "node": "an.04.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "4342ea6fea6b7b37",
+    "hash": "6eee598f00031782",
     "source": "src/mathkit/figures/analysis/an_04_lp.py",
     "versions": {
       "python": "3.12.12",
@@ -10038,6 +10108,20 @@
       "matplotlib": "3.11.2"
     }
   },
+  "an.04.04-thm50": {
+    "file": "an.04.04-thm50.svg",
+    "node": "an.04.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8c5e26f2d62a9062",
+    "source": "src/mathkit/figures/analysis/an_04_lp.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.04.04-typewriter": {
     "file": "an.04.04-typewriter.webp",
     "node": "an.04.04",
@@ -10057,7 +10141,7 @@
     "node": "an.04.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "4fdccb6d85b0da0f",
+    "hash": "7afe44c674fccc34",
     "source": "src/mathkit/figures/analysis/an_04_lp.py",
     "versions": {
       "python": "3.12.12",

@@ -4,7 +4,7 @@ uk: "Простір Lᵖ"
 ru: "Пространство Lᵖ"
 fr: "Espace Lᵖ"
 nodes: [an.04.04]
-aliases: [Простір Lᵖ, простори Лебега, функції з інтегровним p-м степенем, нерівність Гельдера, нерівність Мінковського]
+aliases: [Простір Lᵖ, простори Лебега, функції з інтегровним p-м степенем, нерівність Гельдера, нерівність Мінковського, теорема Фішера — Ріса, істотний супремум, L∞]
 ---
 
 # Lp space — простір $\mathscr L^p$
@@ -18,11 +18,14 @@ aliases: [Простір Lᵖ, простори Лебега, функції з 
 - **Гельдер** $N_r(B(f,g))\le\|B\|N_p(f)N_q(g)$, $\frac1r=\frac1p+\frac1q$, $r\ge1$; при спряжених $p,p'$ — $|\int fg|\le N_p(f)N_{p'}(g)$; $p=2$ — Коші — Шварц.
 - **Вкладення** лише при скінченній мірі: $\mathscr L^p\subset\mathscr L^r$ для $r\le p$. Висоти функцій заважають великим $p$, хвости — малим.
 - **Інтерполяція.** Множина $p$, для яких $f\in\mathscr L^p$, — інтервал; $\xi\mapsto\ln N_{1/\xi}(f)$ опукла (зародок теореми Ріса — Торіна).
+- **Повнота (Фішер — Рісс).** $L^p$ — банахів простір; це головна перевага інтеграла Лебега над інтегралом Рімана. Неперервні функції з компактним носієм щільні в $L^p$ ($p<\infty$), тому $(\mathcal C[0,1],N_p)$ не повний.
+- **$L^\infty$.** $N_\infty$ — істотний супремум; збіжність в $L^\infty$ — рівномірна поза нуль-множиною; неперервні функції в $L^\infty$ не щільні. При $\|\mu\|=1$ $N_p\uparrow N_\infty$ (теорема 50); для лічильної міри — навпаки, $\ell^p\subset\ell^q$ при $p\le q$.
 - **Нееквівалентність.** На $C[0,1]$ норми $N_p$ при різних $p$ не еквівалентні («намети» $n(1-nx)^+$).
 
 ## Де зустрічається
 
 - Шварц, [[an.04.04 Lebesgue convergence theorem. The space L1#^def-lp|§04.04, частина 3]] (с. 561–572) — [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-40|Мінковський]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-44|характеристика]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-46|Гельдер]], [[an.04.04 Lebesgue convergence theorem. The space L1#^cor-46-4|інтерполяція]].
+- Там само, частина 4 (с. 572–578): [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-47|Фішер — Рісс]], [[an.04.04 Lebesgue convergence theorem. The space L1#^def-linf|$L^\infty$]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-50|теорема 50]].
 - Скінченновимірний прообраз — $p$-норми векторів, [[an.03.10 Constrained extrema#^thm-minkowski|§03.10]].
 - mathlib: `MemLp f p μ`, `eLpNorm f p μ`, `MeasureTheory.Lp E p μ` (фактор-простір).
 

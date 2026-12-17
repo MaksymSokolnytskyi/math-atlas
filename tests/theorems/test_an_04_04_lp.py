@@ -1,6 +1,8 @@
 """an.04.04, частина 3 (с. 561–572): Мінковський, Гельдер, Коші — Шварц, вкладення 𝓛ᵖ,
-нееквівалентність Nₚ на C[0, 1], інтерполяція (наслідок 4); задачі — x^(−a)(1+x)^(−b), Стьюдент."""
+нееквівалентність Nₚ на C[0, 1], інтерполяція (наслідок 4); задачі — x^(−a)(1+x)^(−b), Стьюдент.
+Частина 4 (с. 572–578): Фішер — Рісс, теорема 48, L^∞, теорема 50; задачі — L^∞-відстань, ℓᵖ."""
 
+import itertools
 import math
 
 import numpy as np
@@ -192,3 +194,108 @@ def test_task2_student_variance_and_blowup():
     assert math.isinf(L.student_abs_moment(3.0, 3.0))
     norms = [L.student_lp_norm(4.0, p) for p in np.linspace(1, 3.9, 20)]
     assert norms == sorted(norms)  # наслідок 3: Nₚ неспадна при ‖μ‖ = 1
+
+
+# ── частина 4: Фішер — Рісс, L^∞, теорема 50 ──────────────────────────────────
+
+
+@settings(max_examples=60)
+@given(
+    st.lists(st.floats(0.0, 5.0), min_size=2, max_size=8),
+    st.lists(st.floats(0.05, 1.0), min_size=8, max_size=8),
+)
+def test_thm50_monotone_on_probability(values, raw):
+    w = np.array(raw[: len(values)])
+    w = w / w.sum()
+    ps = [1, 1.5, 2, 3, 5, 10, 40]
+    norms = [L.discrete_norm(values, w, p) for p in ps]
+    assert all(a <= b + 1e-9 for a, b in itertools.pairwise(norms))
+    assert norms[-1] <= L.ess_sup(values, w) + 1e-9
+
+
+def test_thm50_strict_unless_constant():
+    w = np.full(4, 0.25)
+    assert L.discrete_norm([2, 2, 2, 2], w, 1) == pytest.approx(L.discrete_norm([2, 2, 2, 2], w, 7))
+    assert L.discrete_norm([1, 2, 2, 2], w, 1) < L.discrete_norm([1, 2, 2, 2], w, 1.1)
+
+
+def test_ess_sup_ignores_null_set():
+    """Атом ваги 0 зі значенням 100 не змінює ні Nₚ, ні N_∞: функції, рівні м. в., — один клас Lᵖ."""
+    v, w = [1.0, 3.0, 100.0], [0.5, 0.5, 0.0]
+    assert L.ess_sup(v, w) == 3.0
+    assert L.discrete_norm(v, w, 2) == L.discrete_norm(v[:2], w[:2], 2)
+
+
+@pytest.mark.parametrize("b", [0.5, 1.0, 2.0])
+def test_thm50_continuity_at_infinity(b):
+    """f = (1 + x)^{−b}: множина p — ]1/b, ∞], Nₚ → N_∞ = 1 при p → ∞ і → ∞ при p ↓ 1/b."""
+    for p in (1.5 / b, 3 / b):
+        num = L.lp_norm(lambda x, b=b: (1 + x) ** -b, 0, math.inf, p)
+        assert num == pytest.approx(L.bounded_tail_norm(b, p), rel=1e-6)
+    assert L.bounded_tail_norm(b, 1e4) == pytest.approx(1.0, abs=1e-3)
+    assert L.bounded_tail_norm(b, (1 + 1e-6) / b) > 500
+    assert math.isinf(L.bounded_tail_norm(b, 1 / b))
+
+
+@pytest.mark.parametrize("m", [0, 1, 5, 20])
+def test_fischer_riesz_sawtooth_tail(m):
+    x = np.linspace(0, 2 * np.pi, 400001)[1:-1]
+    dx = x[1] - x[0]
+    d = L.sawtooth(x) - L.sawtooth_partial(m, x)
+    assert L.grid_norm(d, dx, 2) == pytest.approx(L.sawtooth_tail_l2(m), rel=2e-3)
+
+
+def test_fischer_riesz_cauchy_not_absolutely():
+    """Σ N₂(sin nx / n) = Σ √π/n = ∞, але часткові суми — послідовність Коші в L² (ортогональність)."""
+    assert sum(math.sqrt(math.pi) / n for n in range(1, 10**5)) > 20
+    tails = [L.sawtooth_tail_l2(m) for m in (10, 100, 1000)]
+    assert tails[0] > tails[1] > tails[2] and tails[2] < 0.06
+
+
+@pytest.mark.parametrize("p", [1, 2, 4])
+def test_remark_c01_not_complete(p):
+    """Сходинки — послідовність Коші в (C[0,1], Nₚ), а границя χ_{[1/2,1]} розривна; у L^∞ — ні."""
+    x = np.linspace(0, 1, 400001)
+    dx = x[1] - x[0]
+    chi = (x >= 0.5).astype(float)
+    for n in (4, 16):
+        assert L.grid_norm(L.ramp(n, x) - chi, dx, p) == pytest.approx(
+            L.ramp_distance(n, p), rel=1e-2
+        )
+    assert L.ramp_distance(1000, p) < 0.06
+    assert L.ramp_distance(1000, math.inf) == 0.5
+
+
+def test_task10_step_far_from_continuous():
+    """Задача 10: для неперервної g маємо N_∞(χ_{[a,b]} − g) ≥ ½; рівність — для «½ у точках стрибка»."""
+    rng = np.random.default_rng(1)
+    a, b = 0.3, 0.7
+    for _ in range(30):
+        knots = np.sort(rng.uniform(0, 1, 6))
+        vals = rng.uniform(-0.5, 1.5, 6)
+        assert (
+            L.step_linf_distance(lambda x, k=knots, v=vals: np.interp(x, k, v), a, b) >= 0.5 - 1e-9
+        )
+    best = lambda x: np.clip(0.5 + 40 * np.minimum(x - a, b - x), 0, 1)  # noqa: E731
+    assert L.step_linf_distance(best, a, b) == pytest.approx(0.5, abs=1e-3)
+
+
+def test_thm48_vector_integral():
+    rng = np.random.default_rng(2)
+    v = rng.normal(size=(50, 2))
+    w = rng.uniform(0, 1, 50)
+    assert L.vector_integral_ratio(v, w) < 1
+    same_dir = np.outer(rng.uniform(0.1, 2, 50), [3.0, 4.0])
+    assert L.vector_integral_ratio(same_dir, w) == pytest.approx(1.0)
+
+
+@pytest.mark.parametrize("s", [0.6, 1.0, 2.0])
+def test_task11_sequence_spaces(s):
+    """Задача 11: n^{−s} ∈ ℓᵖ ⇔ ps > 1; для лічильної міри Nₚ спадає по p (вкладення ℓᵖ ⊂ ℓ^q, p ≤ q)."""
+    ps = [p for p in (1.0, 1.2, 1.5, 2.0, 3.0, 6.0) if s * p > 1]
+    norms = [L.zeta_norm(s, p) for p in ps] + [L.zeta_norm(s, math.inf)]
+    assert all(x > y for x, y in itertools.pairwise(norms))
+    assert math.isinf(L.zeta_norm(s, 1 / s))
+    n = np.arange(1, 200001, dtype=float)
+    p = ps[-1]
+    assert np.sum(n ** (-s * p)) ** (1 / p) == pytest.approx(L.zeta_norm(s, p), rel=1e-3)
