@@ -15,6 +15,15 @@ import Mathlib
 * теорема 38 (підпослідовність, що збігається м. в.): `subseq_ae`.
 
 Властивості Лузіна (наслідок теореми 33) у mathlib у такому вигляді немає.
+
+Частина 2 (с. 551–561):
+
+* теорема 39 (у mathlib — означення `Integrable`): `integrable_iff_meas_finite`; наслідок 2:
+  `integrable_of_bounded`;
+* наслідок 4 і нерівність Єнсена: `mean_mem_convex`, `jensen`;
+* н. н. знизу функція вимірна: `lsc_measurable`;
+* теорема 39₃ (Віталі — Каратеодорі): `lsc_majorant`;
+* теорема 39₄ (лише зліченні напрямлені сім'ї): `directed_sup`.
 -/
 
 namespace Atlas.An0404
@@ -84,5 +93,57 @@ theorem subseq_ae {f : ℕ → α → ℝ} {g : α → ℝ}
     (hL1 : Tendsto (fun n => eLpNorm (f n - g) 1 μ) atTop (𝓝 0)) :
     ∃ ns : ℕ → ℕ, StrictMono ns ∧ ∀ᵐ x ∂μ, Tendsto (fun i => f (ns i) x) atTop (𝓝 (g x)) :=
   (tendstoInMeasure_of_tendsto_eLpNorm one_ne_zero hL1).exists_seq_tendsto_ae
+
+
+/-! ### Частина 2 (с. 551–561): характеристика інтегровних функцій, н. н. знизу функції -/
+
+section Part2
+
+/-- Теорема 39, 2°: у mathlib це **означення** — інтегровна ⇔ (майже) сильно вимірна і
+`∫⁻ ‖f‖ₑ < ∞`. -/
+theorem integrable_iff_meas_finite {α E : Type*} [MeasurableSpace α] [NormedAddCommGroup E]
+    {μ : Measure α} (f : α → E) :
+    Integrable f μ ↔ AEStronglyMeasurable f μ ∧ ∫⁻ x, ‖f x‖ₑ ∂μ < ∞ := by
+  rfl
+
+/-- Наслідок 2 теореми 39: при скінченній мірі обмежена вимірна функція інтегровна. -/
+theorem integrable_of_bounded {α E : Type*} [MeasurableSpace α] [NormedAddCommGroup E]
+    {μ : Measure α} [IsFiniteMeasure μ] {f : α → E} (hf : AEStronglyMeasurable f μ) (C : ℝ)
+    (hC : ∀ x, ‖f x‖ ≤ C) : Integrable f μ :=
+  Integrable.of_bound hf C (Eventually.of_forall hC)
+
+/-- Наслідок 4 теореми 39: середнє значення лежить в опуклій замкненій множині. -/
+theorem mean_mem_convex {α E : Type*} [MeasurableSpace α] [NormedAddCommGroup E]
+    [NormedSpace ℝ E] [CompleteSpace E] {μ : Measure α} [IsFiniteMeasure μ] [NeZero μ]
+    {s : Set E} {f : α → E} (hs : Convex ℝ s) (hsc : IsClosed s) (hfs : ∀ᵐ x ∂μ, f x ∈ s)
+    (hfi : Integrable f μ) : (⨍ x, f x ∂μ) ∈ s :=
+  hs.average_mem hsc hfs hfi
+
+/-- Нерівність Єнсена — наслідок 4 для надграфіка опуклої функції. -/
+theorem jensen {α : Type*} [MeasurableSpace α] {μ : Measure α} [IsProbabilityMeasure μ]
+    {s : Set ℝ} {f : α → ℝ} {g : ℝ → ℝ} (hg : ConvexOn ℝ s g) (hgc : ContinuousOn g s)
+    (hsc : IsClosed s) (hfs : ∀ᵐ x ∂μ, f x ∈ s) (hfi : Integrable f μ)
+    (hgi : Integrable (g ∘ f) μ) : g (∫ x, f x ∂μ) ≤ ∫ x, g (f x) ∂μ :=
+  hg.map_integral_le hgc hsc hfs hfi hgi
+
+/-- Н. н. знизу функція борелівська, отже вимірна (с. 555–556). -/
+theorem lsc_measurable {α : Type*} [TopologicalSpace α] [MeasurableSpace α] [OpensMeasurableSpace α]
+    {f : α → ℝ≥0∞} (hf : LowerSemicontinuous f) : Measurable f :=
+  hf.measurable
+
+/-- Теорема 39₃ (Віталі — Каратеодорі): вимірну `f ≥ 0` можна зверху наблизити н. н. знизу
+функцією з інтегралом, як завгодно близьким. -/
+theorem lsc_majorant {α : Type*} [TopologicalSpace α] [MeasurableSpace α] [BorelSpace α]
+    (μ : Measure α) [μ.WeaklyRegular] (f : α → ℝ≥0∞) (hf : Measurable f) {ε : ℝ≥0∞} (hε : ε ≠ 0) :
+    ∃ g : α → ℝ≥0∞, (∀ x, f x ≤ g x) ∧ LowerSemicontinuous g ∧ ∫⁻ x, g x ∂μ ≤ ∫⁻ x, f x ∂μ + ε :=
+  exists_le_lowerSemicontinuous_lintegral_ge μ f hf hε
+
+/-- Теорема 39₄ у зліченному варіанті mathlib: для напрямленої сім'ї `∫⁻ sup = sup ∫⁻`. -/
+theorem directed_sup {α ι : Type*} [MeasurableSpace α] {μ : Measure α} [Countable ι]
+    {f : ι → α → ℝ≥0∞} (hf : ∀ i, AEMeasurable (f i) μ) (hd : Directed (· ≤ ·) f) :
+    ∫⁻ x, ⨆ i, f i x ∂μ = ⨆ i, ∫⁻ x, f i x ∂μ :=
+  lintegral_iSup_directed hf hd
+
+end Part2
 
 end Atlas.An0404
