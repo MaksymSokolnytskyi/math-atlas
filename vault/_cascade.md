@@ -844,6 +844,15 @@ flowchart TB
     al_04_05_def_normal["озн.: Нормальна підгрупа"]:::def
     al_04_05_thm_normal["теорема: Теорема 3"]:::thm
   end
+  subgraph al_04_06["al.04.06 Гомоморфізми"]
+    al_04_06_def_hom["озн.: Гомоморфізм; образ; ядро"]:::def
+    al_04_06_prop_hom["твердж.: Властивості 1)–5)"]:::prop
+    al_04_06_def_sign["озн.: Знак підстановки"]:::def
+    al_04_06_thm_sign["теорема: Приклад 6: — гомоморфізм"]:::thm
+    al_04_06_prop_sign_cycles["твердж.: Задача 1: знак через цикли"]:::prop
+    al_04_06_thm_first_iso["теорема: Теорема 1"]:::thm
+    al_04_06_thm_sym_perm["теорема: Приклади 14, 15, 19: симетрії й підстановки"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2367,6 +2376,22 @@ flowchart TB
   al_04_05_def_normal --> al_04_05_thm_normal
   al_01_05_def_compatible --> al_04_05_thm_normal
   an_01_03_thm_quotient_group --> al_04_05_thm_normal
+  al_04_01_def_group --> al_04_06_def_hom
+  al_04_01_def_subgroup --> al_04_06_def_hom
+  al_04_06_def_hom --> al_04_06_prop_hom
+  al_04_05_def_coset --> al_04_06_prop_hom
+  al_04_05_def_normal --> al_04_06_prop_hom
+  al_02_04_prop_transposition --> al_04_06_def_sign
+  al_04_06_def_sign --> al_04_06_thm_sign
+  al_02_04_prop_transposition --> al_04_06_thm_sign
+  al_04_06_thm_sign --> al_04_06_prop_sign_cycles
+  al_04_06_prop_hom --> al_04_06_thm_first_iso
+  al_04_05_thm_normal --> al_04_06_thm_first_iso
+  al_04_05_thm_orbit_stabilizer --> al_04_06_thm_first_iso
+  al_04_06_thm_first_iso --> al_04_06_thm_sym_perm
+  al_04_04_thm_transpositions --> al_04_06_thm_sym_perm
+  al_04_05_thm_orbit_stabilizer --> al_04_06_thm_sym_perm
+  al_04_02_thm_motions --> al_04_06_thm_sym_perm
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -3196,7 +3221,7 @@ flowchart TB
 |---|---|---|---|
 | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] |
 | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | теорема | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] |
-| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]] |
+| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] |
 | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]] |
 | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] |
 | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] |
@@ -3341,9 +3366,9 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | озн. | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]] |
-| [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] |
+| [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] |
 | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | теорема | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]] |
-| [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]], [[al.04.04 Generating sets#^def-generated\|Формула]], [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] |
+| [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]], [[al.04.04 Generating sets#^def-generated\|Формула]], [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] |
 | [[al.04.01 Definition and examples#^thm-o2\|Опис]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] |
 
 ## [[al.04.02 Groups in geometry and physics\|al.04.02 Групи в геометрії й фізиці]]
@@ -3356,7 +3381,7 @@ flowchart TB
 | [[al.04.02 Groups in geometry and physics#^prop-conj\|Формула]] | твердж. | — | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] |
 | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] | теорема | [[al.04.02 Groups in geometry and physics#^prop-conj\|Формула]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.02 Groups in geometry and physics#^def-affine-group\|Повна афінна група]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]], [[al.04.02 Groups in geometry and physics#^def-galilei\|Група Галілея]], [[al.04.02 Groups in geometry and physics#^def-poincare\|Група Пуанкаре]] |
 | [[al.04.02 Groups in geometry and physics#^def-affine-group\|Повна афінна група]] | озн. | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]] | — |
-| [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | теорема | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]] | [[al.04.02 Groups in geometry and physics#^cor-euclid-affine\|Наслідок]] |
+| [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | теорема | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]] | [[al.04.02 Groups in geometry and physics#^cor-euclid-affine\|Наслідок]], [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
 | [[al.04.02 Groups in geometry and physics#^cor-euclid-affine\|Наслідок]] | наслідок | [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]], [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]] | — |
 | [[al.04.02 Groups in geometry and physics#^def-galilei\|Група Галілея]] | озн. | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]] | — |
 | [[al.04.02 Groups in geometry and physics#^def-poincare\|Група Пуанкаре]] | озн. | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[an.03.01 Affine spaces#^def-pseudo\|Узагальнений евклідів простір]] | [[al.04.02 Groups in geometry and physics#^prop-lorentz-boost\|Бусти Лоренца]] |
@@ -3381,18 +3406,30 @@ flowchart TB
 |---|---|---|---|
 | [[al.04.04 Generating sets#^def-generated\|Формула]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]] |
 | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]] | твердж. | [[al.04.04 Generating sets#^def-generated\|Формула]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | — |
-| [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]] | теорема | [[al.04.04 Generating sets#^def-generated\|Формула]] | — |
+| [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]] | теорема | [[al.04.04 Generating sets#^def-generated\|Формула]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
 | [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | — |
 
 ## [[al.04.05 Partition into cosets\|al.04.05 Розбиття на суміжні класи]]
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] |
+| [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] |
 | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | теорема | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] |
 | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] | наслідок | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] |
 | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] | теорема | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | — |
 | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] |
-| [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | теорема | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | — |
-| [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | озн. | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]] | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] |
-| [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] | теорема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] | — |
+| [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | теорема | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
+| [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | озн. | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]] | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] |
+| [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] | теорема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] |
+
+## [[al.04.06 Homomorphisms\|al.04.06 Гомоморфізми]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] |
+| [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] | твердж. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] |
+| [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] |
+| [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
+| [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | — |
+| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
+| [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |

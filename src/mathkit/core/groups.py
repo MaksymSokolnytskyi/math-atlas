@@ -2,7 +2,8 @@
 (Вінберг гл. 1 §2); групи перетворень, підгрупи, O₂, Dₙ (гл. 4 §1);
 рівність фігур і транзитивність (гл. 4 §2); порядки, цикли, циклічні групи (гл. 4 §3);
 системи твірних, граф Келі, SL₂(ℤ) = ⟨S, T⟩ (гл. 4 §4); суміжні класи, Лагранж, орбіти й
-стабілізатори, нормальні підгрупи й фактогрупи, лема Бернсайда, синдромне декодування (гл. 4 §5).
+стабілізатори, нормальні підгрупи й фактогрупи, лема Бернсайда, синдромне декодування (гл. 4 §5);
+гомоморфізми, ядро, теорема про гомоморфізм, знак, S₄ → S₃, обертання куба ≅ S₄ (гл. 4 §6).
 
 Перестановка {0,…,n−1} — кортеж p, де p[i] — образ i. Добуток — композиція: (p·q)(i) = p(q(i)),
 тобто спершу q, потім p, як і g∘f у §2.
@@ -755,3 +756,130 @@ def syndrome_decode(v: Sequence[int]) -> tuple[int, ...]:
     if pos:
         w[pos - 1] ^= 1
     return tuple(w)
+
+
+# ── гл. 4 §6: гомоморфізми, ядро, образ, теорема про гомоморфізм ───────────
+
+
+def is_homomorphism(f, g: Iterable[Hashable], op_g, op_h) -> bool:
+    """f(ab) = f(a) f(b) для всіх a, b ∈ G."""
+    gs = list(g)
+    return all(f(op_g(a, b)) == op_h(f(a), f(b)) for a in gs for b in gs)
+
+
+def kernel(f, g: Iterable[Hashable], e_h: Hashable) -> list:
+    return [a for a in g if f(a) == e_h]
+
+
+def hom_image(f, g: Iterable[Hashable]) -> frozenset:
+    """Im f = {f(a) : a ∈ G}."""
+    return frozenset(f(a) for a in g)
+
+
+def first_iso_map(f, g: Sequence[Hashable], op_g, e_h: Hashable) -> dict:
+    """Теорема 1: φ: Im f → G/Ker f, h = f(g) ↦ g·Ker f. Повертає словник h ↦ клас (frozenset);
+    ValueError, якщо прообраз h не є одним класом (не може статися для гомоморфізму)."""
+    ker = kernel(f, g, e_h)
+    out: dict = {}
+    for a in g:
+        cls = frozenset(op_g(a, k) for k in ker)
+        h = f(a)
+        if out.setdefault(h, cls) != cls:
+            raise ValueError("прообраз не є суміжним класом ядра")
+    fibres = {h: frozenset(a for a in g if f(a) == h) for h in out}
+    if fibres != out:
+        raise ValueError("прообраз не є суміжним класом ядра")
+    return out
+
+
+def sign_by_cycles(p: Perm) -> int:
+    """Задача 1: sgn σ = (−1)^{m − s}, m — кількість переставлюваних символів, s — циклів."""
+    cyc = [c for c in perm_cycles(p) if len(c) > 1]
+    m = sum(len(c) for c in cyc)
+    return (-1) ** (m - len(cyc))
+
+
+KLEIN_V4: tuple[Perm, ...] = ((0, 1, 2, 3), (1, 0, 3, 2), (2, 3, 0, 1), (3, 2, 1, 0))
+PAIRINGS: tuple[frozenset, ...] = (
+    frozenset({frozenset({0, 1}), frozenset({2, 3})}),
+    frozenset({frozenset({0, 2}), frozenset({1, 3})}),
+    frozenset({frozenset({0, 3}), frozenset({1, 2})}),
+)  # многочлени (18): x₁x₂ + x₃x₄, x₁x₃ + x₂x₄, x₁x₄ + x₂x₃
+
+
+def s4_to_s3(p: Perm) -> Perm:
+    """Приклад 15: дія S₄ на три розбиття {1, 2, 3, 4} на пари (многочлени (18))."""
+    img = []
+    for pr in PAIRINGS:
+        moved = frozenset(frozenset(p[i] for i in pair) for pair in pr)
+        img.append(PAIRINGS.index(moved))
+    return tuple(img)
+
+
+CUBE_DIAGONALS: tuple[tuple[int, int, int], ...] = ((1, 1, 1), (-1, 1, 1), (-1, -1, 1), (1, -1, 1))
+
+
+def diagonal_perm(m: np.ndarray) -> Perm:
+    """Приклад 19: обертання куба → підстановка 4 великих діагоналей (діагональ = ±v)."""
+    out = []
+    for v in CUBE_DIAGONALS:
+        w = tuple(int(t) for t in m @ np.array(v))
+        neg = tuple(-t for t in w)
+        out.append(next(j for j, u in enumerate(CUBE_DIAGONALS) if u in (w, neg)))
+    return tuple(out)
+
+
+def rotation_axis_type(m: np.ndarray) -> str:
+    """Тип обертання куба: тотожне, навколо осі граней (90° чи 180°), вершин (120°), ребер (180°)."""
+    tr = round(float(np.trace(m)))
+    if tr == 3:
+        return "id"
+    if tr == 1:
+        return "face90"
+    if tr == 0:
+        return "vertex120"
+    # tr = −1: обертання на π; вісь — власний вектор з λ = 1
+    w, v = np.linalg.eig(m)
+    axis = np.real(v[:, np.argmin(abs(w - 1))])
+    nz = int(np.sum(abs(axis) > 1e-9))
+    return "face180" if nz == 1 else "edge180"
+
+
+TETRAHEDRON: frozenset = frozenset({(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)})
+
+
+def tetrahedron_group() -> list[np.ndarray]:
+    """Симетрії правильного тетраедра — симетрії куба, що зберігають вписаний тетраедр (24)."""
+    return [
+        m
+        for m in cube_group()
+        if frozenset(tuple(int(t) for t in m @ np.array(v)) for v in TETRAHEDRON) == TETRAHEDRON
+    ]
+
+
+def gl2_order(p: int) -> int:
+    """|GL₂(ℤ_p)| = (p² − 1)(p² − p): перший стовпець ≠ 0, другий — не кратний першому."""
+    return (p * p - 1) * (p * p - p)
+
+
+def sl2_order(p: int) -> int:
+    """|SL₂(ℤ_p)| = |GL₂|/(p − 1): ядро сюр'єкції det: GL₂ → ℤ_p*."""
+    return gl2_order(p) // (p - 1)
+
+
+def act_mat2_on_vector(m, v: tuple[int, int], p: int) -> tuple[int, int]:
+    a, b, c, d = m
+    return ((a * v[0] + b * v[1]) % p, (c * v[0] + d * v[1]) % p)
+
+
+def zn_characters(n: int, k: int) -> np.ndarray:
+    """χ_k(x) = e^{2πikx/n}: гомоморфізм ℤ_n → 𝕋 (усі вони такі)."""
+    return np.exp(2j * np.pi * k * np.arange(n) / n)
+
+
+def orientation(*mats: np.ndarray) -> int:
+    """Приклади 16–17: ε = sgn ∘ det — гомоморфізм GLₙ(ℝ) → {±1}; ε(AB) = ε(A)ε(B)."""
+    out = 1
+    for m in mats:
+        out *= 1 if np.linalg.det(m) > 0 else -1
+    return out

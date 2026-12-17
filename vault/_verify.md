@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 281 з 281 пунктів.**
+**Відкрито 285 з 285 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -76,6 +76,7 @@ tags: [moc, generated]
 | [[al.04.03 Cyclic groups#Перевірка\|§04.03]] | чернетка | 4 / 4 | с. 166, 167, 168, 169, 170, 171, 172, 173 |
 | [[al.04.04 Generating sets#Перевірка\|§04.04]] | чернетка | 4 / 4 | с. 173, 174, 175 |
 | [[al.04.05 Partition into cosets#Перевірка\|§04.05]] | чернетка | 4 / 4 | с. 175, 176, 177, 178, 179, 180, 181, 182, 183 |
+| [[al.04.06 Homomorphisms#Перевірка\|§04.06]] | чернетка | 4 / 4 | с. 183, 184, 185, 186, 187, 188, 189, 190, 191 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -670,3 +671,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.04.05 Partition into cosets#^proof-coset|(13) — еквівалентність]], [[al.04.05 Partition into cosets#^proof-lagrange|Лагранж]], [[al.04.05 Partition into cosets#^proof-cor-lagrange|наслідки]], [[al.04.05 Partition into cosets#^proof-orbit-stabilizer|теорема 2]], [[al.04.05 Partition into cosets#^proof-normal|теорема 3]].
 - ☐ Прогалини: [[al.04.05 Partition into cosets#^gap-left-right|ліві/праві]], [[al.04.05 Partition into cosets#^gap-lagrange-converse|обернене до Лагранжа]], [[al.04.05 Partition into cosets#^gap-cube|симетрії куба й вершини]], [[al.04.05 Partition into cosets#^gap-normal|квантори в теоремі 3]].
 - ☐ Наші доповнення: вправи 1–7, задачі 1–3, застосування.
+
+## §04.06 Гомоморфізми
+
+Сторінки скану: с. 183, 184, 185, 186, 187, 188, 189, 190, 191 · `uv run mathkit review al.04.06 --render`
+
+- ☐ Звірка зі сканом: [[al.04.06 Homomorphisms#^verify-p183-hom|означення, 1)–5), приклади 1–6, задача 1]], [[al.04.06 Homomorphisms#^verify-p186-first-iso|теорема 1, приклади 7–19, задачі 2–5]], [[al.04.06 Homomorphisms#^verify-terms-hom|терміни]].
+- ☐ Доведення: [[al.04.06 Homomorphisms#^proof-hom|властивості 1)–5)]], [[al.04.06 Homomorphisms#^proof-sign|sgn — гомоморфізм]], [[al.04.06 Homomorphisms#^proof-sign-cycles|задача 1]], [[al.04.06 Homomorphisms#^proof-first-iso|теорема 1]], [[al.04.06 Homomorphisms#^proof-sym-perm|трикутник, (18), куб]].
+- ☐ Прогалини: [[al.04.06 Homomorphisms#^gap-sign|три означення знака]], [[al.04.06 Homomorphisms#^gap-cube-kernel|ядро дії на діагоналі]].
+- ☐ Наші доповнення: вправи 1–6, задачі 1–4, застосування.
