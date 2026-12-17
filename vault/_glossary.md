@@ -39,6 +39,7 @@ tags: [moc, generated]
 | [[Convergent sequence\|Збіжна послідовність]] | *Convergent sequence* | Сходящаяся последовательность | Suite convergente | def |
 | [[Connected space\|Зв'язний простір]] | *Connected space* | Связное пространство | Espace connexe | def |
 | [[Countable set\|Зліченна множина]] | *Countable set* | Счетное множество | Ensemble dénombrable | def |
+| [[Quadratic form\|Квадратична форма]] | *Quadratic form* | Квадратичная форма | Forme quadratique | def |
 | [[Quantifiers\|Квантори]] | *Quantifiers* | Кванторы | Quantificateurs | def |
 | [[Compact space\|Компактний простір]] | *Compact space* | Компактное пространство | Espace compact | def |
 | [[Ring\|Кільце]] | *Ring* | Кольцо | Anneau | def |

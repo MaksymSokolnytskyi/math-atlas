@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 316 з 316 пунктів.**
+**Відкрито 320 з 320 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -82,6 +82,7 @@ tags: [moc, generated]
 | [[al.05.01 Subspaces#Перевірка\|§05.01]] | чернетка | 4 / 4 | с. 192, 193, 194, 195, 196, 197 |
 | [[al.05.02 Linear maps#Перевірка\|§05.02]] | чернетка | 3 / 3 | с. 197, 198, 199, 200, 201, 202, 203, 204, 205 |
 | [[al.05.03 The dual space#Перевірка\|§05.03]] | чернетка | 4 / 4 | с. 205, 206, 207, 208, 209 |
+| [[al.05.04 Bilinear and quadratic functions#Перевірка\|§05.04]] | чернетка | 4 / 4 | с. 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -741,3 +742,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.05.03 The dual space#^proof-coefficients|формула (5)]], [[al.05.03 The dual space#^proof-dual-basis|спряжений базис]], [[al.05.03 The dual space#^proof-1|теорема 1]], [[al.05.03 The dual space#^proof-cor-1|наслідок]], [[al.05.03 The dual space#^proof-2|теорема 2]], [[al.05.03 The dual space#^proof-3|теорема 3]], [[al.05.03 The dual space#^proof-4|теорема 4]].
 - ☐ Прогалина: [[al.05.03 The dual space#^gap-natural|«природний» ізоморфізм]].
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 2 (обидва випадки поля), 4 (спряжене відображення і $\operatorname{rk}A=\operatorname{rk}A^\top$), задачі 1–3, застосування.
+
+## §05.04 Білінійні й квадратичні функції
+
+Сторінки скану: с. 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221 · `uv run mathkit review al.05.04 --render`
+
+- ☐ Звірка: [[al.05.04 Bilinear and quadratic functions#^verify-p209-orth|с. 209–216]], [[al.05.04 Bilinear and quadratic functions#^verify-p216-inertia|с. 216–219]], [[al.05.04 Bilinear and quadratic functions#^verify-p219-zp|с. 219–221]], [[al.05.04 Bilinear and quadratic functions#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.05.04 Bilinear and quadratic functions#^proof-matrix|формула (10)]], [[al.05.04 Bilinear and quadratic functions#^proof-kernel|формула (11)]], [[al.05.04 Bilinear and quadratic functions#^proof-quadratic|поляризація]], [[al.05.04 Bilinear and quadratic functions#^proof-prop-1|пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^proof-prop-2|пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^proof-1|теорема 1]], [[al.05.04 Bilinear and quadratic functions#^proof-2|теорема 2]], [[al.05.04 Bilinear and quadratic functions#^proof-3|теорема 3]], [[al.05.04 Bilinear and quadratic functions#^proof-4|теорема 4]], [[al.05.04 Bilinear and quadratic functions#^proof-lemma-1|лема 1]], [[al.05.04 Bilinear and quadratic functions#^proof-5|теорема 5]], [[al.05.04 Bilinear and quadratic functions#^proof-6|теорема 6]].
+- ☐ Прогалини: [[al.05.04 Bilinear and quadratic functions#^gap-jacobi-zeros|зауваження 1 (нульові мінори)]].
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 2–5, задачі 1 і 3, застосування; кількість точок «кола» над $\mathbb F_p$ (задача 3) — поза Вінбергом.

@@ -959,6 +959,23 @@ flowchart TB
     al_05_03_thm_3["теорема: Теорема 3"]:::thm
     al_05_03_thm_4["теорема: Наслідок і теорема 4"]:::thm
   end
+  subgraph al_05_04["al.05.04 Білінійні й квадратичні функції"]
+    al_05_04_def_bilinear["озн.: Означення 1"]:::def
+    al_05_04_prop_matrix["твердж.: Матриця і заміна базису"]:::prop
+    al_05_04_def_kernel["озн.: Означення 2 і формула"]:::def
+    al_05_04_def_quadratic["озн.: Означення 3–4, поляризація"]:::def
+    al_05_04_def_orth["озн.: Означення 5–6"]:::def
+    al_05_04_prop_1["теорема: Пропозиція 1"]:::thm
+    al_05_04_prop_2["теорема: Пропозиція 2"]:::thm
+    al_05_04_thm_1["теорема: Теорема 1"]:::thm
+    al_05_04_thm_2["теорема: Теорема 2"]:::thm
+    al_05_04_def_pd["озн.: Означення 7"]:::def
+    al_05_04_thm_3["теорема: Теорема 3 і закон інерції"]:::thm
+    al_05_04_thm_4["теорема: Теорема 4 і наслідок"]:::thm
+    al_05_04_lemma_1["теорема: Лема 1"]:::thm
+    al_05_04_thm_5["теорема: Теорема 5"]:::thm
+    al_05_04_thm_6["теорема: Теорема 6 і наслідок"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -2777,6 +2794,40 @@ flowchart TB
   al_02_03_thm_nullity --> al_05_03_thm_4
   al_05_03_def_annihilator --> al_05_03_thm_4
   al_05_03_thm_2 --> al_05_03_thm_4
+  al_05_03_def_linear_function --> al_05_04_def_bilinear
+  al_05_04_def_bilinear --> al_05_04_prop_matrix
+  al_05_02_def_matrix --> al_05_04_prop_matrix
+  al_05_04_prop_matrix --> al_05_04_def_kernel
+  al_02_03_thm_nullity --> al_05_04_def_kernel
+  al_02_03_thm_product --> al_05_04_def_kernel
+  al_05_04_prop_matrix --> al_05_04_def_quadratic
+  al_01_05_def_characteristic --> al_05_04_def_quadratic
+  al_02_04_prop_transposition --> al_05_04_def_quadratic
+  al_05_04_def_kernel --> al_05_04_def_orth
+  al_05_04_def_orth --> al_05_04_prop_1
+  al_02_03_thm_nullity --> al_05_04_prop_1
+  al_05_03_thm_2 --> al_05_04_prop_1
+  al_05_04_def_orth --> al_05_04_prop_2
+  al_05_01_def_direct_sum --> al_05_04_prop_2
+  al_05_01_thm_1 --> al_05_04_prop_2
+  al_05_04_def_quadratic --> al_05_04_thm_1
+  al_05_04_prop_2 --> al_05_04_thm_1
+  al_05_04_prop_matrix --> al_05_04_thm_2
+  al_02_04_thm_product --> al_05_04_thm_2
+  al_02_04_prop_triangular --> al_05_04_thm_2
+  al_05_04_def_quadratic --> al_05_04_def_pd
+  al_05_04_def_pd --> al_05_04_thm_3
+  al_05_01_thm_1 --> al_05_04_thm_3
+  al_05_04_thm_2 --> al_05_04_thm_4
+  al_05_04_thm_3 --> al_05_04_thm_4
+  al_03_04_def_sign_changes --> al_05_04_thm_4
+  al_05_04_thm_1 --> al_05_04_lemma_1
+  al_04_05_thm_lagrange --> al_05_04_lemma_1
+  al_05_04_lemma_1 --> al_05_04_thm_5
+  al_05_04_prop_2 --> al_05_04_thm_5
+  al_05_04_prop_matrix --> al_05_04_thm_5
+  al_05_04_prop_2 --> al_05_04_thm_6
+  al_05_04_def_kernel --> al_05_04_thm_6
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -3591,7 +3642,7 @@ flowchart TB
 | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | теорема | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]], [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]], [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] |
 | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]] | теорема | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | — |
 | [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | твердж. | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] |
-| [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]] | озн. | [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]], [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]], [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]] |
+| [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]] | озн. | [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]], [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]], [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] |
 | [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]] | твердж. | [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]] |
 | [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]] | теорема | [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]] | [[al.01.05 Residue rings#^prop-fermat\|Задача 2 Вінберга: мала теорема Ферма]] |
 | [[al.01.05 Residue rings#^prop-fermat\|Задача 2 Вінберга: мала теорема Ферма]] | твердж. | [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]] | — |
@@ -3668,11 +3719,11 @@ flowchart TB
 | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] | теорема | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.01 Systems of linear equations#^def-echelon\|Означення 2]] | [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]], [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] |
 | [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] |
 | [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] |
-| [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] |
+| [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.01 Systems of linear equations#^thm-structure\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]], [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]], [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]] |
 | [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]] | теорема | [[al.02.01 Systems of linear equations#^prop-equivalent\|Елементарні перетворення дають еквівалентну систему]], [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] |
 | [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.01 Systems of linear equations#^thm-three-cases\|Три випадки]] | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] |
 | [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | теорема | [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]], [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]] | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]], [[al.05.02 Linear maps#^thm-1\|Теорема 1]] |
-| [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]] |
+| [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | теорема | [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]], [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] |
 | [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | озн. | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] |
 | [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]] | теорема | [[al.02.03 Rank of a matrix#^thm-determinate\|Теорема 2]], [[al.02.03 Rank of a matrix#^thm-kronecker-capelli\|Теорема 1]] | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] |
 | [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] | теорема | [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]], [[al.02.03 Rank of a matrix#^thm-square-system\|Теорема 6]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | [[al.02.03 Rank of a matrix#^rem-one-sided\|Зауваження 2]], [[al.02.05 Some applications of determinants#^thm-adjugate\|Теорема 2]], [[al.05.02 Linear maps#^prop-inverse\|Обернене відображення]] |
@@ -3684,18 +3735,18 @@ flowchart TB
 |---|---|---|---|
 | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] |
 | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | теорема | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] |
-| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] |
+| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] |
 | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]] |
 | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] |
 | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] |
-| [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] |
+| [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] |
 | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] | теорема | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] | [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] |
 | [[al.02.04 Determinants#^lem-sign\|Лема 1]] | теорема | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] |
 | [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | теорема | [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
 | [[al.02.04 Determinants#^thm-block\|Теорема 4]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] |
 | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] | теорема | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
 | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | теорема | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | [[al.02.05 Some applications of determinants#^thm-adjugate\|Теорема 2]] |
-| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | — |
+| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] |
 
 ## [[al.02.05 Some applications of determinants\|al.02.05 Деякі застосування визначників]]
 
@@ -3749,7 +3800,7 @@ flowchart TB
 |---|---|---|---|
 | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]] | теорема | [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | [[al.03.04 Roots of polynomials with real coefficients#^cor-real-factorization\|Наслідок]] |
 | [[al.03.04 Roots of polynomials with real coefficients#^cor-real-factorization\|Наслідок]] | теорема | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | — |
-| [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] | озн. | [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
+| [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] | озн. | [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]], [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]] |
 | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]] | теорема | [[al.03.04 Roots of polynomials with real coefficients#^lem-parity\|Лема 1]], [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-derivative-changes\|Лема 3]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] | — |
 | [[al.03.04 Roots of polynomials with real coefficients#^lem-parity\|Лема 1]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
 | [[al.03.04 Roots of polynomials with real coefficients#^lem-rolle\|Лема 2]] | теорема | [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-descartes\|Теорема 2]], [[al.03.04 Roots of polynomials with real coefficients#^lem-reflect\|Лема 4]] |
@@ -3877,7 +3928,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] |
-| [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | теорема | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] |
+| [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | теорема | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] |
 | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] | наслідок | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] |
 | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] | теорема | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | — |
 | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] |
@@ -3903,12 +3954,12 @@ flowchart TB
 |---|---|---|---|
 | [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] |
 | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] |
-| [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | теорема | [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] |
+| [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | теорема | [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] |
 | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | теорема | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | — |
 | [[al.05.01 Subspaces#^def-independent\|Означення 3]] | озн. | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] |
 | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] |
 | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]] | теорема | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | — |
-| [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | озн. | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]] |
+| [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | озн. | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] |
 | [[al.05.01 Subspaces#^def-grading\|Градуювання]] | озн. | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | — |
 
 ## [[al.05.02 Linear maps\|al.05.02 Лінійні відображення]]
@@ -3917,7 +3968,7 @@ flowchart TB
 |---|---|---|---|
 | [[al.05.02 Linear maps#^def-linear\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.05.03 The dual space#^def-linear-function\|Означення 1]] |
 | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]] | теорема | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.05.03 The dual space#^prop-coefficients\|Формула]], [[al.05.03 The dual space#^thm-1\|Теорема 1]] |
-| [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | озн. | [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]] |
+| [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | озн. | [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] |
 | [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] | озн. | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.05.02 Linear maps#^prop-inverse\|Обернене відображення]] |
 | [[al.05.02 Linear maps#^thm-1\|Теорема 1]] | теорема | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | — |
 | [[al.05.02 Linear maps#^thm-2\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] | — |
@@ -3929,13 +3980,33 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.05.03 The dual space#^def-linear-function\|Означення 1]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.05.03 The dual space#^prop-coefficients\|Формула]] |
+| [[al.05.03 The dual space#^def-linear-function\|Означення 1]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.05.03 The dual space#^prop-coefficients\|Формула]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] |
 | [[al.05.03 The dual space#^prop-coefficients\|Формула]] | теорема | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.05.03 The dual space#^def-linear-function\|Означення 1]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] |
 | [[al.05.03 The dual space#^def-dual\|Означення 2]] | озн. | [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.03 The dual space#^def-annihilator\|Означення 3]] |
 | [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | озн. | [[al.05.03 The dual space#^prop-coefficients\|Формула]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.05.03 The dual space#^cor-1\|Наслідок]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] |
 | [[al.05.03 The dual space#^thm-1\|Теорема 1]] | теорема | [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]] | [[al.05.03 The dual space#^cor-1\|Наслідок]], [[al.05.03 The dual space#^def-annihilator\|Означення 3]], [[al.05.03 The dual space#^thm-3\|Теорема 3]] |
 | [[al.05.03 The dual space#^cor-1\|Наслідок]] | теорема | [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | — |
 | [[al.05.03 The dual space#^def-annihilator\|Означення 3]] | озн. | [[al.05.03 The dual space#^def-dual\|Означення 2]], [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] |
-| [[al.05.03 The dual space#^thm-2\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.03 The dual space#^prop-coefficients\|Формула]] | [[al.05.03 The dual space#^thm-3\|Теорема 3]], [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] |
+| [[al.05.03 The dual space#^thm-2\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.03 The dual space#^prop-coefficients\|Формула]] | [[al.05.03 The dual space#^thm-3\|Теорема 3]], [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]], [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]] |
 | [[al.05.03 The dual space#^thm-3\|Теорема 3]] | теорема | [[al.05.03 The dual space#^thm-2\|Теорема 2]], [[al.05.03 The dual space#^thm-1\|Теорема 1]] | [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] |
 | [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] | теорема | [[al.05.03 The dual space#^thm-3\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.05.03 The dual space#^def-annihilator\|Означення 3]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] | — |
+
+## [[al.05.04 Bilinear and quadratic functions\|al.05.04 Білінійні й квадратичні функції]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | озн. | [[al.05.03 The dual space#^def-linear-function\|Означення 1]] | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] |
+| [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | твердж. | [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] |
+| [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] |
+| [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]] |
+| [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] |
+| [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] | — |
+| [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]] |
+| [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] | — |
+| [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] |
+| [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] | теорема | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | — |
+| [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | — |

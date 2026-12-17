@@ -67,3 +67,4 @@ import MathAtlas.Algebra.Ch04.Homomorphisms
 import MathAtlas.Algebra.Ch05.Subspaces
 import MathAtlas.Algebra.Ch05.LinearMaps
 import MathAtlas.Algebra.Ch05.Dual
+import MathAtlas.Algebra.Ch05.Bilinear

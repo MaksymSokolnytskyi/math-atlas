@@ -3765,6 +3765,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.05.04-conics": {
+    "file": "al.05.04-conics.svg",
+    "node": "al.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "40deedb9a20cd4ac",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.04-gram-schmidt-3d": {
+    "file": "al.05.04-gram-schmidt-3d.webp",
+    "node": "al.05.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e1ac8011c81c02d0",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.04-inertia-3d": {
+    "file": "al.05.04-inertia-3d.webp",
+    "node": "al.05.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9d229a559502ec61",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.04-jacobi": {
+    "file": "al.05.04-jacobi.svg",
+    "node": "al.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "727f5294db650ada",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.04-minkowski-orth": {
+    "file": "al.05.04-minkowski-orth.svg",
+    "node": "al.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1052ebeac5dabcc7",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.04-symplectic": {
+    "file": "al.05.04-symplectic.svg",
+    "node": "al.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "971ea11cb8e29e19",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.04-task-sylvester": {
+    "file": "al.05.04-task-sylvester.svg",
+    "node": "al.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "20ad0b7fe3d8a44b",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.04-task-trace-form": {
+    "file": "al.05.04-task-trace-form.svg",
+    "node": "al.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5e42d078ba83181b",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.05.04-task-zp-circles": {
+    "file": "al.05.04-task-zp-circles.svg",
+    "node": "al.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8fde24325c6b716e",
+    "source": "src/mathkit/figures/algebra/al_05_bilinear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
