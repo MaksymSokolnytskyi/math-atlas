@@ -252,7 +252,8 @@ def test_thm85_fine_partitions(seed):
     sums = B.fine_partition_sums(m, 0.0, 1.0, [1e-1, 1e-2, 1e-4], rng, trials=3)
     # в клітинці зі стрибком втрачається O(η·|M'|) — збіжність лінійна за η
     assert sums[-1] > v - 6 * 3 * 2e-4
-    assert all(s <= v + 1e-9 for s in sums)
+    # v — варіація на сітці 6001 точок, сама недооцінює V на O(h²): допуск 1e-6
+    assert all(s <= v + 1e-6 for s in sums)
 
 
 def test_thm85_needs_left_continuity():
