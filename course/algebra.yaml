@@ -87,7 +87,7 @@ chapters:
     uk: Лінійні оператори
     en: Linear operators
     sections:
-      - {n: 1, slug: operator-matrix, uk: "Матриця лінійного оператора", en: "The matrix of a linear operator", src: ["vinberg:6.1"], status: todo}
+      - {n: 1, slug: operator-matrix, uk: "Матриця лінійного оператора", en: "The matrix of a linear operator", src: ["vinberg:6.1"], status: drafted}
       - {n: 2, slug: eigenvectors, uk: "Власні вектори", en: "Eigenvectors", src: ["vinberg:6.2"], status: todo}
       - {n: 3, slug: operators-euclidean, uk: "Лінійні оператори й білінійні функції в евклідовому просторі", en: "Linear operators and bilinear functions in Euclidean space", src: ["vinberg:6.3"], status: todo}
       - {n: 4, slug: jordan-form, uk: "Жорданова форма", en: "Jordan normal form", src: ["vinberg:6.4"], status: todo}

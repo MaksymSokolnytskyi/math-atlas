@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 338 з 338 пунктів.**
+**Відкрито 341 з 341 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -86,6 +86,7 @@ tags: [moc, generated]
 | [[al.05.04 Bilinear and quadratic functions#Перевірка\|§05.04]] | чернетка | 4 / 4 | с. 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221 |
 | [[al.05.05 Euclidean space#Перевірка\|§05.05]] | чернетка | 4 / 4 | с. 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 |
 | [[al.05.06 Hermitian spaces#Перевірка\|§05.06]] | чернетка | 3 / 3 | с. 230, 231, 232, 233 |
+| [[al.06.01 The matrix of a linear operator#Перевірка\|§06.01]] | чернетка | 3 / 3 | с. 234, 235, 236, 237, 238, 239, 240 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -787,3 +788,11 @@ tags: [moc, generated]
 - ☐ Звірка: [[al.05.06 Hermitian spaces#^verify-p230-hermitian|с. 230–233]], [[al.05.06 Hermitian spaces#^verify-terms|термінологія]].
 - ☐ Доведення: [[al.05.06 Hermitian spaces#^proof-matrix|(33)–(34)]], [[al.05.06 Hermitian spaces#^proof-polarization|поляризація]], [[al.05.06 Hermitian spaces#^proof-normal-form|нормальний вигляд]], [[al.05.06 Hermitian spaces#^proof-jacobi|$\det A^*$]], [[al.05.06 Hermitian spaces#^proof-projection|проєкція]].
 - ☐ Наші доповнення: таблиця контрприкладів, реалізація $\mathbb C^n\cong\mathbb R^{2n}$, вправи 1–3, задачі 2–4, застосування.
+
+## §06.01 Матриця лінійного оператора
+
+Сторінки скану: с. 234, 235, 236, 237, 238, 239, 240 · `uv run mathkit review al.06.01 --render`
+
+- ☐ Звірка: [[al.06.01 The matrix of a linear operator#^verify-p234-operators|с. 234–240]], [[al.06.01 The matrix of a linear operator#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.06.01 The matrix of a linear operator#^proof-matrix-determines|(3)]], [[al.06.01 The matrix of a linear operator#^proof-5|(5)]], [[al.06.01 The matrix of a linear operator#^proof-blocks|(6)–(8)]], [[al.06.01 The matrix of a linear operator#^proof-algebra|алгебра L(V)]].
+- ☐ Наші доповнення: таблиця контрприкладів, вправи 1–3, задачі 2–4, застосування.

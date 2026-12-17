@@ -1038,6 +1038,15 @@ flowchart TB
     al_05_06_def_unitary["озн.: Ортонормований базис, унітарні матриці"]:::def
     al_05_06_thm_projection["теорема: Проєкція"]:::thm
   end
+  subgraph al_06_01["al.06.01 Матриця лінійного оператора"]
+    al_06_01_def_operator["озн.: Означення 1"]:::def
+    al_06_01_def_matrix["озн.: Означення 2"]:::def
+    al_06_01_thm_matrix_determines["теорема: Оператор визначається матрицею; координати образу"]:::thm
+    al_06_01_thm_5["теорема: Формула"]:::thm
+    al_06_01_def_invariant["озн.: Означення 3"]:::def
+    al_06_01_thm_blocks["теорема: Блочний вигляд –"]:::thm
+    al_06_01_thm_algebra["теорема: Алгебра, група, ранг і визначник оператора"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -3021,6 +3030,25 @@ flowchart TB
   al_05_05_thm_projection --> al_05_06_thm_projection
   al_05_05_thm_2 --> al_05_06_thm_projection
   al_05_05_thm_3 --> al_05_06_thm_projection
+  al_05_02_def_linear --> al_06_01_def_operator
+  al_06_01_def_operator --> al_06_01_def_matrix
+  al_05_02_def_matrix --> al_06_01_def_matrix
+  al_02_02_thm_change_coordinates --> al_06_01_def_matrix
+  al_05_02_prop_basis --> al_06_01_thm_matrix_determines
+  al_02_02_lem_3 --> al_06_01_thm_matrix_determines
+  al_06_01_def_matrix --> al_06_01_thm_5
+  al_02_02_thm_change_coordinates --> al_06_01_thm_5
+  al_06_01_def_operator --> al_06_01_def_invariant
+  al_05_01_def_compatible --> al_06_01_def_invariant
+  al_06_01_def_invariant --> al_06_01_thm_blocks
+  al_02_02_thm_extend --> al_06_01_thm_blocks
+  al_05_01_def_direct_sum --> al_06_01_thm_blocks
+  al_05_02_prop_operations --> al_06_01_thm_algebra
+  al_05_02_thm_product --> al_06_01_thm_algebra
+  al_05_02_thm_1 --> al_06_01_thm_algebra
+  al_05_02_thm_2 --> al_06_01_thm_algebra
+  al_02_04_thm_product --> al_06_01_thm_algebra
+  al_06_01_thm_5 --> al_06_01_thm_algebra
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -3932,16 +3960,16 @@ flowchart TB
 | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.01 Subspaces#^def-independent\|Означення 3]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] |
-| [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] |
+| [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.06.01 The matrix of a linear operator#^thm-matrix-determines\|Оператор визначається матрицею; координати образу]] |
 | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | теорема | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]] |
 | [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | озн. | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | — |
 | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] |
 | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.03 Rank of a matrix#^prop-columns\|Пропозиція 2 і наслідок]] |
-| [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] |
+| [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.05.03 The dual space#^thm-2\|Теорема 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.02.03 Rank of a matrix#^prop-echelon-columns\|Пропозиція 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-classification\|Теорема 5]] | теорема | [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]] | [[al.05.05 Euclidean space#^thm-6\|Означення 6 і теорема 6]] |
-| [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] |
+| [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.01.08 The matrix algebra#^thm-associativity\|Асоціативність]] | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] |
 
 ## [[al.02.03 Rank of a matrix\|al.02.03 Ранг матриці]]
 
@@ -3978,7 +4006,7 @@ flowchart TB
 | [[al.02.04 Determinants#^thm-block\|Теорема 4]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] |
 | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] | теорема | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
 | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | теорема | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | [[al.02.05 Some applications of determinants#^thm-adjugate\|Теорема 2]] |
-| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]] |
+| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
 
 ## [[al.02.05 Some applications of determinants\|al.02.05 Деякі застосування визначників]]
 
@@ -4184,28 +4212,28 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] |
+| [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] |
 | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] |
 | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | теорема | [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] |
 | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | теорема | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | — |
 | [[al.05.01 Subspaces#^def-independent\|Означення 3]] | озн. | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] |
 | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] |
 | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]] | теорема | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | — |
-| [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | озн. | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] |
+| [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | озн. | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] |
 | [[al.05.01 Subspaces#^def-grading\|Градуювання]] | озн. | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | — |
 
 ## [[al.05.02 Linear maps\|al.05.02 Лінійні відображення]]
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.05.02 Linear maps#^def-linear\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.05.03 The dual space#^def-linear-function\|Означення 1]] |
-| [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]] | теорема | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.05.03 The dual space#^prop-coefficients\|Формула]], [[al.05.03 The dual space#^thm-1\|Теорема 1]] |
-| [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | озн. | [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] |
+| [[al.05.02 Linear maps#^def-linear\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.05.03 The dual space#^def-linear-function\|Означення 1]], [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]] |
+| [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]] | теорема | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.05.03 The dual space#^prop-coefficients\|Формула]], [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.06.01 The matrix of a linear operator#^thm-matrix-determines\|Оператор визначається матрицею; координати образу]] |
+| [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | озн. | [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]] |
 | [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] | озн. | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.05.02 Linear maps#^prop-inverse\|Обернене відображення]] |
-| [[al.05.02 Linear maps#^thm-1\|Теорема 1]] | теорема | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | — |
-| [[al.05.02 Linear maps#^thm-2\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] | — |
-| [[al.05.02 Linear maps#^prop-operations\|Операції]] | теорема | [[al.05.02 Linear maps#^def-linear\|Означення 1]] | [[al.05.03 The dual space#^def-dual\|Означення 2]] |
-| [[al.05.02 Linear maps#^thm-product\|Матриця добутку]] | теорема | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.02 Linear maps#^prop-inverse\|Обернене відображення]] |
+| [[al.05.02 Linear maps#^thm-1\|Теорема 1]] | теорема | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]], [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
+| [[al.05.02 Linear maps#^thm-2\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] | [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
+| [[al.05.02 Linear maps#^prop-operations\|Операції]] | теорема | [[al.05.02 Linear maps#^def-linear\|Означення 1]] | [[al.05.03 The dual space#^def-dual\|Означення 2]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
+| [[al.05.02 Linear maps#^thm-product\|Матриця добутку]] | теорема | [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.02 Linear maps#^prop-inverse\|Обернене відображення]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
 | [[al.05.02 Linear maps#^prop-inverse\|Обернене відображення]] | теорема | [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.02.03 Rank of a matrix#^thm-invertible\|Теорема 7]] | — |
 
 ## [[al.05.03 The dual space\|al.05.03 Спряжений простір]]
@@ -4274,3 +4302,15 @@ flowchart TB
 | [[al.05.06 Hermitian spaces#^thm-cb\|Коші — Буняковський і трикутник]] | теорема | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]] | — |
 | [[al.05.06 Hermitian spaces#^def-unitary\|Ортонормований базис, унітарні матриці]] | озн. | [[al.05.06 Hermitian spaces#^prop-matrix\|Матриця і заміна базису]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | — |
 | [[al.05.06 Hermitian spaces#^thm-projection\|Проєкція]] | теорема | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.05 Euclidean space#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] | — |
+
+## [[al.06.01 The matrix of a linear operator\|al.06.01 Матриця лінійного оператора]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]] | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] |
+| [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] |
+| [[al.06.01 The matrix of a linear operator#^thm-matrix-determines\|Оператор визначається матрицею; координати образу]] | теорема | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | — |
+| [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | теорема | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
+| [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] |
+| [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | теорема | [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | — |
+| [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | теорема | [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | — |

@@ -46,6 +46,7 @@ tags: [moc, generated]
 | [[Compact space\|Компактний простір]] | *Compact space* | Компактное пространство | Espace compact | def |
 | [[Ring\|Кільце]] | *Ring* | Кольцо | Anneau | def |
 | [[Left and right inverses\|Ліве й праве обернене]] | *Left and right inverses* | Левое и правое обратное | Inverse à gauche et à droite | thm |
+| [[Linear operator\|Лінійний оператор]] | *Linear operator* | Линейный оператор | Opérateur linéaire (endomorphisme) | def |
 | [[Metric space\|Метричний простір]] | *Metric space* | Метрическое пространство | Espace métrique | def |
 | [[Power set\|Множина всіх частин]] | *Power set* | Множество всех частей | Ensemble des parties | def |
 | [[Lagrange multipliers\|Множники Лагранжа]] | *Lagrange multipliers* | Множители Лагранжа | Multiplicateurs de Lagrange | thm |
