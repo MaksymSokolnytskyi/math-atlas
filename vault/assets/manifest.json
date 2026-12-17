@@ -10849,5 +10849,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.06-cancellation": {
+    "file": "an.04.06-cancellation.svg",
+    "node": "an.04.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "681096b400be3713",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-collapse-anim": {
+    "file": "an.04.06-collapse-anim.webp",
+    "node": "an.04.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "caa43751f9b7ecb9",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-density-image": {
+    "file": "an.04.06-density-image.svg",
+    "node": "an.04.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2a4edac3d53dcfc8",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-proper-maps": {
+    "file": "an.04.06-proper-maps.svg",
+    "node": "an.04.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bb72e4900a2b8b19",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-task-box-muller": {
+    "file": "an.04.06-task-box-muller.svg",
+    "node": "an.04.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b8cf845e3b915c97",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-task-chi2": {
+    "file": "an.04.06-task-chi2.svg",
+    "node": "an.04.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e13fbc304174c5ac",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-task-groupby": {
+    "file": "an.04.06-task-groupby.svg",
+    "node": "an.04.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7c3b31bb36860e61",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-task-transport": {
+    "file": "an.04.06-task-transport.webp",
+    "node": "an.04.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "0790ec425b5c5e50",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-translate-dilate": {
+    "file": "an.04.06-translate-dilate.svg",
+    "node": "an.04.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c00900ddec0476a4",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.06-transport-atoms": {
+    "file": "an.04.06-transport-atoms.svg",
+    "node": "an.04.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "587e833a5aa89a00",
+    "source": "src/mathkit/figures/analysis/an_04_image_measure.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

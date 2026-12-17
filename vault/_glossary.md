@@ -21,6 +21,7 @@ tags: [moc, generated]
 | [[Banach space\|Банахів простір]] | *Banach space* | Банахово пространство | Espace de Banach | def |
 | [[Unconditional convergence\|Безумовна збіжність]] | *Unconditional convergence* | Безусловная сходимость | Convergence commutative | def |
 | [[Vector space\|Векторний простір]] | *Vector space* | Векторное (линейное) пространство | Espace vectoriel | def |
+| [[Proper map\|Власне відображення]] | *Proper map* | Собственное отображение | Application propre | def |
 | [[Eigenvector\|Власний вектор]] | *Eigenvector* | Собственный вектор | Vecteur propre | def |
 | [[Open and closed sets\|Відкриті й замкнені множини]] | *Open and closed sets* | Открытые и замкнутые множества | Ouverts et fermés | def |
 | [[Equivalence relation\|Відношення еквівалентності]] | *Equivalence relation* | Отношение эквивалентности | Relation d'équivalence | def |
@@ -57,6 +58,7 @@ tags: [moc, generated]
 | [[Infinite product\|Нескінченний добуток]] | *Infinite product* | Бесконечное произведение | Produit infini | def |
 | [[Norm\|Норма]] | *Norm* | Норма | Norme | def |
 | [[Bounded linear operator\|Обмежений лінійний оператор]] | *Bounded linear operator* | Линейное непрерывное отображение | Application linéaire continue | def |
+| [[Pushforward measure\|Образ міри]] | *Pushforward measure* | Образ меры | Mesure image | def |
 | [[Image and preimage\|Образ і прообраз]] | *Image and preimage* | Образ и прообраз | Image et image réciproque | def |
 | [[Complete metric space\|Повний метричний простір]] | *Complete metric space* | Полное метрическое пространство | Espace métrique complet | def |
 | [[Field\|Поле]] | *Field* | Поле | Corps | def |

@@ -3,7 +3,7 @@ type: def
 uk: "Міра Радона"
 ru: "Мера Радона"
 fr: "Mesure de Radon"
-nodes: [an.04.02, an.04.04, an.04.05]
+nodes: [an.04.02, an.04.04, an.04.05, an.04.06]
 aliases: [Міра Радона, міра Радона, міра Дірака, атомарна міра]
 ---
 
@@ -26,7 +26,8 @@ aliases: [Міра Радона, міра Радона, міра Дірака, �
 - Шварц, [[an.04.02 Radon measures on a locally compact space#^def-radon|§04.02]] (с. 439–489): означення, приклади, норми, векторні міри.
 - Шварц, [[an.04.01 Riemann integral on the line#^def-integrable|§04.01]]: інтеграл Рімана — перший приклад, $dx$.
 - Шварц, [[an.04.04 Lebesgue convergence theorem. The space L1#^def-borel-ext|§04.04, частина 5]]: борелівське продовження, [[Hahn decomposition|розклад Гана]].
+- Шварц, [[an.04.06 Image (push-forward) of a measure#^def-image|§04.06]]: [[Pushforward measure|образ міри]] $H\mu(\varphi)=\mu(\varphi\circ H)$, $H\delta_{(a)}=\delta_{(H(a))}$.
 
 ## Пов'язане
 
-- [[Banach space]] · [[Bounded linear operator]] · [[Hahn decomposition]] · [[Radon-Nikodym theorem]]
+- [[Pushforward measure]] · [[Banach space]] · [[Bounded linear operator]] · [[Hahn decomposition]] · [[Radon-Nikodym theorem]]
