@@ -5445,6 +5445,76 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.08.02-diagrams": {
+    "file": "al.08.02-diagrams.svg",
+    "node": "al.08.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "36e492d770ff0ec1",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.02-lowering": {
+    "file": "al.08.02-lowering.webp",
+    "node": "al.08.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "34c3f395eaf74f4c",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.02-signature": {
+    "file": "al.08.02-signature.webp",
+    "node": "al.08.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "aa2bc89458460d05",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.02-variance": {
+    "file": "al.08.02-variance.webp",
+    "node": "al.08.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1c1d2c77190a5782",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.02-words": {
+    "file": "al.08.02-words.svg",
+    "node": "al.08.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e105697439140734",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

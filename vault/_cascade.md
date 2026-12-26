@@ -1388,6 +1388,19 @@ flowchart TB
     al_08_01_thm_trace_det["теорема: Слід, визначник, власні значення"]:::thm
     al_08_01_thm_problem_5["теорема: Задача 5 Вінберга"]:::thm
   end
+  subgraph al_08_02["al.08.02 Тензорна алгебра векторного простору"]
+    al_08_02_def_tensor["озн.: Тензор типу"]:::def
+    al_08_02_def_multiplication["озн.: Множення тензорів"]:::def
+    al_08_02_def_contraction["озн.: Згортка"]:::def
+    al_08_02_thm_contractions["теорема: Приклади 2–5"]:::thm
+    al_08_02_prop_coordinates["твердж.: Операції в координатах"]:::prop
+    al_08_02_thm_transformation["теорема: Закон перетворення"]:::thm
+    al_08_02_def_metric["озн.: Метричний тензор, спуск і підйом індексу"]:::def
+    al_08_02_def_external_sum["озн.: Зовнішня пряма сума"]:::def
+    al_08_02_def_tensor_algebra["озн.: Тензорна алгебра"]:::def
+    al_08_02_thm_34["теорема: Множення полілінійних функцій"]:::thm
+    al_08_02_thm_universal["теорема: Універсальність тензорної алгебри"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4064,6 +4077,29 @@ flowchart TB
   al_06_04_thm_3 --> al_08_01_thm_trace_det
   al_08_01_def_operators --> al_08_01_thm_problem_5
   al_08_01_def_1 --> al_08_01_thm_problem_5
+  al_08_01_def_1 --> al_08_02_def_tensor
+  al_08_01_thm_canonical --> al_08_02_def_tensor
+  al_05_03_def_dual --> al_08_02_def_tensor
+  al_08_02_def_tensor --> al_08_02_def_multiplication
+  al_08_01_prop_2 --> al_08_02_def_multiplication
+  al_08_01_prop_2 --> al_08_02_def_contraction
+  al_08_02_def_contraction --> al_08_02_thm_contractions
+  al_08_01_thm_hom --> al_08_02_thm_contractions
+  al_08_02_def_multiplication --> al_08_02_prop_coordinates
+  al_08_02_def_contraction --> al_08_02_prop_coordinates
+  al_08_02_def_tensor --> al_08_02_thm_transformation
+  al_05_03_def_dual_basis --> al_08_02_thm_transformation
+  al_08_02_def_contraction --> al_08_02_def_metric
+  al_05_05_def_euclidean --> al_08_02_def_metric
+  al_05_01_def_direct_sum --> al_08_02_def_external_sum
+  al_05_01_def_grading --> al_08_02_def_tensor_algebra
+  al_08_02_def_external_sum --> al_08_02_def_tensor_algebra
+  al_08_02_def_multiplication --> al_08_02_def_tensor_algebra
+  al_01_07_def_algebra --> al_08_02_def_tensor_algebra
+  al_08_02_def_tensor_algebra --> al_08_02_thm_34
+  al_08_01_thm_canonical --> al_08_02_thm_34
+  al_08_02_def_tensor_algebra --> al_08_02_thm_universal
+  al_08_01_prop_2 --> al_08_02_thm_universal
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -5113,7 +5149,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.05.01 Subspaces#^def-grading\|Градуювання]] |
+| [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]], [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]], [[al.01.08 The matrix algebra#^thm-matrix-algebra\|Алгебра]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] |
 | [[al.01.07 Algebras#^prop-power-set-algebra\|Задача 1 Вінберга: — алгебра над]] | твердж. | [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | — |
 | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | теорема | [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]], [[al.01.07 Algebras#^prop-gf4\|Задача 2 Вінберга: поле з 4 елементів]], [[al.01.08 The matrix algebra#^prop-matrix-units\|Задачі 1–2 Вінберга: матричні одиниці і центр]], [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] |
 | [[al.01.07 Algebras#^def-quaternions\|Приклад 6: алгебра кватерніонів]] | озн. | [[al.01.07 Algebras#^thm-structure-constants\|Таблиця множення базису]] | [[al.01.08 The matrix algebra#^prop-matrix-models\|Задачі 3–4 Вінберга: і як алгебри матриць]] |
@@ -5410,8 +5446,8 @@ flowchart TB
 | [[al.05.01 Subspaces#^def-independent\|Означення 3]] | озн. | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] |
 | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] |
 | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]] | теорема | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | — |
-| [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | озн. | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] |
-| [[al.05.01 Subspaces#^def-grading\|Градуювання]] | озн. | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | — |
+| [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | озн. | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] |
+| [[al.05.01 Subspaces#^def-grading\|Градуювання]] | озн. | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] |
 
 ## [[al.05.02 Linear maps\|al.05.02 Лінійні відображення]]
 
@@ -5433,8 +5469,8 @@ flowchart TB
 |---|---|---|---|
 | [[al.05.03 The dual space#^def-linear-function\|Означення 1]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.05.03 The dual space#^prop-coefficients\|Формула]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] |
 | [[al.05.03 The dual space#^prop-coefficients\|Формула]] | теорема | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.05.03 The dual space#^def-linear-function\|Означення 1]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.01.06 Vector spaces#^thm-coordinates-iso\|Пропозиція 1]] | [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] |
-| [[al.05.03 The dual space#^def-dual\|Означення 2]] | озн. | [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.03 The dual space#^def-annihilator\|Означення 3]], [[al.08.01 Tensor product of vector spaces#^thm-problem-1\|Задача 1 Вінберга]] |
-| [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | озн. | [[al.05.03 The dual space#^prop-coefficients\|Формула]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.05.03 The dual space#^cor-1\|Наслідок]], [[al.05.03 The dual space#^thm-2\|Теорема 2]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] |
+| [[al.05.03 The dual space#^def-dual\|Означення 2]] | озн. | [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.03 The dual space#^def-annihilator\|Означення 3]], [[al.08.01 Tensor product of vector spaces#^thm-problem-1\|Задача 1 Вінберга]], [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]] |
+| [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | озн. | [[al.05.03 The dual space#^prop-coefficients\|Формула]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.05.03 The dual space#^cor-1\|Наслідок]], [[al.05.03 The dual space#^thm-2\|Теорема 2]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]], [[al.08.02 The tensor algebra of a vector space#^thm-transformation\|Закон перетворення]] |
 | [[al.05.03 The dual space#^thm-1\|Теорема 1]] | теорема | [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.01.06 Vector spaces#^def-isomorphism-vs\|Означення 3: ізоморфізм просторів]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]] | [[al.05.03 The dual space#^cor-1\|Наслідок]], [[al.05.03 The dual space#^def-annihilator\|Означення 3]], [[al.05.03 The dual space#^thm-3\|Теорема 3]] |
 | [[al.05.03 The dual space#^cor-1\|Наслідок]] | теорема | [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | — |
 | [[al.05.03 The dual space#^def-annihilator\|Означення 3]] | озн. | [[al.05.03 The dual space#^def-dual\|Означення 2]], [[al.05.03 The dual space#^thm-1\|Теорема 1]], [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.03 The dual space#^thm-4\|Наслідок і теорема 4]] |
@@ -5466,7 +5502,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.06 Hermitian spaces#^def-hermitian-space\|Ермітів простір]], [[al.07.04 Euclidean affine spaces#^def-1\|Означення 1]] |
+| [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.06 Hermitian spaces#^def-hermitian-space\|Ермітів простір]], [[al.07.04 Euclidean affine spaces#^def-1\|Означення 1]], [[al.08.02 The tensor algebra of a vector space#^def-metric\|Метричний тензор, спуск і підйом індексу]] |
 | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | [[al.05.05 Euclidean space#^def-angle\|Кут]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.06 Hermitian spaces#^thm-cb\|Коші — Буняковський і трикутник]] |
 | [[al.05.05 Euclidean space#^def-angle\|Кут]] | озн. | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]] | — |
 | [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]] | теорема | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] | [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.05.05 Euclidean space#^thm-3\|Теорема 3]] |
@@ -5710,14 +5746,30 @@ flowchart TB
 |---|---|---|---|
 | [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] |
 | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^thm-problem-2\|Задача 2 Вінберга]] |
-| [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]] | озн. | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] | [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^def-decomposable\|Розкладний елемент]], [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]], [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]] |
-| [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] |
-| [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]] | [[al.08.01 Tensor product of vector spaces#^thm-problem-1\|Задача 1 Вінберга]], [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]], [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]] |
+| [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]] | озн. | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] | [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^def-decomposable\|Розкладний елемент]], [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]], [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]], [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]] |
+| [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]], [[al.08.02 The tensor algebra of a vector space#^thm-contractions\|Приклади 2–5]] |
+| [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]] | [[al.08.01 Tensor product of vector spaces#^thm-problem-1\|Задача 1 Вінберга]], [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]], [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]], [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]], [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]] |
 | [[al.08.01 Tensor product of vector spaces#^def-decomposable\|Розкладний елемент]] | озн. | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]] | — |
 | [[al.08.01 Tensor product of vector spaces#^thm-problem-1\|Задача 1 Вінберга]] | теорема | [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.05.03 The dual space#^def-dual\|Означення 2]] | — |
 | [[al.08.01 Tensor product of vector spaces#^thm-problem-2\|Задача 2 Вінберга]] | теорема | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | — |
 | [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]] | озн. | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | — |
-| [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | теорема | [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | — |
+| [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | теорема | [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]], [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] |
 | [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]] | озн. | [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]], [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]] |
 | [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] | — |
 | [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]], [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]] | — |
+
+## [[al.08.02 The tensor algebra of a vector space\|al.08.02 Тензорна алгебра векторного простору]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]] | озн. | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]], [[al.05.03 The dual space#^def-dual\|Означення 2]] | [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.08.02 The tensor algebra of a vector space#^thm-transformation\|Закон перетворення]] |
+| [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | [[al.08.02 The tensor algebra of a vector space#^prop-coordinates\|Операції в координатах]], [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] |
+| [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]] | озн. | [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | [[al.08.02 The tensor algebra of a vector space#^thm-contractions\|Приклади 2–5]], [[al.08.02 The tensor algebra of a vector space#^prop-coordinates\|Операції в координатах]], [[al.08.02 The tensor algebra of a vector space#^def-metric\|Метричний тензор, спуск і підйом індексу]] |
+| [[al.08.02 The tensor algebra of a vector space#^thm-contractions\|Приклади 2–5]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | — |
+| [[al.08.02 The tensor algebra of a vector space#^prop-coordinates\|Операції в координатах]] | твердж. | [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]] | — |
+| [[al.08.02 The tensor algebra of a vector space#^thm-transformation\|Закон перетворення]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | — |
+| [[al.08.02 The tensor algebra of a vector space#^def-metric\|Метричний тензор, спуск і підйом індексу]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | — |
+| [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | озн. | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] |
+| [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] | озн. | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]], [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]], [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]] |
+| [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | — |
+| [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | — |

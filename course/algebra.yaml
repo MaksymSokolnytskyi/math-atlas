@@ -111,7 +111,7 @@ chapters:
     en: Tensor algebra
     sections:
       - {n: 1, slug: tensor-product, uk: "Тензорний добуток векторних просторів", en: "Tensor product of vector spaces", src: ["vinberg:8.1"], status: drafted}
-      - {n: 2, slug: tensor-algebra, uk: "Тензорна алгебра векторного простору", en: "The tensor algebra of a vector space", src: ["vinberg:8.2"], status: todo}
+      - {n: 2, slug: tensor-algebra, uk: "Тензорна алгебра векторного простору", en: "The tensor algebra of a vector space", src: ["vinberg:8.2"], status: drafted}
       - {n: 3, slug: symmetric-algebra, uk: "Симетрична алгебра", en: "The symmetric algebra", src: ["vinberg:8.3"], status: todo}
       - {n: 4, slug: grassmann-algebra, uk: "Алгебра Грассмана", en: "The Grassmann algebra", src: ["vinberg:8.4"], status: todo}
 

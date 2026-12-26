@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 414 з 414 пунктів.**
+**Відкрито 418 з 418 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -104,6 +104,7 @@ tags: [moc, generated]
 | [[al.07.05 Quadrics#Перевірка\|§07.05]] | чернетка | 4 / 4 | с. 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323 |
 | [[al.07.06 Projective spaces#Перевірка\|§07.06]] | чернетка | 5 / 5 | с. 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337 |
 | [[al.08.01 Tensor product of vector spaces#Перевірка\|§08.01]] | чернетка | 5 / 5 | с. 338, 339, 340, 341, 342, 343, 344, 345, 346 |
+| [[al.08.02 The tensor algebra of a vector space#Перевірка\|§08.02]] | чернетка | 4 / 4 | с. 346, 347, 348, 349, 350, 351, 352, 353 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -970,4 +971,13 @@ tags: [moc, generated]
 - ☐ Доведення з книги: [[al.08.01 Tensor product of vector spaces#^proof-prop-1|пропозиція 1]], [[al.08.01 Tensor product of vector spaces#^proof-hom|приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^proof-prop-2|пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^proof-canonical|природні ізоморфізми]].
 - ☐ Наші розв'язки задач Вінберга: [[al.08.01 Tensor product of vector spaces#^proof-problem-1|1]], [[al.08.01 Tensor product of vector spaces#^proof-problem-2|2]], [[al.08.01 Tensor product of vector spaces#^proof-trace-det|3–4]], [[al.08.01 Tensor product of vector spaces#^proof-problem-5|5]].
 - ☐ Наші доповнення: [[al.08.01 Tensor product of vector spaces#^gap-definition|модулі]], [[al.08.01 Tensor product of vector spaces#^ex-infinite|нескінченна розмірність]], [[al.08.01 Tensor product of vector spaces#^gap-three|три множники]], згортка як слід.
+- ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §08.02 Тензорна алгебра векторного простору
+
+Сторінки скану: с. 346, 347, 348, 349, 350, 351, 352, 353 · `uv run mathkit review al.08.02 --render`
+
+- ☐ Формули й формулювання зі скану: [[al.08.02 The tensor algebra of a vector space#^verify-p346|с. 346–350]], [[al.08.02 The tensor algebra of a vector space#^verify-p351|с. 351–353]], [[al.08.02 The tensor algebra of a vector space#^verify-terms|термінологія]].
+- ☐ Доведення з книги: [[al.08.02 The tensor algebra of a vector space#^proof-example-1|приклад 1]], [[al.08.02 The tensor algebra of a vector space#^proof-contractions|приклади 2–5]], [[al.08.02 The tensor algebra of a vector space#^proof-coordinates|координати]], [[al.08.02 The tensor algebra of a vector space#^proof-34|формула (34)]].
+- ☐ Наші доповнення: [[al.08.02 The tensor algebra of a vector space#^proof-transformation|закон перетворення]], [[al.08.02 The tensor algebra of a vector space#^proof-universal|універсальність $T(V)$]], [[al.08.02 The tensor algebra of a vector space#^gap-commutative|комутативність при $n=1$]], сигнатура шляху.
 - ☐ Вправи 1–3, задачі 1–5 (наші).

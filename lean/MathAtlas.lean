@@ -89,3 +89,4 @@ import MathAtlas.Algebra.Ch07.EuclideanAffine
 import MathAtlas.Algebra.Ch07.Quadrics
 import MathAtlas.Algebra.Ch07.Projective
 import MathAtlas.Algebra.Ch08.TensorProduct
+import MathAtlas.Algebra.Ch08.TensorAlgebra
