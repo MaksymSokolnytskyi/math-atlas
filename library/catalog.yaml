@@ -22,6 +22,7 @@ books:
     lang: ru
     volumes:
       - {id: schwartz-1, file: "Schwartz - Analysis, Vol. 1 (1972, ru).pdf", pages: 825, text_layer: false, page_offset: 1, toc: toc-v1.yaml}
+      # У скані т. 2 переставлено місцями друковані с. 10 і 24: `mathkit pages schwartz-2 10` показує с. 24, і навпаки.
       - {id: schwartz-2, file: "Schwartz - Analysis, Vol. 2 (1972, ru).pdf", pages: 529, text_layer: false, page_offset: 1, toc: toc-v2.yaml}
 
   zorich:

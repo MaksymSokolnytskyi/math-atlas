@@ -13439,5 +13439,75 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.05.01-direction-field": {
+    "file": "an.05.01-direction-field.webp",
+    "node": "an.05.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9ccda059f241b617",
+    "source": "src/mathkit/figures/analysis/an_05_ode_setting.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.01-lift": {
+    "file": "an.05.01-lift.webp",
+    "node": "an.05.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "81f71d600f525aec",
+    "source": "src/mathkit/figures/analysis/an_05_ode_setting.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.01-pendulum": {
+    "file": "an.05.01-pendulum.webp",
+    "node": "an.05.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5b1f5e98febbdde5",
+    "source": "src/mathkit/figures/analysis/an_05_ode_setting.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.01-task-circles": {
+    "file": "an.05.01-task-circles.svg",
+    "node": "an.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "00f68895a0688bc5",
+    "source": "src/mathkit/figures/analysis/an_05_ode_setting.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.01-what-fails": {
+    "file": "an.05.01-what-fails.svg",
+    "node": "an.05.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "853138f4efbda118",
+    "source": "src/mathkit/figures/analysis/an_05_ode_setting.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 418 з 418 пунктів.**
+**Відкрито 422 з 422 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -57,6 +57,7 @@ tags: [moc, generated]
 | [[an.04.09 Radon measures on the real line#Перевірка\|§04.09]] | чернетка | 5 / 5 | с. 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741 |
 | [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#Перевірка\|§04.10]] | чернетка | 4 / 4 | с. 742, 743, 744, 745, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777 |
 | [[an.04.11 Functions defined by series or integrals#Перевірка\|§04.11]] | чернетка | 6 / 6 | с. 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810 |
+| [[an.05.01 Setting of the problem#Перевірка\|§05.01]] | чернетка | 4 / 4 | с. 5, 6, 7 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -564,6 +565,15 @@ tags: [moc, generated]
 - ☐ Подільність: [[an.04.11 Functions defined by series or integrals#^proof-119|119]], [[an.04.11 Functions defined by series or integrals#^proof-cor-119|наслідки]], [[an.04.11 Functions defined by series or integrals#^proof-120|120]].
 - ☐ Наші доповнення: [[an.04.11 Functions defined by series or integrals#^gap-weierstrass|ніде не диференційовна функція]], [[an.04.11 Functions defined by series or integrals#^proof-leibniz|формула Лейбніца]], [[an.04.11 Functions defined by series or integrals#^gap-quantifiers|порядок кванторів]], [[an.04.11 Functions defined by series or integrals#^gap-120|склеювання]].
 - ☐ Вправи 1–3, задачі 1–7 (наші).
+
+## §05.01 Постановка задачі
+
+Сторінки скану: с. 5, 6, 7 · `uv run mathkit review an.05.01 --render`
+
+- ☐ Формули й формулювання зі скану: [[an.05.01 Setting of the problem#^verify-p5|с. 5–7]], [[an.05.01 Setting of the problem#^verify-terms|термінологія]].
+- ☐ Доведення: [[an.05.01 Setting of the problem#^proof-c1|$f\in C^1$]], [[an.05.01 Setting of the problem#^proof-reduction|зведення до першого порядку]].
+- ☐ Наші доповнення: [[an.05.01 Setting of the problem#^proof-integral|інтегральна форма]], клас $C^{m+1}$, [[an.05.01 Setting of the problem#^gap-total|повні диференціали]], [[an.05.01 Setting of the problem#^gap-autonomous|автономізація]], контрприклади.
+- ☐ Вправи 1–3, задачі 1–5 (наші).
 
 ## §01.01 Вступ
 

@@ -48,6 +48,7 @@ tags: [moc, generated]
 | [[Pullback and pushforward of functions\|Заміна змінних і заміна функції]] | *Pullback and pushforward of functions* | Замена переменных | Changement de variables | def |
 | [[Convergent sequence\|Збіжна послідовність]] | *Convergent sequence* | Сходящаяся последовательность | Suite convergente | def |
 | [[Connected space\|Зв'язний простір]] | *Connected space* | Связное пространство | Espace connexe | def |
+| [[Ordinary differential equation\|Звичайне диференціальне рівняння]] | *Ordinary differential equation* | Обыкновенное дифференциальное уравнение | Équation différentielle ordinaire | def |
 | [[Countable set\|Зліченна множина]] | *Countable set* | Счетное множество | Ensemble dénombrable | def |
 | [[Quadratic form\|Квадратична форма]] | *Quadratic form* | Квадратичная форма | Forme quadratique | def |
 | [[Quadric\|Квадрика]] | *Quadric* | Квадрика (гиперповерхность второго порядка) | Quadrique | def |
