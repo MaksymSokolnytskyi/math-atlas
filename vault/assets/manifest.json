@@ -13215,5 +13215,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.11-cauchy": {
+    "file": "an.04.11-cauchy.svg",
+    "node": "an.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "541d82bbcd9a24ca",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-derivatives-blow-up": {
+    "file": "an.04.11-derivatives-blow-up.svg",
+    "node": "an.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ac683a8690942a9b",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-dirichlet": {
+    "file": "an.04.11-dirichlet.webp",
+    "node": "an.04.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b80017f4eebc121c",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-division": {
+    "file": "an.04.11-division.webp",
+    "node": "an.04.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cc172b2576ce26c1",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-fourier-smoothness": {
+    "file": "an.04.11-fourier-smoothness.svg",
+    "node": "an.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7231ce2d98d1a260",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-hard-constraint": {
+    "file": "an.04.11-hard-constraint.svg",
+    "node": "an.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "04a3ac2c1fc05e38",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-leibniz": {
+    "file": "an.04.11-leibniz.webp",
+    "node": "an.04.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fa07048dfa76b2eb",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-log-derivative": {
+    "file": "an.04.11-log-derivative.svg",
+    "node": "an.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f933219e3b8e0cb6",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-majorant": {
+    "file": "an.04.11-majorant.webp",
+    "node": "an.04.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "292ed3c59e9fedd7",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-sawtooth": {
+    "file": "an.04.11-sawtooth.webp",
+    "node": "an.04.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "06b28ad07bf533fd",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.11-weierstrass-zoom": {
+    "file": "an.04.11-weierstrass-zoom.webp",
+    "node": "an.04.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "134001f2394baaa5",
+    "source": "src/mathkit/figures/analysis/an_04_series_and_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

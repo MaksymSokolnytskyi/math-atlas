@@ -41,6 +41,7 @@ import MathAtlas.Analysis.Ch04.NarrowConvergence
 import MathAtlas.Analysis.Ch04.ProductMeasures
 import MathAtlas.Analysis.Ch04.MeasuresOnLine
 import MathAtlas.Analysis.Ch04.ChangeOfVariables
+import MathAtlas.Analysis.Ch04.SeriesAndIntegrals
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields

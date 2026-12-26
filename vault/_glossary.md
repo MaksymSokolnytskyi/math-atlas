@@ -34,6 +34,7 @@ tags: [moc, generated]
 | [[Group\|Група]] | *Group* | Группа | Groupe | def |
 | [[Cartesian product\|Декартів добуток]] | *Cartesian product* | Произведение множеств | Produit cartésien | def |
 | [[Differentiable manifold\|Диференційовний многовид]] | *Differentiable manifold* | Дифференцируемое многообразие | Variété différentiable | def |
+| [[Differentiation under the integral sign\|Диференціювання під знаком інтеграла]] | *Differentiation under the integral sign* | Дифференцирование под знаком интеграла | Dérivation sous le signe somme | thm |
 | [[Zero divisor\|Дільник нуля]] | *Zero divisor* | Делитель нуля | Diviseur de zéro | def |
 | [[Group action\|Дія групи]] | *Group action* | Действие группы | Action de groupe | def |
 | [[Euclidean space\|Евклідів простір]] | *Euclidean space* | Евклидово пространство | Espace euclidien | def |
