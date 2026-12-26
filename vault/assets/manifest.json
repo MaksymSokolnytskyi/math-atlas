@@ -5515,6 +5515,76 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.08.03-blossom": {
+    "file": "al.08.03-blossom.webp",
+    "node": "al.08.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "40ba118e388fcd72",
+    "source": "src/mathkit/figures/algebra/al_08_symmetric_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.03-cone": {
+    "file": "al.08.03-cone.webp",
+    "node": "al.08.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a0c5e9af57b0fe83",
+    "source": "src/mathkit/figures/algebra/al_08_symmetric_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.03-cube": {
+    "file": "al.08.03-cube.webp",
+    "node": "al.08.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8aa9c44d0c69f220",
+    "source": "src/mathkit/figures/algebra/al_08_symmetric_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.03-monomials": {
+    "file": "al.08.03-monomials.svg",
+    "node": "al.08.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ef3e4211891ecc47",
+    "source": "src/mathkit/figures/algebra/al_08_symmetric_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.03-task-matchings": {
+    "file": "al.08.03-task-matchings.svg",
+    "node": "al.08.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "66a907b997f1eef0",
+    "source": "src/mathkit/figures/algebra/al_08_symmetric_algebra.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

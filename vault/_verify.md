@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 422 з 422 пунктів.**
+**Відкрито 426 з 426 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -106,6 +106,7 @@ tags: [moc, generated]
 | [[al.07.06 Projective spaces#Перевірка\|§07.06]] | чернетка | 5 / 5 | с. 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337 |
 | [[al.08.01 Tensor product of vector spaces#Перевірка\|§08.01]] | чернетка | 5 / 5 | с. 338, 339, 340, 341, 342, 343, 344, 345, 346 |
 | [[al.08.02 The tensor algebra of a vector space#Перевірка\|§08.02]] | чернетка | 4 / 4 | с. 346, 347, 348, 349, 350, 351, 352, 353 |
+| [[al.08.03 The symmetric algebra#Перевірка\|§08.03]] | чернетка | 4 / 4 | с. 353, 354, 355, 356, 357, 358, 359, 360 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -572,7 +573,7 @@ tags: [moc, generated]
 
 - ☐ Формули й формулювання зі скану: [[an.05.01 Setting of the problem#^verify-p5|с. 5–7]], [[an.05.01 Setting of the problem#^verify-terms|термінологія]].
 - ☐ Доведення: [[an.05.01 Setting of the problem#^proof-c1|$f\in C^1$]], [[an.05.01 Setting of the problem#^proof-reduction|зведення до першого порядку]].
-- ☐ Наші доповнення: [[an.05.01 Setting of the problem#^proof-integral|інтегральна форма]], клас $C^{m+1}$, [[an.05.01 Setting of the problem#^gap-total|повні диференціали]], [[an.05.01 Setting of the problem#^gap-autonomous|автономізація]], контрприклади.
+- ☐ Наші доповнення: [[an.05.01 Setting of the problem#^proof-integral|інтегральна форма]], [[an.05.01 Setting of the problem#^gap-total|повні диференціали]], [[an.05.01 Setting of the problem#^gap-autonomous|автономізація]], контрприклади.
 - ☐ Вправи 1–3, задачі 1–5 (наші).
 
 ## §01.01 Вступ
@@ -991,3 +992,12 @@ tags: [moc, generated]
 - ☐ Доведення з книги: [[al.08.02 The tensor algebra of a vector space#^proof-example-1|приклад 1]], [[al.08.02 The tensor algebra of a vector space#^proof-contractions|приклади 2–5]], [[al.08.02 The tensor algebra of a vector space#^proof-coordinates|координати]], [[al.08.02 The tensor algebra of a vector space#^proof-34|формула (34)]].
 - ☐ Наші доповнення: [[al.08.02 The tensor algebra of a vector space#^proof-transformation|закон перетворення]], [[al.08.02 The tensor algebra of a vector space#^proof-universal|універсальність $T(V)$]], [[al.08.02 The tensor algebra of a vector space#^gap-commutative|комутативність при $n=1$]], сигнатура шляху.
 - ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §08.03 Симетрична алгебра
+
+Сторінки скану: с. 353, 354, 355, 356, 357, 358, 359, 360 · `uv run mathkit review al.08.03 --render`
+
+- ☐ Формули й формулювання зі скану: [[al.08.03 The symmetric algebra#^verify-p353|с. 353–360]], [[al.08.03 The symmetric algebra#^verify-terms|термінологія]].
+- ☐ Доведення з книги: [[al.08.03 The symmetric algebra#^proof-correct|коректність]], [[al.08.03 The symmetric algebra#^proof-prop-1|пропозиція 1]], [[al.08.03 The symmetric algebra#^proof-projector|проєктор]], [[al.08.03 The symmetric algebra#^proof-prop-2|пропозиція 2]], [[al.08.03 The symmetric algebra#^proof-prop-3|пропозиція 3]], [[al.08.03 The symmetric algebra#^proof-50|(50)–(51)]], [[al.08.03 The symmetric algebra#^proof-53|(53)]].
+- ☐ Наші доповнення: формула розмірності, [[al.08.03 The symmetric algebra#^gap-differences|поляризація за значеннями]], [[al.08.03 The symmetric algebra#^gap-remark-2|уточнення про $n=1$]], [[al.08.03 The symmetric algebra#^gap-divided|чому алгебри не ізоморфні]], розв'язок задачі 1 Вінберга.
+- ☐ Вправи 1–3, задачі 1–4 (наші).

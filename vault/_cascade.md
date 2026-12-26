@@ -1409,6 +1409,21 @@ flowchart TB
     al_08_02_thm_34["теорема: Множення полілінійних функцій"]:::thm
     al_08_02_thm_universal["теорема: Універсальність тензорної алгебри"]:::thm
   end
+  subgraph al_08_03["al.08.03 Симетрична алгебра"]
+    al_08_03_def_symmetric_map["озн.: Симетричне полілінійне відображення"]:::def
+    al_08_03_def_symmetric_power["озн.: Симетричний степінь"]:::def
+    al_08_03_prop_correct["твердж.: Коректність і розмірність"]:::prop
+    al_08_03_prop_1["теорема: Пропозиція 1"]:::thm
+    al_08_03_def_symmetric_algebra["озн.: Симетрична алгебра"]:::def
+    al_08_03_thm_polynomials["теорема: як алгебра многочленів"]:::thm
+    al_08_03_def_sym["озн.: Симетричний тензор, симетрування"]:::def
+    al_08_03_thm_projector["теорема: — проєктор на"]:::thm
+    al_08_03_prop_2["теорема: Пропозиція 2"]:::thm
+    al_08_03_prop_3["теорема: Пропозиція 3. Поляризація"]:::thm
+    al_08_03_thm_50["теорема: Формули –"]:::thm
+    al_08_03_def_power_operator["озн.: def-power-operator"]:::def
+    al_08_03_thm_53["теорема: Приклад 2 і задача 1"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4125,6 +4140,25 @@ flowchart TB
   al_08_01_thm_canonical --> al_08_02_thm_34
   al_08_02_def_tensor_algebra --> al_08_02_thm_universal
   al_08_01_prop_2 --> al_08_02_thm_universal
+  al_08_01_def_multilinear --> al_08_03_def_symmetric_map
+  al_08_03_def_symmetric_map --> al_08_03_def_symmetric_power
+  al_08_03_def_symmetric_power --> al_08_03_prop_correct
+  al_08_03_def_symmetric_power --> al_08_03_prop_1
+  al_08_03_prop_1 --> al_08_03_def_symmetric_algebra
+  al_08_02_def_external_sum --> al_08_03_def_symmetric_algebra
+  al_08_03_def_symmetric_algebra --> al_08_03_thm_polynomials
+  al_08_02_def_tensor_algebra --> al_08_03_def_sym
+  al_08_03_def_sym --> al_08_03_thm_projector
+  al_08_03_prop_1 --> al_08_03_prop_2
+  al_08_03_thm_projector --> al_08_03_prop_2
+  al_08_03_prop_2 --> al_08_03_prop_3
+  al_08_03_thm_polynomials --> al_08_03_prop_3
+  al_05_04_def_quadratic --> al_08_03_prop_3
+  al_08_03_def_sym --> al_08_03_thm_50
+  al_08_02_thm_34 --> al_08_03_thm_50
+  al_08_03_prop_1 --> al_08_03_def_power_operator
+  al_08_01_def_operators --> al_08_03_def_power_operator
+  al_08_03_def_power_operator --> al_08_03_thm_53
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -5521,7 +5555,7 @@ flowchart TB
 | [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | озн. | [[al.05.03 The dual space#^def-linear-function\|Означення 1]] | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]], [[al.05.06 Hermitian spaces#^def-sesq\|Означення 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]], [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]] |
 | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | твердж. | [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]], [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]], [[al.05.06 Hermitian spaces#^prop-matrix\|Матриця і заміна базису]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.02.03 Rank of a matrix#^thm-product\|Теорема 5]] | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] |
-| [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]], [[al.07.04 Euclidean affine spaces#^thm-problem-7\|Задача 7 Вінберга]], [[al.07.05 Quadrics#^def-1\|Означення 1]], [[al.07.05 Quadrics#^def-ker\|Ядро афінно-квадратичної функції]], [[al.07.06 Projective spaces#^def-4\|Означення 4]] |
+| [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | озн. | [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]], [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^def-pd\|Означення 7]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]], [[al.07.04 Euclidean affine spaces#^thm-problem-7\|Задача 7 Вінберга]], [[al.07.05 Quadrics#^def-1\|Означення 1]], [[al.07.05 Quadrics#^def-ker\|Ядро афінно-квадратичної функції]], [[al.07.06 Projective spaces#^def-4\|Означення 4]], [[al.08.03 The symmetric algebra#^prop-3\|Пропозиція 3. Поляризація]] |
 | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]] | озн. | [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.07.04 Euclidean affine spaces#^thm-1\|Теорема 1]] |
 | [[al.05.04 Bilinear and quadratic functions#^prop-1\|Пропозиція 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.05.03 The dual space#^thm-2\|Теорема 2]] | — |
 | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]] | теорема | [[al.05.04 Bilinear and quadratic functions#^def-orth\|Означення 5–6]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]], [[al.05.05 Euclidean space#^thm-projection\|Розклад і формули проєкції]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]] |
@@ -5780,7 +5814,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] |
+| [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.08.03 The symmetric algebra#^def-symmetric-map\|Симетричне полілінійне відображення]] |
 | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^thm-problem-2\|Задача 2 Вінберга]] |
 | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]] | озн. | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] | [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^def-decomposable\|Розкладний елемент]], [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]], [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]], [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]] |
 | [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]], [[al.08.02 The tensor algebra of a vector space#^thm-contractions\|Приклади 2–5]] |
@@ -5790,7 +5824,7 @@ flowchart TB
 | [[al.08.01 Tensor product of vector spaces#^thm-problem-2\|Задача 2 Вінберга]] | теорема | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.02.03 Rank of a matrix#^thm-row-column\|Теорема 4]] | — |
 | [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]] | озн. | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | — |
 | [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | теорема | [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]], [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] |
-| [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]] | озн. | [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]], [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]] |
+| [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]] | озн. | [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]] | [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]], [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]], [[al.08.03 The symmetric algebra#^def-power-operator\|def-power-operator]] |
 | [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] | — |
 | [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]], [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]] | — |
 
@@ -5805,7 +5839,25 @@ flowchart TB
 | [[al.08.02 The tensor algebra of a vector space#^prop-coordinates\|Операції в координатах]] | твердж. | [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]] | — |
 | [[al.08.02 The tensor algebra of a vector space#^thm-transformation\|Закон перетворення]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | — |
 | [[al.08.02 The tensor algebra of a vector space#^def-metric\|Метричний тензор, спуск і підйом індексу]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | — |
-| [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | озн. | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] |
-| [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] | озн. | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]], [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]], [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]] |
-| [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | — |
+| [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | озн. | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]] |
+| [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] | озн. | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]], [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]], [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]], [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] |
+| [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | [[al.08.03 The symmetric algebra#^thm-50\|Формули –]] |
 | [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | — |
+
+## [[al.08.03 The symmetric algebra\|al.08.03 Симетрична алгебра]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.08.03 The symmetric algebra#^def-symmetric-map\|Симетричне полілінійне відображення]] | озн. | [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]] | [[al.08.03 The symmetric algebra#^def-symmetric-power\|Симетричний степінь]] |
+| [[al.08.03 The symmetric algebra#^def-symmetric-power\|Симетричний степінь]] | озн. | [[al.08.03 The symmetric algebra#^def-symmetric-map\|Симетричне полілінійне відображення]] | [[al.08.03 The symmetric algebra#^prop-correct\|Коректність і розмірність]], [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]] |
+| [[al.08.03 The symmetric algebra#^prop-correct\|Коректність і розмірність]] | твердж. | [[al.08.03 The symmetric algebra#^def-symmetric-power\|Симетричний степінь]] | — |
+| [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]] | теорема | [[al.08.03 The symmetric algebra#^def-symmetric-power\|Симетричний степінь]] | [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]], [[al.08.03 The symmetric algebra#^prop-2\|Пропозиція 2]], [[al.08.03 The symmetric algebra#^def-power-operator\|def-power-operator]] |
+| [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]] | озн. | [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.08.03 The symmetric algebra#^thm-polynomials\|як алгебра многочленів]] |
+| [[al.08.03 The symmetric algebra#^thm-polynomials\|як алгебра многочленів]] | теорема | [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]] | [[al.08.03 The symmetric algebra#^prop-3\|Пропозиція 3. Поляризація]] |
+| [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] | [[al.08.03 The symmetric algebra#^thm-projector\|— проєктор на]], [[al.08.03 The symmetric algebra#^thm-50\|Формули –]] |
+| [[al.08.03 The symmetric algebra#^thm-projector\|— проєктор на]] | теорема | [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] | [[al.08.03 The symmetric algebra#^prop-2\|Пропозиція 2]] |
+| [[al.08.03 The symmetric algebra#^prop-2\|Пропозиція 2]] | теорема | [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]], [[al.08.03 The symmetric algebra#^thm-projector\|— проєктор на]] | [[al.08.03 The symmetric algebra#^prop-3\|Пропозиція 3. Поляризація]] |
+| [[al.08.03 The symmetric algebra#^prop-3\|Пропозиція 3. Поляризація]] | теорема | [[al.08.03 The symmetric algebra#^prop-2\|Пропозиція 2]], [[al.08.03 The symmetric algebra#^thm-polynomials\|як алгебра многочленів]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | — |
+| [[al.08.03 The symmetric algebra#^thm-50\|Формули –]] | теорема | [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]], [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] | — |
+| [[al.08.03 The symmetric algebra#^def-power-operator\|def-power-operator]] | озн. | [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]], [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]] | [[al.08.03 The symmetric algebra#^thm-53\|Приклад 2 і задача 1]] |
+| [[al.08.03 The symmetric algebra#^thm-53\|Приклад 2 і задача 1]] | теорема | [[al.08.03 The symmetric algebra#^def-power-operator\|def-power-operator]] | — |

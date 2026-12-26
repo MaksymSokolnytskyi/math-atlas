@@ -83,6 +83,7 @@ tags: [moc, generated]
 | [[Isometry\|Рух (ізометрія)]] | *Isometry* | Движение | Isométrie, déplacement | def |
 | [[Uniform convergence\|Рівномірна збіжність]] | *Uniform convergence* | Равномерная сходимость | Convergence uniforme | def |
 | [[Uniform continuity\|Рівномірна неперервність]] | *Uniform continuity* | Равномерная непрерывность | Continuité uniforme | def |
+| [[Symmetric algebra\|Симетрична алгебра; поляризація]] | *Symmetric algebra* | Симметрическая алгебра; поляризация | Algèbre symétrique; polarisation | def |
 | [[Spectral theorem\|Спектральна теорема]] | *Spectral theorem* | Теорема о приведении к главным осям | Théorème spectral | thm |
 | [[Contraction mapping\|Стискальне відображення]] | *Contraction mapping* | Сжимающее отображение | Application contractante | def |
 | [[Tensor\|Тензор; тензорна алгебра]] | *Tensor* | Тензор; тензорная алгебра | Tenseur; algèbre tensorielle | def |
