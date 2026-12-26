@@ -12921,5 +12921,215 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.04.10-archimedes": {
+    "file": "an.04.10-archimedes.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9ef4924c3a7ea3b7",
+    "source": "src/mathkit/figures/analysis/an_04_surface_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-coarea": {
+    "file": "an.04.10-coarea.svg",
+    "node": "an.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "63839a2cb091bf45",
+    "source": "src/mathkit/figures/analysis/an_04_surface_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-cusp": {
+    "file": "an.04.10-cusp.svg",
+    "node": "an.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c41c33256d7c5f44",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-hadamard": {
+    "file": "an.04.10-hadamard.svg",
+    "node": "an.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "446e0d5809cab7e8",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-jacobian-grid": {
+    "file": "an.04.10-jacobian-grid.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a4d73ff73c47f6e7",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-lantern": {
+    "file": "an.04.10-lantern.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2c5835cbb14ae07e",
+    "source": "src/mathkit/figures/analysis/an_04_surface_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-parallelepiped": {
+    "file": "an.04.10-parallelepiped.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2e5c261f3d88f6ec",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-polar": {
+    "file": "an.04.10-polar.svg",
+    "node": "an.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "618a688099bdb378",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-projection": {
+    "file": "an.04.10-projection.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "300ed15db8cbf057",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-solid-angle": {
+    "file": "an.04.10-solid-angle.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "097c74ada22e40f7",
+    "source": "src/mathkit/figures/analysis/an_04_surface_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-spherical": {
+    "file": "an.04.10-spherical.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b7db0c038da35273",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-square-map": {
+    "file": "an.04.10-square-map.svg",
+    "node": "an.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2dd39e8dea6e88d5",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-surface-tiles": {
+    "file": "an.04.10-surface-tiles.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c0f41e7bd1adc0a3",
+    "source": "src/mathkit/figures/analysis/an_04_surface_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-task-ball": {
+    "file": "an.04.10-task-ball.svg",
+    "node": "an.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2bca64711592b304",
+    "source": "src/mathkit/figures/analysis/an_04_change_of_variables.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.04.10-task-viviani": {
+    "file": "an.04.10-task-viviani.webp",
+    "node": "an.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c82f493f0eb5d239",
+    "source": "src/mathkit/figures/analysis/an_04_surface_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

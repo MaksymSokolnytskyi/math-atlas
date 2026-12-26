@@ -43,6 +43,7 @@ tags: [moc, generated]
 | [[Jordan normal form\|Жорданова нормальна форма]] | *Jordan normal form* | Жорданова форма | Forme normale de Jordan | thm |
 | [[De Morgan laws\|Закони де Моргана]] | *De Morgan laws* | Законы де Моргана | Lois de De Morgan | thm |
 | [[Closure and interior\|Замикання і внутрішність]] | *Closure and interior* | Замыкание и внутренность | Adhérence et intérieur | def |
+| [[Change of variables\|Заміна змінних у кратному інтегралі]] | *Change of variables* | Замена переменных в кратных интегралах | Changement de variables dans les intégrales multiples | thm |
 | [[Pullback and pushforward of functions\|Заміна змінних і заміна функції]] | *Pullback and pushforward of functions* | Замена переменных | Changement de variables | def |
 | [[Convergent sequence\|Збіжна послідовність]] | *Convergent sequence* | Сходящаяся последовательность | Suite convergente | def |
 | [[Connected space\|Зв'язний простір]] | *Connected space* | Связное пространство | Espace connexe | def |

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 399 з 399 пунктів.**
+**Відкрито 403 з 403 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -55,6 +55,7 @@ tags: [moc, generated]
 | [[an.04.07 Narrow convergence of Radon measures#Перевірка\|§04.07]] | чернетка | 5 / 5 | с. 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657 |
 | [[an.04.08 Product of measures. Multiple integrals#Перевірка\|§04.08]] | чернетка | 4 / 4 | с. 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682 |
 | [[an.04.09 Radon measures on the real line#Перевірка\|§04.09]] | чернетка | 5 / 5 | с. 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741 |
+| [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#Перевірка\|§04.10]] | чернетка | 4 / 4 | с. 742, 743, 744, 745, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -540,6 +541,15 @@ tags: [moc, generated]
 - ☐ Прогалини: [[an.04.09 Radon measures on the real line#^gap-lem-2|вставка точки в лемі 2]], [[an.04.09 Radon measures on the real line#^gap-88|скінченновимірність у теоремі 88]], [[an.04.09 Radon measures on the real line#^gap-cor-90-2|міра в наслідку 2 теореми 90]].
 - ☐ Частина 4: доведення [[an.04.09 Radon measures on the real line#^proof-93|теореми 93]], [[an.04.09 Radon measures on the real line#^proof-94|94]], [[an.04.09 Radon measures on the real line#^proof-97|97]], [[an.04.09 Radon measures on the real line#^proof-cor-97|наслідків 97]], [[an.04.09 Radon measures on the real line#^proof-cor-98|критерію Абеля]], [[an.04.09 Radon measures on the real line#^proof-100|100]], [[an.04.09 Radon measures on the real line#^proof-101|101]]; прогалини [[an.04.09 Radon measures on the real line#^gap-93|область $f$ у теоремі 93]], [[an.04.09 Radon measures on the real line#^gap-cor-98|$M'N$ у (81₃)]], [[an.04.09 Radon measures on the real line#^gap-100|$f_1$/$f_2$ у теоремі 100]], [[an.04.09 Radon measures on the real line#^gap-101|знак $\delta$-члена]]; вправи 8–10, задачі 11–14.
 - ☐ Наші доповнення: розбір випадків теореми 81, таблиця контрприкладів (зокрема $\ell^2$ до теореми 86), вправи 1–7, задачі 1–10, приклад $x^2\sin(1/x^2)$ до зауваження 3°, контрприклад до форми Лагранжа для векторних функцій.
+
+## §04.10 Кратні інтеграли в ℝⁿ. Довжини, площі, об'єми. Заміна змінних
+
+Сторінки скану: с. 742, 743, 744, 745, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777 · `uv run mathkit review an.04.10 --render`
+
+- ☐ Формули й формулювання зі скану: [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^verify-p742|с. 742–745]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^verify-p750|с. 748–751]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^verify-p751|с. 751–753]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^verify-p757|(28)]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^verify-p754|с. 754–759]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^verify-p760|с. 760–766]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^verify-p770|с. 768–777]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^verify-terms|термінологія]].
+- ☐ Кроки доведень: [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-102|теорема 102]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-102-2|теорема 102₂]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-103|теорема 103]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-104|теорема 104]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-hadamard|Адамар]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-105|теорема 105]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-106|106]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-107|107]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-solid-angle|тілесний кут]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^proof-108|теорема 108]].
+- ☐ Наші доповнення до доведень: [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^gap-cor-5|випадок $\Delta=0$]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^gap-102-2|пряме доведення 102₂]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^gap-23-2|доведення (23₂)]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^gap-hadamard|умова рівності й комплексний випадок]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^gap-108|теорема 108]].
+- ☐ Приклад [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^ex-lantern|«чобіт» Шварца]] (не з книги). Вправи 1–3, задачі 1–9 (наші).
 
 ## §01.01 Вступ
 
