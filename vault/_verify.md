@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 403 з 403 пунктів.**
+**Відкрито 408 з 408 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -102,6 +102,7 @@ tags: [moc, generated]
 | [[al.07.04 Euclidean affine spaces#Перевірка\|§07.04]] | чернетка | 4 / 4 | с. 302, 303, 304, 305, 306, 307, 308, 309 |
 | [[al.07.05 Quadrics#Перевірка\|§07.05]] | чернетка | 4 / 4 | с. 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323 |
 | [[al.07.06 Projective spaces#Перевірка\|§07.06]] | чернетка | 5 / 5 | с. 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337 |
+| [[al.08.01 Tensor product of vector spaces#Перевірка\|§08.01]] | чернетка | 5 / 5 | с. 338, 339, 340, 341, 342, 343, 344, 345, 346 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -948,3 +949,13 @@ tags: [moc, generated]
 - ☐ Прогалини: [[al.07.06 Projective spaces#^gap-3|єдиність у теоремі 3]], [[al.07.06 Projective spaces#^gap-remark4|зауваження 4]].
 - ☐ Наші розв'язки задач Вінберга: [[al.07.06 Projective spaces#^proof-task1|1]], [[al.07.06 Projective spaces#^proof-task3|3]], [[al.07.06 Projective spaces#^proof-task4|4]], [[al.07.06 Projective spaces#^proof-task6|6]], [[al.07.06 Projective spaces#^proof-task7|7]], [[al.07.06 Projective spaces#^proof-task8|8]]; задача 5 замінена нашою задачею 1.
 - ☐ Наші доповнення: таблиця контрприкладів, вправи 1–3, задачі 1–4.
+
+## §08.01 Тензорний добуток векторних просторів
+
+Сторінки скану: с. 338, 339, 340, 341, 342, 343, 344, 345, 346 · `uv run mathkit review al.08.01 --render`
+
+- ☐ Формули й формулювання зі скану: [[al.08.01 Tensor product of vector spaces#^verify-p338|с. 338–342]], [[al.08.01 Tensor product of vector spaces#^verify-p343|с. 343–346]], [[al.08.01 Tensor product of vector spaces#^verify-terms|термінологія]].
+- ☐ Доведення з книги: [[al.08.01 Tensor product of vector spaces#^proof-prop-1|пропозиція 1]], [[al.08.01 Tensor product of vector spaces#^proof-hom|приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^proof-prop-2|пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^proof-canonical|природні ізоморфізми]].
+- ☐ Наші розв'язки задач Вінберга: [[al.08.01 Tensor product of vector spaces#^proof-problem-1|1]], [[al.08.01 Tensor product of vector spaces#^proof-problem-2|2]], [[al.08.01 Tensor product of vector spaces#^proof-trace-det|3–4]], [[al.08.01 Tensor product of vector spaces#^proof-problem-5|5]].
+- ☐ Наші доповнення: [[al.08.01 Tensor product of vector spaces#^gap-definition|модулі]], [[al.08.01 Tensor product of vector spaces#^ex-infinite|нескінченна розмірність]], [[al.08.01 Tensor product of vector spaces#^gap-three|три множники]], згортка як слід.
+- ☐ Вправи 1–3, задачі 1–5 (наші).

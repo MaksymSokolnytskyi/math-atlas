@@ -5361,6 +5361,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.08.01-kronecker": {
+    "file": "al.08.01-kronecker.svg",
+    "node": "al.08.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d759a3c082220d15",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_product.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.01-lowrank": {
+    "file": "al.08.01-lowrank.svg",
+    "node": "al.08.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2350711278f186a1",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_product.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.01-membrane": {
+    "file": "al.08.01-membrane.webp",
+    "node": "al.08.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9b294b2035eb55d0",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_product.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.01-outer": {
+    "file": "al.08.01-outer.svg",
+    "node": "al.08.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a7f438dfccd58008",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_product.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.01-segre": {
+    "file": "al.08.01-segre.webp",
+    "node": "al.08.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7136444a0017ded0",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_product.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.01-universal": {
+    "file": "al.08.01-universal.svg",
+    "node": "al.08.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fff12436f69c8154",
+    "source": "src/mathkit/figures/algebra/al_08_tensor_product.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
