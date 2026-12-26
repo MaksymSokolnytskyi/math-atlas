@@ -73,6 +73,7 @@ tags: [moc, generated]
 | [[Extended real line\|Пополнена пряма]] | *Extended real line* | Пополненная прямая | Droite achevée | def |
 | [[Cardinality\|Потужність (кардинальне число)]] | *Cardinality* | Мощность (кардинальное число) | Cardinal (puissance) | def |
 | [[Lp space\|Простір Lᵖ]] | *Lp space* | Пространство Lᵖ | Espace Lᵖ | def |
+| [[Projective space\|Проєктивний простір]] | *Projective space* | Проективное пространство | Espace projectif | def |
 | [[Subgroup\|Підгрупа]] | *Subgroup* | Подгруппа | Sous-groupe | def |
 | [[Partition of unity\|Розбиття одиниці]] | *Partition of unity* | Разложение единицы | Partition de l'unité | def |
 | [[Hahn decomposition\|Розклад Гана]] | *Hahn decomposition* | Разложение Хана | Décomposition de Hahn | thm |

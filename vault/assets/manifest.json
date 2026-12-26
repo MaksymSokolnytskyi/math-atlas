@@ -5263,6 +5263,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.07.06-central-projection": {
+    "file": "al.07.06-central-projection.webp",
+    "node": "al.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1bb4a6146a9e5a80",
+    "source": "src/mathkit/figures/algebra/al_07_projective.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.06-charts": {
+    "file": "al.07.06-charts.svg",
+    "node": "al.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9dc4d16de1b7da8c",
+    "source": "src/mathkit/figures/algebra/al_07_projective.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.06-conic-charts": {
+    "file": "al.07.06-conic-charts.svg",
+    "node": "al.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6ab94efb33937ad7",
+    "source": "src/mathkit/figures/algebra/al_07_projective.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.06-cross-ratio": {
+    "file": "al.07.06-cross-ratio.svg",
+    "node": "al.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "658ad56d53e61079",
+    "source": "src/mathkit/figures/algebra/al_07_projective.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.06-homography": {
+    "file": "al.07.06-homography.svg",
+    "node": "al.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0f90e64ab0b2699e",
+    "source": "src/mathkit/figures/algebra/al_07_projective.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.06-lamp": {
+    "file": "al.07.06-lamp.webp",
+    "node": "al.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "30406bc5cabb2f71",
+    "source": "src/mathkit/figures/algebra/al_07_projective.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.07.06-perspective": {
+    "file": "al.07.06-perspective.svg",
+    "node": "al.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "19b16a1db37f40c3",
+    "source": "src/mathkit/figures/algebra/al_07_projective.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
