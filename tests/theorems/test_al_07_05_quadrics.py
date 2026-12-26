@@ -269,7 +269,9 @@ def test_thm2_transitivity_central(seed):
     sig = [np.diag([1.0, 1.0, 1.0]), np.diag([1.0, 1.0, -1.0]), np.diag([1.0, -1.0, -1.0])]
     G = sig[int(rng.integers(0, 3))]
     Q = Qd.AffQuad.make(G, None, -1)
-    x, xp = Qd.sample_points(Q, 2, seed=seed)
+    # Далекі точки гіперболоїда (|x| ~ 10³) мають q(x) = 1 лише з похибкою ε|x|², тож беремо близькі.
+    pts = Qd.sample_points(Q, 60, seed=seed)
+    x, xp = pts[np.linalg.norm(pts, axis=1) <= 20][:2]
     phi = Qd.orthogonal_map(G, x, xp)
     assert np.allclose(phi @ x, xp, atol=1e-8)
     assert np.allclose(phi.T @ G @ phi, G, atol=1e-8)
