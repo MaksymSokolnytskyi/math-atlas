@@ -94,12 +94,10 @@ def test_formulas_surface_independent():
 
 def test_formulas_divergence():
     f = lambda x: np.array([x[0] ** 3, x[1] * x[2], x[2]])  # noqa: E731
-    ball = lambda u: (
-        u[0]
-        * np.array(  # noqa: E731
-            [math.sin(u[1]) * math.cos(u[2]), math.sin(u[1]) * math.sin(u[2]), math.cos(u[1])]
-        )
-    )
+
+    def ball(u):
+        s = math.sin(u[1])
+        return u[0] * np.array([s * math.cos(u[2]), s * math.sin(u[2]), math.cos(u[1])])
 
     def volume_form(x):
         out = np.zeros((3, 3, 3))

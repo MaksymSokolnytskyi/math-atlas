@@ -6439,6 +6439,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.10.02-butterfly": {
+    "file": "al.10.02-butterfly.svg",
+    "node": "al.10.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "13aa58fd4e840153",
+    "source": "src/mathkit/figures/algebra/al_10_commutator.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.02-gap": {
+    "file": "al.10.02-gap.webp",
+    "node": "al.10.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ae4b959e6de15426",
+    "source": "src/mathkit/figures/algebra/al_10_commutator.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.02-nails": {
+    "file": "al.10.02-nails.webp",
+    "node": "al.10.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3df8440a68dcd823",
+    "source": "src/mathkit/figures/algebra/al_10_commutator.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.02-program": {
+    "file": "al.10.02-program.svg",
+    "node": "al.10.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e008e6c277efe9b4",
+    "source": "src/mathkit/figures/algebra/al_10_commutator.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.02-quintic": {
+    "file": "al.10.02-quintic.webp",
+    "node": "al.10.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "eadcf8cf0bc1f6a5",
+    "source": "src/mathkit/figures/algebra/al_10_commutator.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.02-rubik": {
+    "file": "al.10.02-rubik.webp",
+    "node": "al.10.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fbd520dc73348ef3",
+    "source": "src/mathkit/figures/algebra/al_10_commutator.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.02-shear": {
+    "file": "al.10.02-shear.svg",
+    "node": "al.10.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "28713c214ba18db8",
+    "source": "src/mathkit/figures/algebra/al_10_commutator.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

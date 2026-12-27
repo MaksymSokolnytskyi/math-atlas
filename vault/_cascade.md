@@ -1710,6 +1710,15 @@ flowchart TB
     al_10_01_def_semidirect["озн.: Означення 4"]:::def
     al_10_01_thm_external["теорема: Зовнішній напівпрямий добуток"]:::thm
   end
+  subgraph al_10_02["al.10.02 Комутант"]
+    al_10_02_def_commutator["озн.: Комутатор, комутант"]:::def
+    al_10_02_prop_basic["твердж.: Властивості"]:::prop
+    al_10_02_thm_1["теорема: Теорема 1"]:::thm
+    al_10_02_prop_1["твердж.: Речення 1"]:::prop
+    al_10_02_prop_2["твердж.: Речення 2"]:::prop
+    al_10_02_def_solvable["озн.: Розв'язна група"]:::def
+    al_10_02_prop_solvable["твердж.: Успадкування"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4946,6 +4955,19 @@ flowchart TB
   al_10_01_def_semidirect --> al_10_01_thm_external
   al_10_01_def_aut --> al_10_01_thm_external
   al_04_06_thm_first_iso --> al_10_01_thm_external
+  al_04_04_def_generated --> al_10_02_def_commutator
+  al_10_02_def_commutator --> al_10_02_prop_basic
+  al_04_06_prop_hom --> al_10_02_prop_basic
+  al_10_01_thm_inner --> al_10_02_prop_basic
+  al_10_02_prop_basic --> al_10_02_thm_1
+  al_04_06_thm_first_iso --> al_10_02_thm_1
+  al_04_04_thm_transpositions --> al_10_02_prop_1
+  al_04_06_def_sign --> al_10_02_prop_1
+  al_04_04_thm_elementary --> al_10_02_prop_2
+  al_02_04_prop_type1 --> al_10_02_prop_2
+  al_10_02_def_commutator --> al_10_02_def_solvable
+  al_10_02_def_solvable --> al_10_02_prop_solvable
+  al_10_02_prop_basic --> al_10_02_prop_solvable
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6255,7 +6277,7 @@ flowchart TB
 | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]], [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] |
 | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^thm-4\|Теорема 4]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]], [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
 | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] |
-| [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] |
+| [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]], [[al.10.02 The commutator subgroup#^prop-2\|Речення 2]] |
 | [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] |
 | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] | теорема | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] | [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] |
 | [[al.02.04 Determinants#^lem-sign\|Лема 1]] | теорема | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] |
@@ -6435,10 +6457,10 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.04.04 Generating sets#^def-generated\|Формула]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]] |
+| [[al.04.04 Generating sets#^def-generated\|Формула]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] |
 | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]] | твердж. | [[al.04.04 Generating sets#^def-generated\|Формула]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | — |
-| [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]] | теорема | [[al.04.04 Generating sets#^def-generated\|Формула]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
-| [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | — |
+| [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]] | теорема | [[al.04.04 Generating sets#^def-generated\|Формула]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] |
+| [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]] | теорема | [[al.02.01 Systems of linear equations#^thm-elementary-matrices\|Елементарні матриці]], [[al.02.01 Systems of linear equations#^thm-echelon\|Теорема 1]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]] | [[al.10.02 The commutator subgroup#^prop-2\|Речення 2]] |
 
 ## [[al.04.05 Partition into cosets\|al.04.05 Розбиття на суміжні класи]]
 
@@ -6458,11 +6480,11 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]] |
-| [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] | твердж. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] |
-| [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] |
+| [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] | твердж. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] |
+| [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] |
 | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]], [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
 | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | — |
-| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^thm-1\|Теорема 1]], [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]] |
+| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^thm-1\|Теорема 1]], [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]], [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]] |
 | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |
 
 ## [[al.05.01 Subspaces\|al.05.01 Підпростори]]
@@ -6988,6 +7010,18 @@ flowchart TB
 | [[al.10.01 Direct and semidirect products#^lemma-1\|Лема 1]] | лема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.10.01 Direct and semidirect products#^prop-1\|Пропозиція 1]] |
 | [[al.10.01 Direct and semidirect products#^prop-1\|Пропозиція 1]] | теорема | [[al.10.01 Direct and semidirect products#^lemma-1\|Лема 1]], [[al.10.01 Direct and semidirect products#^def-direct\|Означення 1–2]] | — |
 | [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]] | озн. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]] |
-| [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]] | теорема | [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |
+| [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]] | теорема | [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] |
 | [[al.10.01 Direct and semidirect products#^def-semidirect\|Означення 4]] | озн. | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]] |
 | [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]] | теорема | [[al.10.01 Direct and semidirect products#^def-semidirect\|Означення 4]], [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |
+
+## [[al.10.02 The commutator subgroup\|al.10.02 Комутант]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] | озн. | [[al.04.04 Generating sets#^def-generated\|Формула]] | [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]], [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]] |
+| [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] | твердж. | [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]] | [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]], [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] |
+| [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]] | теорема | [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |
+| [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] | твердж. | [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | — |
+| [[al.10.02 The commutator subgroup#^prop-2\|Речення 2]] | твердж. | [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]], [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | — |
+| [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]] | озн. | [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] |
+| [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | твердж. | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] | — |

@@ -111,3 +111,4 @@ import MathAtlas.Algebra.Ch09.Extensions
 import MathAtlas.Algebra.Ch09.AffineVarieties
 import MathAtlas.Algebra.Ch09.Factorization
 import MathAtlas.Algebra.Ch10.Semidirect
+import MathAtlas.Algebra.Ch10.Commutator
