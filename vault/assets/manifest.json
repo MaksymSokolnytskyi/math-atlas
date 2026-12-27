@@ -7573,6 +7573,76 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.12.01-glove": {
+    "file": "al.12.01-glove.webp",
+    "node": "al.12.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9339955ff09686c4",
+    "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.01-lens": {
+    "file": "al.12.01-lens.svg",
+    "node": "al.12.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9e05fc76310fa5a5",
+    "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.01-mesh": {
+    "file": "al.12.01-mesh.svg",
+    "node": "al.12.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "80f36878657192d2",
+    "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.01-stewart": {
+    "file": "al.12.01-stewart.webp",
+    "node": "al.12.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b134e1476e6c4eeb",
+    "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.01-surface": {
+    "file": "al.12.01-surface.webp",
+    "node": "al.12.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "518670887239fa50",
+    "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
@@ -17395,6 +17465,90 @@
     "seed": 0,
     "hash": "a9e3b02940a1ef74",
     "source": "src/mathkit/figures/analysis/an_07_function_families.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.08.01-corner": {
+    "file": "an.08.01-corner.webp",
+    "node": "an.08.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "177fb4e96a543e76",
+    "source": "src/mathkit/figures/analysis/an_08_fourier_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.08.01-lebesgue": {
+    "file": "an.08.01-lebesgue.svg",
+    "node": "an.08.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a381cc02a46be37e",
+    "source": "src/mathkit/figures/analysis/an_08_fourier_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.08.01-local": {
+    "file": "an.08.01-local.webp",
+    "node": "an.08.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3f4c3b362d14b6f8",
+    "source": "src/mathkit/figures/analysis/an_08_fourier_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.08.01-spikes": {
+    "file": "an.08.01-spikes.svg",
+    "node": "an.08.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4159f06778ff032b",
+    "source": "src/mathkit/figures/analysis/an_08_fourier_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.08.01-string": {
+    "file": "an.08.01-string.webp",
+    "node": "an.08.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2c7f3d669861a906",
+    "source": "src/mathkit/figures/analysis/an_08_fourier_convergence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.08.01-tone": {
+    "file": "an.08.01-tone.svg",
+    "node": "an.08.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "545e899e40a3d6f0",
+    "source": "src/mathkit/figures/analysis/an_08_fourier_convergence.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",

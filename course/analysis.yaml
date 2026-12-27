@@ -126,4 +126,4 @@ chapters:
     uk: "Додаток: збіжність рядів та інтегралів Фур'є"
     en: "Appendix: convergence of Fourier series and integrals"
     sections:
-      - {n: 1, slug: fourier-convergence, uk: "Поточкова й рівномірна збіжність ряду та інтеграла Фур'є", en: "Pointwise and uniform convergence of Fourier series and integrals", src: ["schwartz-2:p502-521"], status: todo}
+      - {n: 1, slug: fourier-convergence, uk: "Поточкова й рівномірна збіжність ряду та інтеграла Фур'є", en: "Pointwise and uniform convergence of Fourier series and integrals", src: ["schwartz-2:p502-521"], status: drafted}
