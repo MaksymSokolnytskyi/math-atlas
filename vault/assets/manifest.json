@@ -7097,6 +7097,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.11.02-complement": {
+    "file": "al.11.02-complement.webp",
+    "node": "al.11.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "859074dbc9c9e170",
+    "source": "src/mathkit/figures/algebra/al_11_averaging.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.02-design": {
+    "file": "al.11.02-design.svg",
+    "node": "al.11.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f69d8b6b2339d9a7",
+    "source": "src/mathkit/figures/algebra/al_11_averaging.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.02-ellipse": {
+    "file": "al.11.02-ellipse.svg",
+    "node": "al.11.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "80823b951ef8465b",
+    "source": "src/mathkit/figures/algebra/al_11_averaging.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.02-lattice": {
+    "file": "al.11.02-lattice.svg",
+    "node": "al.11.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3491a797a09b4856",
+    "source": "src/mathkit/figures/algebra/al_11_averaging.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.02-model": {
+    "file": "al.11.02-model.svg",
+    "node": "al.11.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "60871123c359196f",
+    "source": "src/mathkit/figures/algebra/al_11_averaging.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.02-orbit": {
+    "file": "al.11.02-orbit.webp",
+    "node": "al.11.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "62ea248560bb3c42",
+    "source": "src/mathkit/figures/algebra/al_11_averaging.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.02-spinning": {
+    "file": "al.11.02-spinning.webp",
+    "node": "al.11.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "0f8f140a2d9b06eb",
+    "source": "src/mathkit/figures/algebra/al_11_averaging.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

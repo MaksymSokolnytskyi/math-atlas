@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 553 з 553 пунктів.**
+**Відкрито 558 з 558 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -137,6 +137,7 @@ tags: [moc, generated]
 | [[al.10.06 Galois extensions#Перевірка\|§10.06]] | чернетка | 4 / 4 | с. 465, 466, 467, 468, 469, 470, 471 |
 | [[al.10.07 The fundamental theorem of Galois theory#Перевірка\|§10.07]] | чернетка | 4 / 4 | с. 471, 472, 473, 474, 475, 476, 477 |
 | [[al.11.01 Invariant subspaces#Перевірка\|§11.01]] | чернетка | 6 / 6 | с. 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491 |
+| [[al.11.02 Complete reducibility of representations of finite and compact groups#Перевірка\|§11.02]] | чернетка | 5 / 5 | с. 491, 492, 493, 494, 495, 496 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1308,3 +1309,13 @@ tags: [moc, generated]
 - ☐ Цілком звідні: [[al.11.01 Invariant subspaces#^proof-3|пропозиція 3]], [[al.11.01 Invariant subspaces#^proof-thm-3|теорема 3]], [[al.11.01 Invariant subspaces#^proof-sum|суми]].
 - ☐ Ізотипні: [[al.11.01 Invariant subspaces#^proof-isotypic|компоненти]], [[al.11.01 Invariant subspaces#^proof-thm-4|теорема 4]], [[al.11.01 Invariant subspaces#^proof-burnside|Бернсайд]], [[al.11.01 Invariant subspaces#^proof-prop-4|пропозиція 4]].
 - ☐ Вправи 1–4 (задачі автора), задачі 1–4 (наші).
+
+## §11.02 Повна звідність представлень скінченних і компактних груп
+
+Сторінки скану: с. 491, 492, 493, 494, 495, 496 · `uv run mathkit review al.11.02 --render`
+
+- ☐ Звірка зі сканом: [[al.11.02 Complete reducibility of representations of finite and compact groups#^verify-p491|с. 491–496]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^verify-terms|термінологія]].
+- ☐ Скінченні групи: [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-lem-1|лема 1]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-thm-1|теорема 1]].
+- ☐ Компактні: [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-centre|центр ваги]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-lem-2|лема 2]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-thm-2|теорема 2]].
+- ☐ Форма: [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-thm-3|теорема 3]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-cor-3|наслідок]]; [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-trace|слід]] (наше).
+- ☐ Вправи 1–4, задачі 1–4 (наші).
