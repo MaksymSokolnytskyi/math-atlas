@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 438 з 438 пунктів.**
+**Відкрито 442 з 442 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -110,6 +110,7 @@ tags: [moc, generated]
 | [[al.08.02 The tensor algebra of a vector space#Перевірка\|§08.02]] | чернетка | 4 / 4 | с. 346, 347, 348, 349, 350, 351, 352, 353 |
 | [[al.08.03 The symmetric algebra#Перевірка\|§08.03]] | чернетка | 4 / 4 | с. 353, 354, 355, 356, 357, 358, 359, 360 |
 | [[al.08.04 The Grassmann algebra#Перевірка\|§08.04]] | чернетка | 4 / 4 | с. 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371 |
+| [[al.09.01 Finitely generated abelian groups#Перевірка\|§09.01]] | чернетка | 4 / 4 | с. 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1031,3 +1032,12 @@ tags: [moc, generated]
 - ☐ Доведення з книги: [[al.08.04 The Grassmann algebra#^proof-prop-2|пропозиція 2]], [[al.08.04 The Grassmann algebra#^proof-1|теорема 1]], [[al.08.04 The Grassmann algebra#^proof-2|теорема 2]], [[al.08.04 The Grassmann algebra#^proof-3|теорема 3]].
 - ☐ Наші доповнення: [[al.08.04 The Grassmann algebra#^proof-annihilator|критерій розкладності]], [[al.08.04 The Grassmann algebra#^proof-operator|функторіальність і $\det(\mathcal E+t\mathcal A)$]], [[al.08.04 The Grassmann algebra#^ex-2|гіперплощини]], [[al.08.04 The Grassmann algebra#^ex-3|ранг бівектора при довільному $n$]].
 - ☐ Вправи 1–4 (задачі Вінберга), задачі 1–5 (наші).
+
+## §09.01 Скінченнопороджені абелеві групи
+
+Сторінки скану: с. 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386 · `uv run mathkit review al.09.01 --render`
+
+- ☐ Формули й формулювання зі скану: [[al.09.01 Finitely generated abelian groups#^verify-p372|с. 372–377]], [[al.09.01 Finitely generated abelian groups#^verify-p377|с. 377–380]], [[al.09.01 Finitely generated abelian groups#^verify-p381|с. 381–386]], [[al.09.01 Finitely generated abelian groups#^verify-terms|термінологія]].
+- ☐ Доведення з книги: [[al.09.01 Finitely generated abelian groups#^proof-1|теорема 1]], [[al.09.01 Finitely generated abelian groups#^proof-2|2]], [[al.09.01 Finitely generated abelian groups#^proof-3|3]], [[al.09.01 Finitely generated abelian groups#^proof-4|4]], [[al.09.01 Finitely generated abelian groups#^proof-crystal|кристалографічне обмеження]], [[al.09.01 Finitely generated abelian groups#^proof-prop-1|форма Сміта]], [[al.09.01 Finitely generated abelian groups#^proof-5|5]], [[al.09.01 Finitely generated abelian groups#^proof-prop-2|китайська теорема]], [[al.09.01 Finitely generated abelian groups#^proof-6|6]], [[al.09.01 Finitely generated abelian groups#^proof-prop-3|експонента]], [[al.09.01 Finitely generated abelian groups#^proof-7|7]].
+- ☐ Задачі Вінберга, розв'язані нами: [[al.09.01 Finitely generated abelian groups#^proof-minors|3]], [[al.09.01 Finitely generated abelian groups#^prop-index|4–5]], [[al.09.01 Finitely generated abelian groups#^proof-crt-general|8]], [[al.09.01 Finitely generated abelian groups#^proof-units|11–12]], [[al.09.01 Finitely generated abelian groups#^proof-x4|13]]; 1, 2, 6, 7, 9, 10 — у тексті.
+- ☐ Наші доповнення: [[al.09.01 Finitely generated abelian groups#^gap-dimension|порядки поворотів у вищих розмірностях]], застосування, вправи 1–3, задачі 1–6.

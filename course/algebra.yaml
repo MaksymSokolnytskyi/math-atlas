@@ -120,7 +120,7 @@ chapters:
     uk: Комутативна алгебра
     en: Commutative algebra
     sections:
-      - {n: 1, slug: fg-abelian-groups, uk: "Скінченнопороджені абелеві групи", en: "Finitely generated abelian groups", src: ["vinberg:9.1"], status: todo}
+      - {n: 1, slug: fg-abelian-groups, uk: "Скінченнопороджені абелеві групи", en: "Finitely generated abelian groups", src: ["vinberg:9.1"], status: drafted}
       - {n: 2, slug: ideals-quotient-rings, uk: "Ідеали й факторкільця", en: "Ideals and quotient rings", src: ["vinberg:9.2"], status: todo}
       - {n: 3, slug: pid-modules, uk: "Модулі над кільцями головних ідеалів", en: "Modules over principal ideal domains", src: ["vinberg:9.3"], status: todo}
       - {n: 4, slug: noetherian-rings, uk: "Нетерові кільця", en: "Noetherian rings", src: ["vinberg:9.4"], status: todo}

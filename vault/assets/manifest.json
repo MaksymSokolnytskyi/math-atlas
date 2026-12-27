@@ -5697,6 +5697,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.09.01-aligned": {
+    "file": "al.09.01-aligned.svg",
+    "node": "al.09.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7499a7add9929d4d",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.01-bases": {
+    "file": "al.09.01-bases.webp",
+    "node": "al.09.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8e70f6e9e9048392",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.01-crt-torus": {
+    "file": "al.09.01-crt-torus.webp",
+    "node": "al.09.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "421e7536cc58fbbb",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.01-crystal": {
+    "file": "al.09.01-crystal.webp",
+    "node": "al.09.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "55f92388e2234631",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.01-discrete-log": {
+    "file": "al.09.01-discrete-log.svg",
+    "node": "al.09.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ec25d7fc6b960d28",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.01-restriction": {
+    "file": "al.09.01-restriction.svg",
+    "node": "al.09.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c73c6697a79de293",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.01-sandpile": {
+    "file": "al.09.01-sandpile.svg",
+    "node": "al.09.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "62dbddb1a8be868e",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.01-smith": {
+    "file": "al.09.01-smith.svg",
+    "node": "al.09.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "70054d01511ff645",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.01-task-reduction": {
+    "file": "al.09.01-task-reduction.svg",
+    "node": "al.09.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d02975e384c4e2f0",
+    "source": "src/mathkit/figures/algebra/al_09_abelian_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

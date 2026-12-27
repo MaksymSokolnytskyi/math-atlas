@@ -1477,6 +1477,28 @@ flowchart TB
     al_08_04_def_pfaffian["озн.: Пфаффіан"]:::def
     al_08_04_thm_3["теорема: Теорема 3"]:::thm
   end
+  subgraph al_09_01["al.09.01 Скінченнопороджені абелеві групи"]
+    al_09_01_def_free["озн.: Твірні, незалежність, базис; означення 1"]:::def
+    al_09_01_thm_1["теорема: Теорема 1"]:::thm
+    al_09_01_thm_2["теорема: Теорема 2"]:::thm
+    al_09_01_thm_3["теорема: Теорема 3"]:::thm
+    al_09_01_def_lattice["озн.: Решітка; дискретна підмножина"]:::def
+    al_09_01_thm_4["теорема: Теорема 4"]:::thm
+    al_09_01_def_elementary["озн.: Цілі елементарні перетворення"]:::def
+    al_09_01_prop_1["твердж.: Пропозиція 1"]:::prop
+    al_09_01_thm_minors["теорема: Задача 3 і зауваження 2"]:::thm
+    al_09_01_thm_5["теорема: Теорема 5"]:::thm
+    al_09_01_prop_index["твердж.: Задачі 4–5: індекс підгрупи"]:::prop
+    al_09_01_def_sum["озн.: Пряма сума"]:::def
+    al_09_01_prop_2["твердж.: Пропозиція 2"]:::prop
+    al_09_01_prop_crt_general["твердж.: Задача 8: загальні модулі"]:::prop
+    al_09_01_def_torsion["озн.: Примарна група; кручення"]:::def
+    al_09_01_thm_6["теорема: Теорема 6"]:::thm
+    al_09_01_prop_3["твердж.: Означення 7, пропозиція 3 і наслідок"]:::prop
+    al_09_01_thm_7["теорема: Теорема 7"]:::thm
+    al_09_01_prop_units["твердж.: Задачі 11–12"]:::prop
+    al_09_01_prop_x4["твердж.: Задача 13"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4307,6 +4329,37 @@ flowchart TB
   al_08_04_thm_operator --> al_08_04_thm_3
   al_05_04_thm_6 --> al_08_04_thm_3
   al_02_04_thm_product --> al_08_04_thm_3
+  al_02_02_def_dependence --> al_09_01_def_free
+  al_09_01_def_free --> al_09_01_thm_1
+  al_02_02_prop_main_lemma --> al_09_01_thm_1
+  al_09_01_thm_1 --> al_09_01_thm_2
+  al_02_04_thm_product --> al_09_01_thm_2
+  al_09_01_def_free --> al_09_01_thm_3
+  al_04_03_thm_subgroups --> al_09_01_thm_3
+  al_09_01_def_free --> al_09_01_def_lattice
+  al_09_01_thm_3 --> al_09_01_thm_4
+  al_04_05_cor_lagrange --> al_09_01_thm_4
+  al_09_01_def_elementary --> al_09_01_prop_1
+  al_09_01_prop_1 --> al_09_01_thm_minors
+  al_02_04_prop_type1 --> al_09_01_thm_minors
+  al_09_01_thm_3 --> al_09_01_thm_5
+  al_09_01_prop_1 --> al_09_01_thm_5
+  al_09_01_thm_minors --> al_09_01_thm_5
+  al_09_01_thm_5 --> al_09_01_prop_index
+  al_08_02_def_external_sum --> al_09_01_def_sum
+  al_09_01_def_sum --> al_09_01_prop_2
+  al_04_06_def_hom --> al_09_01_prop_2
+  al_09_01_prop_2 --> al_09_01_prop_crt_general
+  al_09_01_thm_5 --> al_09_01_thm_6
+  al_09_01_prop_2 --> al_09_01_thm_6
+  al_04_06_thm_first_iso --> al_09_01_thm_6
+  al_09_01_thm_6 --> al_09_01_prop_3
+  al_04_03_def_order --> al_09_01_prop_3
+  al_09_01_prop_3 --> al_09_01_thm_7
+  al_03_02_thm_root_count --> al_09_01_thm_7
+  al_09_01_thm_7 --> al_09_01_prop_units
+  al_04_03_thm_order_power --> al_09_01_prop_units
+  al_09_01_thm_7 --> al_09_01_prop_x4
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -5444,11 +5497,11 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.01 Subspaces#^def-independent\|Означення 3]] |
+| [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.09.01 Finitely generated abelian groups#^def-free\|Твірні, незалежність, базис; означення 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.06.01 The matrix of a linear operator#^thm-matrix-determines\|Оператор визначається матрицею; координати образу]] |
-| [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | теорема | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]] |
+| [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | теорема | [[al.02.01 Systems of linear equations#^thm-homogeneous\|Теорема 2]] | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^thm-monotone\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]], [[al.09.01 Finitely generated abelian groups#^thm-1\|Теорема 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | озн. | [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]], [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]], [[al.03.02 General properties of polynomial roots#^prop-derivative\|Пропозиція 1]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] |
 | [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | — |
 | [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[an.05.03 Linear differential equations#^cor-10\|Наслідки 1–2]], [[al.02.03 Rank of a matrix#^def-rank\|Означення 1]], [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] |
@@ -5485,7 +5538,7 @@ flowchart TB
 | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] |
 | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]], [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
 | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] |
-| [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] |
+| [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] |
 | [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] |
 | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]] | теорема | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.03 Rank of a matrix#^def-nondegenerate\|Означення 2]], [[al.02.03 Rank of a matrix#^prop-rank-echelon\|Пропозиція 1]] | [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.02.05 Some applications of determinants#^thm-minor-rank\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] |
 | [[al.02.04 Determinants#^lem-sign\|Лема 1]] | теорема | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] |
@@ -5493,7 +5546,7 @@ flowchart TB
 | [[al.02.04 Determinants#^thm-block\|Теорема 4]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]] |
 | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] | теорема | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
 | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | теорема | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | [[al.02.05 Some applications of determinants#^thm-adjugate\|Теорема 2]], [[al.08.04 The Grassmann algebra#^thm-2\|Теорема 2. Співвідношення Плюккера]] |
-| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]], [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] |
+| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]], [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]], [[al.09.01 Finitely generated abelian groups#^thm-2\|Теорема 2]] |
 
 ## [[al.02.05 Some applications of determinants\|al.02.05 Деякі застосування визначників]]
 
@@ -5520,7 +5573,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-bezout\|Теорема Безу]] | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]], [[al.03.03 Fundamental theorem of algebra#^def-alg-closed\|Означення]], [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]] |
-| [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.07.05 Quadrics#^prop-1\|Пропозиція 1]] |
+| [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.07.05 Quadrics#^prop-1\|Пропозиція 1]], [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] |
 | [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | озн. | [[al.03.02 General properties of polynomial roots#^thm-factor\|Теорема 1]] | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]] |
 | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]], [[al.03.02 General properties of polynomial roots#^def-multiplicity\|Означення]] | [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]], [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]], [[al.06.05 Functions of a linear operator#^prop-1\|Пропозиція 1]] |
 | [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | теорема | [[al.03.02 General properties of polynomial roots#^thm-multiplicity-count\|Теорема 3]], [[al.03.01 Construction and basic properties of the polynomial algebra#^def-polynomial-algebra\|Означення]] | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] |
@@ -5653,13 +5706,13 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] | твердж. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^thm-general-associativity\|Узагальнена асоціативність]] | [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]], [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] |
-| [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | озн. | [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] |
+| [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | озн. | [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]] | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]] |
 | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]] | теорема | [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.01.05 Residue rings#^def-congruence\|Порівнянність і лишки]] | [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]], [[al.04.03 Cyclic groups#^def-cyclic\|Означення 1]], [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]], [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] |
-| [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | [[al.04.03 Cyclic groups#^thm-generators\|Пропозиція 3]] |
+| [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | [[al.04.03 Cyclic groups#^thm-generators\|Пропозиція 3]], [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]] |
 | [[al.04.03 Cyclic groups#^def-cyclic\|Означення 1]] | озн. | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]] | — |
 | [[al.04.03 Cyclic groups#^thm-generators\|Пропозиція 3]] | теорема | [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | — |
 | [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | — |
-| [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | — |
+| [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]] |
 
 ## [[al.04.04 Generating sets\|al.04.04 Системи твірних]]
 
@@ -5676,7 +5729,7 @@ flowchart TB
 |---|---|---|---|
 | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] |
 | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | теорема | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] |
-| [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] | наслідок | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] |
+| [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] | наслідок | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]], [[al.09.01 Finitely generated abelian groups#^thm-4\|Теорема 4]] |
 | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] | теорема | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | — |
 | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] |
 | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | теорема | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
@@ -5687,12 +5740,12 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]] |
+| [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] |
 | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] | твердж. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] |
 | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] |
 | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
 | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | — |
-| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]] |
+| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
 | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |
 
 ## [[al.05.01 Subspaces\|al.05.01 Підпростори]]
@@ -6029,7 +6082,7 @@ flowchart TB
 | [[al.08.02 The tensor algebra of a vector space#^prop-coordinates\|Операції в координатах]] | твердж. | [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]] | — |
 | [[al.08.02 The tensor algebra of a vector space#^thm-transformation\|Закон перетворення]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | — |
 | [[al.08.02 The tensor algebra of a vector space#^def-metric\|Метричний тензор, спуск і підйом індексу]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | — |
-| [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | озн. | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]], [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] |
+| [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | озн. | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]], [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]], [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]] |
 | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] | озн. | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]], [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]], [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]], [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] |
 | [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | [[al.08.03 The symmetric algebra#^thm-50\|Формули –]], [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]] |
 | [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | — |
@@ -6071,3 +6124,28 @@ flowchart TB
 | [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]] | теорема | [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | [[an.05.03 Linear differential equations#^thm-liouville\|Формула Ліувілля — Остроградського]], [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] |
 | [[al.08.04 The Grassmann algebra#^def-pfaffian\|Пфаффіан]] | озн. | [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] | [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] |
 | [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] | теорема | [[al.08.04 The Grassmann algebra#^def-pfaffian\|Пфаффіан]], [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] | — |
+
+## [[al.09.01 Finitely generated abelian groups\|al.09.01 Скінченнопороджені абелеві групи]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.09.01 Finitely generated abelian groups#^def-free\|Твірні, незалежність, базис; означення 1]] | озн. | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.09.01 Finitely generated abelian groups#^thm-1\|Теорема 1]], [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]], [[al.09.01 Finitely generated abelian groups#^def-lattice\|Решітка; дискретна підмножина]] |
+| [[al.09.01 Finitely generated abelian groups#^thm-1\|Теорема 1]] | теорема | [[al.09.01 Finitely generated abelian groups#^def-free\|Твірні, незалежність, базис; означення 1]], [[al.02.02 Basis and dimension of a vector space#^prop-main-lemma\|Пропозиція 1]] | [[al.09.01 Finitely generated abelian groups#^thm-2\|Теорема 2]] |
+| [[al.09.01 Finitely generated abelian groups#^thm-2\|Теорема 2]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-1\|Теорема 1]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] | — |
+| [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]] | теорема | [[al.09.01 Finitely generated abelian groups#^def-free\|Твірні, незалежність, базис; означення 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | [[al.09.01 Finitely generated abelian groups#^thm-4\|Теорема 4]], [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] |
+| [[al.09.01 Finitely generated abelian groups#^def-lattice\|Решітка; дискретна підмножина]] | озн. | [[al.09.01 Finitely generated abelian groups#^def-free\|Твірні, незалежність, базис; означення 1]] | — |
+| [[al.09.01 Finitely generated abelian groups#^thm-4\|Теорема 4]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]], [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] | — |
+| [[al.09.01 Finitely generated abelian groups#^def-elementary\|Цілі елементарні перетворення]] | озн. | — | [[al.09.01 Finitely generated abelian groups#^prop-1\|Пропозиція 1]] |
+| [[al.09.01 Finitely generated abelian groups#^prop-1\|Пропозиція 1]] | твердж. | [[al.09.01 Finitely generated abelian groups#^def-elementary\|Цілі елементарні перетворення]] | [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]], [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] |
+| [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-1\|Пропозиція 1]], [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] |
+| [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]], [[al.09.01 Finitely generated abelian groups#^prop-1\|Пропозиція 1]], [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] | [[al.09.01 Finitely generated abelian groups#^prop-index\|Задачі 4–5: індекс підгрупи]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
+| [[al.09.01 Finitely generated abelian groups#^prop-index\|Задачі 4–5: індекс підгрупи]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] | — |
+| [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] |
+| [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] | твердж. | [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.09.01 Finitely generated abelian groups#^prop-crt-general\|Задача 8: загальні модулі]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
+| [[al.09.01 Finitely generated abelian groups#^prop-crt-general\|Задача 8: загальні модулі]] | твердж. | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] | — |
+| [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | озн. | — | — |
+| [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]] |
+| [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] |
+| [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]], [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]] |
+| [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | — |
+| [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | — |

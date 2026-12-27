@@ -95,3 +95,4 @@ import MathAtlas.Algebra.Ch08.TensorProduct
 import MathAtlas.Algebra.Ch08.TensorAlgebra
 import MathAtlas.Algebra.Ch08.SymmetricAlgebra
 import MathAtlas.Algebra.Ch08.GrassmannAlgebra
+import MathAtlas.Algebra.Ch09.AbelianGroups
