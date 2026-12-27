@@ -15357,5 +15357,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.06.07-beam": {
+    "file": "an.06.07-beam.webp",
+    "node": "an.06.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b075e50ee660cb1f",
+    "source": "src/mathkit/figures/analysis/an_06_stokes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.07-caps": {
+    "file": "an.06.07-caps.webp",
+    "node": "an.06.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d5ee0af7f431c934",
+    "source": "src/mathkit/figures/analysis/an_06_stokes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.07-cells": {
+    "file": "an.06.07-cells.webp",
+    "node": "an.06.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "48c797ce1bc5682d",
+    "source": "src/mathkit/figures/analysis/an_06_stokes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.07-chords": {
+    "file": "an.06.07-chords.webp",
+    "node": "an.06.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9e2b6dff415c9235",
+    "source": "src/mathkit/figures/analysis/an_06_stokes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.07-film": {
+    "file": "an.06.07-film.webp",
+    "node": "an.06.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "44f519ecbd670a80",
+    "source": "src/mathkit/figures/analysis/an_06_stokes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.07-magnet": {
+    "file": "an.06.07-magnet.webp",
+    "node": "an.06.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "dbc34423c027698e",
+    "source": "src/mathkit/figures/analysis/an_06_stokes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.07-swap": {
+    "file": "an.06.07-swap.svg",
+    "node": "an.06.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c9698f17a6f7d36f",
+    "source": "src/mathkit/figures/analysis/an_06_stokes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.07-tunnel": {
+    "file": "an.06.07-tunnel.svg",
+    "node": "an.06.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "24342b108c7137ab",
+    "source": "src/mathkit/figures/analysis/an_06_stokes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
