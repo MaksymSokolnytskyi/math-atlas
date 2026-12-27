@@ -4,7 +4,7 @@ uk: "Зовнішня форма"
 ru: "Внешняя форма"
 fr: "Forme extérieure"
 nodes: [an.06.01]
-aliases: [Зовнішня форма, exterior form, p-форма, ковектор, covector, альтернуюче відображення, alternating map, антисиметризація, antisymmetrisation, симплектична форма, symplectic form, 2-форма поля, форма об'єму, volume form]
+aliases: [Зовнішня форма, exterior form, p-форма, ковектор, covector, альтернуюче відображення, alternating map, антисиметризація, antisymmetrisation, симплектична форма, symplectic form, 2-форма поля]
 ---
 
 # Exterior form — зовнішня форма

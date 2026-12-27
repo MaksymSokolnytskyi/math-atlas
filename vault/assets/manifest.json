@@ -14419,5 +14419,89 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.06.02-complex-maps": {
+    "file": "an.06.02-complex-maps.svg",
+    "node": "an.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5086ec2c3e9a591e",
+    "source": "src/mathkit/figures/analysis/an_06_orientation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.02-mirror": {
+    "file": "an.06.02-mirror.webp",
+    "node": "an.06.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c5cbd6a315fba292",
+    "source": "src/mathkit/figures/analysis/an_06_orientation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.02-mobius": {
+    "file": "an.06.02-mobius.webp",
+    "node": "an.06.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "caccb23c47a36750",
+    "source": "src/mathkit/figures/analysis/an_06_orientation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.02-task-wu": {
+    "file": "an.06.02-task-wu.svg",
+    "node": "an.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1f0daa919a147cad",
+    "source": "src/mathkit/figures/analysis/an_06_orientation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.02-two-classes": {
+    "file": "an.06.02-two-classes.webp",
+    "node": "an.06.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4cd14d1e243e8cf9",
+    "source": "src/mathkit/figures/analysis/an_06_orientation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.02-vector-product": {
+    "file": "an.06.02-vector-product.webp",
+    "node": "an.06.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9efbaf7d78129ae2",
+    "source": "src/mathkit/figures/analysis/an_06_orientation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
