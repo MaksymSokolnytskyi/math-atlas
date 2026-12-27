@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 609 з 609 пунктів.**
+**Відкрито 613 з 613 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -149,6 +149,7 @@ tags: [moc, generated]
 | [[al.12.01 Definition and basic properties of Lie groups#Перевірка\|§12.01]] | чернетка | 4 / 4 | с. 537, 538, 539, 540, 541, 542, 543, 544, 545 |
 | [[al.12.02 The exponential map#Перевірка\|§12.02]] | чернетка | 4 / 4 | с. 545, 546, 547, 548, 549 |
 | [[al.12.03 Tangent Lie algebra and the adjoint representation#Перевірка\|§12.03]] | чернетка | 4 / 4 | с. 549, 550, 551, 552, 553, 554, 555 |
+| [[al.12.04 Linear representations of Lie groups#Перевірка\|§12.04]] | чернетка | 4 / 4 | с. 555, 556, 557, 558, 559, 560, 561, 562 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1417,7 +1418,7 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.12.01 Definition and basic properties of Lie groups#^verify-p540|с. 537–545]], [[al.12.01 Definition and basic properties of Lie groups#^verify-terms|термінологія]].
 - ☐ Приклади: [[al.12.01 Definition and basic properties of Lie groups#^proof-one-point|одна точка]], [[al.12.01 Definition and basic properties of Lie groups#^proof-list|розмірності]].
 - ☐ Речення: [[al.12.01 Definition and basic properties of Lie groups#^proof-prop-1|1]], [[al.12.01 Definition and basic properties of Lie groups#^proof-prop-2|2]], [[al.12.01 Definition and basic properties of Lie groups#^proof-prop-3|3]].
-- ☐ Вправи 1–4, задачі 1–4 (наші).
+- ☐ Вправи 1–4, задачі 1–5 (наші).
 
 ## §12.02 Експоненційне відображення
 
@@ -1426,7 +1427,7 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.12.02 The exponential map#^verify-p545|с. 545–549]], [[al.12.02 The exponential map#^verify-terms|термінологія]].
 - ☐ Експонента: [[al.12.02 The exponential map#^proof-prop-1|речення 1]], [[al.12.02 The exponential map#^proof-thm-1|теорема 1]], [[al.12.02 The exponential map#^proof-thm-2|теорема 2]].
 - ☐ Гомоморфізми: [[al.12.02 The exponential map#^proof-thm-3|теореми 3–4]], [[al.12.02 The exponential map#^proof-kernel|ядро й образ]].
-- ☐ Вправи 1–4, задачі 1–4 (наші).
+- ☐ Вправи 1–4, задачі 1–5 (наші).
 
 ## §12.03 Дотична алгебра Лі і приєднане представлення
 
@@ -1435,4 +1436,13 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[al.12.03 Tangent Lie algebra and the adjoint representation#^verify-p552|с. 549–555]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^verify-terms|термінологія]].
 - ☐ Комутатор: [[al.12.03 Tangent Lie algebra and the adjoint representation#^proof-prop-1|речення 1]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^proof-thm-1|теорема 1]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^proof-thm-2|теорема 2]].
 - ☐ Приєднане представлення: [[al.12.03 Tangent Lie algebra and the adjoint representation#^proof-thm-3|теорема 3]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^proof-problems|задачі автора]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^proof-su2|$SU_2\to SO_3$]].
+- ☐ Вправи 1–4, задачі 1–5 (наші).
+
+## §12.04 Лінійні представлення груп Лі
+
+Сторінки скану: с. 555, 556, 557, 558, 559, 560, 561, 562 · `uv run mathkit review al.12.04 --render`
+
+- ☐ Звірка зі сканом: [[al.12.04 Linear representations of Lie groups#^verify-p560|с. 555–562]], [[al.12.04 Linear representations of Lie groups#^verify-terms|термінологія]].
+- ☐ Загальне: [[al.12.04 Linear representations of Lie groups#^proof-thm-1|теорема 1]], [[al.12.04 Linear representations of Lie groups#^proof-ideals|ідеали]], [[al.12.04 Linear representations of Lie groups#^proof-thm-2|унітарний прийом]].
+- ☐ $SL_2$: [[al.12.04 Linear representations of Lie groups#^proof-ladder|леми]], [[al.12.04 Linear representations of Lie groups#^proof-sl2|класифікація]], [[al.12.04 Linear representations of Lie groups#^proof-so3|повороти]].
 - ☐ Вправи 1–4, задачі 1–4 (наші).

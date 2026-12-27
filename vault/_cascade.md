@@ -2010,6 +2010,15 @@ flowchart TB
     al_12_03_prop_problems["твердж.: Задачі 1, 2, 4 і 5 автора"]:::prop
     al_12_03_thm_su2["теорема: Приклад 4"]:::thm
   end
+  subgraph al_12_04["al.12.04 Лінійні представлення груп Лі"]
+    al_12_04_thm_1["теорема: Теорема 1 і наслідок"]:::thm
+    al_12_04_prop_ideals["твердж.: Нормальні підгрупи та ідеали"]:::prop
+    al_12_04_def_real_form["озн.: Означення 1–2"]:::def
+    al_12_04_thm_2["теорема: Теореми 2 і 3"]:::thm
+    al_12_04_lem_ladder["лема: Леми 1–3"]:::lemma
+    al_12_04_thm_sl2["теорема: Класифікація"]:::thm
+    al_12_04_prop_so3["твердж.: Повороти: задачі 5–7 автора"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5744,6 +5753,16 @@ flowchart TB
   al_12_02_prop_kernel --> al_12_03_prop_problems
   al_12_03_def_adjoint --> al_12_03_thm_su2
   al_12_02_prop_kernel --> al_12_03_thm_su2
+  al_12_02_thm_3 --> al_12_04_thm_1
+  al_12_01_prop_3 --> al_12_04_thm_1
+  al_12_04_thm_1 --> al_12_04_prop_ideals
+  al_12_04_thm_1 --> al_12_04_thm_2
+  al_11_02_thm_2 --> al_12_04_thm_2
+  al_12_04_lem_ladder --> al_12_04_thm_sl2
+  al_12_04_thm_1 --> al_12_04_thm_sl2
+  al_12_04_thm_2 --> al_12_04_thm_sl2
+  al_12_04_thm_sl2 --> al_12_04_prop_so3
+  al_12_03_thm_su2 --> al_12_04_prop_so3
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -8064,7 +8083,7 @@ flowchart TB
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^def-centre\|Центр ваги опуклої множини]] | озн. | [[al.07.03 Convex sets#^prop-3\|Пропозиція 3]] | [[al.11.02 Complete reducibility of representations of finite and compact groups#^prop-centre\|Властивості центра ваги]], [[al.11.05 Invariants#^thm-reynolds\|Оператор Рейнольдса]] |
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^prop-centre\|Властивості центра ваги]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^def-centre\|Центр ваги опуклої множини]], [[al.07.03 Convex sets#^thm-2\|Теорема 2]] | [[al.11.02 Complete reducibility of representations of finite and compact groups#^lem-2\|Лема 2]] |
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^lem-2\|Лема 2]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^prop-centre\|Властивості центра ваги]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^def-topological\|Означення 1]], [[al.07.03 Convex sets#^prop-2\|Пропозиція 2]] | [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-2\|Теорема 2 і наслідок]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-3\|Теорема 3]], [[al.11.05 Invariants#^thm-3\|Теорема 3]] |
-| [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-2\|Теорема 2 і наслідок]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^lem-2\|Лема 2]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-1\|Теорема 1 і наслідок]] | [[al.11.02 Complete reducibility of representations of finite and compact groups#^ex-abelian\|Приклад 2]], [[al.11.05 Invariants#^thm-4\|Теорема 4]] |
+| [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-2\|Теорема 2 і наслідок]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^lem-2\|Лема 2]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-1\|Теорема 1 і наслідок]] | [[al.11.02 Complete reducibility of representations of finite and compact groups#^ex-abelian\|Приклад 2]], [[al.11.05 Invariants#^thm-4\|Теорема 4]], [[al.12.04 Linear representations of Lie groups#^thm-2\|Теореми 2 і 3]] |
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^ex-abelian\|Приклад 2]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-2\|Теорема 2 і наслідок]], [[al.11.01 Invariant subspaces#^cor-schur\|Наслідки 1–2]] | — |
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-3\|Теорема 3]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^lem-2\|Лема 2]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | [[al.11.02 Complete reducibility of representations of finite and compact groups#^cor-3\|Наслідок]], [[al.11.04 Linear representations of finite groups#^def-character\|Характер; центральна функція]] |
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^cor-3\|Наслідок]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-3\|Теорема 3]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | — |
@@ -8132,7 +8151,7 @@ flowchart TB
 | [[al.12.01 Definition and basic properties of Lie groups#^prop-one-point\|Досить однієї точки]] | твердж. | [[al.12.01 Definition and basic properties of Lie groups#^def-1\|Означення 1]] | — |
 | [[al.12.01 Definition and basic properties of Lie groups#^prop-1\|Речення 1]] | твердж. | [[al.12.01 Definition and basic properties of Lie groups#^def-manifold\|Гладкий многовид]] | [[al.12.02 The exponential map#^thm-1\|Теорема 1]] |
 | [[al.12.01 Definition and basic properties of Lie groups#^prop-2\|Речення 2]] | твердж. | [[an.02.10 Supplement general topology of connected spaces#^def-component\|Компонента зв'язності]] | — |
-| [[al.12.01 Definition and basic properties of Lie groups#^prop-3\|Речення 3]] | твердж. | [[an.02.10 Supplement general topology of connected spaces#^def-component\|Компонента зв'язності]] | [[al.12.02 The exponential map#^thm-2\|Теорема 2]] |
+| [[al.12.01 Definition and basic properties of Lie groups#^prop-3\|Речення 3]] | твердж. | [[an.02.10 Supplement general topology of connected spaces#^def-component\|Компонента зв'язності]] | [[al.12.02 The exponential map#^thm-2\|Теорема 2]], [[al.12.04 Linear representations of Lie groups#^thm-1\|Теорема 1 і наслідок]] |
 | [[al.12.01 Definition and basic properties of Lie groups#^prop-affine\|Зауваження 3]] | твердж. | [[al.07.02 Affine maps#^def-1\|Означення 1]] | — |
 
 ## [[al.12.02 The exponential map\|al.12.02 Експоненційне відображення]]
@@ -8143,7 +8162,7 @@ flowchart TB
 | [[al.12.02 The exponential map#^prop-1\|Речення 1]] | твердж. | [[al.12.02 The exponential map#^def-exp\|Експоненційне відображення]] | [[al.12.02 The exponential map#^thm-1\|Теорема 1]], [[al.12.02 The exponential map#^thm-3\|Теореми 3 і 4]] |
 | [[al.12.02 The exponential map#^thm-1\|Теорема 1]] | теорема | [[al.12.02 The exponential map#^prop-1\|Речення 1]], [[al.12.01 Definition and basic properties of Lie groups#^prop-1\|Речення 1]] | [[al.12.02 The exponential map#^thm-2\|Теорема 2]], [[al.12.02 The exponential map#^prop-kernel\|Ядро й образ]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-1\|Теорема 1]] |
 | [[al.12.02 The exponential map#^thm-2\|Теорема 2]] | теорема | [[al.12.02 The exponential map#^thm-1\|Теорема 1]], [[al.12.01 Definition and basic properties of Lie groups#^prop-3\|Речення 3]] | [[al.12.02 The exponential map#^thm-3\|Теореми 3 і 4]] |
-| [[al.12.02 The exponential map#^thm-3\|Теореми 3 і 4]] | теорема | [[al.12.02 The exponential map#^prop-1\|Речення 1]], [[al.12.02 The exponential map#^thm-2\|Теорема 2]] | [[al.12.02 The exponential map#^prop-kernel\|Ядро й образ]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-2\|Теорема 2]] |
+| [[al.12.02 The exponential map#^thm-3\|Теореми 3 і 4]] | теорема | [[al.12.02 The exponential map#^prop-1\|Речення 1]], [[al.12.02 The exponential map#^thm-2\|Теорема 2]] | [[al.12.02 The exponential map#^prop-kernel\|Ядро й образ]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-2\|Теорема 2]], [[al.12.04 Linear representations of Lie groups#^thm-1\|Теорема 1 і наслідок]] |
 | [[al.12.02 The exponential map#^prop-kernel\|Ядро й образ]] | твердж. | [[al.12.02 The exponential map#^thm-3\|Теореми 3 і 4]], [[al.12.02 The exponential map#^thm-1\|Теорема 1]] | [[al.12.03 Tangent Lie algebra and the adjoint representation#^prop-problems\|Задачі 1, 2, 4 і 5 автора]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-su2\|Приклад 4]] |
 
 ## [[al.12.03 Tangent Lie algebra and the adjoint representation\|al.12.03 Дотична алгебра Лі і приєднане представлення]]
@@ -8157,4 +8176,16 @@ flowchart TB
 | [[al.12.03 Tangent Lie algebra and the adjoint representation#^def-adjoint\|Ad і ad]] | озн. | [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-2\|Теорема 2]] | [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-3\|Теорема 3]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-su2\|Приклад 4]] |
 | [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-3\|Теорема 3]] | теорема | [[al.12.03 Tangent Lie algebra and the adjoint representation#^def-adjoint\|Ad і ad]] | [[al.12.03 Tangent Lie algebra and the adjoint representation#^prop-problems\|Задачі 1, 2, 4 і 5 автора]] |
 | [[al.12.03 Tangent Lie algebra and the adjoint representation#^prop-problems\|Задачі 1, 2, 4 і 5 автора]] | твердж. | [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-3\|Теорема 3]], [[al.12.02 The exponential map#^prop-kernel\|Ядро й образ]] | — |
-| [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-su2\|Приклад 4]] | теорема | [[al.12.03 Tangent Lie algebra and the adjoint representation#^def-adjoint\|Ad і ad]], [[al.12.02 The exponential map#^prop-kernel\|Ядро й образ]] | — |
+| [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-su2\|Приклад 4]] | теорема | [[al.12.03 Tangent Lie algebra and the adjoint representation#^def-adjoint\|Ad і ad]], [[al.12.02 The exponential map#^prop-kernel\|Ядро й образ]] | [[al.12.04 Linear representations of Lie groups#^prop-so3\|Повороти: задачі 5–7 автора]] |
+
+## [[al.12.04 Linear representations of Lie groups\|al.12.04 Лінійні представлення груп Лі]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.12.04 Linear representations of Lie groups#^thm-1\|Теорема 1 і наслідок]] | теорема | [[al.12.02 The exponential map#^thm-3\|Теореми 3 і 4]], [[al.12.01 Definition and basic properties of Lie groups#^prop-3\|Речення 3]] | [[al.12.04 Linear representations of Lie groups#^prop-ideals\|Нормальні підгрупи та ідеали]], [[al.12.04 Linear representations of Lie groups#^thm-2\|Теореми 2 і 3]], [[al.12.04 Linear representations of Lie groups#^thm-sl2\|Класифікація]] |
+| [[al.12.04 Linear representations of Lie groups#^prop-ideals\|Нормальні підгрупи та ідеали]] | твердж. | [[al.12.04 Linear representations of Lie groups#^thm-1\|Теорема 1 і наслідок]] | — |
+| [[al.12.04 Linear representations of Lie groups#^def-real-form\|Означення 1–2]] | озн. | — | — |
+| [[al.12.04 Linear representations of Lie groups#^thm-2\|Теореми 2 і 3]] | теорема | [[al.12.04 Linear representations of Lie groups#^thm-1\|Теорема 1 і наслідок]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-2\|Теорема 2 і наслідок]] | [[al.12.04 Linear representations of Lie groups#^thm-sl2\|Класифікація]] |
+| [[al.12.04 Linear representations of Lie groups#^lem-ladder\|Леми 1–3]] | лема | — | [[al.12.04 Linear representations of Lie groups#^thm-sl2\|Класифікація]] |
+| [[al.12.04 Linear representations of Lie groups#^thm-sl2\|Класифікація]] | теорема | [[al.12.04 Linear representations of Lie groups#^lem-ladder\|Леми 1–3]], [[al.12.04 Linear representations of Lie groups#^thm-1\|Теорема 1 і наслідок]], [[al.12.04 Linear representations of Lie groups#^thm-2\|Теореми 2 і 3]] | [[al.12.04 Linear representations of Lie groups#^prop-so3\|Повороти: задачі 5–7 автора]] |
+| [[al.12.04 Linear representations of Lie groups#^prop-so3\|Повороти: задачі 5–7 автора]] | твердж. | [[al.12.04 Linear representations of Lie groups#^thm-sl2\|Класифікація]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-su2\|Приклад 4]] | — |

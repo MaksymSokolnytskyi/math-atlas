@@ -134,3 +134,4 @@ import MathAtlas.Algebra.Ch11.DivisionAlgebras
 import MathAtlas.Algebra.Ch12.LieGroups
 import MathAtlas.Algebra.Ch12.ExponentialMap
 import MathAtlas.Algebra.Ch12.LieBrackets
+import MathAtlas.Algebra.Ch12.Sl2Representations

@@ -7573,12 +7573,26 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.12.01-coil": {
+    "file": "al.12.01-coil.webp",
+    "node": "al.12.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8f7aeeb43e1765e0",
+    "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "al.12.01-glove": {
     "file": "al.12.01-glove.webp",
     "node": "al.12.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "9339955ff09686c4",
+    "hash": "796712a1d2e7b570",
     "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
     "versions": {
       "python": "3.12.12",
@@ -7592,7 +7606,7 @@
     "node": "al.12.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "9e05fc76310fa5a5",
+    "hash": "579074454f577750",
     "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
     "versions": {
       "python": "3.12.12",
@@ -7606,7 +7620,7 @@
     "node": "al.12.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "80f36878657192d2",
+    "hash": "486c2fb90620a42f",
     "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
     "versions": {
       "python": "3.12.12",
@@ -7620,7 +7634,7 @@
     "node": "al.12.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "b134e1476e6c4eeb",
+    "hash": "cea93f3fc8f2e633",
     "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
     "versions": {
       "python": "3.12.12",
@@ -7634,8 +7648,260 @@
     "node": "al.12.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "518670887239fa50",
+    "hash": "075648408f88b8bd",
     "source": "src/mathkit/figures/algebra/al_12_lie_groups.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.02-asteroid": {
+    "file": "al.12.02-asteroid.webp",
+    "node": "al.12.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cc58d2140c421d6f",
+    "source": "src/mathkit/figures/algebra/al_12_exponential_map.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.02-blades": {
+    "file": "al.12.02-blades.webp",
+    "node": "al.12.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6b96f4602392881b",
+    "source": "src/mathkit/figures/algebra/al_12_exponential_map.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.02-limit": {
+    "file": "al.12.02-limit.svg",
+    "node": "al.12.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "583cae4999ef86c8",
+    "source": "src/mathkit/figures/algebra/al_12_exponential_map.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.02-neutrino": {
+    "file": "al.12.02-neutrino.svg",
+    "node": "al.12.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e8fd9a329ee74ccb",
+    "source": "src/mathkit/figures/algebra/al_12_exponential_map.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.02-rating": {
+    "file": "al.12.02-rating.svg",
+    "node": "al.12.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "326dbf0ebc0c338d",
+    "source": "src/mathkit/figures/algebra/al_12_exponential_map.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.02-surface": {
+    "file": "al.12.02-surface.webp",
+    "node": "al.12.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "bb18f005ba588f14",
+    "source": "src/mathkit/figures/algebra/al_12_exponential_map.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.02-tensors": {
+    "file": "al.12.02-tensors.webp",
+    "node": "al.12.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f4d5b56796b70368",
+    "source": "src/mathkit/figures/algebra/al_12_exponential_map.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.03-ball": {
+    "file": "al.12.03-ball.webp",
+    "node": "al.12.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6a12a0c865cdeaf5",
+    "source": "src/mathkit/figures/algebra/al_12_lie_brackets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.03-belt": {
+    "file": "al.12.03-belt.webp",
+    "node": "al.12.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e7d61f297b5567a8",
+    "source": "src/mathkit/figures/algebra/al_12_lie_brackets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.03-bracket": {
+    "file": "al.12.03-bracket.webp",
+    "node": "al.12.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "673230d5049615d6",
+    "source": "src/mathkit/figures/algebra/al_12_lie_brackets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.03-coning": {
+    "file": "al.12.03-coning.svg",
+    "node": "al.12.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ece557e752d5176c",
+    "source": "src/mathkit/figures/algebra/al_12_lie_brackets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.03-foucault": {
+    "file": "al.12.03-foucault.webp",
+    "node": "al.12.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fff515254a759135",
+    "source": "src/mathkit/figures/algebra/al_12_lie_brackets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.03-thomas": {
+    "file": "al.12.03-thomas.svg",
+    "node": "al.12.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "28ea60afd8f7cb63",
+    "source": "src/mathkit/figures/algebra/al_12_lie_brackets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.04-aurora": {
+    "file": "al.12.04-aurora.svg",
+    "node": "al.12.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2f22e58bcc808199",
+    "source": "src/mathkit/figures/algebra/al_12_sl2_representations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.04-delta": {
+    "file": "al.12.04-delta.svg",
+    "node": "al.12.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "81f58bd60217d643",
+    "source": "src/mathkit/figures/algebra/al_12_sl2_representations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.04-ladder": {
+    "file": "al.12.04-ladder.webp",
+    "node": "al.12.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cfae4c4c10c7ff79",
+    "source": "src/mathkit/figures/algebra/al_12_sl2_representations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.04-shells": {
+    "file": "al.12.04-shells.svg",
+    "node": "al.12.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ae7b02315c8a4c3a",
+    "source": "src/mathkit/figures/algebra/al_12_sl2_representations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.12.04-sky": {
+    "file": "al.12.04-sky.webp",
+    "node": "al.12.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fa7c18bc603b4808",
+    "source": "src/mathkit/figures/algebra/al_12_sl2_representations.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
