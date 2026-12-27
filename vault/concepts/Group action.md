@@ -30,4 +30,4 @@ aliases: [Дія групи, орбіта, стабілізатор, суміж�
 
 ## Пов'язане
 
-- [[Group]] · [[Subgroup]] · [[Cyclic group]] · [[Quotient set]] · [[Group homomorphism]]
+- [[Group]] · [[Subgroup]] · [[Cyclic group]] · [[Quotient set]] · [[Group homomorphism]] · [[Sylow subgroup]]

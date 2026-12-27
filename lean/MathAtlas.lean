@@ -113,3 +113,4 @@ import MathAtlas.Algebra.Ch09.Factorization
 import MathAtlas.Algebra.Ch10.Semidirect
 import MathAtlas.Algebra.Ch10.Commutator
 import MathAtlas.Algebra.Ch10.Actions
+import MathAtlas.Algebra.Ch10.Sylow

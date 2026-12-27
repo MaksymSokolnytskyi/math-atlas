@@ -136,7 +136,7 @@ chapters:
       - {n: 1, slug: direct-semidirect, uk: "Прямі й напівпрямі добутки", en: "Direct and semidirect products", src: ["vinberg:10.1"], status: drafted}
       - {n: 2, slug: commutator, uk: "Комутант", en: "The commutator subgroup", src: ["vinberg:10.2"], status: drafted}
       - {n: 3, slug: actions, uk: "Дії", en: "Group actions", src: ["vinberg:10.3"], status: drafted}
-      - {n: 4, slug: sylow, uk: "Теореми Силова", en: "Sylow theorems", src: ["vinberg:10.4"], status: todo}
+      - {n: 4, slug: sylow, uk: "Теореми Силова", en: "Sylow theorems", src: ["vinberg:10.4"], status: drafted}
       - {n: 5, slug: simple-groups, uk: "Прості групи", en: "Simple groups", src: ["vinberg:10.5"], status: todo}
       - {n: 6, slug: galois-extensions, uk: "Розширення Галуа", en: "Galois extensions", src: ["vinberg:10.6"], status: todo}
       - {n: 7, slug: galois-theorem, uk: "Основна теорема теорії Галуа", en: "The fundamental theorem of Galois theory", src: ["vinberg:10.7"], status: todo}

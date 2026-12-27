@@ -1728,6 +1728,15 @@ flowchart TB
     al_10_03_lem_burnside["лема: Задача 2 автора: формула Бернсайда"]:::lemma
     al_10_03_def_centralizer["озн.: Централізатор, нормалізатор"]:::def
   end
+  subgraph al_10_04["al.10.04 Теореми Силова"]
+    al_10_04_lem_count["лема: Лічба за модулем"]:::lemma
+    al_10_04_thm_1["теорема: Теорема 1"]:::thm
+    al_10_04_cor_1["наслідок: Наслідки 1 і 2"]:::cor
+    al_10_04_def_sylow["озн.: Силовська -підгрупа"]:::def
+    al_10_04_thm_2["теорема: Теорема 2"]:::thm
+    al_10_04_thm_3["теорема: Теорема 3"]:::thm
+    al_10_04_thm_4["теорема: Теорема 4"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4988,6 +4997,19 @@ flowchart TB
   al_10_03_thm_1 --> al_10_03_lem_burnside
   al_10_03_thm_1 --> al_10_03_def_centralizer
   al_10_03_def_orbits --> al_10_03_def_centralizer
+  al_10_03_thm_1 --> al_10_04_lem_count
+  al_10_04_lem_count --> al_10_04_thm_1
+  al_10_03_def_centralizer --> al_10_04_thm_1
+  al_10_04_thm_1 --> al_10_04_cor_1
+  al_10_02_prop_solvable --> al_10_04_cor_1
+  al_10_04_def_sylow --> al_10_04_thm_2
+  al_10_03_def_centralizer --> al_10_04_thm_2
+  al_09_01_thm_6 --> al_10_04_thm_2
+  al_09_01_def_torsion --> al_10_04_thm_2
+  al_10_04_thm_2 --> al_10_04_thm_3
+  al_10_04_lem_count --> al_10_04_thm_3
+  al_10_04_thm_3 --> al_10_04_thm_4
+  al_10_03_def_centralizer --> al_10_04_thm_4
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6902,8 +6924,8 @@ flowchart TB
 | [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]], [[al.10.01 Direct and semidirect products#^def-direct\|Означення 1–2]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] | твердж. | [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.09.01 Finitely generated abelian groups#^prop-crt-general\|Задача 8: загальні модулі]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-crt-general\|Задача 8: загальні модулі]] | твердж. | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] | — |
-| [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | озн. | — | [[al.09.03 Modules over principal ideal domains#^def-primary\|Означення 2]] |
-| [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.09.03 Modules over principal ideal domains#^thm-5\|Теорема 5]], [[al.09.05 Algebraic extensions#^thm-integers\|Кільце цілих; задачі 2–3]] |
+| [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | озн. | — | [[al.09.03 Modules over principal ideal domains#^def-primary\|Означення 2]], [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] |
+| [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.09.03 Modules over principal ideal domains#^thm-5\|Теорема 5]], [[al.09.05 Algebraic extensions#^thm-integers\|Кільце цілих; задачі 2–3]], [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] |
 | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]], [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]], [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]], [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | [[al.09.02 Ideals and quotient rings#^prop-units-n\|Задачі 1–2 Вінберга]] |
@@ -7044,7 +7066,7 @@ flowchart TB
 | [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] | твердж. | [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | — |
 | [[al.10.02 The commutator subgroup#^prop-2\|Речення 2]] | твердж. | [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]], [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | — |
 | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]] | озн. | [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] |
-| [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | твердж. | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] | — |
+| [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | твердж. | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] | [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] |
 
 ## [[al.10.03 Group actions\|al.10.03 Дії]]
 
@@ -7054,6 +7076,18 @@ flowchart TB
 | [[al.10.03 Group actions#^prop-functions\|Дія на функціях]] | твердж. | [[al.10.03 Group actions#^def-action\|Дія]] | — |
 | [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]] | озн. | [[al.10.03 Group actions#^def-action\|Дія]], [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] |
 | [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]] | озн. | [[al.10.03 Group actions#^def-action\|Дія]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] |
-| [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] | теорема | [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.10.03 Group actions#^lem-burnside\|Задача 2 автора: формула Бернсайда]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] |
+| [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] | теорема | [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.10.03 Group actions#^lem-burnside\|Задача 2 автора: формула Бернсайда]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]], [[al.10.04 Sylow theorems#^lem-count\|Лічба за модулем]] |
 | [[al.10.03 Group actions#^lem-burnside\|Задача 2 автора: формула Бернсайда]] | лема | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] | — |
-| [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] | озн. | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]], [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]] | — |
+| [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] | озн. | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]], [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]] | [[al.10.04 Sylow theorems#^thm-1\|Теорема 1]], [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]], [[al.10.04 Sylow theorems#^thm-4\|Теорема 4]] |
+
+## [[al.10.04 Sylow theorems\|al.10.04 Теореми Силова]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.10.04 Sylow theorems#^lem-count\|Лічба за модулем]] | лема | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] | [[al.10.04 Sylow theorems#^thm-1\|Теорема 1]], [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]] |
+| [[al.10.04 Sylow theorems#^thm-1\|Теорема 1]] | теорема | [[al.10.04 Sylow theorems#^lem-count\|Лічба за модулем]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] | [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] |
+| [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] | наслідок | [[al.10.04 Sylow theorems#^thm-1\|Теорема 1]], [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | — |
+| [[al.10.04 Sylow theorems#^def-sylow\|Силовська -підгрупа]] | озн. | — | [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] |
+| [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] | теорема | [[al.10.04 Sylow theorems#^def-sylow\|Силовська -підгрупа]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]] |
+| [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]] | теорема | [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]], [[al.10.04 Sylow theorems#^lem-count\|Лічба за модулем]] | [[al.10.04 Sylow theorems#^thm-4\|Теорема 4]] |
+| [[al.10.04 Sylow theorems#^thm-4\|Теорема 4]] | теорема | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] | — |

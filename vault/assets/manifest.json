@@ -6635,6 +6635,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.10.04-counts": {
+    "file": "al.10.04-counts.svg",
+    "node": "al.10.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "84b0ff9e68f61025",
+    "source": "src/mathkit/figures/algebra/al_10_sylow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.04-frames": {
+    "file": "al.10.04-frames.webp",
+    "node": "al.10.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "847605a4182e11a7",
+    "source": "src/mathkit/figures/algebra/al_10_sylow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.04-mobile": {
+    "file": "al.10.04-mobile.webp",
+    "node": "al.10.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e54ec9c16c8eb67e",
+    "source": "src/mathkit/figures/algebra/al_10_sylow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.04-necklaces": {
+    "file": "al.10.04-necklaces.svg",
+    "node": "al.10.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0602ddc84cd84cbb",
+    "source": "src/mathkit/figures/algebra/al_10_sylow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.04-ordering": {
+    "file": "al.10.04-ordering.svg",
+    "node": "al.10.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "27737a1fb5348a7d",
+    "source": "src/mathkit/figures/algebra/al_10_sylow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.04-windmills": {
+    "file": "al.10.04-windmills.svg",
+    "node": "al.10.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5609fb034edce368",
+    "source": "src/mathkit/figures/algebra/al_10_sylow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

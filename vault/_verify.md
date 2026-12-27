@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 511 з 511 пунктів.**
+**Відкрито 515 з 515 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -128,6 +128,7 @@ tags: [moc, generated]
 | [[al.10.01 Direct and semidirect products#Перевірка\|§10.01]] | чернетка | 3 / 3 | с. 441, 442, 443, 444, 445, 446, 447, 448 |
 | [[al.10.02 The commutator subgroup#Перевірка\|§10.02]] | чернетка | 4 / 4 | с. 448, 449, 450, 451 |
 | [[al.10.03 Group actions#Перевірка\|§10.03]] | чернетка | 4 / 4 | с. 451, 452, 453, 454, 455, 456, 457, 458 |
+| [[al.10.04 Sylow theorems#Перевірка\|§10.04]] | чернетка | 4 / 4 | с. 458, 459, 460, 461 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1211,4 +1212,13 @@ tags: [moc, generated]
 - ☐ Формули зі скану: [[al.10.03 Group actions#^verify-p451|с. 451–458]], [[al.10.03 Group actions#^verify-terms|термінологія]]; таблиця 1.
 - ☐ Доведення: [[al.10.03 Group actions#^proof-1|теорема 1]], [[al.10.03 Group actions#^proof-8|приклад 8]], [[al.10.03 Group actions#^proof-burnside|лема Бернсайда]] (з вагою — наша).
 - ☐ Задачі 1–3 автора: [[al.10.03 Group actions#^ex-cube-classes|класи]], [[al.10.03 Group actions#^lem-burnside|Бернсайд]], [[al.10.03 Group actions#^proof-colourings|розфарбування]].
+- ☐ Вправи 1–4, задачі 1–4 (наші).
+
+## §10.04 Теореми Силова
+
+Сторінки скану: с. 458, 459, 460, 461 · `uv run mathkit review al.10.04 --render`
+
+- ☐ Формули зі скану: [[al.10.04 Sylow theorems#^verify-p458|с. 458–461]], [[al.10.04 Sylow theorems#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.10.04 Sylow theorems#^proof-1|теорема 1]], [[al.10.04 Sylow theorems#^proof-2|2]], [[al.10.04 Sylow theorems#^proof-3|3]], [[al.10.04 Sylow theorems#^proof-4|4]].
+- ☐ Задачі автора: [[al.10.04 Sylow theorems#^proof-normalizer|1]], [[al.10.04 Sylow theorems#^proof-below-60|2]] (розв'язки наші).
 - ☐ Вправи 1–4, задачі 1–4 (наші).
