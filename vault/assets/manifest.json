@@ -5585,6 +5585,118 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.08.04-bivector": {
+    "file": "al.08.04-bivector.webp",
+    "node": "al.08.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4ea4930024ac6327",
+    "source": "src/mathkit/figures/algebra/al_08_grassmann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.04-dpp": {
+    "file": "al.08.04-dpp.svg",
+    "node": "al.08.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ce2f4c57fc503262",
+    "source": "src/mathkit/figures/algebra/al_08_grassmann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.04-fermions": {
+    "file": "al.08.04-fermions.svg",
+    "node": "al.08.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d2c7d8ece9d7a316",
+    "source": "src/mathkit/figures/algebra/al_08_grassmann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.04-layers": {
+    "file": "al.08.04-layers.svg",
+    "node": "al.08.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "945cd2fc8ac562e1",
+    "source": "src/mathkit/figures/algebra/al_08_grassmann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.04-lines": {
+    "file": "al.08.04-lines.webp",
+    "node": "al.08.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "52e44cf8d9ecc845",
+    "source": "src/mathkit/figures/algebra/al_08_grassmann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.04-pfaffian": {
+    "file": "al.08.04-pfaffian.svg",
+    "node": "al.08.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a5edc8c2eec1537e",
+    "source": "src/mathkit/figures/algebra/al_08_grassmann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.04-shadows": {
+    "file": "al.08.04-shadows.webp",
+    "node": "al.08.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "eddde44ac1a3e2ee",
+    "source": "src/mathkit/figures/algebra/al_08_grassmann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.08.04-task-dominoes": {
+    "file": "al.08.04-task-dominoes.svg",
+    "node": "al.08.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "16ac7a9e07f28874",
+    "source": "src/mathkit/figures/algebra/al_08_grassmann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

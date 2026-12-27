@@ -16,6 +16,7 @@ tags: [moc, generated]
 | [[Lebesgue integral\|Інтеграл Лебега]] | *Lebesgue integral* | Интеграл Лебега | Intégrale de Lebesgue | def |
 | [[Riemann integral\|Інтеграл Рімана]] | *Riemann integral* | Интеграл Римана | Intégrale de Riemann | def |
 | [[Abelian group\|Абелева група]] | *Abelian group* | Абелева группа | Groupe abélien | def |
+| [[Exterior algebra\|Алгебра Грассмана (зовнішня алгебра)]] | *Exterior algebra* | Алгебра Грассмана (внешняя алгебра) | Algèbre extérieure | def |
 | [[Algebraic operation\|Алгебраїчна операція]] | *Algebraic operation* | Алгебраическая операция | Loi de composition interne | def |
 | [[Affine group\|Афінна група]] | *Affine group* | Аффинная группа | Groupe affine | def |
 | [[Affine map\|Афінне відображення]] | *Affine map* | Аффинное отображение | Application affine | def |

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 430 з 430 пунктів.**
+**Відкрито 434 з 434 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -108,6 +108,7 @@ tags: [moc, generated]
 | [[al.08.01 Tensor product of vector spaces#Перевірка\|§08.01]] | чернетка | 5 / 5 | с. 338, 339, 340, 341, 342, 343, 344, 345, 346 |
 | [[al.08.02 The tensor algebra of a vector space#Перевірка\|§08.02]] | чернетка | 4 / 4 | с. 346, 347, 348, 349, 350, 351, 352, 353 |
 | [[al.08.03 The symmetric algebra#Перевірка\|§08.03]] | чернетка | 4 / 4 | с. 353, 354, 355, 356, 357, 358, 359, 360 |
+| [[al.08.04 The Grassmann algebra#Перевірка\|§08.04]] | чернетка | 4 / 4 | с. 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1011,3 +1012,12 @@ tags: [moc, generated]
 - ☐ Доведення з книги: [[al.08.03 The symmetric algebra#^proof-correct|коректність]], [[al.08.03 The symmetric algebra#^proof-prop-1|пропозиція 1]], [[al.08.03 The symmetric algebra#^proof-projector|проєктор]], [[al.08.03 The symmetric algebra#^proof-prop-2|пропозиція 2]], [[al.08.03 The symmetric algebra#^proof-prop-3|пропозиція 3]], [[al.08.03 The symmetric algebra#^proof-50|(50)–(51)]], [[al.08.03 The symmetric algebra#^proof-53|(53)]].
 - ☐ Наші доповнення: формула розмірності, [[al.08.03 The symmetric algebra#^gap-differences|поляризація за значеннями]], [[al.08.03 The symmetric algebra#^gap-remark-2|уточнення про $n=1$]], [[al.08.03 The symmetric algebra#^gap-divided|чому алгебри не ізоморфні]], розв'язок задачі 1 Вінберга.
 - ☐ Вправи 1–3, задачі 1–4 (наші).
+
+## §08.04 Алгебра Грассмана
+
+Сторінки скану: с. 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371 · `uv run mathkit review al.08.04 --render`
+
+- ☐ Формули зі скану й дві описки: [[al.08.04 The Grassmann algebra#^verify-p360|с. 360–371]], [[al.08.04 The Grassmann algebra#^verify-terms|термінологія]].
+- ☐ Доведення з книги: [[al.08.04 The Grassmann algebra#^proof-prop-2|пропозиція 2]], [[al.08.04 The Grassmann algebra#^proof-1|теорема 1]], [[al.08.04 The Grassmann algebra#^proof-2|теорема 2]], [[al.08.04 The Grassmann algebra#^proof-3|теорема 3]].
+- ☐ Наші доповнення: [[al.08.04 The Grassmann algebra#^proof-annihilator|критерій розкладності]], [[al.08.04 The Grassmann algebra#^proof-operator|функторіальність і $\det(\mathcal E+t\mathcal A)$]], [[al.08.04 The Grassmann algebra#^ex-2|гіперплощини]], [[al.08.04 The Grassmann algebra#^ex-3|ранг бівектора при довільному $n$]].
+- ☐ Вправи 1–4 (задачі Вінберга), задачі 1–5 (наші).

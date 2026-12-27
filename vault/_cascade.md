@@ -1442,6 +1442,23 @@ flowchart TB
     al_08_03_def_power_operator["озн.: def-power-operator"]:::def
     al_08_03_thm_53["теорема: Приклад 2 і задача 1"]:::thm
   end
+  subgraph al_08_04["al.08.04 Алгебра Грассмана"]
+    al_08_04_def_skew["озн.: Кососиметричне полілінійне відображення"]:::def
+    al_08_04_def_exterior_power["озн.: Зовнішній степінь"]:::def
+    al_08_04_prop_1["теорема: Коректність, розмірність і універсальність"]:::thm
+    al_08_04_def_exterior_algebra["озн.: Алгебра Грассмана"]:::def
+    al_08_04_thm_super["теорема: Суперкомутативність"]:::thm
+    al_08_04_def_alt["озн.: Альтернування"]:::def
+    al_08_04_prop_2["теорема: Пропозиція 2"]:::thm
+    al_08_04_thm_60["теорема: Зовнішній добуток функцій"]:::thm
+    al_08_04_thm_1["теорема: Теорема 1"]:::thm
+    al_08_04_prop_annihilator["твердж.: Критерій розкладності"]:::prop
+    al_08_04_thm_63["теорема: Мінори як координати"]:::thm
+    al_08_04_thm_2["теорема: Теорема 2. Співвідношення Плюккера"]:::thm
+    al_08_04_thm_operator["теорема: Функторіальність, визначник, слід"]:::thm
+    al_08_04_def_pfaffian["озн.: Пфаффіан"]:::def
+    al_08_04_thm_3["теорема: Теорема 3"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4210,6 +4227,35 @@ flowchart TB
   al_08_03_prop_1 --> al_08_03_def_power_operator
   al_08_01_def_operators --> al_08_03_def_power_operator
   al_08_03_def_power_operator --> al_08_03_thm_53
+  al_08_01_def_multilinear --> al_08_04_def_skew
+  al_02_04_prop_transposition --> al_08_04_def_skew
+  al_08_04_def_skew --> al_08_04_def_exterior_power
+  al_08_04_def_exterior_power --> al_08_04_prop_1
+  al_08_04_prop_1 --> al_08_04_def_exterior_algebra
+  al_08_02_def_external_sum --> al_08_04_def_exterior_algebra
+  al_08_04_def_exterior_algebra --> al_08_04_thm_super
+  al_08_03_def_sym --> al_08_04_def_alt
+  al_08_04_def_alt --> al_08_04_prop_2
+  al_08_04_prop_1 --> al_08_04_prop_2
+  al_08_04_prop_2 --> al_08_04_thm_60
+  al_08_02_thm_34 --> al_08_04_thm_60
+  al_02_04_def_determinant --> al_08_04_thm_60
+  al_08_04_def_exterior_power --> al_08_04_thm_1
+  al_05_01_thm_1 --> al_08_04_thm_1
+  al_08_04_thm_1 --> al_08_04_prop_annihilator
+  al_08_04_thm_1 --> al_08_04_thm_63
+  al_02_04_def_determinant --> al_08_04_thm_63
+  al_07_06_def_1 --> al_08_04_thm_63
+  al_08_04_thm_63 --> al_08_04_thm_2
+  al_02_04_thm_laplace --> al_08_04_thm_2
+  al_08_04_prop_1 --> al_08_04_thm_operator
+  al_08_04_thm_63 --> al_08_04_thm_operator
+  al_06_01_thm_algebra --> al_08_04_thm_operator
+  al_08_04_def_exterior_algebra --> al_08_04_def_pfaffian
+  al_08_04_def_pfaffian --> al_08_04_thm_3
+  al_08_04_thm_operator --> al_08_04_thm_3
+  al_05_04_thm_6 --> al_08_04_thm_3
+  al_02_04_thm_product --> al_08_04_thm_3
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -5364,8 +5410,8 @@ flowchart TB
 |---|---|---|---|
 | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.06.02 Eigenvectors#^thm-minors\|Задача 1 Вінберга]] |
 | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | теорема | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] |
-| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] |
-| [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]], [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]] |
+| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] |
+| [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]], [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
 | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] |
 | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]] |
 | [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] |
@@ -5374,8 +5420,8 @@ flowchart TB
 | [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | теорема | [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.01.08 The matrix algebra#^thm-transpose\|Транспонування добутку]] | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
 | [[al.02.04 Determinants#^thm-block\|Теорема 4]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]] |
 | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]] | теорема | [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] |
-| [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | теорема | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | [[al.02.05 Some applications of determinants#^thm-adjugate\|Теорема 2]] |
-| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]] |
+| [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | теорема | [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^thm-transpose\|Теорема 3]] | [[al.02.05 Some applications of determinants#^thm-adjugate\|Теорема 2]], [[al.08.04 The Grassmann algebra#^thm-2\|Теорема 2. Співвідношення Плюккера]] |
+| [[al.02.04 Determinants#^thm-product\|Теорема 6]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.01.08 The matrix algebra#^def-matrix-product\|Добуток матриць]] | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.05 Euclidean space#^thm-4-5\|Теореми 4–5]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]], [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] |
 
 ## [[al.02.05 Some applications of determinants\|al.02.05 Деякі застосування визначників]]
 
@@ -5583,7 +5629,7 @@ flowchart TB
 |---|---|---|---|
 | [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]], [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]] | [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] |
 | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | озн. | [[al.01.06 Vector spaces#^def-subspace\|Означення 2: підпростір]] | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]], [[al.07.01 Affine spaces#^thm-3\|Теорема 3]], [[al.07.06 Projective spaces#^def-1\|Означення 1]] |
-| [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | теорема | [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]] |
+| [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | теорема | [[al.05.01 Subspaces#^def-compatible\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] |
 | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | теорема | [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.07.06 Projective spaces#^thm-task1\|Задача 1 Вінберга]], [[al.07.06 Projective spaces#^thm-2\|Теорема 2]] |
 | [[al.05.01 Subspaces#^def-independent\|Означення 3]] | озн. | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.05.01 Subspaces#^prop-1\|Пропозиція 1]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]], [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] |
 | [[al.05.01 Subspaces#^def-sum-k\|Означення 4]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] |
@@ -5638,7 +5684,7 @@ flowchart TB
 | [[al.05.04 Bilinear and quadratic functions#^thm-4\|Теорема 4 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]], [[al.05.04 Bilinear and quadratic functions#^thm-3\|Теорема 3 і закон інерції]], [[al.03.04 Roots of polynomials with real coefficients#^def-sign-changes\|Означення]] | [[al.05.05 Euclidean space#^prop-1\|Пропозиція 1]], [[al.05.05 Euclidean space#^thm-1\|Означення 2 і теорема 1]], [[al.05.06 Hermitian spaces#^thm-jacobi\|Метод Якобі і критерій Сильвестра]] |
 | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] | теорема | [[al.05.04 Bilinear and quadratic functions#^thm-1\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] |
 | [[al.05.04 Bilinear and quadratic functions#^thm-5\|Теорема 5]] | теорема | [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | — |
-| [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | — |
+| [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]] | теорема | [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^def-kernel\|Означення 2 і формула]] | [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] |
 
 ## [[al.05.05 Euclidean space\|al.05.05 Евклідів простір]]
 
@@ -5682,7 +5728,7 @@ flowchart TB
 | [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | теорема | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
 | [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]], [[al.05.01 Subspaces#^def-compatible\|Означення 1]] | [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]], [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^def-root-subspace\|Кореневий підпростір]] |
 | [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | теорема | [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.02.02 Basis and dimension of a vector space#^thm-extend\|Теорема 3]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.06.02 Eigenvectors#^prop-2\|Пропозиція 2 і наслідок]], [[al.06.04 Jordan normal form#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] |
-| [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | теорема | [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^def-root\|Означення 1]], [[al.06.05 Functions of a linear operator#^def-minpoly\|Анулюючий і мінімальний многочлени]] |
+| [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | теорема | [[al.05.02 Linear maps#^prop-operations\|Операції]], [[al.05.02 Linear maps#^thm-product\|Матриця добутку]], [[al.05.02 Linear maps#^thm-1\|Теорема 1]], [[al.05.02 Linear maps#^thm-2\|Теорема 2]], [[al.02.04 Determinants#^thm-product\|Теорема 6]], [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.04 Jordan normal form#^def-root\|Означення 1]], [[al.06.05 Functions of a linear operator#^def-minpoly\|Анулюючий і мінімальний многочлени]], [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]] |
 
 ## [[al.06.02 Eigenvectors\|al.06.02 Власні вектори]]
 
@@ -5858,7 +5904,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.07.06 Projective spaces#^def-1\|Означення 1]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.07.06 Projective spaces#^def-2\|Означення 2]], [[al.07.06 Projective spaces#^thm-1\|Теорема 1]], [[al.07.06 Projective spaces#^def-3\|Означення 3]] |
+| [[al.07.06 Projective spaces#^def-1\|Означення 1]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.07.06 Projective spaces#^def-2\|Означення 2]], [[al.07.06 Projective spaces#^thm-1\|Теорема 1]], [[al.07.06 Projective spaces#^def-3\|Означення 3]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
 | [[al.07.06 Projective spaces#^def-2\|Означення 2]] | озн. | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.06 Projective spaces#^def-1\|Означення 1]] | [[al.07.06 Projective spaces#^def-coords\|Стандартні карти]] |
 | [[al.07.06 Projective spaces#^def-coords\|Стандартні карти]] | озн. | [[al.07.06 Projective spaces#^def-2\|Означення 2]] | [[al.07.06 Projective spaces#^eq-39\|Формули –]], [[al.07.06 Projective spaces#^def-cross\|Двійне відношення]], [[al.07.06 Projective spaces#^eq-43\|Рівняння –]] |
 | [[al.07.06 Projective spaces#^thm-task1\|Задача 1 Вінберга]] | теорема | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | — |
@@ -5886,7 +5932,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.08.03 The symmetric algebra#^def-symmetric-map\|Симетричне полілінійне відображення]] |
+| [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.04 Bilinear and quadratic functions#^def-bilinear\|Означення 1]] | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.08.03 The symmetric algebra#^def-symmetric-map\|Симетричне полілінійне відображення]], [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] |
 | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]], [[al.01.06 Vector spaces#^def-basis\|Означення 4: базис і координати]] | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^thm-problem-2\|Задача 2 Вінберга]] |
 | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]] | озн. | [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]] | [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]], [[al.08.01 Tensor product of vector spaces#^def-decomposable\|Розкладний елемент]], [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]], [[al.08.01 Tensor product of vector spaces#^thm-problem-5\|Задача 5 Вінберга]], [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]] |
 | [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | теорема | [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.08.01 Tensor product of vector spaces#^prop-1\|Пропозиція 1]], [[al.05.04 Bilinear and quadratic functions#^prop-matrix\|Матриця і заміна базису]] | [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]], [[al.08.02 The tensor algebra of a vector space#^thm-contractions\|Приклади 2–5]] |
@@ -5911,9 +5957,9 @@ flowchart TB
 | [[al.08.02 The tensor algebra of a vector space#^prop-coordinates\|Операції в координатах]] | твердж. | [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]] | — |
 | [[al.08.02 The tensor algebra of a vector space#^thm-transformation\|Закон перетворення]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor\|Тензор типу]], [[al.05.03 The dual space#^def-dual-basis\|Спряжений базис]] | — |
 | [[al.08.02 The tensor algebra of a vector space#^def-metric\|Метричний тензор, спуск і підйом індексу]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-contraction\|Згортка]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | — |
-| [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | озн. | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]] |
+| [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | озн. | [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]], [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] |
 | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] | озн. | [[al.05.01 Subspaces#^def-grading\|Градуювання]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]], [[al.08.02 The tensor algebra of a vector space#^def-multiplication\|Множення тензорів]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] | [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]], [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]], [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] |
-| [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | [[al.08.03 The symmetric algebra#^thm-50\|Формули –]] |
+| [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^thm-canonical\|Комутативність, асоціативність, спряження]] | [[al.08.03 The symmetric algebra#^thm-50\|Формули –]], [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]] |
 | [[al.08.02 The tensor algebra of a vector space#^thm-universal\|Універсальність тензорної алгебри]] | теорема | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]], [[al.08.01 Tensor product of vector spaces#^prop-2\|Пропозиція 2]] | — |
 
 ## [[al.08.03 The symmetric algebra\|al.08.03 Симетрична алгебра]]
@@ -5926,10 +5972,30 @@ flowchart TB
 | [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]] | теорема | [[al.08.03 The symmetric algebra#^def-symmetric-power\|Симетричний степінь]] | [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]], [[al.08.03 The symmetric algebra#^prop-2\|Пропозиція 2]], [[al.08.03 The symmetric algebra#^def-power-operator\|def-power-operator]] |
 | [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]] | озн. | [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.08.03 The symmetric algebra#^thm-polynomials\|як алгебра многочленів]] |
 | [[al.08.03 The symmetric algebra#^thm-polynomials\|як алгебра многочленів]] | теорема | [[al.08.03 The symmetric algebra#^def-symmetric-algebra\|Симетрична алгебра]] | [[al.08.03 The symmetric algebra#^prop-3\|Пропозиція 3. Поляризація]] |
-| [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] | [[al.08.03 The symmetric algebra#^thm-projector\|— проєктор на]], [[al.08.03 The symmetric algebra#^thm-50\|Формули –]] |
+| [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-tensor-algebra\|Тензорна алгебра]] | [[al.08.03 The symmetric algebra#^thm-projector\|— проєктор на]], [[al.08.03 The symmetric algebra#^thm-50\|Формули –]], [[al.08.04 The Grassmann algebra#^def-alt\|Альтернування]] |
 | [[al.08.03 The symmetric algebra#^thm-projector\|— проєктор на]] | теорема | [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] | [[al.08.03 The symmetric algebra#^prop-2\|Пропозиція 2]] |
 | [[al.08.03 The symmetric algebra#^prop-2\|Пропозиція 2]] | теорема | [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]], [[al.08.03 The symmetric algebra#^thm-projector\|— проєктор на]] | [[al.08.03 The symmetric algebra#^prop-3\|Пропозиція 3. Поляризація]] |
 | [[al.08.03 The symmetric algebra#^prop-3\|Пропозиція 3. Поляризація]] | теорема | [[al.08.03 The symmetric algebra#^prop-2\|Пропозиція 2]], [[al.08.03 The symmetric algebra#^thm-polynomials\|як алгебра многочленів]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | — |
 | [[al.08.03 The symmetric algebra#^thm-50\|Формули –]] | теорема | [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]], [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]] | — |
 | [[al.08.03 The symmetric algebra#^def-power-operator\|def-power-operator]] | озн. | [[al.08.03 The symmetric algebra#^prop-1\|Пропозиція 1]], [[al.08.01 Tensor product of vector spaces#^def-operators\|Добуток операторів]] | [[al.08.03 The symmetric algebra#^thm-53\|Приклад 2 і задача 1]] |
 | [[al.08.03 The symmetric algebra#^thm-53\|Приклад 2 і задача 1]] | теорема | [[al.08.03 The symmetric algebra#^def-power-operator\|def-power-operator]] | — |
+
+## [[al.08.04 The Grassmann algebra\|al.08.04 Алгебра Грассмана]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] | озн. | [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]] |
+| [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]] | озн. | [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] | [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]], [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] |
+| [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]] | теорема | [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]] | [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]], [[al.08.04 The Grassmann algebra#^prop-2\|Пропозиція 2]], [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]] |
+| [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] | озн. | [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.08.04 The Grassmann algebra#^thm-super\|Суперкомутативність]], [[al.08.04 The Grassmann algebra#^def-pfaffian\|Пфаффіан]] |
+| [[al.08.04 The Grassmann algebra#^thm-super\|Суперкомутативність]] | теорема | [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] | — |
+| [[al.08.04 The Grassmann algebra#^def-alt\|Альтернування]] | озн. | [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] | [[al.08.04 The Grassmann algebra#^prop-2\|Пропозиція 2]] |
+| [[al.08.04 The Grassmann algebra#^prop-2\|Пропозиція 2]] | теорема | [[al.08.04 The Grassmann algebra#^def-alt\|Альтернування]], [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]] | [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]] |
+| [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]] | теорема | [[al.08.04 The Grassmann algebra#^prop-2\|Пропозиція 2]], [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | — |
+| [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] | теорема | [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.08.04 The Grassmann algebra#^prop-annihilator\|Критерій розкладності]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
+| [[al.08.04 The Grassmann algebra#^prop-annihilator\|Критерій розкладності]] | твердж. | [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] | — |
+| [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] | теорема | [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]], [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.07.06 Projective spaces#^def-1\|Означення 1]] | [[al.08.04 The Grassmann algebra#^thm-2\|Теорема 2. Співвідношення Плюккера]], [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]] |
+| [[al.08.04 The Grassmann algebra#^thm-2\|Теорема 2. Співвідношення Плюккера]] | теорема | [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | — |
+| [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]] | теорема | [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] |
+| [[al.08.04 The Grassmann algebra#^def-pfaffian\|Пфаффіан]] | озн. | [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] | [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] |
+| [[al.08.04 The Grassmann algebra#^thm-3\|Теорема 3]] | теорема | [[al.08.04 The Grassmann algebra#^def-pfaffian\|Пфаффіан]], [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]], [[al.05.04 Bilinear and quadratic functions#^thm-6\|Теорема 6 і наслідок]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] | — |
