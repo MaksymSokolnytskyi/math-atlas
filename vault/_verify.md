@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 537 з 537 пунктів.**
+**Відкрито 541 з 541 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -70,6 +70,7 @@ tags: [moc, generated]
 | [[an.06.07 Stokes' formula#Перевірка\|§06.07]] | чернетка | 4 / 4 | с. 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245 |
 | [[an.06.08 Applications of forms to algebraic topology#Перевірка\|§06.08]] | чернетка | 6 / 6 | с. 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324 |
 | [[an.07.01 Real vs complex differentiability#Перевірка\|§07.01]] | чернетка | 4 / 4 | с. 325, 326, 327, 328, 329, 330, 331, 332 |
+| [[an.07.02 Holomorphic functions. Cauchy integral formulas#Перевірка\|§07.02]] | чернетка | 4 / 4 | с. 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -712,6 +713,15 @@ tags: [moc, generated]
 - ☐ Доведення: [[an.07.01 Real vs complex differentiability#^proof-1|теорема 1]], [[an.07.01 Real vs complex differentiability#^proof-cr|Коші — Ріман]], [[an.07.01 Real vs complex differentiability#^proof-constant|наслідки 4–5]], [[an.07.01 Real vs complex differentiability#^proof-2|теорема 2]], [[an.07.01 Real vs complex differentiability#^proof-3|3]], [[an.07.01 Real vs complex differentiability#^proof-4|4]].
 - ☐ Наше: [[an.07.01 Real vs complex differentiability#^prop-split|розклад $\alpha z+\beta\bar z$]], три контрприклади.
 - ☐ Вправи 1–5, задачі 1–4 (наші).
+
+## §07.02 Голоморфні функції. Інтегральні формули Коші
+
+Сторінки скану: с. 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343 · `uv run mathkit review an.07.02 --render`
+
+- ☐ Формули зі скану: [[an.07.02 Holomorphic functions. Cauchy integral formulas#^verify-2pii|(3)]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^verify-p332|описки]] (шість), [[an.07.02 Holomorphic functions. Cauchy integral formulas#^verify-terms|термінологія]].
+- ☐ Доведення: [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-5|5]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-6|6]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-7|7]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-8|8]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-9|9]].
+- ☐ [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-jump|Стрибок на контурі]] — доведення наше, для наближення не по дотичній.
+- ☐ Вправи 1–4, задачі 1–4 (наші).
 
 ## §01.01 Вступ
 

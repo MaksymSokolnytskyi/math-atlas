@@ -16253,5 +16253,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.07.02-causal": {
+    "file": "an.07.02-causal.svg",
+    "node": "an.07.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e5fbe538d7157c90",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.02-cliff": {
+    "file": "an.07.02-cliff.webp",
+    "node": "an.07.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6f62f5241aa2ca4f",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.02-closing": {
+    "file": "an.07.02-closing.webp",
+    "node": "an.07.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "38084192018b12e2",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.02-contour": {
+    "file": "an.07.02-contour.svg",
+    "node": "an.07.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b30f794813f9ec00",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.02-escher": {
+    "file": "an.07.02-escher.webp",
+    "node": "an.07.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "625e0a00b0ee195c",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.02-helicoid": {
+    "file": "an.07.02-helicoid.webp",
+    "node": "an.07.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "22361d5f1c377780",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.02-nodes": {
+    "file": "an.07.02-nodes.svg",
+    "node": "an.07.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5f4e08be4e56cb1c",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.02-spiral": {
+    "file": "an.07.02-spiral.svg",
+    "node": "an.07.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "49f1b64aeb10c3b6",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
