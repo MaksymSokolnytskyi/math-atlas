@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 564 з 564 пунктів.**
+**Відкрито 569 з 569 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -139,6 +139,7 @@ tags: [moc, generated]
 | [[al.10.07 The fundamental theorem of Galois theory#Перевірка\|§10.07]] | чернетка | 4 / 4 | с. 471, 472, 473, 474, 475, 476, 477 |
 | [[al.11.01 Invariant subspaces#Перевірка\|§11.01]] | чернетка | 6 / 6 | с. 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491 |
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#Перевірка\|§11.02]] | чернетка | 5 / 5 | с. 491, 492, 493, 494, 495, 496 |
+| [[al.11.03 Finite-dimensional associative algebras#Перевірка\|§11.03]] | чернетка | 5 / 5 | с. 496, 497, 498, 499, 500, 501, 502, 503, 504 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1331,3 +1332,13 @@ tags: [moc, generated]
 - ☐ Компактні: [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-centre|центр ваги]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-lem-2|лема 2]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-thm-2|теорема 2]].
 - ☐ Форма: [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-thm-3|теорема 3]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-cor-3|наслідок]]; [[al.11.02 Complete reducibility of representations of finite and compact groups#^proof-trace|слід]] (наше).
 - ☐ Вправи 1–4, задачі 1–4 (наші).
+
+## §11.03 Скінченновимірні асоціативні алгебри
+
+Сторінки скану: с. 496, 497, 498, 499, 500, 501, 502, 503, 504 · `uv run mathkit review al.11.03 --render`
+
+- ☐ Звірка зі сканом: [[al.11.03 Finite-dimensional associative algebras#^verify-p504|с. 496–504]], [[al.11.03 Finite-dimensional associative algebras#^verify-terms|термінологія]].
+- ☐ Нільпотентність: [[al.11.03 Finite-dimensional associative algebras#^proof-thm-1|теорема 1]].
+- ☐ Слідова форма: [[al.11.03 Finite-dimensional associative algebras#^proof-prop-1|пропозиції 1–2]], [[al.11.03 Finite-dimensional associative algebras#^proof-thm-2|теорема 2]], [[al.11.03 Finite-dimensional associative algebras#^proof-hermite|корені й сигнатура]].
+- ☐ Будова: [[al.11.03 Finite-dimensional associative algebras#^proof-thm-3|теорема 3]], [[al.11.03 Finite-dimensional associative algebras#^proof-thm-4|4]], [[al.11.03 Finite-dimensional associative algebras#^proof-thm-5|5]].
+- ☐ Вправи 1–5, задачі 1–4 (наші).

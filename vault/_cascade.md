@@ -1904,6 +1904,18 @@ flowchart TB
     al_11_02_cor_3["теорема: Наслідок"]:::thm
     al_11_02_prop_trace["теорема: Скільки інваріантів?"]:::thm
   end
+  subgraph al_11_03["al.11.03 Скінченновимірні асоціативні алгебри"]
+    al_11_03_def_radical["озн.: Нільпотентний елемент, нільпотентна алгебра, радикал"]:::def
+    al_11_03_thm_1["теорема: Теорема 1"]:::thm
+    al_11_03_def_trace_form["озн.: Скалярне множення в алгебрі"]:::def
+    al_11_03_prop_1["теорема: Пропозиції 1–2"]:::thm
+    al_11_03_thm_2["теорема: Теорема 2 і зауваження 1"]:::thm
+    al_11_03_prop_hermite["теорема: Приклади 3–4, задачі 1 і 4 Вінберга"]:::thm
+    al_11_03_def_simple["озн.: Проста алгебра"]:::def
+    al_11_03_thm_3["теорема: Теорема 3"]:::thm
+    al_11_03_thm_4["теорема: Теорема 4"]:::thm
+    al_11_03_thm_5["теорема: Наслідок і теорема 5"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5477,6 +5489,25 @@ flowchart TB
   al_11_02_thm_3 --> al_11_02_cor_3
   al_05_05_def_orthonormal --> al_11_02_cor_3
   al_11_02_lem_1 --> al_11_02_prop_trace
+  al_09_02_def_ideal --> al_11_03_def_radical
+  al_09_04_def_radical --> al_11_03_def_radical
+  al_11_03_def_radical --> al_11_03_thm_1
+  al_11_01_ex_standard --> al_11_03_def_trace_form
+  al_09_05_def_trace --> al_11_03_def_trace_form
+  al_11_03_def_trace_form --> al_11_03_prop_1
+  al_03_09_def_discriminant --> al_11_03_prop_1
+  al_11_03_prop_1 --> al_11_03_thm_2
+  al_11_03_def_radical --> al_11_03_thm_2
+  al_11_03_def_trace_form --> al_11_03_prop_hermite
+  al_03_09_def_discriminant --> al_11_03_prop_hermite
+  al_09_02_def_ideal --> al_11_03_def_simple
+  al_11_03_thm_1 --> al_11_03_def_simple
+  al_11_03_thm_2 --> al_11_03_thm_3
+  al_11_03_prop_1 --> al_11_03_thm_3
+  al_11_01_thm_burnside --> al_11_03_thm_4
+  al_11_01_cor_sum --> al_11_03_thm_4
+  al_11_03_thm_3 --> al_11_03_thm_5
+  al_11_03_thm_4 --> al_11_03_thm_5
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -7028,7 +7059,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.03.09 Cubic equations#^def-discriminant\|Означення]] | озн. | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] | [[al.03.09 Cubic equations#^cor-multiple\|Наслідок]], [[al.03.09 Cubic equations#^thm-eq28\|Формула]] |
+| [[al.03.09 Cubic equations#^def-discriminant\|Означення]] | озн. | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] | [[al.03.09 Cubic equations#^cor-multiple\|Наслідок]], [[al.03.09 Cubic equations#^thm-eq28\|Формула]], [[al.11.03 Finite-dimensional associative algebras#^prop-1\|Пропозиції 1–2]], [[al.11.03 Finite-dimensional associative algebras#^prop-hermite\|Приклади 3–4, задачі 1 і 4 Вінберга]] |
 | [[al.03.09 Cubic equations#^cor-multiple\|Наслідок]] | теорема | [[al.03.09 Cubic equations#^def-discriminant\|Означення]], [[al.03.03 Fundamental theorem of algebra#^cor-splits\|Наслідки 1–2]] | — |
 | [[al.03.09 Cubic equations#^thm-eq28\|Формула]] | теорема | [[al.03.09 Cubic equations#^def-discriminant\|Означення]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] | — |
 | [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]] | теорема | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | — |
@@ -7523,7 +7554,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.09.02 Ideals and quotient rings#^prop-1\|Пропозиція 1]], [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]], [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]], [[al.09.03 Modules over principal ideal domains#^def-cyclic\|Циклічний модуль, анулятор]], [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]], [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-points\|Точки ↔ гомоморфізми]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-variety\|Означення 2; алгебра многочленів на]] |
+| [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.09.02 Ideals and quotient rings#^prop-1\|Пропозиція 1]], [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]], [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]], [[al.09.03 Modules over principal ideal domains#^def-cyclic\|Циклічний модуль, анулятор]], [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]], [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-points\|Точки ↔ гомоморфізми]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-variety\|Означення 2; алгебра многочленів на]], [[al.11.03 Finite-dimensional associative algebras#^def-radical\|Нільпотентний елемент, нільпотентна алгебра, радикал]], [[al.11.03 Finite-dimensional associative algebras#^def-simple\|Проста алгебра]] |
 | [[al.09.02 Ideals and quotient rings#^prop-1\|Пропозиція 1]] | теорема | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] |
 | [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] | озн. | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.09.02 Ideals and quotient rings#^prop-1\|Пропозиція 1]], [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]] | [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^def-quotient-module\|Фактормодуль, гомоморфізм]], [[al.09.04 Noetherian rings#^prop-1\|Пропозиція 1]] |
 | [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] | [[al.09.02 Ideals and quotient rings#^thm-5\|Теорема 5]], [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]] |
@@ -7568,7 +7599,7 @@ flowchart TB
 | [[al.09.04 Noetherian rings#^cor-2\|Наслідки 1–2, зауваження 2]] | теорема | [[al.09.04 Noetherian rings#^thm-2\|Теорема 2]], [[al.09.04 Noetherian rings#^prop-1\|Пропозиція 1]] | [[al.09.04 Noetherian rings#^def-groebner\|Старший моном, базис Ґребнера]], [[al.09.04 Noetherian rings#^thm-3\|Теорема 3]] |
 | [[al.09.04 Noetherian rings#^def-groebner\|Старший моном, базис Ґребнера]] | озн. | [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]], [[al.09.04 Noetherian rings#^cor-2\|Наслідки 1–2, зауваження 2]] | [[al.09.04 Noetherian rings#^prop-groebner\|Що дає такий базис]] |
 | [[al.09.04 Noetherian rings#^prop-groebner\|Що дає такий базис]] | твердж. | [[al.09.04 Noetherian rings#^def-groebner\|Старший моном, базис Ґребнера]], [[al.09.04 Noetherian rings#^thm-2\|Теорема 2]] | — |
-| [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]] | озн. | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.04 Noetherian rings#^thm-3\|Теорема 3]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]] |
+| [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]] | озн. | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.04 Noetherian rings#^thm-3\|Теорема 3]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]], [[al.11.03 Finite-dimensional associative algebras#^def-radical\|Нільпотентний елемент, нільпотентна алгебра, радикал]] |
 | [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] | озн. | [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.09.04 Noetherian rings#^prop-2\|Пропозиція 2 і наслідок]], [[al.09.07 Factorization into primes#^thm-2\|Теорема 2]], [[al.09.07 Factorization into primes#^def-valuation\|Нормування, прості дивізори]], [[al.09.07 Factorization into primes#^thm-6\|Теорема 6, лема 3, наслідки]] |
 | [[al.09.04 Noetherian rings#^prop-2\|Пропозиція 2 і наслідок]] | теорема | [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] | [[al.09.04 Noetherian rings#^thm-3\|Теорема 3]] |
 | [[al.09.04 Noetherian rings#^thm-3\|Теорема 3]] | теорема | [[al.09.04 Noetherian rings#^cor-2\|Наслідки 1–2, зауваження 2]], [[al.09.04 Noetherian rings#^prop-2\|Пропозиція 2 і наслідок]], [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]] | — |
@@ -7587,7 +7618,7 @@ flowchart TB
 | [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | озн. | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]], [[al.10.06 Galois extensions#^def-separable\|Сепарабельний многочлен]] |
 | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]] | теорема | [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]], [[al.10.06 Galois extensions#^thm-2\|Теорема 2]] |
 | [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]] | теорема | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]], [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]], [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]], [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | — |
-| [[al.09.05 Algebraic extensions#^def-trace\|Слід елемента]] | озн. | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]] |
+| [[al.09.05 Algebraic extensions#^def-trace\|Слід елемента]] | озн. | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]], [[al.11.03 Finite-dimensional associative algebras#^def-trace-form\|Скалярне множення в алгебрі]] |
 | [[al.09.05 Algebraic extensions#^def-integral\|Цілий елемент; означення 3]] | озн. | [[al.09.03 Modules over principal ideal domains#^def-module\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-2\|Теорема 2]] |
 | [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]] | теорема | [[al.09.05 Algebraic extensions#^def-integral\|Цілий елемент; означення 3]], [[al.09.04 Noetherian rings#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]], [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-2\|Теорема 2]] |
 | [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]] | озн. | [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]], [[al.09.07 Factorization into primes#^thm-3\|Теорема 3]], [[al.09.07 Factorization into primes#^def-valuation\|Нормування, прості дивізори]] |
@@ -7725,18 +7756,18 @@ flowchart TB
 | [[al.11.01 Invariant subspaces#^prop-1\|Пропозиція 1]] | теорема | [[al.11.01 Invariant subspaces#^def-morphism\|Означення 2]], [[al.02.03 Rank of a matrix#^thm-nullity\|Теорема 3]], [[al.08.01 Tensor product of vector spaces#^def-extension\|Розширення поля]] | — |
 | [[al.11.01 Invariant subspaces#^def-irreducible\|Підпредставлення, факторпредставлення, незвідність]] | озн. | [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.11.01 Invariant subspaces#^def-representation\|Означення 1]] | [[al.11.01 Invariant subspaces#^prop-2\|Пропозиція 2]], [[al.11.01 Invariant subspaces#^ex-standard\|Приклади 3–5]], [[al.11.01 Invariant subspaces#^thm-1\|Теорема 1]], [[al.11.01 Invariant subspaces#^def-completely-reducible\|Означення 4]] |
 | [[al.11.01 Invariant subspaces#^prop-2\|Пропозиція 2]] | теорема | [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]], [[al.11.01 Invariant subspaces#^def-irreducible\|Підпредставлення, факторпредставлення, незвідність]] | [[al.11.01 Invariant subspaces#^ex-standard\|Приклади 3–5]] |
-| [[al.11.01 Invariant subspaces#^ex-standard\|Приклади 3–5]] | теорема | [[al.11.01 Invariant subspaces#^def-irreducible\|Підпредставлення, факторпредставлення, незвідність]], [[al.11.01 Invariant subspaces#^prop-2\|Пропозиція 2]] | — |
+| [[al.11.01 Invariant subspaces#^ex-standard\|Приклади 3–5]] | теорема | [[al.11.01 Invariant subspaces#^def-irreducible\|Підпредставлення, факторпредставлення, незвідність]], [[al.11.01 Invariant subspaces#^prop-2\|Пропозиція 2]] | [[al.11.03 Finite-dimensional associative algebras#^def-trace-form\|Скалярне множення в алгебрі]] |
 | [[al.11.01 Invariant subspaces#^thm-1\|Теорема 1]] | теорема | [[al.11.01 Invariant subspaces#^def-irreducible\|Підпредставлення, факторпредставлення, незвідність]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] | [[al.11.01 Invariant subspaces#^thm-schur\|Теорема 2]], [[al.11.01 Invariant subspaces#^cor-schur\|Наслідки 1–2]], [[al.11.01 Invariant subspaces#^thm-isotypic\|Компоненти не залежать від розкладу]] |
 | [[al.11.01 Invariant subspaces#^thm-schur\|Теорема 2]] | теорема | [[al.11.01 Invariant subspaces#^thm-1\|Теорема 1]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] | [[al.11.01 Invariant subspaces#^cor-schur\|Наслідки 1–2]], [[al.11.01 Invariant subspaces#^prop-4\|Пропозиція 4 і наслідок]] |
 | [[al.11.01 Invariant subspaces#^cor-schur\|Наслідки 1–2]] | теорема | [[al.11.01 Invariant subspaces#^thm-schur\|Теорема 2]], [[al.11.01 Invariant subspaces#^thm-1\|Теорема 1]] | [[al.11.01 Invariant subspaces#^thm-4\|Теорема 4]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^ex-abelian\|Приклад 2]] |
 | [[al.11.01 Invariant subspaces#^def-completely-reducible\|Означення 4]] | озн. | [[al.11.01 Invariant subspaces#^def-irreducible\|Підпредставлення, факторпредставлення, незвідність]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[al.11.01 Invariant subspaces#^prop-3\|Пропозиція 3]], [[al.11.01 Invariant subspaces#^thm-3\|Теорема 3]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-1\|Теорема 1 і наслідок]] |
 | [[al.11.01 Invariant subspaces#^prop-3\|Пропозиція 3]] | теорема | [[al.11.01 Invariant subspaces#^def-completely-reducible\|Означення 4]] | [[al.11.01 Invariant subspaces#^thm-3\|Теорема 3]] |
 | [[al.11.01 Invariant subspaces#^thm-3\|Теорема 3]] | теорема | [[al.11.01 Invariant subspaces#^def-completely-reducible\|Означення 4]], [[al.11.01 Invariant subspaces#^prop-3\|Пропозиція 3]] | [[al.11.01 Invariant subspaces#^cor-sum\|Означення 5, наслідки 1–2]], [[al.11.01 Invariant subspaces#^def-isotypic\|Означення 6]], [[al.11.01 Invariant subspaces#^thm-4\|Теорема 4]] |
-| [[al.11.01 Invariant subspaces#^cor-sum\|Означення 5, наслідки 1–2]] | теорема | [[al.11.01 Invariant subspaces#^thm-3\|Теорема 3]] | — |
+| [[al.11.01 Invariant subspaces#^cor-sum\|Означення 5, наслідки 1–2]] | теорема | [[al.11.01 Invariant subspaces#^thm-3\|Теорема 3]] | [[al.11.03 Finite-dimensional associative algebras#^thm-4\|Теорема 4]] |
 | [[al.11.01 Invariant subspaces#^def-isotypic\|Означення 6]] | озн. | [[al.11.01 Invariant subspaces#^thm-3\|Теорема 3]], [[al.11.01 Invariant subspaces#^def-morphism\|Означення 2]] | [[al.11.01 Invariant subspaces#^thm-isotypic\|Компоненти не залежать від розкладу]] |
 | [[al.11.01 Invariant subspaces#^thm-isotypic\|Компоненти не залежать від розкладу]] | теорема | [[al.11.01 Invariant subspaces#^thm-1\|Теорема 1]], [[al.11.01 Invariant subspaces#^def-isotypic\|Означення 6]] | [[al.11.01 Invariant subspaces#^prop-4\|Пропозиція 4 і наслідок]] |
 | [[al.11.01 Invariant subspaces#^thm-4\|Теорема 4]] | теорема | [[al.11.01 Invariant subspaces#^cor-schur\|Наслідки 1–2]], [[al.11.01 Invariant subspaces#^thm-3\|Теорема 3]], [[al.08.01 Tensor product of vector spaces#^def-1\|Означення 1]] | [[al.11.01 Invariant subspaces#^thm-burnside\|Теорема 5]] |
-| [[al.11.01 Invariant subspaces#^thm-burnside\|Теорема 5]] | теорема | [[al.11.01 Invariant subspaces#^thm-4\|Теорема 4]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | — |
+| [[al.11.01 Invariant subspaces#^thm-burnside\|Теорема 5]] | теорема | [[al.11.01 Invariant subspaces#^thm-4\|Теорема 4]], [[al.08.01 Tensor product of vector spaces#^thm-hom\|Приклади 2–3]] | [[al.11.03 Finite-dimensional associative algebras#^thm-4\|Теорема 4]] |
 | [[al.11.01 Invariant subspaces#^prop-4\|Пропозиція 4 і наслідок]] | теорема | [[al.11.01 Invariant subspaces#^thm-isotypic\|Компоненти не залежать від розкладу]], [[al.11.01 Invariant subspaces#^thm-schur\|Теорема 2]] | — |
 
 ## [[al.11.02 Complete reducibility of representations of finite and compact groups\|al.11.02 Повна звідність представлень скінченних і компактних груп]]
@@ -7755,3 +7786,18 @@ flowchart TB
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-3\|Теорема 3]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^lem-2\|Лема 2]], [[al.05.05 Euclidean space#^def-euclidean\|Означення 1]] | [[al.11.02 Complete reducibility of representations of finite and compact groups#^cor-3\|Наслідок]] |
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^cor-3\|Наслідок]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^thm-3\|Теорема 3]], [[al.05.05 Euclidean space#^def-orthonormal\|Означення 3–4]] | — |
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#^prop-trace\|Скільки інваріантів?]] | теорема | [[al.11.02 Complete reducibility of representations of finite and compact groups#^lem-1\|Лема 1]] | — |
+
+## [[al.11.03 Finite-dimensional associative algebras\|al.11.03 Скінченновимірні асоціативні алгебри]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.11.03 Finite-dimensional associative algebras#^def-radical\|Нільпотентний елемент, нільпотентна алгебра, радикал]] | озн. | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]], [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]] | [[al.11.03 Finite-dimensional associative algebras#^thm-1\|Теорема 1]], [[al.11.03 Finite-dimensional associative algebras#^thm-2\|Теорема 2 і зауваження 1]] |
+| [[al.11.03 Finite-dimensional associative algebras#^thm-1\|Теорема 1]] | теорема | [[al.11.03 Finite-dimensional associative algebras#^def-radical\|Нільпотентний елемент, нільпотентна алгебра, радикал]] | [[al.11.03 Finite-dimensional associative algebras#^def-simple\|Проста алгебра]] |
+| [[al.11.03 Finite-dimensional associative algebras#^def-trace-form\|Скалярне множення в алгебрі]] | озн. | [[al.11.01 Invariant subspaces#^ex-standard\|Приклади 3–5]], [[al.09.05 Algebraic extensions#^def-trace\|Слід елемента]] | [[al.11.03 Finite-dimensional associative algebras#^prop-1\|Пропозиції 1–2]], [[al.11.03 Finite-dimensional associative algebras#^prop-hermite\|Приклади 3–4, задачі 1 і 4 Вінберга]] |
+| [[al.11.03 Finite-dimensional associative algebras#^prop-1\|Пропозиції 1–2]] | теорема | [[al.11.03 Finite-dimensional associative algebras#^def-trace-form\|Скалярне множення в алгебрі]], [[al.03.09 Cubic equations#^def-discriminant\|Означення]] | [[al.11.03 Finite-dimensional associative algebras#^thm-2\|Теорема 2 і зауваження 1]], [[al.11.03 Finite-dimensional associative algebras#^thm-3\|Теорема 3]] |
+| [[al.11.03 Finite-dimensional associative algebras#^thm-2\|Теорема 2 і зауваження 1]] | теорема | [[al.11.03 Finite-dimensional associative algebras#^prop-1\|Пропозиції 1–2]], [[al.11.03 Finite-dimensional associative algebras#^def-radical\|Нільпотентний елемент, нільпотентна алгебра, радикал]] | [[al.11.03 Finite-dimensional associative algebras#^thm-3\|Теорема 3]] |
+| [[al.11.03 Finite-dimensional associative algebras#^prop-hermite\|Приклади 3–4, задачі 1 і 4 Вінберга]] | теорема | [[al.11.03 Finite-dimensional associative algebras#^def-trace-form\|Скалярне множення в алгебрі]], [[al.03.09 Cubic equations#^def-discriminant\|Означення]] | — |
+| [[al.11.03 Finite-dimensional associative algebras#^def-simple\|Проста алгебра]] | озн. | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]], [[al.11.03 Finite-dimensional associative algebras#^thm-1\|Теорема 1]] | — |
+| [[al.11.03 Finite-dimensional associative algebras#^thm-3\|Теорема 3]] | теорема | [[al.11.03 Finite-dimensional associative algebras#^thm-2\|Теорема 2 і зауваження 1]], [[al.11.03 Finite-dimensional associative algebras#^prop-1\|Пропозиції 1–2]] | [[al.11.03 Finite-dimensional associative algebras#^thm-5\|Наслідок і теорема 5]] |
+| [[al.11.03 Finite-dimensional associative algebras#^thm-4\|Теорема 4]] | теорема | [[al.11.01 Invariant subspaces#^thm-burnside\|Теорема 5]], [[al.11.01 Invariant subspaces#^cor-sum\|Означення 5, наслідки 1–2]] | [[al.11.03 Finite-dimensional associative algebras#^thm-5\|Наслідок і теорема 5]] |
+| [[al.11.03 Finite-dimensional associative algebras#^thm-5\|Наслідок і теорема 5]] | теорема | [[al.11.03 Finite-dimensional associative algebras#^thm-3\|Теорема 3]], [[al.11.03 Finite-dimensional associative algebras#^thm-4\|Теорема 4]] | — |

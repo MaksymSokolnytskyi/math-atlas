@@ -7195,6 +7195,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.11.03-blocks": {
+    "file": "al.11.03-blocks.svg",
+    "node": "al.11.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e99c05d4258f084a",
+    "source": "src/mathkit/figures/algebra/al_11_associative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.03-doubling": {
+    "file": "al.11.03-doubling.svg",
+    "node": "al.11.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "41e650932afc36da",
+    "source": "src/mathkit/figures/algebra/al_11_associative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.03-equilibria": {
+    "file": "al.11.03-equilibria.webp",
+    "node": "al.11.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e8dcfac29b2b4558",
+    "source": "src/mathkit/figures/algebra/al_11_associative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.03-mass": {
+    "file": "al.11.03-mass.webp",
+    "node": "al.11.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3478df23bb517693",
+    "source": "src/mathkit/figures/algebra/al_11_associative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.03-passport": {
+    "file": "al.11.03-passport.svg",
+    "node": "al.11.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "69b6abe202b84702",
+    "source": "src/mathkit/figures/algebra/al_11_associative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.03-shelter": {
+    "file": "al.11.03-shelter.webp",
+    "node": "al.11.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "157933b8a28da00c",
+    "source": "src/mathkit/figures/algebra/al_11_associative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.03-stairs": {
+    "file": "al.11.03-stairs.svg",
+    "node": "al.11.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "724376e464645ca8",
+    "source": "src/mathkit/figures/algebra/al_11_associative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
@@ -16665,7 +16763,7 @@
     "node": "an.07.04",
     "kind": "webp",
     "seed": 0,
-    "hash": "257e9f24a3c75540",
+    "hash": "ae53b5dc32d09f97",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16679,7 +16777,7 @@
     "node": "an.07.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "4b9c56067780f20d",
+    "hash": "64366883a6882a7b",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16693,7 +16791,7 @@
     "node": "an.07.04",
     "kind": "webp",
     "seed": 0,
-    "hash": "11d7b32a7655902d",
+    "hash": "9988e7c2bcb004ff",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16707,7 +16805,7 @@
     "node": "an.07.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "f65b8803d4350050",
+    "hash": "daaa03782553d4fe",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16721,7 +16819,7 @@
     "node": "an.07.04",
     "kind": "webp",
     "seed": 0,
-    "hash": "3e569a97df5efbf7",
+    "hash": "73ed27e76ccd73cc",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16735,7 +16833,7 @@
     "node": "an.07.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "021370bff3c73216",
+    "hash": "d8167e06a58de0b7",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16749,7 +16847,7 @@
     "node": "an.07.04",
     "kind": "webp",
     "seed": 0,
-    "hash": "512a6bce5cb9e65c",
+    "hash": "ad6a759b3b655a76",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16763,7 +16861,7 @@
     "node": "an.07.04",
     "kind": "webp",
     "seed": 0,
-    "hash": "e601b449a6a18046",
+    "hash": "01c7c2a03ccabfb3",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16777,7 +16875,7 @@
     "node": "an.07.04",
     "kind": "svg",
     "seed": 0,
-    "hash": "48d6f0fa2a16b905",
+    "hash": "ec435734397f26c6",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
@@ -16791,7 +16889,7 @@
     "node": "an.07.04",
     "kind": "webp",
     "seed": 0,
-    "hash": "e041947760fc46e5",
+    "hash": "da6ace9707cf0616",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
     "versions": {
       "python": "3.12.12",
