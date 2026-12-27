@@ -14769,5 +14769,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.06.04-angle": {
+    "file": "an.06.04-angle.webp",
+    "node": "an.06.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "201e8af4e12c76f2",
+    "source": "src/mathkit/figures/analysis/an_06_exterior_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.04-contact": {
+    "file": "an.06.04-contact.webp",
+    "node": "an.06.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f13515467890daea",
+    "source": "src/mathkit/figures/analysis/an_06_exterior_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.04-curl": {
+    "file": "an.06.04-curl.webp",
+    "node": "an.06.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "32e71546c5392f14",
+    "source": "src/mathkit/figures/analysis/an_06_exterior_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.04-divergence": {
+    "file": "an.06.04-divergence.webp",
+    "node": "an.06.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2b9550d4d6b845f9",
+    "source": "src/mathkit/figures/analysis/an_06_exterior_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.04-gauges": {
+    "file": "an.06.04-gauges.svg",
+    "node": "an.06.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6e475b8dda515707",
+    "source": "src/mathkit/figures/analysis/an_06_exterior_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.04-monopole": {
+    "file": "an.06.04-monopole.webp",
+    "node": "an.06.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d53fe123e8b42a26",
+    "source": "src/mathkit/figures/analysis/an_06_exterior_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.04-task-parking": {
+    "file": "an.06.04-task-parking.webp",
+    "node": "an.06.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e9cec3e9ec319157",
+    "source": "src/mathkit/figures/analysis/an_06_exterior_derivative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

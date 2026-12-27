@@ -28,4 +28,4 @@ aliases: [Диференціальна форма, Differential form, прооб
 
 ## Пов'язане
 
-- [[Exterior form]] · [[Orientation]]
+- [[Exterior derivative]] · [[Exterior form]] · [[Orientation]]

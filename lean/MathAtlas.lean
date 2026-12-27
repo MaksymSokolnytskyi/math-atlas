@@ -49,6 +49,7 @@ import MathAtlas.Analysis.Ch05.ConstantCoefficients
 import MathAtlas.Analysis.Ch06.AlternatingMaps
 import MathAtlas.Analysis.Ch06.Orientation
 import MathAtlas.Analysis.Ch06.DifferentialForms
+import MathAtlas.Analysis.Ch06.ExteriorDerivative
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields
