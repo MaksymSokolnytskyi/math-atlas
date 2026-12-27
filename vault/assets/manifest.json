@@ -7391,6 +7391,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.11.05-balloon": {
+    "file": "al.11.05-balloon.webp",
+    "node": "al.11.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8787e3453480cb8b",
+    "source": "src/mathkit/figures/algebra/al_11_invariants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.05-cone": {
+    "file": "al.11.05-cone.webp",
+    "node": "al.11.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e4607e33844e63af",
+    "source": "src/mathkit/figures/algebra/al_11_invariants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.05-golay": {
+    "file": "al.11.05-golay.svg",
+    "node": "al.11.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b7353b033517188b",
+    "source": "src/mathkit/figures/algebra/al_11_invariants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.05-nematic": {
+    "file": "al.11.05-nematic.webp",
+    "node": "al.11.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "01c40334a6bceab8",
+    "source": "src/mathkit/figures/algebra/al_11_invariants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.05-orbits": {
+    "file": "al.11.05-orbits.webp",
+    "node": "al.11.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4ac9788bac6dce1c",
+    "source": "src/mathkit/figures/algebra/al_11_invariants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.05-twins": {
+    "file": "al.11.05-twins.svg",
+    "node": "al.11.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3202ce795102ec41",
+    "source": "src/mathkit/figures/algebra/al_11_invariants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
@@ -17115,6 +17199,104 @@
     "seed": 0,
     "hash": "64a76c0a35edc5ee",
     "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.06-basins": {
+    "file": "an.07.06-basins.webp",
+    "node": "an.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "051b510b99e69671",
+    "source": "src/mathkit/figures/analysis/an_07_function_families.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.06-bits": {
+    "file": "an.07.06-bits.webp",
+    "node": "an.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "dfad42c6f4833749",
+    "source": "src/mathkit/figures/analysis/an_07_function_families.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.06-category": {
+    "file": "an.07.06-category.svg",
+    "node": "an.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "30e2053a3d558603",
+    "source": "src/mathkit/figures/analysis/an_07_function_families.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.06-courant": {
+    "file": "an.07.06-courant.webp",
+    "node": "an.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6323d7aa39d5f8b2",
+    "source": "src/mathkit/figures/analysis/an_07_function_families.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.06-family": {
+    "file": "an.07.06-family.webp",
+    "node": "an.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "30af549db052da51",
+    "source": "src/mathkit/figures/analysis/an_07_function_families.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.06-littlewood": {
+    "file": "an.07.06-littlewood.svg",
+    "node": "an.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a3468cb361be7ad3",
+    "source": "src/mathkit/figures/analysis/an_07_function_families.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.06-powers": {
+    "file": "an.07.06-powers.webp",
+    "node": "an.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a9e3b02940a1ef74",
+    "source": "src/mathkit/figures/analysis/an_07_function_families.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",

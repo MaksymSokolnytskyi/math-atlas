@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 579 з 579 пунктів.**
+**Відкрито 588 з 588 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -74,6 +74,7 @@ tags: [moc, generated]
 | [[an.07.03 Consequences of Cauchy's second integral formula#Перевірка\|§07.03]] | чернетка | 6 / 6 | с. 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372 |
 | [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#Перевірка\|§07.04]] | чернетка | 6 / 6 | с. 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 412, 413, 415, 418, 424, 425 |
 | [[an.07.05 Definite integrals by residues#Перевірка\|§07.05]] | чернетка | 5 / 5 | с. 425, 434, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453 |
+| [[an.07.06 Supplement Ascoli and Montel theorems#Перевірка\|§07.06]] | чернетка | 5 / 5 | с. 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -142,6 +143,7 @@ tags: [moc, generated]
 | [[al.11.02 Complete reducibility of representations of finite and compact groups#Перевірка\|§11.02]] | чернетка | 5 / 5 | с. 491, 492, 493, 494, 495, 496 |
 | [[al.11.03 Finite-dimensional associative algebras#Перевірка\|§11.03]] | чернетка | 5 / 5 | с. 496, 497, 498, 499, 500, 501, 502, 503, 504 |
 | [[al.11.04 Linear representations of finite groups#Перевірка\|§11.04]] | чернетка | 5 / 5 | с. 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516 |
+| [[al.11.05 Invariants#Перевірка\|§11.05]] | чернетка | 4 / 4 | с. 516, 517, 518, 519, 520, 521, 522, 523 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -762,6 +764,16 @@ tags: [moc, generated]
 - ☐ Поворот променя: [[an.07.05 Definite integrals by residues#^proof-thm-37|теорема 37]].
 - ☐ Вправи 1–5, задачі 1–4 (наші).
 
+## §07.06 Доповнення з топології. Теореми Асколі й Монтеля
+
+Сторінки скану: с. 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501 · `uv run mathkit review an.07.06 --render`
+
+- ☐ Звірка зі сканом: [[an.07.06 Supplement Ascoli and Montel theorems#^verify-p458|с. 455–501]], [[an.07.06 Supplement Ascoli and Montel theorems#^verify-terms|термінологія]].
+- ☐ Топологія: [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-39|теорема 39]], [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-40|теорема 40]], [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-42|теорема 42]], [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-43|теорема 43]].
+- ☐ Асколі: [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-44|теорема 44]], [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-45|теорема 45]], [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-47|теорема 47]].
+- ☐ Бер і Монтель: [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-46|теорема 46]], [[an.07.06 Supplement Ascoli and Montel theorems#^proof-montel|Монтель]], [[an.07.06 Supplement Ascoli and Montel theorems#^proof-thm-48|теорема 48]].
+- ☐ Вправи 1–4, задачі 1–4 (наші).
+
 ## §01.01 Вступ
 
 Сторінки скану: с. 9, 10, 11, 12 · `uv run mathkit review al.01.01 --render`
@@ -1363,4 +1375,13 @@ tags: [moc, generated]
 - ☐ Групова алгебра: [[al.11.04 Linear representations of finite groups#^proof-thm-1|теорема 1]], [[al.11.04 Linear representations of finite groups#^proof-thm-2|теорема 2]].
 - ☐ Характери: [[al.11.04 Linear representations of finite groups#^proof-thm-3|теорема 3]], [[al.11.04 Linear representations of finite groups#^proof-cor-3|наслідки]].
 - ☐ Операції: [[al.11.04 Linear representations of finite groups#^proof-operations|квадрати]]; перерахувати [[al.11.04 Linear representations of finite groups#^ex-salt|приклад 11]] руками.
+- ☐ Вправи 1–4, задачі 1–4 (наші).
+
+## §11.05 Інваріанти
+
+Сторінки скану: с. 516, 517, 518, 519, 520, 521, 522, 523 · `uv run mathkit review al.11.05 --render`
+
+- ☐ Звірка зі сканом: [[al.11.05 Invariants#^verify-p519|с. 516–523]], [[al.11.05 Invariants#^verify-terms|термінологія]].
+- ☐ Скінченні групи: [[al.11.05 Invariants#^proof-thm-1|теорема 1]], [[al.11.05 Invariants#^proof-reynolds|усереднення]], [[al.11.05 Invariants#^proof-thm-2|теорема 2]].
+- ☐ Компактні групи: [[al.11.05 Invariants#^proof-thm-3|теорема 3]], [[al.11.05 Invariants#^proof-thm-4|теорема 4]], [[al.11.05 Invariants#^proof-ex-6|приклад 6]].
 - ☐ Вправи 1–4, задачі 1–4 (наші).

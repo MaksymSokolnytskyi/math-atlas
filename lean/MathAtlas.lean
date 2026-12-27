@@ -59,6 +59,7 @@ import MathAtlas.Analysis.Ch07.Cauchy
 import MathAtlas.Analysis.Ch07.Analytic
 import MathAtlas.Analysis.Ch07.Meromorphic
 import MathAtlas.Analysis.Ch07.Contours
+import MathAtlas.Analysis.Ch07.FunctionFamilies
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields
@@ -127,3 +128,4 @@ import MathAtlas.Algebra.Ch11.Invariant
 import MathAtlas.Algebra.Ch11.Averaging
 import MathAtlas.Algebra.Ch11.Associative
 import MathAtlas.Algebra.Ch11.Characters
+import MathAtlas.Algebra.Ch11.Invariants
