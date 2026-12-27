@@ -6089,6 +6089,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.09.05-cubics": {
+    "file": "al.09.05-cubics.svg",
+    "node": "al.09.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b5b0b394e612f97c",
+    "source": "src/mathkit/figures/algebra/al_09_extensions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.05-eisenstein": {
+    "file": "al.09.05-eisenstein.svg",
+    "node": "al.09.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1e67302e6887ee68",
+    "source": "src/mathkit/figures/algebra/al_09_extensions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.05-fibonacci": {
+    "file": "al.09.05-fibonacci.webp",
+    "node": "al.09.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "326eecc1eaf845f0",
+    "source": "src/mathkit/figures/algebra/al_09_extensions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.05-frobenius": {
+    "file": "al.09.05-frobenius.svg",
+    "node": "al.09.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ea62a54db82a9d76",
+    "source": "src/mathkit/figures/algebra/al_09_extensions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.05-penrose": {
+    "file": "al.09.05-penrose.webp",
+    "node": "al.09.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f59d034c481017e9",
+    "source": "src/mathkit/figures/algebra/al_09_extensions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.05-shift-register": {
+    "file": "al.09.05-shift-register.webp",
+    "node": "al.09.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "78352ba7960a9ff8",
+    "source": "src/mathkit/figures/algebra/al_09_extensions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

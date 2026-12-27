@@ -124,7 +124,7 @@ chapters:
       - {n: 2, slug: ideals-quotient-rings, uk: "Ідеали й факторкільця", en: "Ideals and quotient rings", src: ["vinberg:9.2"], status: drafted}
       - {n: 3, slug: pid-modules, uk: "Модулі над кільцями головних ідеалів", en: "Modules over principal ideal domains", src: ["vinberg:9.3"], status: drafted}
       - {n: 4, slug: noetherian-rings, uk: "Нетерові кільця", en: "Noetherian rings", src: ["vinberg:9.4"], status: drafted}
-      - {n: 5, slug: algebraic-extensions, uk: "Алгебраїчні розширення", en: "Algebraic extensions", src: ["vinberg:9.5"], status: todo}
+      - {n: 5, slug: algebraic-extensions, uk: "Алгебраїчні розширення", en: "Algebraic extensions", src: ["vinberg:9.5"], status: drafted}
       - {n: 6, slug: affine-varieties, uk: "Скінченнопороджені алгебри й афінні алгебраїчні многовиди", en: "Finitely generated algebras and affine algebraic varieties", src: ["vinberg:9.6"], status: todo}
       - {n: 7, slug: factorization, uk: "Розклад на прості множники", en: "Factorization into primes", src: ["vinberg:9.7"], status: todo}
 

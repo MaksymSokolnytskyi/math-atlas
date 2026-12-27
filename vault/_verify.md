@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 471 з 471 пунктів.**
+**Відкрито 476 з 476 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -118,6 +118,7 @@ tags: [moc, generated]
 | [[al.09.02 Ideals and quotient rings#Перевірка\|§09.02]] | чернетка | 5 / 5 | с. 386, 387, 388, 389, 390, 391, 392, 393, 394, 395 |
 | [[al.09.03 Modules over principal ideal domains#Перевірка\|§09.03]] | чернетка | 4 / 4 | с. 395, 396, 397, 398, 399, 400, 401, 402, 403 |
 | [[al.09.04 Noetherian rings#Перевірка\|§09.04]] | чернетка | 4 / 4 | с. 403, 404, 405, 406, 407 |
+| [[al.09.05 Algebraic extensions#Перевірка\|§09.05]] | чернетка | 5 / 5 | с. 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1111,4 +1112,14 @@ tags: [moc, generated]
 - ☐ Формули й формулювання зі скану: [[al.09.04 Noetherian rings#^verify-p403|с. 403–407]], [[al.09.04 Noetherian rings#^verify-terms|термінологія]].
 - ☐ Доведення з книги: [[al.09.04 Noetherian rings#^proof-noetherian|рівносильність]], [[al.09.04 Noetherian rings#^proof-1|пропозиція 1]], [[al.09.04 Noetherian rings#^proof-2|теорема 1]], [[al.09.04 Noetherian rings#^proof-3|теорема 2]], [[al.09.04 Noetherian rings#^proof-4|пропозиція 2]], [[al.09.04 Noetherian rings#^proof-5|теорема 3]].
 - ☐ Наші доповнення: [[al.09.04 Noetherian rings#^ex-not-noetherian|ненетерові кільця]], [[al.09.04 Noetherian rings#^proof-groebner|базиси Ґребнера]], [[al.09.04 Noetherian rings#^gap-localization|дроби з дільниками нуля]].
+- ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §09.05 Алгебраїчні розширення
+
+Сторінки скану: с. 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420 · `uv run mathkit review al.09.05 --render`
+
+- ☐ Формули й формулювання зі скану: [[al.09.05 Algebraic extensions#^verify-p407|с. 407–414]], [[al.09.05 Algebraic extensions#^verify-p414|с. 414–420]], [[al.09.05 Algebraic extensions#^verify-terms|термінологія]].
+- ☐ Доведення про поля: [[al.09.05 Algebraic extensions#^proof-1|1]], [[al.09.05 Algebraic extensions#^proof-2|2]], [[al.09.05 Algebraic extensions#^proof-3|3]], [[al.09.05 Algebraic extensions#^proof-5|4–5]], [[al.09.05 Algebraic extensions#^proof-lem-1|лема]], [[al.09.05 Algebraic extensions#^proof-6|6]], [[al.09.05 Algebraic extensions#^proof-ex-3|критерій $D\in K^2$]], [[al.09.05 Algebraic extensions#^proof-7|7]].
+- ☐ Доведення про кільця: [[al.09.05 Algebraic extensions#^proof-8-11|8–11]], [[al.09.05 Algebraic extensions#^proof-12|12]], [[al.09.05 Algebraic extensions#^proof-integers|задачі 2–3]].
+- ☐ Наші доповнення: [[al.09.05 Algebraic extensions#^prop-sum|многочлен для суми]], [[al.09.05 Algebraic extensions#^gap-determinant|визначниковий трюк]].
 - ☐ Вправи 1–3, задачі 1–5 (наші).
