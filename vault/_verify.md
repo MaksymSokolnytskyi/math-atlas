@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 442 з 442 пунктів.**
+**Відкрито 446 з 446 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -60,6 +60,7 @@ tags: [moc, generated]
 | [[an.05.01 Setting of the problem#Перевірка\|§05.01]] | чернетка | 4 / 4 | с. 5, 6, 7 |
 | [[an.05.02 Existence and uniqueness theorems#Перевірка\|§05.02]] | чернетка | 4 / 4 | с. 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37 |
 | [[an.05.03 Linear differential equations#Перевірка\|§05.03]] | чернетка | 4 / 4 | с. 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 |
+| [[an.05.04 Linear equations with constant coefficients#Перевірка\|§05.04]] | чернетка | 4 / 4 | с. 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -596,6 +597,15 @@ tags: [moc, generated]
 - ☐ Формули й формулювання зі скану: [[an.05.03 Linear differential equations#^verify-p37|с. 37–39]], [[an.05.03 Linear differential equations#^verify-p40|с. 40–43]], [[an.05.03 Linear differential equations#^verify-p43|с. 43–47]], [[an.05.03 Linear differential equations#^verify-p48|с. 48–51]], [[an.05.03 Linear differential equations#^verify-p51|с. 51–53]], [[an.05.03 Linear differential equations#^verify-p54|с. 54–58]], [[an.05.03 Linear differential equations#^verify-terms|термінологія]]. Там же перелік помічених описок.
 - ☐ Доведення з книги: [[an.05.03 Linear differential equations#^proof-9|теорема 9]], [[an.05.03 Linear differential equations#^proof-10|10]], [[an.05.03 Linear differential equations#^proof-reduction|зниження порядку]], [[an.05.03 Linear differential equations#^proof-12|12]], [[an.05.03 Linear differential equations#^proof-13|13]], [[an.05.03 Linear differential equations#^proof-15|15]], [[an.05.03 Linear differential equations#^proof-green|порядок $p$]], [[an.05.03 Linear differential equations#^proof-15-2|15₂]].
 - ☐ Наші доповнення: [[an.05.03 Linear differential equations#^gap-ordered|ряд Пеано — Бейкера]], [[an.05.03 Linear differential equations#^proof-liouville|формула Ліувілля]], [[an.05.03 Linear differential equations#^proof-floquet|монодромія]], [[an.05.03 Linear differential equations#^gap-induction|індукція до $C^m$]], [[an.05.03 Linear differential equations#^gap-space|інший простір у доведенні 15₂]], [[an.05.03 Linear differential equations#^proof-adjoint|спряжене рівняння]].
+- ☐ Вправи 1–3, задачі 1–6 (наші).
+
+## §05.04 Лінійні рівняння зі сталими коефіцієнтами
+
+Сторінки скану: с. 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 · `uv run mathkit review an.05.04 --render`
+
+- ☐ Формули й формулювання зі скану: [[an.05.04 Linear equations with constant coefficients#^verify-p58|с. 58–66]], [[an.05.04 Linear equations with constant coefficients#^verify-p66|с. 66–71]], [[an.05.04 Linear equations with constant coefficients#^verify-p71|с. 71–75]], [[an.05.04 Linear equations with constant coefficients#^verify-p75|с. 75–77]], [[an.05.04 Linear equations with constant coefficients#^verify-terms|термінологія]]. Там же перелік помічених описок.
+- ☐ Доведення з книги: [[an.05.04 Linear equations with constant coefficients#^proof-16|теорема 16]], [[an.05.04 Linear equations with constant coefficients#^proof-17|17]], [[an.05.04 Linear equations with constant coefficients#^proof-18|18]], [[an.05.04 Linear equations with constant coefficients#^proof-20|20]], [[an.05.04 Linear equations with constant coefficients#^proof-21|21]].
+- ☐ Наші доповнення: [[an.05.04 Linear equations with constant coefficients#^proof-19|коротше доведення теореми 19]], [[an.05.04 Linear equations with constant coefficients#^gap-companion|корені супровідної матриці]], [[an.05.04 Linear equations with constant coefficients#^gap-transient|три стійкості]], [[an.05.04 Linear equations with constant coefficients#^prop-modes|нормальні коливання]].
 - ☐ Вправи 1–3, задачі 1–6 (наші).
 
 ## §01.01 Вступ

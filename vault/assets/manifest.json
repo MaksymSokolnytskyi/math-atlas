@@ -14027,5 +14027,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.05.04-damping": {
+    "file": "an.05.04-damping.svg",
+    "node": "an.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "622cc77c03beb153",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.04-modes": {
+    "file": "an.05.04-modes.webp",
+    "node": "an.05.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "68ec331303f80eb6",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.04-poles": {
+    "file": "an.05.04-poles.svg",
+    "node": "an.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cb09c6e58a0518dc",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.04-portraits": {
+    "file": "an.05.04-portraits.webp",
+    "node": "an.05.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6944f955b85684bd",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.04-resonance": {
+    "file": "an.05.04-resonance.svg",
+    "node": "an.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "61bd3b5ced5d6d62",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.04-spiral": {
+    "file": "an.05.04-spiral.webp",
+    "node": "an.05.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "964f82ee8df43eac",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.04-stiff": {
+    "file": "an.05.04-stiff.svg",
+    "node": "an.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5921fe75caf263c2",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.04-task-phonons": {
+    "file": "an.05.04-task-phonons.svg",
+    "node": "an.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "28fc512b72e457b5",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.04-transient": {
+    "file": "an.05.04-transient.svg",
+    "node": "an.05.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "49746f92db5fcc30",
+    "source": "src/mathkit/figures/analysis/an_05_constant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
