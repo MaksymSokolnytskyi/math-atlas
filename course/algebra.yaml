@@ -133,7 +133,7 @@ chapters:
     uk: Групи
     en: Groups
     sections:
-      - {n: 1, slug: direct-semidirect, uk: "Прямі й напівпрямі добутки", en: "Direct and semidirect products", src: ["vinberg:10.1"], status: todo}
+      - {n: 1, slug: direct-semidirect, uk: "Прямі й напівпрямі добутки", en: "Direct and semidirect products", src: ["vinberg:10.1"], status: drafted}
       - {n: 2, slug: commutator, uk: "Комутант", en: "The commutator subgroup", src: ["vinberg:10.2"], status: todo}
       - {n: 3, slug: actions, uk: "Дії", en: "Group actions", src: ["vinberg:10.3"], status: todo}
       - {n: 4, slug: sylow, uk: "Теореми Силова", en: "Sylow theorems", src: ["vinberg:10.4"], status: todo}

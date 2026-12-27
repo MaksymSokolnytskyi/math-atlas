@@ -1688,6 +1688,15 @@ flowchart TB
     al_09_07_thm_6["теорема: Теорема 6, лема 3, наслідки"]:::thm
     al_09_07_thm_dedekind["теорема: Єдиність розкладу ідеалів"]:::thm
   end
+  subgraph al_10_01["al.10.01 Прямі й напівпрямі добутки"]
+    al_10_01_def_direct["озн.: Означення 1–2"]:::def
+    al_10_01_lemma_1["лема: Лема 1"]:::lemma
+    al_10_01_prop_1["теорема: Пропозиція 1"]:::thm
+    al_10_01_def_aut["озн.: Автоморфізми, центр"]:::def
+    al_10_01_thm_inner["теорема: Внутрішні автоморфізми"]:::thm
+    al_10_01_def_semidirect["озн.: Означення 4"]:::def
+    al_10_01_thm_external["теорема: Зовнішній напівпрямий добуток"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4877,6 +4886,18 @@ flowchart TB
   al_09_05_thm_integers --> al_09_07_thm_6
   al_09_04_def_prime --> al_09_07_thm_6
   al_09_07_thm_6 --> al_09_07_thm_dedekind
+  al_04_01_def_group --> al_10_01_def_direct
+  al_09_01_def_sum --> al_10_01_def_direct
+  al_04_05_def_normal --> al_10_01_lemma_1
+  al_10_01_lemma_1 --> al_10_01_prop_1
+  al_10_01_def_direct --> al_10_01_prop_1
+  al_04_06_def_hom --> al_10_01_def_aut
+  al_10_01_def_aut --> al_10_01_thm_inner
+  al_04_06_thm_first_iso --> al_10_01_thm_inner
+  al_04_05_def_normal --> al_10_01_def_semidirect
+  al_10_01_def_semidirect --> al_10_01_thm_external
+  al_10_01_def_aut --> al_10_01_thm_external
+  al_04_06_thm_first_iso --> al_10_01_thm_external
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6312,7 +6333,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | озн. | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]] |
-| [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] |
+| [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.10.01 Direct and semidirect products#^def-direct\|Означення 1–2]] |
 | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | теорема | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]] |
 | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]], [[al.04.04 Generating sets#^def-generated\|Формула]], [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] |
 | [[al.04.01 Definition and examples#^thm-o2\|Опис]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-3\|Теорема 3]] |
@@ -6365,19 +6386,19 @@ flowchart TB
 | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] | теорема | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | — |
 | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] |
 | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | теорема | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
-| [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | озн. | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]] | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] |
+| [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | озн. | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]] | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.10.01 Direct and semidirect products#^lemma-1\|Лема 1]], [[al.10.01 Direct and semidirect products#^def-semidirect\|Означення 4]] |
 | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] | теорема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] |
 
 ## [[al.04.06 Homomorphisms\|al.04.06 Гомоморфізми]]
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] |
+| [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]] |
 | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] | твердж. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] |
 | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] |
 | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]], [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
 | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | — |
-| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^thm-1\|Теорема 1]] |
+| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^thm-1\|Теорема 1]], [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]] |
 | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |
 
 ## [[al.05.01 Subspaces\|al.05.01 Підпростори]]
@@ -6772,7 +6793,7 @@ flowchart TB
 | [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-1\|Пропозиція 1]], [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] |
 | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]], [[al.09.01 Finitely generated abelian groups#^prop-1\|Пропозиція 1]], [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] | [[al.09.01 Finitely generated abelian groups#^prop-index\|Задачі 4–5: індекс підгрупи]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-index\|Задачі 4–5: індекс підгрупи]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] | — |
-| [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]] |
+| [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]], [[al.10.01 Direct and semidirect products#^def-direct\|Означення 1–2]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] | твердж. | [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.09.01 Finitely generated abelian groups#^prop-crt-general\|Задача 8: загальні модулі]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-crt-general\|Задача 8: загальні модулі]] | твердж. | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] | — |
 | [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | озн. | — | [[al.09.03 Modules over principal ideal domains#^def-primary\|Означення 2]] |
@@ -6894,3 +6915,15 @@ flowchart TB
 | [[al.09.07 Factorization into primes#^def-valuation\|Нормування, прості дивізори]] | озн. | [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]], [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]] | — |
 | [[al.09.07 Factorization into primes#^thm-6\|Теорема 6, лема 3, наслідки]] | теорема | [[al.09.05 Algebraic extensions#^thm-integers\|Кільце цілих; задачі 2–3]], [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] | [[al.09.07 Factorization into primes#^thm-dedekind\|Єдиність розкладу ідеалів]] |
 | [[al.09.07 Factorization into primes#^thm-dedekind\|Єдиність розкладу ідеалів]] | теорема | [[al.09.07 Factorization into primes#^thm-6\|Теорема 6, лема 3, наслідки]] | — |
+
+## [[al.10.01 Direct and semidirect products\|al.10.01 Прямі й напівпрямі добутки]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.10.01 Direct and semidirect products#^def-direct\|Означення 1–2]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]] | [[al.10.01 Direct and semidirect products#^prop-1\|Пропозиція 1]] |
+| [[al.10.01 Direct and semidirect products#^lemma-1\|Лема 1]] | лема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.10.01 Direct and semidirect products#^prop-1\|Пропозиція 1]] |
+| [[al.10.01 Direct and semidirect products#^prop-1\|Пропозиція 1]] | теорема | [[al.10.01 Direct and semidirect products#^lemma-1\|Лема 1]], [[al.10.01 Direct and semidirect products#^def-direct\|Означення 1–2]] | — |
+| [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]] | озн. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]] |
+| [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]] | теорема | [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |
+| [[al.10.01 Direct and semidirect products#^def-semidirect\|Означення 4]] | озн. | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]] |
+| [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]] | теорема | [[al.10.01 Direct and semidirect products#^def-semidirect\|Означення 4]], [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |

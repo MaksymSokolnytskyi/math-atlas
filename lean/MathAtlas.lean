@@ -109,3 +109,4 @@ import MathAtlas.Algebra.Ch09.Noetherian
 import MathAtlas.Algebra.Ch09.Extensions
 import MathAtlas.Algebra.Ch09.AffineVarieties
 import MathAtlas.Algebra.Ch09.Factorization
+import MathAtlas.Algebra.Ch10.Semidirect

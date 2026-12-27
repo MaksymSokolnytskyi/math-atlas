@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 496 з 496 пунктів.**
+**Відкрито 499 з 499 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -124,6 +124,7 @@ tags: [moc, generated]
 | [[al.09.05 Algebraic extensions#Перевірка\|§09.05]] | чернетка | 5 / 5 | с. 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420 |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#Перевірка\|§09.06]] | чернетка | 4 / 4 | с. 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431 |
 | [[al.09.07 Factorization into primes#Перевірка\|§09.07]] | чернетка | 4 / 4 | с. 431, 432, 433, 434, 435, 436, 437, 438, 439, 440 |
+| [[al.10.01 Direct and semidirect products#Перевірка\|§10.01]] | чернетка | 3 / 3 | с. 441, 442, 443, 444, 445, 446, 447, 448 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1172,4 +1173,12 @@ tags: [moc, generated]
 - ☐ Формули зі скану: [[al.09.07 Factorization into primes#^verify-p431|с. 431–440]], [[al.09.07 Factorization into primes#^verify-terms|термінологія]].
 - ☐ Доведення: [[al.09.07 Factorization into primes#^proof-1|теорема 1]], [[al.09.07 Factorization into primes#^proof-2|2]], [[al.09.07 Factorization into primes#^proof-3|3]], [[al.09.07 Factorization into primes#^proof-lemma1|лема 1]], [[al.09.07 Factorization into primes#^proof-4|теорема 4]], [[al.09.07 Factorization into primes#^proof-lemma2|лема 2]], [[al.09.07 Factorization into primes#^proof-5|теорема 5]], [[al.09.07 Factorization into primes#^proof-6|6]].
 - ☐ Наші доповнення: [[al.09.07 Factorization into primes#^gap-cone|параметризація конуса]], [[al.09.07 Factorization into primes#^ex-gauss-fails|лема Гаусса над $\mathbb Z[\sqrt{-5}]$]].
+- ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §10.01 Прямі й напівпрямі добутки
+
+Сторінки скану: с. 441, 442, 443, 444, 445, 446, 447, 448 · `uv run mathkit review al.10.01 --render`
+
+- ☐ Формули зі скану: [[al.10.01 Direct and semidirect products#^verify-p441|с. 441–448]], [[al.10.01 Direct and semidirect products#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.10.01 Direct and semidirect products#^proof-lemma1|лема 1]], [[al.10.01 Direct and semidirect products#^proof-1|пропозиція 1]], [[al.10.01 Direct and semidirect products#^proof-inner|внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^proof-external|зовнішній добуток]].
 - ☐ Вправи 1–3, задачі 1–5 (наші).

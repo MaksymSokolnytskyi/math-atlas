@@ -6341,6 +6341,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.10.01-banana": {
+    "file": "al.10.01-banana.svg",
+    "node": "al.10.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "30e79f2dee5dd5f7",
+    "source": "src/mathkit/figures/algebra/al_10_semidirect.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.01-fano": {
+    "file": "al.10.01-fano.svg",
+    "node": "al.10.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f6a894735943534f",
+    "source": "src/mathkit/figures/algebra/al_10_semidirect.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.01-fifths": {
+    "file": "al.10.01-fifths.svg",
+    "node": "al.10.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "35616796a8384b0d",
+    "source": "src/mathkit/figures/algebra/al_10_semidirect.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.01-network": {
+    "file": "al.10.01-network.svg",
+    "node": "al.10.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "201dd245647a094e",
+    "source": "src/mathkit/figures/algebra/al_10_semidirect.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.01-prisms": {
+    "file": "al.10.01-prisms.webp",
+    "node": "al.10.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b0f4c2832b2636a4",
+    "source": "src/mathkit/figures/algebra/al_10_semidirect.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.01-torus": {
+    "file": "al.10.01-torus.webp",
+    "node": "al.10.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9b604ff7346844ac",
+    "source": "src/mathkit/figures/algebra/al_10_semidirect.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.01-wallpaper": {
+    "file": "al.10.01-wallpaper.svg",
+    "node": "al.10.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9b4ff7eed786eb2b",
+    "source": "src/mathkit/figures/algebra/al_10_semidirect.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
