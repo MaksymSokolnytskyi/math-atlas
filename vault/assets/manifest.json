@@ -7293,6 +7293,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.11.04-blocks": {
+    "file": "al.11.04-blocks.svg",
+    "node": "al.11.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c2ba14a5d8aa6bd3",
+    "source": "src/mathkit/figures/algebra/al_11_characters.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.04-faces": {
+    "file": "al.11.04-faces.webp",
+    "node": "al.11.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3c781e05fff110fc",
+    "source": "src/mathkit/figures/algebra/al_11_characters.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.04-hydrogen": {
+    "file": "al.11.04-hydrogen.svg",
+    "node": "al.11.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "13e114b0710509d1",
+    "source": "src/mathkit/figures/algebra/al_11_characters.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.04-methane": {
+    "file": "al.11.04-methane.webp",
+    "node": "al.11.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5cc1b1716806bc02",
+    "source": "src/mathkit/figures/algebra/al_11_characters.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.04-orbitals": {
+    "file": "al.11.04-orbitals.webp",
+    "node": "al.11.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a44b99fa77ec5863",
+    "source": "src/mathkit/figures/algebra/al_11_characters.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.04-shuffle": {
+    "file": "al.11.04-shuffle.webp",
+    "node": "al.11.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7f6943013bae1591",
+    "source": "src/mathkit/figures/algebra/al_11_characters.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.04-table": {
+    "file": "al.11.04-table.svg",
+    "node": "al.11.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6526865a9d401ce7",
+    "source": "src/mathkit/figures/algebra/al_11_characters.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
@@ -16891,6 +16989,132 @@
     "seed": 0,
     "hash": "da6ace9707cf0616",
     "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-closing": {
+    "file": "an.07.05-closing.webp",
+    "node": "an.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "998126ebd6348b8d",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-fireflies": {
+    "file": "an.07.05-fireflies.webp",
+    "node": "an.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7989a60a3416ce6f",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-halves": {
+    "file": "an.07.05-halves.svg",
+    "node": "an.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "42c7c991e1958e4a",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-hill": {
+    "file": "an.07.05-hill.webp",
+    "node": "an.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "43b1ab58c073187a",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-keyhole": {
+    "file": "an.07.05-keyhole.svg",
+    "node": "an.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "37014cd3fed3b955",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-orbit": {
+    "file": "an.07.05-orbit.svg",
+    "node": "an.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6fcf7386321f8521",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-ray": {
+    "file": "an.07.05-ray.webp",
+    "node": "an.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2d9d5cdb12e14fdf",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-train": {
+    "file": "an.07.05-train.webp",
+    "node": "an.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3e420664bc031d8a",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.05-yukawa": {
+    "file": "an.07.05-yukawa.webp",
+    "node": "an.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "64a76c0a35edc5ee",
+    "source": "src/mathkit/figures/analysis/an_07_contours.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
