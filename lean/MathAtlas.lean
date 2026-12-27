@@ -129,3 +129,4 @@ import MathAtlas.Algebra.Ch11.Averaging
 import MathAtlas.Algebra.Ch11.Associative
 import MathAtlas.Algebra.Ch11.Characters
 import MathAtlas.Algebra.Ch11.Invariants
+import MathAtlas.Algebra.Ch11.DivisionAlgebras

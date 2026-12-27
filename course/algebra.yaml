@@ -151,7 +151,7 @@ chapters:
       - {n: 3, slug: associative-algebras, uk: "Скінченновимірні асоціативні алгебри", en: "Finite-dimensional associative algebras", src: ["vinberg:11.3"], status: drafted}
       - {n: 4, slug: finite-group-reps, uk: "Лінійні представлення скінченних груп", en: "Linear representations of finite groups", src: ["vinberg:11.4"], status: drafted}
       - {n: 5, slug: invariants, uk: "Інваріанти", en: "Invariants", src: ["vinberg:11.5"], status: drafted}
-      - {n: 6, slug: division-algebras, uk: "Алгебри з діленням", en: "Division algebras", src: ["vinberg:11.6"], status: todo}
+      - {n: 6, slug: division-algebras, uk: "Алгебри з діленням", en: "Division algebras", src: ["vinberg:11.6"], status: drafted}
 
   - n: 12
     slug: lie-groups
