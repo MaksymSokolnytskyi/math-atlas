@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 507 з 507 пунктів.**
+**Відкрито 511 з 511 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -127,6 +127,7 @@ tags: [moc, generated]
 | [[al.09.07 Factorization into primes#Перевірка\|§09.07]] | чернетка | 4 / 4 | с. 431, 432, 433, 434, 435, 436, 437, 438, 439, 440 |
 | [[al.10.01 Direct and semidirect products#Перевірка\|§10.01]] | чернетка | 3 / 3 | с. 441, 442, 443, 444, 445, 446, 447, 448 |
 | [[al.10.02 The commutator subgroup#Перевірка\|§10.02]] | чернетка | 4 / 4 | с. 448, 449, 450, 451 |
+| [[al.10.03 Group actions#Перевірка\|§10.03]] | чернетка | 4 / 4 | с. 451, 452, 453, 454, 455, 456, 457, 458 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1202,3 +1203,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.10.02 The commutator subgroup#^proof-basic|властивості]], [[al.10.02 The commutator subgroup#^proof-1|теорема 1]], речення [[al.10.02 The commutator subgroup#^proof-prop-1|1]] і [[al.10.02 The commutator subgroup#^proof-prop-2|2]], [[al.10.02 The commutator subgroup#^proof-permutations|підстановки]], [[al.10.02 The commutator subgroup#^proof-matrices|матриці]], [[al.10.02 The commutator subgroup#^proof-solvable|успадкування]], [[al.10.02 The commutator subgroup#^proof-triangular|трикутні матриці]].
 - ☐ Задача 1 автора: [[al.10.02 The commutator subgroup#^proof-metacyclic|наш розв'язок]].
 - ☐ Вправи 1–4, задачі 1–5 (наші).
+
+## §10.03 Дії
+
+Сторінки скану: с. 451, 452, 453, 454, 455, 456, 457, 458 · `uv run mathkit review al.10.03 --render`
+
+- ☐ Формули зі скану: [[al.10.03 Group actions#^verify-p451|с. 451–458]], [[al.10.03 Group actions#^verify-terms|термінологія]]; таблиця 1.
+- ☐ Доведення: [[al.10.03 Group actions#^proof-1|теорема 1]], [[al.10.03 Group actions#^proof-8|приклад 8]], [[al.10.03 Group actions#^proof-burnside|лема Бернсайда]] (з вагою — наша).
+- ☐ Задачі 1–3 автора: [[al.10.03 Group actions#^ex-cube-classes|класи]], [[al.10.03 Group actions#^lem-burnside|Бернсайд]], [[al.10.03 Group actions#^proof-colourings|розфарбування]].
+- ☐ Вправи 1–4, задачі 1–4 (наші).

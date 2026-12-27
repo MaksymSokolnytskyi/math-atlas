@@ -1719,6 +1719,15 @@ flowchart TB
     al_10_02_def_solvable["озн.: Розв'язна група"]:::def
     al_10_02_prop_solvable["твердж.: Успадкування"]:::prop
   end
+  subgraph al_10_03["al.10.03 Дії"]
+    al_10_03_def_action["озн.: Дія"]:::def
+    al_10_03_prop_functions["твердж.: Дія на функціях"]:::prop
+    al_10_03_def_orbits["озн.: Орбіта, транзитивність, спряжені елементи"]:::def
+    al_10_03_def_stabilizer["озн.: Стабілізатор; ізоморфізм дій"]:::def
+    al_10_03_thm_1["теорема: Теорема 1 і наслідки"]:::thm
+    al_10_03_lem_burnside["лема: Задача 2 автора: формула Бернсайда"]:::lemma
+    al_10_03_def_centralizer["озн.: Централізатор, нормалізатор"]:::def
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4968,6 +4977,17 @@ flowchart TB
   al_10_02_def_commutator --> al_10_02_def_solvable
   al_10_02_def_solvable --> al_10_02_prop_solvable
   al_10_02_prop_basic --> al_10_02_prop_solvable
+  al_04_06_def_hom --> al_10_03_def_action
+  al_10_03_def_action --> al_10_03_prop_functions
+  al_10_03_def_action --> al_10_03_def_orbits
+  al_04_05_def_orbit --> al_10_03_def_orbits
+  al_10_03_def_action --> al_10_03_def_stabilizer
+  al_04_05_def_coset --> al_10_03_def_stabilizer
+  al_10_03_def_stabilizer --> al_10_03_thm_1
+  al_04_05_thm_orbit_stabilizer --> al_10_03_thm_1
+  al_10_03_thm_1 --> al_10_03_lem_burnside
+  al_10_03_thm_1 --> al_10_03_def_centralizer
+  al_10_03_def_orbits --> al_10_03_def_centralizer
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6466,12 +6486,12 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] |
+| [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]], [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]] |
 | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | теорема | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] |
 | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] | наслідок | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]], [[al.09.01 Finitely generated abelian groups#^thm-4\|Теорема 4]], [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]] |
 | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] | теорема | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | — |
-| [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] |
-| [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | теорема | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
+| [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]] |
+| [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | теорема | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] |
 | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | озн. | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]] | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.10.01 Direct and semidirect products#^lemma-1\|Лема 1]], [[al.10.01 Direct and semidirect products#^def-semidirect\|Означення 4]] |
 | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] | теорема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] |
 
@@ -6479,7 +6499,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]] |
+| [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.10.01 Direct and semidirect products#^def-aut\|Автоморфізми, центр]], [[al.10.03 Group actions#^def-action\|Дія]] |
 | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] | твердж. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] |
 | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] |
 | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]], [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
@@ -7025,3 +7045,15 @@ flowchart TB
 | [[al.10.02 The commutator subgroup#^prop-2\|Речення 2]] | твердж. | [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]], [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | — |
 | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]] | озн. | [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] |
 | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | твердж. | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] | — |
+
+## [[al.10.03 Group actions\|al.10.03 Дії]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.10.03 Group actions#^def-action\|Дія]] | озн. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.10.03 Group actions#^prop-functions\|Дія на функціях]], [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]], [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]] |
+| [[al.10.03 Group actions#^prop-functions\|Дія на функціях]] | твердж. | [[al.10.03 Group actions#^def-action\|Дія]] | — |
+| [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]] | озн. | [[al.10.03 Group actions#^def-action\|Дія]], [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] |
+| [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]] | озн. | [[al.10.03 Group actions#^def-action\|Дія]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] |
+| [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] | теорема | [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.10.03 Group actions#^lem-burnside\|Задача 2 автора: формула Бернсайда]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] |
+| [[al.10.03 Group actions#^lem-burnside\|Задача 2 автора: формула Бернсайда]] | лема | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] | — |
+| [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] | озн. | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]], [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]] | — |

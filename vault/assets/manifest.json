@@ -6444,7 +6444,7 @@
     "node": "al.10.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "13aa58fd4e840153",
+    "hash": "63115843d7cb3e7c",
     "source": "src/mathkit/figures/algebra/al_10_commutator.py",
     "versions": {
       "python": "3.12.12",
@@ -6458,7 +6458,7 @@
     "node": "al.10.02",
     "kind": "webp",
     "seed": 0,
-    "hash": "ae4b959e6de15426",
+    "hash": "5c62b5f2afbe6943",
     "source": "src/mathkit/figures/algebra/al_10_commutator.py",
     "versions": {
       "python": "3.12.12",
@@ -6472,7 +6472,7 @@
     "node": "al.10.02",
     "kind": "webp",
     "seed": 0,
-    "hash": "3df8440a68dcd823",
+    "hash": "bd87565f866eb04e",
     "source": "src/mathkit/figures/algebra/al_10_commutator.py",
     "versions": {
       "python": "3.12.12",
@@ -6486,7 +6486,7 @@
     "node": "al.10.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "e008e6c277efe9b4",
+    "hash": "204f6a5c84131fc8",
     "source": "src/mathkit/figures/algebra/al_10_commutator.py",
     "versions": {
       "python": "3.12.12",
@@ -6500,7 +6500,7 @@
     "node": "al.10.02",
     "kind": "webp",
     "seed": 0,
-    "hash": "eadcf8cf0bc1f6a5",
+    "hash": "b9a777de4fb481e5",
     "source": "src/mathkit/figures/algebra/al_10_commutator.py",
     "versions": {
       "python": "3.12.12",
@@ -6514,7 +6514,7 @@
     "node": "al.10.02",
     "kind": "webp",
     "seed": 0,
-    "hash": "fbd520dc73348ef3",
+    "hash": "6fa78ff4c5773af7",
     "source": "src/mathkit/figures/algebra/al_10_commutator.py",
     "versions": {
       "python": "3.12.12",
@@ -6528,8 +6528,106 @@
     "node": "al.10.02",
     "kind": "svg",
     "seed": 0,
-    "hash": "28713c214ba18db8",
+    "hash": "3b4ec7c33d06bc6d",
     "source": "src/mathkit/figures/algebra/al_10_commutator.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.03-bosons": {
+    "file": "al.10.03-bosons.svg",
+    "node": "al.10.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ff627f7a0617e21f",
+    "source": "src/mathkit/figures/algebra/al_10_actions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.03-conjugate": {
+    "file": "al.10.03-conjugate.svg",
+    "node": "al.10.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "eb7015b1e82939de",
+    "source": "src/mathkit/figures/algebra/al_10_actions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.03-cubes": {
+    "file": "al.10.03-cubes.webp",
+    "node": "al.10.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4b9d80ed6ca1d5d9",
+    "source": "src/mathkit/figures/algebra/al_10_actions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.03-defects": {
+    "file": "al.10.03-defects.svg",
+    "node": "al.10.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9fcfd0a7d960837e",
+    "source": "src/mathkit/figures/algebra/al_10_actions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.03-fullerene": {
+    "file": "al.10.03-fullerene.webp",
+    "node": "al.10.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "00c0b97ffbc9ec62",
+    "source": "src/mathkit/figures/algebra/al_10_actions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.03-layers": {
+    "file": "al.10.03-layers.svg",
+    "node": "al.10.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e64d136aa3f688cb",
+    "source": "src/mathkit/figures/algebra/al_10_actions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.03-orbits": {
+    "file": "al.10.03-orbits.webp",
+    "node": "al.10.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9edb6146e4ac605e",
+    "source": "src/mathkit/figures/algebra/al_10_actions.py",
     "versions": {
       "python": "3.12.12",
       "numpy": "2.5.5",
