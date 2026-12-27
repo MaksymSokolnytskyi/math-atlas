@@ -18521,5 +18521,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.01.06-blast": {
+    "file": "de.01.06-blast.svg",
+    "node": "de.01.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "75b1371f532bcf09",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-blowup": {
+    "file": "de.01.06-blowup.webp",
+    "node": "de.01.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "16080b72320a6aa6",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-chart": {
+    "file": "de.01.06-chart.svg",
+    "node": "de.01.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8d61e2c9a8be4fa5",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-chirp": {
+    "file": "de.01.06-chirp.svg",
+    "node": "de.01.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a917e24122bf9e35",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-field": {
+    "file": "de.01.06-field.webp",
+    "node": "de.01.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1185004572cb37c1",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-kepler": {
+    "file": "de.01.06-kepler.webp",
+    "node": "de.01.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fdc8e87c431d536a",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-moon": {
+    "file": "de.01.06-moon.webp",
+    "node": "de.01.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2280a4fd2e7481ef",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-norm": {
+    "file": "de.01.06-norm.svg",
+    "node": "de.01.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b97b659faf53eabe",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-soft": {
+    "file": "de.01.06-soft.webp",
+    "node": "de.01.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ef821cfbfd1e3b4c",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-weights": {
+    "file": "de.01.06-weights.svg",
+    "node": "de.01.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e9d4c52e58fce374",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.06-zoom": {
+    "file": "de.01.06-zoom.webp",
+    "node": "de.01.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7695fdbc2fd5ccfc",
+    "source": "src/mathkit/figures/ode/de_01_symmetries.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

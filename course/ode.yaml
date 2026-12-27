@@ -29,7 +29,7 @@ chapters:
       - {n: 3, slug: linear-equations, uk: "Лінійні рівняння", en: "Linear equations", src: ["arnold-ode:1.3"], status: drafted}
       - {n: 4, slug: phase-flows, uk: "Фазові потоки", en: "Phase flows", src: ["arnold-ode:1.4"], status: drafted}
       - {n: 5, slug: diffeo-action, uk: "Дія дифеоморфізмів на векторні поля й поля напрямів", en: "The action of diffeomorphisms on vector fields and direction fields", src: ["arnold-ode:1.5"], status: drafted}
-      - {n: 6, slug: symmetries, uk: "Симетрії", en: "Symmetries", src: ["arnold-ode:1.6"], status: todo}
+      - {n: 6, slug: symmetries, uk: "Симетрії", en: "Symmetries", src: ["arnold-ode:1.6"], status: drafted}
 
   - n: 2
     slug: basic-theorems
