@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 640 з 640 пунктів.**
+**Відкрито 644 з 644 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -159,6 +159,7 @@ tags: [moc, generated]
 | [[de.02.07 Rectification theorems#Перевірка\|§02.07]] | чернетка | 3 / 3 | с. 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106 |
 | [[de.02.08 Applications to equations of higher order#Перевірка\|§02.08]] | чернетка | 3 / 3 | с. 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120 |
 | [[de.02.09 The phase curves of an autonomous system#Перевірка\|§02.09]] | чернетка | 3 / 3 | с. 120, 121, 122, 123, 124 |
+| [[de.02.10 The derivative along a vector field and first integrals#Перевірка\|§02.10]] | чернетка | 4 / 4 | с. 124, 125, 126, 127, 128, 129, 130, 131, 132 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1527,3 +1528,12 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.02.09 The phase curves of an autonomous system#^verify-p120|с. 120–124]], [[de.02.09 The phase curves of an autonomous system#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.02.09 The phase curves of an autonomous system#^proof-shift|зсув]], [[de.02.09 The phase curves of an autonomous system#^proof-one-curve|одна крива]], [[de.02.09 The phase curves of an autonomous system#^proof-return|лема 1]], [[de.02.09 The phase curves of an autonomous system#^proof-periods|леми 2–4]], [[de.02.09 The phase curves of an autonomous system#^proof-trichotomy|теорема]], [[de.02.09 The phase curves of an autonomous system#^proof-closed-subgroups|замкнені підгрупи]].
 - ☐ Вправи 1–5 (4 — за книгою), задачі 1–4 (наші).
+
+## §02.10 Похідна вздовж векторного поля й перші інтеграли
+
+Сторінки скану: с. 124, 125, 126, 127, 128, 129, 130, 131, 132 · `uv run mathkit review de.02.10 --render`
+
+- ☐ Звірка зі сканом: [[de.02.10 The derivative along a vector field and first integrals#^verify-p124|с. 124–132]], [[de.02.10 The derivative along a vector field and first integrals#^verify-terms|термінологія]].
+- ☐ Знак у задачі 8 на с. 128: [[de.02.10 The derivative along a vector field and first integrals#^gap-sign|розбір]].
+- ☐ Доведення: [[de.02.10 The derivative along a vector field and first integrals#^proof-natural|природність]], [[de.02.10 The derivative along a vector field and first integrals#^proof-derivation|властивості]], [[de.02.10 The derivative along a vector field and first integrals#^proof-derivations|поля — диференціювання]], [[de.02.10 The derivative along a vector field and first integrals#^proof-bracket|комутатор]], [[de.02.10 The derivative along a vector field and first integrals#^proof-commute|потоки]], [[de.02.10 The derivative along a vector field and first integrals#^proof-local|локальні інтеграли]], [[de.02.10 The derivative along a vector field and first integrals#^proof-time|з часом]], [[de.02.10 The derivative along a vector field and first integrals#^proof-central|центральні поля]].
+- ☐ Вправи 1–5 (3 — за книгою), задачі 1–4 (наші).

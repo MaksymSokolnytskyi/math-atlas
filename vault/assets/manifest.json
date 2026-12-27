@@ -19137,5 +19137,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.02.10-area": {
+    "file": "de.02.10-area.webp",
+    "node": "de.02.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "489e57f2b0f91ff3",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-asteroid": {
+    "file": "de.02.10-asteroid.svg",
+    "node": "de.02.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0973a20295ce0ad7",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-fisher": {
+    "file": "de.02.10-fisher.webp",
+    "node": "de.02.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "626ba10c2b2e5f5a",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-horseshoe": {
+    "file": "de.02.10-horseshoe.svg",
+    "node": "de.02.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "69dc86ee6538e73f",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-levels": {
+    "file": "de.02.10-levels.webp",
+    "node": "de.02.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b8e7add0ea76fb13",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-loop": {
+    "file": "de.02.10-loop.svg",
+    "node": "de.02.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "86a594117e46812e",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-none": {
+    "file": "de.02.10-none.svg",
+    "node": "de.02.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c0c9f645e57c713d",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-phone": {
+    "file": "de.02.10-phone.webp",
+    "node": "de.02.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "54ca6e644fd092ec",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-schemes": {
+    "file": "de.02.10-schemes.svg",
+    "node": "de.02.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2d9fddba8929592e",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.10-shield": {
+    "file": "de.02.10-shield.svg",
+    "node": "de.02.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cf6f4d7c0072dfe0",
+    "source": "src/mathkit/figures/ode/de_02_first_integrals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
