@@ -17975,5 +17975,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.01.02-adriatic": {
+    "file": "de.01.02-adriatic.svg",
+    "node": "de.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "973e86bc1aa71905",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-attractor": {
+    "file": "de.01.02-attractor.webp",
+    "node": "de.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3cd08a09693802e3",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-bowl": {
+    "file": "de.01.02-bowl.webp",
+    "node": "de.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "0735b85076d184b5",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-clepsydra": {
+    "file": "de.01.02-clepsydra.webp",
+    "node": "de.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e83295033d9d06e7",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-cycles": {
+    "file": "de.01.02-cycles.webp",
+    "node": "de.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cc6abc1107495024",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-epidemic": {
+    "file": "de.01.02-epidemic.svg",
+    "node": "de.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d27b504eb90849e1",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-inverted": {
+    "file": "de.01.02-inverted.svg",
+    "node": "de.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b72bccd3ace92737",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-nodes": {
+    "file": "de.01.02-nodes.webp",
+    "node": "de.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d18910df4282ba28",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-pencil": {
+    "file": "de.01.02-pencil.svg",
+    "node": "de.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1ec84afabe244241",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-rough": {
+    "file": "de.01.02-rough.svg",
+    "node": "de.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e687c2f7fe2da9c9",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.02-uniqueness": {
+    "file": "de.01.02-uniqueness.svg",
+    "node": "de.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bae437907bea1bcb",
+    "source": "src/mathkit/figures/ode/de_01_fields_on_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

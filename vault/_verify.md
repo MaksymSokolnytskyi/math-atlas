@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 616 з 616 пунктів.**
+**Відкрито 619 з 619 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -151,6 +151,7 @@ tags: [moc, generated]
 | [[al.12.03 Tangent Lie algebra and the adjoint representation#Перевірка\|§12.03]] | чернетка | 4 / 4 | с. 549, 550, 551, 552, 553, 554, 555 |
 | [[al.12.04 Linear representations of Lie groups#Перевірка\|§12.04]] | чернетка | 4 / 4 | с. 555, 556, 557, 558, 559, 560, 561, 562 |
 | [[de.01.01 Phase spaces#Перевірка\|§01.01]] | чернетка | 3 / 3 | с. 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 |
+| [[de.01.02 Vector fields on the line#Перевірка\|§01.02]] | чернетка | 3 / 3 | с. 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1455,3 +1456,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.01.01 Phase spaces#^verify-p18|с. 11–35]], [[de.01.01 Phase spaces#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.01.01 Phase spaces#^proof-wagons|вози]], [[de.01.01 Phase spaces#^proof-barrow|формула (3)]], [[de.01.01 Phase spaces#^proof-successor|діаграма Ламерея]], [[de.01.01 Phase spaces#^proof-oscillator|малі коливання]], [[de.01.01 Phase spaces#^proof-hopf|зчеплені кола]].
 - ☐ Вправи 1–5 (1–4 — з книги), задачі 1–4 (наші).
+
+## §01.02 Векторні поля на прямій
+
+Сторінки скану: с. 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48 · `uv run mathkit review de.01.02 --render`
+
+- ☐ Звірка зі сканом: [[de.01.02 Vector fields on the line#^verify-p35|с. 35–48]], [[de.01.02 Vector fields on the line#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.01.02 Vector fields on the line#^proof-uniqueness|єдиність]], [[de.01.02 Vector fields on the line#^proof-osgood|критерій Осгуда]], [[de.01.02 Vector fields on the line#^proof-separable|відокремлення змінних]], [[de.01.02 Vector fields on the line#^proof-predator-prey|замкненість циклів]], [[de.01.02 Vector fields on the line#^proof-robust|що переживає збурення]].
+- ☐ Вправи 1–5 (з книги), задачі 1–4 (наші).
