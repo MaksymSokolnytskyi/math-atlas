@@ -2059,6 +2059,15 @@ flowchart TB
     de_01_03_thm_periodic["теорема: Єдиний періодичний розв'язок"]:::thm
     de_01_03_prop_variations["твердж.: Рівняння у варіаціях"]:::prop
   end
+  subgraph de_01_04["de.01.04 Фазові потоки"]
+    de_01_04_def_flow["озн.: Фазовий потік"]:::def
+    de_01_04_prop_flow["твердж.: Друга вимога зайва; орбіти не перетинаються"]:::prop
+    de_01_04_def_smooth_flow["озн.: Однопараметрична група дифеоморфізмів"]:::def
+    de_01_04_def_velocity["озн.: Поле фазової швидкості"]:::def
+    de_01_04_thm_velocity["теорема: Рух точки — розв'язок"]:::thm
+    de_01_04_prop_projective["твердж.: Проєктивна пряма рятує"]:::prop
+    de_01_04_prop_linear_growth["твердж.: Коли потік є"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5838,6 +5847,18 @@ flowchart TB
   de_01_03_thm_multiplier --> de_01_03_thm_periodic
   de_01_03_thm_general --> de_01_03_thm_periodic
   an_05_03_thm_15_2 --> de_01_03_prop_variations
+  al_10_03_def_action --> de_01_04_def_flow
+  de_01_01_def_phase_space --> de_01_04_def_flow
+  de_01_04_def_flow --> de_01_04_prop_flow
+  an_03_08_def_diffeo --> de_01_04_def_smooth_flow
+  de_01_04_def_flow --> de_01_04_def_smooth_flow
+  de_01_04_def_smooth_flow --> de_01_04_def_velocity
+  de_01_04_def_velocity --> de_01_04_thm_velocity
+  an_05_02_thm_2 --> de_01_04_thm_velocity
+  de_01_02_thm_uniqueness --> de_01_04_thm_velocity
+  de_01_01_thm_barrow --> de_01_04_prop_projective
+  an_05_02_thm_4 --> de_01_04_prop_linear_growth
+  de_01_04_thm_velocity --> de_01_04_prop_linear_growth
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6377,7 +6398,7 @@ flowchart TB
 | [[an.03.08 Implicit function theorem#^thm-open-maps\|Твердження A–D]] | теорема | [[an.03.08 Implicit function theorem#^thm-inverse-function\|Теорема 29]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-homeomorphism\|Теорема 11]] | [[an.03.08 Implicit function theorem#^thm-surjective\|Теорема 30]] |
 | [[an.03.08 Implicit function theorem#^thm-surjective\|Теорема 30]] | теорема | [[an.03.08 Implicit function theorem#^thm-inverse-function\|Теорема 29]], [[an.02.11 Complete metric spaces#^thm-balls-compact-complete\|Теорема 41]], [[an.03.08 Implicit function theorem#^thm-open-maps\|Твердження A–D]] | [[an.03.09 Differentiable manifolds#^def-dependent\|Незалежні й залежні функції]] |
 | [[an.03.08 Implicit function theorem#^thm-implicit-cm\|Теорема 31]] | теорема | [[an.03.08 Implicit function theorem#^thm-implicit\|Теорема 28]], [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]], [[an.03.06 Higher-order derivatives#^thm-leibniz\|Теорема 18]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-evaluation\|Теорема 54]] | [[an.03.09 Differentiable manifolds#^thm-implicit-eqs\|Теорема 33₂]], [[an.03.09 Differentiable manifolds#^thm-constant-rank\|Теорема 33₅]] |
-| [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]] | озн. | [[an.03.06 Higher-order derivatives#^def-cm\|Клас]] | — |
+| [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]] | озн. | [[an.03.06 Higher-order derivatives#^def-cm\|Клас]] | [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] |
 
 ## [[an.03.09 Differentiable manifolds\|an.03.09 Диференційовні многовиди]]
 
@@ -6812,11 +6833,11 @@ flowchart TB
 | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]] | теорема | [[an.05.02 Existence and uniqueness theorems#^def-safety\|Інтервал і куля безпеки]], [[an.05.02 Existence and uniqueness theorems#^def-lipschitz\|Локальна умова Ліпшиця за]], [[an.05.01 Setting of the problem#^prop-integral\|Інтегральна форма]], [[an.02.12 Fixed-point theorem#^thm-iterate\|Зауваження 2°]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^thm-bounded-complete\|Теорема 64]] | [[an.05.02 Existence and uniqueness theorems#^prop-picard\|Швидкість збіжності]], [[an.05.02 Existence and uniqueness theorems#^thm-volterra\|Теорема 1₂]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[an.05.02 Existence and uniqueness theorems#^thm-5\|Теорема 5]], [[an.05.02 Existence and uniqueness theorems#^thm-manifold\|Теорема 8₂]], [[an.05.02 Existence and uniqueness theorems#^cor-invariant\|Наслідок]] |
 | [[an.05.02 Existence and uniqueness theorems#^prop-picard\|Швидкість збіжності]] | твердж. | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]] | — |
 | [[an.05.02 Existence and uniqueness theorems#^thm-volterra\|Теорема 1₂]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]] | — |
-| [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]], [[an.02.09 Connected spaces#^thm-intervals\|Теорема 32]] | [[an.05.02 Existence and uniqueness theorems#^cor-maximal\|Наслідок. Максимальний інтервал]], [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[an.05.02 Existence and uniqueness theorems#^thm-manifold\|Теорема 8₂]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] |
+| [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]], [[an.02.09 Connected spaces#^thm-intervals\|Теорема 32]] | [[an.05.02 Existence and uniqueness theorems#^cor-maximal\|Наслідок. Максимальний інтервал]], [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[an.05.02 Existence and uniqueness theorems#^thm-manifold\|Теорема 8₂]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]], [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] |
 | [[an.05.02 Existence and uniqueness theorems#^cor-maximal\|Наслідок. Максимальний інтервал]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[an.03.05 Mean value inequality#^thm-limit-derivative\|Теорема 14]] | — |
 | [[an.05.02 Existence and uniqueness theorems#^thm-3\|Теорема 3]] | теорема | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]] | [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] |
 | [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-3\|Теорема 3]] | [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[an.05.02 Existence and uniqueness theorems#^thm-6\|Теорема 6]] |
-| [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] | [[an.05.02 Existence and uniqueness theorems#^thm-6\|Теорема 6]], [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]] |
+| [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] | [[an.05.02 Existence and uniqueness theorems#^thm-6\|Теорема 6]], [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]], [[de.01.04 Phase flows#^prop-linear-growth\|Коли потік є]] |
 | [[an.05.02 Existence and uniqueness theorems#^thm-5\|Теорема 5]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]], [[an.02.12 Fixed-point theorem#^thm-parameter\|Теорема 46₂]] | [[an.05.02 Existence and uniqueness theorems#^thm-manifold\|Теорема 8₂]], [[de.01.03 Linear equations#^prop-cycle-stability\|Стійкість циклу за мультиплікатором]] |
 | [[an.05.02 Existence and uniqueness theorems#^thm-6\|Теорема 6]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] | [[an.05.03 Linear differential equations#^def-resolvent\|Резольвента]] |
 | [[an.05.02 Existence and uniqueness theorems#^thm-8\|Теорема 8]] | теорема | [[an.05.01 Setting of the problem#^prop-c1\|Розв'язок належить до]], [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]] | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]] |
@@ -8068,7 +8089,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.10.03 Group actions#^def-action\|Дія]] | озн. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.10.03 Group actions#^prop-functions\|Дія на функціях]], [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]], [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]] |
+| [[al.10.03 Group actions#^def-action\|Дія]] | озн. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.10.03 Group actions#^prop-functions\|Дія на функціях]], [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]], [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]], [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] |
 | [[al.10.03 Group actions#^prop-functions\|Дія на функціях]] | твердж. | [[al.10.03 Group actions#^def-action\|Дія]] | [[al.11.05 Invariants#^def-invariant\|Інваріант; алгебра інваріантів; відокремлення орбіт]] |
 | [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]] | озн. | [[al.10.03 Group actions#^def-action\|Дія]], [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]], [[al.11.04 Linear representations of finite groups#^thm-2\|Теорема 2]], [[al.11.05 Invariants#^def-invariant\|Інваріант; алгебра інваріантів; відокремлення орбіт]] |
 | [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]] | озн. | [[al.10.03 Group actions#^def-action\|Дія]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] |
@@ -8269,11 +8290,11 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | озн. | — | — |
+| [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | озн. | — | [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] |
 | [[de.01.01 Phase spaces#^thm-wagons\|Вози Константинова]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] | — |
 | [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] |
 | [[de.01.01 Phase spaces#^def-autonomous\|Автономне рівняння, рівновага]] | озн. | — | — |
-| [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | теорема | [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] |
+| [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | теорема | [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]], [[de.01.04 Phase flows#^prop-projective\|Проєктивна пряма рятує]] |
 | [[de.01.01 Phase spaces#^def-extended\|Рівняння в]] | озн. | — | — |
 | [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | озн. | — | [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] |
 | [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] | твердж. | [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | [[de.01.02 Vector fields on the line#^thm-cycle-robust\|Невироджений цикл грубий]], [[de.01.03 Linear equations#^prop-cycle-stability\|Стійкість циклу за мультиплікатором]] |
@@ -8284,7 +8305,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] | теорема | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | [[de.01.02 Vector fields on the line#^prop-osgood\|Що насправді потрібно]], [[de.01.02 Vector fields on the line#^thm-separable\|Зведення до прямого добутку]] |
+| [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] | теорема | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | [[de.01.02 Vector fields on the line#^prop-osgood\|Що насправді потрібно]], [[de.01.02 Vector fields on the line#^thm-separable\|Зведення до прямого добутку]], [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] |
 | [[de.01.02 Vector fields on the line#^prop-osgood\|Що насправді потрібно]] | твердж. | [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] | — |
 | [[de.01.02 Vector fields on the line#^def-product\|Прямий добуток рівнянь]] | озн. | — | [[de.01.02 Vector fields on the line#^thm-product\|Розв'язки прямого добутку]] |
 | [[de.01.02 Vector fields on the line#^thm-product\|Розв'язки прямого добутку]] | теорема | [[de.01.02 Vector fields on the line#^def-product\|Прямий добуток рівнянь]] | [[de.01.02 Vector fields on the line#^thm-separable\|Зведення до прямого добутку]] |
@@ -8313,3 +8334,15 @@ flowchart TB
 | [[de.01.03 Linear equations#^thm-influence\|Функція впливу]] | теорема | [[de.01.03 Linear equations#^thm-variation\|Варіація сталої]], [[de.01.03 Linear equations#^prop-delta\|Границя під інтегралом]] | — |
 | [[de.01.03 Linear equations#^thm-periodic\|Єдиний періодичний розв'язок]] | теорема | [[de.01.03 Linear equations#^thm-multiplier\|Мультиплікатор вирішує все]], [[de.01.03 Linear equations#^thm-general\|Загальний розв'язок = частинний + однорідний]] | — |
 | [[de.01.03 Linear equations#^prop-variations\|Рівняння у варіаціях]] | твердж. | [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] | — |
+
+## [[de.01.04 Phase flows\|de.01.04 Фазові потоки]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | озн. | [[al.10.03 Group actions#^def-action\|Дія]], [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | [[de.01.04 Phase flows#^prop-flow\|Друга вимога зайва; орбіти не перетинаються]], [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] |
+| [[de.01.04 Phase flows#^prop-flow\|Друга вимога зайва; орбіти не перетинаються]] | твердж. | [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | — |
+| [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] | озн. | [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]], [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | [[de.01.04 Phase flows#^def-velocity\|Поле фазової швидкості]] |
+| [[de.01.04 Phase flows#^def-velocity\|Поле фазової швидкості]] | озн. | [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] | [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] |
+| [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] | теорема | [[de.01.04 Phase flows#^def-velocity\|Поле фазової швидкості]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] | [[de.01.04 Phase flows#^prop-linear-growth\|Коли потік є]] |
+| [[de.01.04 Phase flows#^prop-projective\|Проєктивна пряма рятує]] | твердж. | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | — |
+| [[de.01.04 Phase flows#^prop-linear-growth\|Коли потік є]] | твердж. | [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] | — |

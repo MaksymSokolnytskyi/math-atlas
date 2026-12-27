@@ -18269,5 +18269,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.01.04-atoms": {
+    "file": "de.01.04-atoms.webp",
+    "node": "de.01.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fa3ab5c2b9b7af2a",
+    "source": "src/mathkit/figures/ode/de_01_phase_flows.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.04-cats": {
+    "file": "de.01.04-cats.webp",
+    "node": "de.01.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "137f9cca27e39602",
+    "source": "src/mathkit/figures/ode/de_01_phase_flows.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.04-coffee": {
+    "file": "de.01.04-coffee.webp",
+    "node": "de.01.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "44c5b78ebbcb9b53",
+    "source": "src/mathkit/figures/ode/de_01_phase_flows.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.04-half": {
+    "file": "de.01.04-half.svg",
+    "node": "de.01.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "db5694bf7068c344",
+    "source": "src/mathkit/figures/ode/de_01_phase_flows.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.04-pendulum": {
+    "file": "de.01.04-pendulum.webp",
+    "node": "de.01.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6a1b14278e236b6a",
+    "source": "src/mathkit/figures/ode/de_01_phase_flows.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.04-projective": {
+    "file": "de.01.04-projective.webp",
+    "node": "de.01.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "0aae9abb22299b6e",
+    "source": "src/mathkit/figures/ode/de_01_phase_flows.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.04-rocket": {
+    "file": "de.01.04-rocket.svg",
+    "node": "de.01.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e2b706a575ae4999",
+    "source": "src/mathkit/figures/ode/de_01_phase_flows.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.04-shears": {
+    "file": "de.01.04-shears.svg",
+    "node": "de.01.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c09b5547c7ba4757",
+    "source": "src/mathkit/figures/ode/de_01_phase_flows.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
