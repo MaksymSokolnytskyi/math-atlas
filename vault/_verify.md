@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 492 з 492 пунктів.**
+**Відкрито 496 з 496 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -66,6 +66,7 @@ tags: [moc, generated]
 | [[an.06.03 Differential forms on an affine space#Перевірка\|§06.03]] | чернетка | 4 / 4 | с. 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127 |
 | [[an.06.04 Coboundary (exterior derivative)#Перевірка\|§06.04]] | чернетка | 4 / 4 | с. 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150 |
 | [[an.06.05 Orientation of differentiable manifolds#Перевірка\|§06.05]] | чернетка | 4 / 4 | с. 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183 |
+| [[an.06.06 Integration of forms on an oriented manifold#Перевірка\|§06.06]] | чернетка | 4 / 4 | с. 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -663,6 +664,15 @@ tags: [moc, generated]
 - ☐ Доведення: [[an.06.05 Orientation of differentiable manifolds#^proof-20|теорема 20]], [[an.06.05 Orientation of differentiable manifolds#^proof-21|21]], [[an.06.05 Orientation of differentiable manifolds#^proof-atlas|$21_2$]], [[an.06.05 Orientation of differentiable manifolds#^proof-22|22–23]], [[an.06.05 Orientation of differentiable manifolds#^proof-mobius|$23_2$]], [[an.06.05 Orientation of differentiable manifolds#^proof-24|24]], [[an.06.05 Orientation of differentiable manifolds#^proof-26|26]], [[an.06.05 Orientation of differentiable manifolds#^proof-28|28]], [[an.06.05 Orientation of differentiable manifolds#^proof-29|29]], [[an.06.05 Orientation of differentiable manifolds#^proof-30|30]].
 - ☐ Наші доповнення: [[an.06.05 Orientation of differentiable manifolds#^gap-parity|«щонайменше дві області»]], [[an.06.05 Orientation of differentiable manifolds#^ex-meshes|поверхні з трикутників]], [[an.06.05 Orientation of differentiable manifolds#^gap-universe|Всесвіт]].
 - ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §06.06 Інтегрування форм на орієнтованому многовиді
+
+Сторінки скану: с. 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213 · `uv run mathkit review an.06.06 --render`
+
+- ☐ Формули зі скану: [[an.06.06 Integration of forms on an oriented manifold#^verify-p183|с. 183–213]], [[an.06.06 Integration of forms on an oriented manifold#^verify-terms|термінологія]].
+- ☐ Доведення: теореми [[an.06.06 Integration of forms on an oriented manifold#^proof-31|31]], [[an.06.06 Integration of forms on an oriented manifold#^proof-32|32]], [[an.06.06 Integration of forms on an oriented manifold#^proof-33|33]], [[an.06.06 Integration of forms on an oriented manifold#^proof-34|34]], [[an.06.06 Integration of forms on an oriented manifold#^proof-35|35]], [[an.06.06 Integration of forms on an oriented manifold#^proof-36|36]].
+- ☐ Складка: [[an.06.06 Integration of forms on an oriented manifold#^ex-fold|приклад автора]] — тест `test_ex_fold`.
+- ☐ Вправи 1–3, задачі 1–6 (наші).
 
 ## §01.01 Вступ
 

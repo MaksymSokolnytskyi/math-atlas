@@ -15133,5 +15133,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.06.06-engine": {
+    "file": "an.06.06-engine.webp",
+    "node": "an.06.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "da839692a47ba061",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.06-fold": {
+    "file": "an.06.06-fold.svg",
+    "node": "an.06.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9bf28eacff320639",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.06-hemispheres": {
+    "file": "an.06.06-hemispheres.webp",
+    "node": "an.06.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ac03fa26f089f769",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.06-ito": {
+    "file": "an.06.06-ito.svg",
+    "node": "an.06.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a9f1c2a308e7ce10",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.06-linking": {
+    "file": "an.06.06-linking.webp",
+    "node": "an.06.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c2896ddedf54ce76",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.06-planimeter": {
+    "file": "an.06.06-planimeter.webp",
+    "node": "an.06.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "829efa196813adeb",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.06-plug": {
+    "file": "an.06.06-plug.svg",
+    "node": "an.06.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a47df94e0c78617f",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.06-riemann": {
+    "file": "an.06.06-riemann.webp",
+    "node": "an.06.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ee9812e09fec2d91",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.06-sun": {
+    "file": "an.06.06-sun.svg",
+    "node": "an.06.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7a009e040e98e2c5",
+    "source": "src/mathkit/figures/analysis/an_06_integration.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
