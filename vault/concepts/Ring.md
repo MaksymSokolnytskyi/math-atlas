@@ -28,4 +28,4 @@ aliases: [Кільце, кільця, підкільце, комутативне
 
 ## Пов'язане
 
-- [[Abelian group]] · [[Field]] · [[Zero divisor]]
+- [[Abelian group]] · [[Field]] · [[Zero divisor]] · [[Ideal]]

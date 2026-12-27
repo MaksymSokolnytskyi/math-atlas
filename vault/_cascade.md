@@ -1510,6 +1510,22 @@ flowchart TB
     al_09_01_prop_units["твердж.: Задачі 11–12"]:::prop
     al_09_01_prop_x4["твердж.: Задача 13"]:::prop
   end
+  subgraph al_09_02["al.09.02 Ідеали й факторкільця"]
+    al_09_02_def_ideal["озн.: Ідеал"]:::def
+    al_09_02_prop_1["теорема: Пропозиція 1"]:::thm
+    al_09_02_def_quotient["озн.: Факторкільце"]:::def
+    al_09_02_thm_1["теорема: Теорема 1"]:::thm
+    al_09_02_def_sum["озн.: Означення 1–2"]:::def
+    al_09_02_prop_units_n["твердж.: Задачі 1–2 Вінберга"]:::prop
+    al_09_02_def_pid["озн.: Означення 3"]:::def
+    al_09_02_thm_2["теорема: Теорема 2"]:::thm
+    al_09_02_thm_3["теорема: Теорема 3"]:::thm
+    al_09_02_thm_4["теорема: Теорема 4"]:::thm
+    al_09_02_thm_gauss["теорема: Приклад 13"]:::thm
+    al_09_02_thm_two_squares["теорема: Задачі 4–5 Вінберга"]:::thm
+    al_09_02_thm_5["теорема: Теорема 5"]:::thm
+    al_09_02_prop_fourier["твердж.: Теорема про згортку"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4391,6 +4407,33 @@ flowchart TB
   al_09_01_thm_7 --> al_09_01_prop_units
   al_04_03_thm_order_power --> al_09_01_prop_units
   al_09_01_thm_7 --> al_09_01_prop_x4
+  al_01_03_def_ring --> al_09_02_def_ideal
+  al_04_05_def_coset --> al_09_02_def_ideal
+  al_09_02_def_ideal --> al_09_02_prop_1
+  al_01_05_def_compatible --> al_09_02_prop_1
+  al_04_05_thm_normal --> al_09_02_def_quotient
+  al_09_02_prop_1 --> al_09_02_def_quotient
+  al_01_05_prop_identities_pass --> al_09_02_def_quotient
+  al_04_06_thm_first_iso --> al_09_02_thm_1
+  al_09_02_def_quotient --> al_09_02_thm_1
+  al_09_01_def_sum --> al_09_02_def_sum
+  al_09_02_def_ideal --> al_09_02_def_sum
+  al_09_01_prop_units --> al_09_02_prop_units_n
+  al_03_05_def_integral_domain --> al_09_02_def_pid
+  al_09_02_def_ideal --> al_09_02_def_pid
+  al_03_05_def_euclidean --> al_09_02_thm_2
+  al_09_02_def_pid --> al_09_02_thm_3
+  al_03_05_def_gcd --> al_09_02_thm_3
+  al_09_02_thm_3 --> al_09_02_thm_4
+  al_03_05_def_prime --> al_09_02_thm_4
+  al_01_05_thm_field_iff_prime --> al_09_02_thm_4
+  al_09_02_thm_4 --> al_09_02_thm_gauss
+  al_09_01_thm_7 --> al_09_02_thm_gauss
+  al_09_02_thm_gauss --> al_09_02_thm_two_squares
+  al_03_05_thm_ufd --> al_09_02_thm_two_squares
+  al_09_02_thm_3 --> al_09_02_thm_5
+  al_09_02_thm_1 --> al_09_02_thm_5
+  al_01_04_thm_roots --> al_09_02_prop_fourier
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -5447,7 +5490,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.03 Rings and fields#^def-ring\|Кільце]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[an.02.13 Normed vector spaces and Banach spaces#^def-normed-algebra\|Алгебра, нормована алгебра]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]], [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]] |
+| [[al.01.03 Rings and fields#^def-ring\|Кільце]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[an.02.13 Normed vector spaces and Banach spaces#^def-normed-algebra\|Алгебра, нормована алгебра]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]], [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] |
 | [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] |
 | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^def-field\|Поле]] |
 | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | твердж. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | [[al.01.03 Rings and fields#^def-field\|Поле]] |
@@ -5472,7 +5515,7 @@ flowchart TB
 | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] | теорема | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] |
 | [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]] |
 | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | теорема | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] |
-| [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | теорема | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]], [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]] |
+| [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | теорема | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]], [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]], [[al.09.02 Ideals and quotient rings#^prop-fourier\|Теорема про згортку]] |
 | [[al.01.04 The field of complex numbers#^prop-real-rigid\|Зауваження 1: ізоморфізм між моделями єдиний]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | — |
 | [[al.01.04 The field of complex numbers#^def-complex-axiomatic\|Означення 1: поле комплексних чисел]] | озн. | [[al.01.03 Rings and fields#^def-subfield\|Підполе]] | [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] |
 | [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] | теорема | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.04 The field of complex numbers#^def-complex-axiomatic\|Означення 1: поле комплексних чисел]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]], [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]] | — |
@@ -5481,11 +5524,11 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] |
-| [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]] | твердж. | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] |
+| [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-quotient-set\|Фактормножина і канонічна сюр'єкція]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.09.02 Ideals and quotient rings#^prop-1\|Пропозиція 1]] |
+| [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]] | твердж. | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] |
 | [[al.01.05 Residue rings#^def-congruence\|Порівнянність і лишки]] | озн. | [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]] | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]] |
 | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | теорема | [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]], [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]], [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] |
-| [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]] | теорема | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | — |
+| [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]] | теорема | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]] |
 | [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | твердж. | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] |
 | [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]] | озн. | [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]], [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]], [[al.03.02 General properties of polynomial roots#^prop-taylor\|Пропозиція 2]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] |
 | [[al.01.05 Residue rings#^prop-char-prime\|Додатна характеристика проста]] | твердж. | [[al.01.05 Residue rings#^def-characteristic\|Характеристика поля]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]] |
@@ -5656,14 +5699,14 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]] | озн. | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]] | озн. | [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]] | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]], [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]] | [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] |
-| [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] |
-| [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.09.02 Ideals and quotient rings#^thm-2\|Теорема 2]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]], [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]] |
 | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-reduced\|Пропозиція 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]] |
-| [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.10 The field of rational functions#^def-simple\|Означення 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.10 The field of rational functions#^def-simple\|Означення 1]], [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]] |
 | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] |
-| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^thm-partial\|Теорема 1]] |
+| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^thm-partial\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^thm-two-squares\|Задачі 4–5 Вінберга]] |
 | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |
 
 ## [[al.03.06 Polynomials with rational coefficients\|al.03.06 Многочлени з раціональними коефіцієнтами]]
@@ -5772,14 +5815,14 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] |
+| [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | озн. | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[an.01.03 Equivalence relations. Quotient set#^prop-coset-equivalence\|Суміжні класи — класи еквівалентності]] | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] |
 | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | теорема | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.05.04 Bilinear and quadratic functions#^lemma-1\|Лема 1]] |
 | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]] | наслідок | [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]], [[al.09.01 Finitely generated abelian groups#^thm-4\|Теорема 4]] |
 | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] | теорема | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | — |
 | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] |
 | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | теорема | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] |
 | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | озн. | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]] | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] |
-| [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] | теорема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] |
+| [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] | теорема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] |
 
 ## [[al.04.06 Homomorphisms\|al.04.06 Гомоморфізми]]
 
@@ -5790,7 +5833,7 @@ flowchart TB
 | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] |
 | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
 | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | — |
-| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
+| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] |
 | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |
 
 ## [[al.05.01 Subspaces\|al.05.01 Підпростори]]
@@ -6185,12 +6228,31 @@ flowchart TB
 | [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-1\|Пропозиція 1]], [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] |
 | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]], [[al.09.01 Finitely generated abelian groups#^prop-1\|Пропозиція 1]], [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] | [[al.09.01 Finitely generated abelian groups#^prop-index\|Задачі 4–5: індекс підгрупи]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-index\|Задачі 4–5: індекс підгрупи]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]] | — |
-| [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] |
+| [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]] | озн. | [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] | твердж. | [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | [[al.09.01 Finitely generated abelian groups#^prop-crt-general\|Задача 8: загальні модулі]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-crt-general\|Задача 8: загальні модулі]] | твердж. | [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] | — |
 | [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | озн. | — | — |
 | [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] |
-| [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]], [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]] |
-| [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | — |
+| [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]], [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]], [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]] |
+| [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | [[al.09.02 Ideals and quotient rings#^prop-units-n\|Задачі 1–2 Вінберга]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | — |
+
+## [[al.09.02 Ideals and quotient rings\|al.09.02 Ідеали й факторкільця]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]] | [[al.09.02 Ideals and quotient rings#^prop-1\|Пропозиція 1]], [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]], [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]] |
+| [[al.09.02 Ideals and quotient rings#^prop-1\|Пропозиція 1]] | теорема | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]] | [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] |
+| [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] | озн. | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.09.02 Ideals and quotient rings#^prop-1\|Пропозиція 1]], [[al.01.05 Residue rings#^prop-identities-pass\|Успадкування властивостей]] | [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] |
+| [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] | [[al.09.02 Ideals and quotient rings#^thm-5\|Теорема 5]] |
+| [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]] | озн. | [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | — |
+| [[al.09.02 Ideals and quotient rings#^prop-units-n\|Задачі 1–2 Вінберга]] | твердж. | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]] | — |
+| [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]] |
+| [[al.09.02 Ideals and quotient rings#^thm-2\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | — |
+| [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]] | теорема | [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.02 Ideals and quotient rings#^thm-5\|Теорема 5]] |
+| [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]] | [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]] |
+| [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | [[al.09.02 Ideals and quotient rings#^thm-two-squares\|Задачі 4–5 Вінберга]] |
+| [[al.09.02 Ideals and quotient rings#^thm-two-squares\|Задачі 4–5 Вінберга]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |
+| [[al.09.02 Ideals and quotient rings#^thm-5\|Теорема 5]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] | — |
+| [[al.09.02 Ideals and quotient rings#^prop-fourier\|Теорема про згортку]] | твердж. | [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | — |

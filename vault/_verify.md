@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 446 з 446 пунктів.**
+**Відкрито 451 з 451 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -112,6 +112,7 @@ tags: [moc, generated]
 | [[al.08.03 The symmetric algebra#Перевірка\|§08.03]] | чернетка | 4 / 4 | с. 353, 354, 355, 356, 357, 358, 359, 360 |
 | [[al.08.04 The Grassmann algebra#Перевірка\|§08.04]] | чернетка | 4 / 4 | с. 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371 |
 | [[al.09.01 Finitely generated abelian groups#Перевірка\|§09.01]] | чернетка | 4 / 4 | с. 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386 |
+| [[al.09.02 Ideals and quotient rings#Перевірка\|§09.02]] | чернетка | 5 / 5 | с. 386, 387, 388, 389, 390, 391, 392, 393, 394, 395 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1051,3 +1052,13 @@ tags: [moc, generated]
 - ☐ Доведення з книги: [[al.09.01 Finitely generated abelian groups#^proof-1|теорема 1]], [[al.09.01 Finitely generated abelian groups#^proof-2|2]], [[al.09.01 Finitely generated abelian groups#^proof-3|3]], [[al.09.01 Finitely generated abelian groups#^proof-4|4]], [[al.09.01 Finitely generated abelian groups#^proof-crystal|кристалографічне обмеження]], [[al.09.01 Finitely generated abelian groups#^proof-prop-1|форма Сміта]], [[al.09.01 Finitely generated abelian groups#^proof-5|5]], [[al.09.01 Finitely generated abelian groups#^proof-prop-2|китайська теорема]], [[al.09.01 Finitely generated abelian groups#^proof-6|6]], [[al.09.01 Finitely generated abelian groups#^proof-prop-3|експонента]], [[al.09.01 Finitely generated abelian groups#^proof-7|7]].
 - ☐ Задачі Вінберга, розв'язані нами: [[al.09.01 Finitely generated abelian groups#^proof-minors|3]], [[al.09.01 Finitely generated abelian groups#^prop-index|4–5]], [[al.09.01 Finitely generated abelian groups#^proof-crt-general|8]], [[al.09.01 Finitely generated abelian groups#^proof-units|11–12]], [[al.09.01 Finitely generated abelian groups#^proof-x4|13]]; 1, 2, 6, 7, 9, 10 — у тексті.
 - ☐ Наші доповнення: [[al.09.01 Finitely generated abelian groups#^gap-dimension|порядки поворотів у вищих розмірностях]], застосування, вправи 1–3, задачі 1–6.
+
+## §09.02 Ідеали й факторкільця
+
+Сторінки скану: с. 386, 387, 388, 389, 390, 391, 392, 393, 394, 395 · `uv run mathkit review al.09.02 --render`
+
+- ☐ Формули й формулювання зі скану: [[al.09.02 Ideals and quotient rings#^verify-p386|с. 386–391]], [[al.09.02 Ideals and quotient rings#^verify-p391|с. 391–392]], [[al.09.02 Ideals and quotient rings#^verify-p392|с. 392–394]], [[al.09.02 Ideals and quotient rings#^verify-p394|с. 394–395]], [[al.09.02 Ideals and quotient rings#^verify-terms|термінологія]].
+- ☐ Доведення з книги: [[al.09.02 Ideals and quotient rings#^proof-1|пропозиція 1]], [[al.09.02 Ideals and quotient rings#^proof-2|теорема 1]], [[al.09.02 Ideals and quotient rings#^proof-3|2]], [[al.09.02 Ideals and quotient rings#^proof-4|3]], [[al.09.02 Ideals and quotient rings#^proof-5|4]], [[al.09.02 Ideals and quotient rings#^proof-6|приклад 13]], [[al.09.02 Ideals and quotient rings#^proof-8|теорема 5]] (крок 3 — наш).
+- ☐ Наші розв'язки задач Вінберга: [[al.09.02 Ideals and quotient rings#^proof-units-n|1–2]], [[al.09.02 Ideals and quotient rings#^task-carmichael|3]], [[al.09.02 Ideals and quotient rings#^proof-7|4–5]].
+- ☐ Наші доповнення: [[al.09.02 Ideals and quotient rings#^gap-planes|три площини]], [[al.09.02 Ideals and quotient rings#^gap-geometry|простір з алгебри функцій]], [[al.09.02 Ideals and quotient rings#^gap-ufd|існування розкладу]], [[al.09.02 Ideals and quotient rings#^gap-maximal|максимальні ідеали]], [[al.09.02 Ideals and quotient rings#^prop-fourier|теорема про згортку]].
+- ☐ Вправи 1–3, задачі 1–3, 5–6 (наші).

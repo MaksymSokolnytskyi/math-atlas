@@ -5823,6 +5823,118 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.09.02-convolution": {
+    "file": "al.09.02-convolution.svg",
+    "node": "al.09.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7a1fccc3e71ba730",
+    "source": "src/mathkit/figures/algebra/al_09_ideals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.02-field-or-not": {
+    "file": "al.09.02-field-or-not.svg",
+    "node": "al.09.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "65b6bc4bb1e00928",
+    "source": "src/mathkit/figures/algebra/al_09_ideals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.02-functions-on-circle": {
+    "file": "al.09.02-functions-on-circle.webp",
+    "node": "al.09.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "388827c54a0922e3",
+    "source": "src/mathkit/figures/algebra/al_09_ideals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.02-gaussian-quotient": {
+    "file": "al.09.02-gaussian-quotient.svg",
+    "node": "al.09.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c09b46c4d2cdfc29",
+    "source": "src/mathkit/figures/algebra/al_09_ideals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.02-ideals-z12": {
+    "file": "al.09.02-ideals-z12.svg",
+    "node": "al.09.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f5303f63e5a22e94",
+    "source": "src/mathkit/figures/algebra/al_09_ideals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.02-task-code": {
+    "file": "al.09.02-task-code.svg",
+    "node": "al.09.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "424032a1b24ce670",
+    "source": "src/mathkit/figures/algebra/al_09_ideals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.02-task-levels": {
+    "file": "al.09.02-task-levels.svg",
+    "node": "al.09.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9f376facf5cc272a",
+    "source": "src/mathkit/figures/algebra/al_09_ideals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.02-three-planes": {
+    "file": "al.09.02-three-planes.webp",
+    "node": "al.09.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a8742e4b2a006b7f",
+    "source": "src/mathkit/figures/algebra/al_09_ideals.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
