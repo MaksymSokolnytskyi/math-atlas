@@ -6719,6 +6719,118 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.10.05-classes": {
+    "file": "al.10.05-classes.svg",
+    "node": "al.10.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "10a93b196f9067a2",
+    "source": "src/mathkit/figures/algebra/al_10_simple.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.05-collapse": {
+    "file": "al.10.05-collapse.webp",
+    "node": "al.10.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ab305e87fa67644c",
+    "source": "src/mathkit/figures/algebra/al_10_simple.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.05-echo": {
+    "file": "al.10.05-echo.webp",
+    "node": "al.10.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ec0af907a03bc6f9",
+    "source": "src/mathkit/figures/algebra/al_10_simple.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.05-fano": {
+    "file": "al.10.05-fano.svg",
+    "node": "al.10.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2cca190734635f3a",
+    "source": "src/mathkit/figures/algebra/al_10_simple.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.05-gates": {
+    "file": "al.10.05-gates.webp",
+    "node": "al.10.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a268e225b46ef858",
+    "source": "src/mathkit/figures/algebra/al_10_simple.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.05-shuffles": {
+    "file": "al.10.05-shuffles.svg",
+    "node": "al.10.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1ebb7af63354a29a",
+    "source": "src/mathkit/figures/algebra/al_10_simple.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.05-tilt": {
+    "file": "al.10.05-tilt.webp",
+    "node": "al.10.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c0d80efbfe1d6a07",
+    "source": "src/mathkit/figures/algebra/al_10_simple.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.05-trick": {
+    "file": "al.10.05-trick.svg",
+    "node": "al.10.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a5f6f8e2236572bd",
+    "source": "src/mathkit/figures/algebra/al_10_simple.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

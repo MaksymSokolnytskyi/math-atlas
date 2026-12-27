@@ -1770,6 +1770,16 @@ flowchart TB
     al_10_04_thm_3["теорема: Теорема 3"]:::thm
     al_10_04_thm_4["теорема: Теорема 4"]:::thm
   end
+  subgraph al_10_05["al.10.05 Прості групи"]
+    al_10_05_def_simple["озн.: Означення 1"]:::def
+    al_10_05_prop_abelian["твердж.: Абелеві атоми"]:::prop
+    al_10_05_def_series["озн.: Композиційний ряд"]:::def
+    al_10_05_thm_jordan_holder["теорема: Теорема Жордана — Гьольдера"]:::thm
+    al_10_05_lem_1["лема: Лема 1"]:::lemma
+    al_10_05_prop_1["теорема: Речення 1"]:::thm
+    al_10_05_def_psl["озн.: def-psl"]:::def
+    al_10_05_thm_so3["теорема: Простота"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5113,6 +5123,17 @@ flowchart TB
   al_10_04_lem_count --> al_10_04_thm_3
   al_10_04_thm_3 --> al_10_04_thm_4
   al_10_03_def_centralizer --> al_10_04_thm_4
+  al_04_05_def_normal --> al_10_05_def_simple
+  al_10_05_def_simple --> al_10_05_prop_abelian
+  al_10_02_def_solvable --> al_10_05_prop_abelian
+  al_04_03_thm_subgroups --> al_10_05_prop_abelian
+  al_10_05_def_simple --> al_10_05_def_series
+  al_10_05_def_series --> al_10_05_thm_jordan_holder
+  al_04_06_thm_first_iso --> al_10_05_thm_jordan_holder
+  al_04_06_prop_sign_cycles --> al_10_05_lem_1
+  al_10_05_lem_1 --> al_10_05_prop_1
+  al_10_05_def_simple --> al_10_05_def_psl
+  al_10_05_def_simple --> al_10_05_thm_so3
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6632,7 +6653,7 @@ flowchart TB
 | [[al.04.03 Cyclic groups#^def-cyclic\|Означення 1]] | озн. | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]] | — |
 | [[al.04.03 Cyclic groups#^thm-generators\|Пропозиція 3]] | теорема | [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | — |
 | [[al.04.03 Cyclic groups#^thm-classification\|Теорема 1]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | — |
-| [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]] |
+| [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | теорема | [[al.04.03 Cyclic groups#^thm-order\|Пропозиція 1]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.01.02 Abelian groups#^thm-subgroups-of-z\|Підгрупи ℤ]] | [[al.09.01 Finitely generated abelian groups#^thm-3\|Теорема 3]], [[al.10.05 Simple groups#^prop-abelian\|Абелеві атоми]] |
 
 ## [[al.04.04 Generating sets\|al.04.04 Системи твірних]]
 
@@ -6653,7 +6674,7 @@ flowchart TB
 | [[al.04.05 Partition into cosets#^thm-euler\|Теорема Ейлера]] | теорема | [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.01.05 Residue rings#^prop-units\|Задача 1 Вінберга: оборотні в]] | — |
 | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]] | озн. | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^def-transitive\|Означення 1]] | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.10.03 Group actions#^def-orbits\|Орбіта, транзитивність, спряжені елементи]] |
 | [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | теорема | [[al.04.05 Partition into cosets#^def-orbit\|Орбіта; стабілізатор]], [[al.04.05 Partition into cosets#^thm-lagrange\|Теорема 1]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] |
-| [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | озн. | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]] | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.10.01 Direct and semidirect products#^lemma-1\|Лема 1]], [[al.10.01 Direct and semidirect products#^def-semidirect\|Означення 4]] |
+| [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | озн. | [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[an.01.03 Equivalence relations. Quotient set#^def-normal-subgroup\|Інваріантна підгрупа]] | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.10.01 Direct and semidirect products#^lemma-1\|Лема 1]], [[al.10.01 Direct and semidirect products#^def-semidirect\|Означення 4]], [[al.10.05 Simple groups#^def-simple\|Означення 1]] |
 | [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]] | теорема | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]], [[al.01.05 Residue rings#^def-compatible\|Узгоджене відношення]], [[an.01.03 Equivalence relations. Quotient set#^thm-quotient-group\|Фактогрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] |
 
 ## [[al.04.06 Homomorphisms\|al.04.06 Гомоморфізми]]
@@ -6664,8 +6685,8 @@ flowchart TB
 | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] | твердж. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] |
 | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] |
 | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]], [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
-| [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | — |
-| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^thm-1\|Теорема 1]], [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]], [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]] |
+| [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | [[al.10.05 Simple groups#^lem-1\|Лема 1]] |
+| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^thm-1\|Теорема 1]], [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]], [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]], [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]] |
 | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |
 
 ## [[al.05.01 Subspaces\|al.05.01 Підпростори]]
@@ -7204,7 +7225,7 @@ flowchart TB
 | [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]] | теорема | [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |
 | [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] | твердж. | [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | — |
 | [[al.10.02 The commutator subgroup#^prop-2\|Речення 2]] | твердж. | [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]], [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | — |
-| [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]] | озн. | [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] |
+| [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]] | озн. | [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]], [[al.10.05 Simple groups#^prop-abelian\|Абелеві атоми]] |
 | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | твердж. | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] | [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] |
 
 ## [[al.10.03 Group actions\|al.10.03 Дії]]
@@ -7230,3 +7251,16 @@ flowchart TB
 | [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] | теорема | [[al.10.04 Sylow theorems#^def-sylow\|Силовська -підгрупа]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]] |
 | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]] | теорема | [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]], [[al.10.04 Sylow theorems#^lem-count\|Лічба за модулем]] | [[al.10.04 Sylow theorems#^thm-4\|Теорема 4]] |
 | [[al.10.04 Sylow theorems#^thm-4\|Теорема 4]] | теорема | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] | — |
+
+## [[al.10.05 Simple groups\|al.10.05 Прості групи]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.10.05 Simple groups#^def-simple\|Означення 1]] | озн. | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.10.05 Simple groups#^prop-abelian\|Абелеві атоми]], [[al.10.05 Simple groups#^def-series\|Композиційний ряд]], [[al.10.05 Simple groups#^def-psl\|def-psl]], [[al.10.05 Simple groups#^thm-so3\|Простота]] |
+| [[al.10.05 Simple groups#^prop-abelian\|Абелеві атоми]] | твердж. | [[al.10.05 Simple groups#^def-simple\|Означення 1]], [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | — |
+| [[al.10.05 Simple groups#^def-series\|Композиційний ряд]] | озн. | [[al.10.05 Simple groups#^def-simple\|Означення 1]] | [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]] |
+| [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]] | теорема | [[al.10.05 Simple groups#^def-series\|Композиційний ряд]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |
+| [[al.10.05 Simple groups#^lem-1\|Лема 1]] | лема | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | [[al.10.05 Simple groups#^prop-1\|Речення 1]] |
+| [[al.10.05 Simple groups#^prop-1\|Речення 1]] | теорема | [[al.10.05 Simple groups#^lem-1\|Лема 1]] | — |
+| [[al.10.05 Simple groups#^def-psl\|def-psl]] | озн. | [[al.10.05 Simple groups#^def-simple\|Означення 1]] | — |
+| [[al.10.05 Simple groups#^thm-so3\|Простота]] | теорема | [[al.10.05 Simple groups#^def-simple\|Означення 1]] | — |
