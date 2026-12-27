@@ -140,4 +140,5 @@ import MathAtlas.Ode.Ch01.LinearEquations
 import MathAtlas.Ode.Ch01.PhaseFlows
 import MathAtlas.Ode.Ch01.DiffeoAction
 import MathAtlas.Ode.Ch01.Symmetries
+import MathAtlas.Ode.Ch02.Rectification
 import MathAtlas.Ode.Ch01.PhaseSpaces

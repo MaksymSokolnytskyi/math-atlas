@@ -18675,5 +18675,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.02.07-box": {
+    "file": "de.02.07-box.webp",
+    "node": "de.02.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "338791bfb03bb26f",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-branches": {
+    "file": "de.02.07-branches.webp",
+    "node": "de.02.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "56a0168221b27386",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-clock": {
+    "file": "de.02.07-clock.svg",
+    "node": "de.02.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b50f7f183f0e24c2",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-euler": {
+    "file": "de.02.07-euler.svg",
+    "node": "de.02.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fbb4b1e6bb131cbb",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-exit": {
+    "file": "de.02.07-exit.svg",
+    "node": "de.02.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7624301833c9c10c",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-forecast": {
+    "file": "de.02.07-forecast.webp",
+    "node": "de.02.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "387b718944c8bbe4",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-linear": {
+    "file": "de.02.07-linear.svg",
+    "node": "de.02.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "887d96ddcbc1eb4d",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-planes": {
+    "file": "de.02.07-planes.webp",
+    "node": "de.02.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "087130b31295a95c",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-smoke": {
+    "file": "de.02.07-smoke.webp",
+    "node": "de.02.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "59d24a26028d6bec",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-straight": {
+    "file": "de.02.07-straight.webp",
+    "node": "de.02.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d7bb4f257f938314",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.07-tube": {
+    "file": "de.02.07-tube.webp",
+    "node": "de.02.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2bf88c650b6cbf6b",
+    "source": "src/mathkit/figures/ode/de_02_rectification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

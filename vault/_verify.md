@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 631 з 631 пунктів.**
+**Відкрито 634 з 634 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -156,6 +156,7 @@ tags: [moc, generated]
 | [[de.01.04 Phase flows#Перевірка\|§01.04]] | чернетка | 3 / 3 | с. 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68 |
 | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#Перевірка\|§01.05]] | чернетка | 3 / 3 | с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78 |
 | [[de.01.06 Symmetries#Перевірка\|§01.06]] | чернетка | 3 / 3 | с. 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 |
+| [[de.02.07 Rectification theorems#Перевірка\|§02.07]] | чернетка | 3 / 3 | с. 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1500,3 +1501,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.01.06 Symmetries#^verify-p78|с. 78–90]], [[de.01.06 Symmetries#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.01.06 Symmetries#^proof-euler-symmetry|симетрії ейлерового поля]], [[de.01.06 Symmetries#^proof-lie|теорема п. 2]], [[de.01.06 Symmetries#^proof-multiplier|множник Лі]], [[de.01.06 Symmetries#^proof-homogeneous|однорідні]], [[de.01.06 Symmetries#^proof-euler|Ейлер]], [[de.01.06 Symmetries#^proof-blowup|роздуття]], [[de.01.06 Symmetries#^proof-weights|ваги]], [[de.01.06 Symmetries#^proof-similarity|подібність]].
 - ☐ Вправи 1–5 (1, 2, 4 — з книги), задачі 1–4 (наші).
+
+## §02.07 Теореми про випрямлення
+
+Сторінки скану: с. 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106 · `uv run mathkit review de.02.07 --render`
+
+- ☐ Звірка зі сканом: [[de.02.07 Rectification theorems#^verify-p91|с. 91–106]], [[de.02.07 Rectification theorems#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.02.07 Rectification theorems#^proof-rectification|основна теорема]], [[de.02.07 Rectification theorems#^proof-initial|наслідок 4]], [[de.02.07 Rectification theorems#^proof-transition|наслідок 5]], [[de.02.07 Rectification theorems#^proof-parameter|наслідок 6]], [[de.02.07 Rectification theorems#^proof-continuation|продовження]], [[de.02.07 Rectification theorems#^proof-growth|лінійний ріст]], [[de.02.07 Rectification theorems#^proof-box|випрямлення поля]].
+- ☐ Вправи 1–5 (1, 4 — з книги), задачі 1–4 (наші).
