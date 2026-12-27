@@ -13789,5 +13789,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.05.03-duhamel": {
+    "file": "an.05.03-duhamel.webp",
+    "node": "an.05.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ba638dd8fe6a4178",
+    "source": "src/mathkit/figures/analysis/an_05_linear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.03-mathieu": {
+    "file": "an.05.03-mathieu.svg",
+    "node": "an.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f18be22aa33c36f7",
+    "source": "src/mathkit/figures/analysis/an_05_linear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.03-order": {
+    "file": "an.05.03-order.svg",
+    "node": "an.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e79a5e78c75a37d8",
+    "source": "src/mathkit/figures/analysis/an_05_linear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.03-rabi": {
+    "file": "an.05.03-rabi.webp",
+    "node": "an.05.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d13a29e417fd8ce7",
+    "source": "src/mathkit/figures/analysis/an_05_linear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.03-resolvent": {
+    "file": "an.05.03-resolvent.webp",
+    "node": "an.05.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f8c72585509186ed",
+    "source": "src/mathkit/figures/analysis/an_05_linear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.03-task-meissner": {
+    "file": "an.05.03-task-meissner.svg",
+    "node": "an.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "96663c49699d9422",
+    "source": "src/mathkit/figures/analysis/an_05_linear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.03-variations": {
+    "file": "an.05.03-variations.svg",
+    "node": "an.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "abcdd13485e39f7d",
+    "source": "src/mathkit/figures/analysis/an_05_linear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.05.03-wronskian": {
+    "file": "an.05.03-wronskian.svg",
+    "node": "an.05.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "30f0919c2effb6b1",
+    "source": "src/mathkit/figures/analysis/an_05_linear.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

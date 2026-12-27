@@ -91,7 +91,7 @@ chapters:
     sections:
       - {n: 1, slug: setting, uk: "Постановка задачі", en: "Setting of the problem", src: ["schwartz-2:5.1"], status: drafted}
       - {n: 2, slug: existence-uniqueness, uk: "Теореми існування та єдиності", en: "Existence and uniqueness theorems", src: ["schwartz-2:5.2"], status: drafted}
-      - {n: 3, slug: linear, uk: "Лінійні диференціальні рівняння", en: "Linear differential equations", src: ["schwartz-2:5.3"], status: todo}
+      - {n: 3, slug: linear, uk: "Лінійні диференціальні рівняння", en: "Linear differential equations", src: ["schwartz-2:5.3"], status: drafted}
       - {n: 4, slug: constant-coefficients, uk: "Лінійні рівняння зі сталими коефіцієнтами", en: "Linear equations with constant coefficients", src: ["schwartz-2:5.4"], status: todo}
 
   - n: 6
