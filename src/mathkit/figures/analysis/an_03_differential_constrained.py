@@ -84,7 +84,9 @@ def tangency(rng: np.random.Generator) -> plt.Figure:
         p,
         arrowprops={"arrowstyle": "->", "color": RUST, "lw": 1.3},
     )
-    ax.text(p[0] + 0.25, p[1] - 0.05, "$\\nabla f$ не ∥ $\\nabla g$", fontsize=9, ha="left")
+    ax.text(
+        p[0] + 0.25, p[1] - 0.05, "$\\nabla f$ не $\\parallel$ $\\nabla g$", fontsize=9, ha="left"
+    )
     ax.set(
         aspect="equal",
         xlim=(-2.6, 2.6),

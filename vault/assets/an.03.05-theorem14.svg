@@ -562,8 +562,8 @@ L 385.661563 253.37541
 " style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_17">
-    <!-- $f'(x)\to0$ ⇒ $f'(0)=0$ -->
-    <g style="fill: #2b2b2b" transform="translate(157.231562 16.92) scale(0.12 -0.12)">
+    <!-- $f'(x)\to0$ $\Rightarrow$ $f'(0)=0$ -->
+    <g style="fill: #2b2b2b" transform="translate(151.831562 16.92) scale(0.12 -0.12)">
      <defs>
       <path id="Cmmi10-57" d="M 622 -1056 
 Q 741 -1147 909 -1147 
@@ -800,37 +800,41 @@ Q 1325 25 1600 25
 z
 " transform="scale(0.015625)"/>
       <path id="Georgia-3" transform="scale(0.015625)"/>
-      <path id="STIXGeneral-Regular-66" d="M 3341 256 
-L 3034 -64 
-L 2406 563 
-Q 2029 301 1606 301 
-Q 1171 301 794 563 
-L 179 -64 
-L -141 256 
-L 486 870 
-Q 224 1248 224 1677 
-Q 224 2118 486 2483 
-L -141 3110 
-L 179 3418 
-L 794 2803 
-Q 1184 3053 1606 3053 
-Q 2048 3053 2406 2803 
-L 3034 3418 
-L 3341 3110 
-L 2726 2483 
-Q 2976 2112 2976 1683 
-Q 2976 1261 2726 870 
-L 3341 256 
-z
-M 2541 1690 
-Q 2541 2086 2265 2364 
-Q 1990 2643 1594 2643 
-Q 1210 2643 934 2361 
-Q 659 2080 659 1683 
-Q 659 1280 937 995 
-Q 1216 710 1606 710 
-Q 2003 710 2272 995 
-Q 2541 1280 2541 1690 
+      <path id="Cmsy10-70" d="M 481 850 
+Q 428 850 393 890 
+Q 359 931 359 978 
+Q 359 1031 393 1068 
+Q 428 1106 481 1106 
+L 4634 1106 
+Q 5009 1416 5453 1600 
+Q 5009 1784 4634 2094 
+L 481 2094 
+Q 428 2094 393 2131 
+Q 359 2169 359 2222 
+Q 359 2269 393 2309 
+Q 428 2350 481 2350 
+L 4353 2350 
+Q 4194 2516 3950 2850 
+Q 3706 3184 3706 3291 
+Q 3706 3319 3723 3339 
+Q 3741 3359 3769 3359 
+L 3897 3359 
+Q 3938 3359 3950 3322 
+Q 4109 3009 4314 2750 
+Q 4519 2491 4787 2272 
+Q 5056 2053 5353 1906 
+Q 5650 1759 5991 1672 
+Q 6034 1644 6034 1600 
+Q 6034 1550 5991 1538 
+Q 5325 1369 4792 934 
+Q 4259 500 3950 -122 
+Q 3938 -159 3897 -159 
+L 3769 -159 
+Q 3706 -159 3706 -91 
+Q 3706 -16 3832 179 
+Q 3959 375 4111 567 
+Q 4263 759 4353 850 
+L 481 850 
 z
 " transform="scale(0.015625)"/>
       <path id="Cmr10-29" d="M 481 850 
@@ -867,15 +871,15 @@ z
      <use xlink:href="#Cmsy10-c" transform="translate(245.346475 0.576391)"/>
      <use xlink:href="#Cmr10-28" transform="translate(365.346532 0.576391)"/>
      <use xlink:href="#Georgia-3" transform="translate(415.346532 0.576391)"/>
-     <use xlink:href="#STIXGeneral-Regular-66" transform="translate(439.467626 0.576391)"/>
-     <use xlink:href="#Georgia-3" transform="translate(489.46758 0.576391)"/>
-     <use xlink:href="#Cmmi10-57" transform="translate(513.588674 0.576391)"/>
-     <use xlink:href="#Cmsy10-49" transform="translate(579.254715 41.865625) scale(0.7)"/>
-     <use xlink:href="#Cmr10-77" transform="translate(604.218295 0.576391)"/>
-     <use xlink:href="#Cmr10-28" transform="translate(643.036654 0.576391)"/>
-     <use xlink:href="#Cmr10-44" transform="translate(693.036654 0.576391)"/>
-     <use xlink:href="#Cmr10-29" transform="translate(751.855071 0.576391)"/>
-     <use xlink:href="#Cmr10-28" transform="translate(849.540675 0.576391)"/>
+     <use xlink:href="#Cmsy10-70" transform="translate(459.467683 0.576391)"/>
+     <use xlink:href="#Georgia-3" transform="translate(579.46774 0.576391)"/>
+     <use xlink:href="#Cmmi10-57" transform="translate(603.588834 0.576391)"/>
+     <use xlink:href="#Cmsy10-49" transform="translate(669.254875 41.865625) scale(0.7)"/>
+     <use xlink:href="#Cmr10-77" transform="translate(694.218455 0.576391)"/>
+     <use xlink:href="#Cmr10-28" transform="translate(733.036814 0.576391)"/>
+     <use xlink:href="#Cmr10-44" transform="translate(783.036814 0.576391)"/>
+     <use xlink:href="#Cmr10-29" transform="translate(841.855231 0.576391)"/>
+     <use xlink:href="#Cmr10-28" transform="translate(939.540835 0.576391)"/>
     </g>
    </g>
    <g id="legend_1">

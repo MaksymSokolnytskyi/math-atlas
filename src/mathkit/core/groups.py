@@ -430,8 +430,19 @@ def partitions(n: int, max_part: int | None = None):
 
 
 def landau(n: int) -> int:
-    """Функція Ландау g(n) = max ord σ, σ ∈ Sₙ = max НСК розбиття n (задача 1 Вінберга)."""
-    return max(math.lcm(*part) if part else 1 for part in partitions(n))
+    """Функція Ландау g(n) = max ord σ, σ ∈ Sₙ = max НСК розбиття n (задача 1 Вінберга).
+
+    Досить довжин циклів pᵏ для різних простих p: це задача про рюкзак."""
+    best = [1] * (n + 1)
+    for p in range(2, n + 1):
+        if any(p % d == 0 for d in range(2, math.isqrt(p) + 1)):
+            continue
+        for m in range(n, p - 1, -1):
+            q = p
+            while q <= m:
+                best[m] = max(best[m], best[m - q] * q)
+                q *= p
+    return best[n]
 
 
 def faro(n: int, out: bool = True) -> Perm:

@@ -187,8 +187,8 @@ z
     </g>
    </g>
    <g id="text_1">
-    <!-- $f\in\mathrm{Ker}\,\delta$ ⇔ $f$ стала на кожній компоненті -->
-    <g style="fill: #2b2b2b" transform="translate(159.566538 15.519824) scale(0.11 -0.11)">
+    <!-- $f\in\mathrm{Ker}\,\delta$ $\Leftrightarrow$ $f$ стала на кожній компоненті -->
+    <g style="fill: #2b2b2b" transform="translate(154.616538 15.519824) scale(0.11 -0.11)">
      <defs>
       <path id="Cmmi10-57" d="M 622 -1056 
 Q 741 -1147 909 -1147 
@@ -419,37 +419,54 @@ Q 997 78 1294 78
 z
 " transform="scale(0.015625)"/>
       <path id="Georgia-3" transform="scale(0.015625)"/>
-      <path id="STIXGeneral-Regular-66" d="M 3341 256 
-L 3034 -64 
-L 2406 563 
-Q 2029 301 1606 301 
-Q 1171 301 794 563 
-L 179 -64 
-L -141 256 
-L 486 870 
-Q 224 1248 224 1677 
-Q 224 2118 486 2483 
-L -141 3110 
-L 179 3418 
-L 794 2803 
-Q 1184 3053 1606 3053 
-Q 2048 3053 2406 2803 
-L 3034 3418 
-L 3341 3110 
-L 2726 2483 
-Q 2976 2112 2976 1683 
-Q 2976 1261 2726 870 
-L 3341 256 
+      <path id="Cmsy10-33" d="M 269 1538 
+Q 219 1547 219 1600 
+Q 219 1647 269 1672 
+Q 841 1891 1280 2322 
+Q 1719 2753 1947 3316 
+Q 1963 3359 2003 3359 
+L 2131 3359 
+Q 2153 3359 2173 3339 
+Q 2194 3319 2194 3291 
+Q 2194 3178 1983 2843 
+Q 1772 2509 1631 2350 
+L 4763 2350 
+Q 4609 2534 4403 2856 
+Q 4197 3178 4197 3291 
+Q 4197 3316 4219 3337 
+Q 4241 3359 4263 3359 
+L 4391 3359 
+Q 4431 3359 4447 3316 
+Q 4603 2934 4850 2617 
+Q 5097 2300 5419 2061 
+Q 5741 1822 6131 1672 
+Q 6175 1644 6175 1600 
+Q 6175 1550 6131 1538 
+Q 5563 1319 5123 889 
+Q 4684 459 4447 -116 
+Q 4431 -159 4391 -159 
+L 4263 -159 
+Q 4241 -159 4219 -134 
+Q 4197 -109 4197 -91 
+Q 4197 28 4412 361 
+Q 4628 694 4763 850 
+L 1631 850 
+Q 1756 713 1975 370 
+Q 2194 28 2194 -91 
+Q 2194 -113 2173 -136 
+Q 2153 -159 2131 -159 
+L 2003 -159 
+Q 1963 -159 1947 -116 
+Q 1716 453 1277 884 
+Q 838 1316 269 1538 
 z
-M 2541 1690 
-Q 2541 2086 2265 2364 
-Q 1990 2643 1594 2643 
-Q 1210 2643 934 2361 
-Q 659 2080 659 1683 
-Q 659 1280 937 995 
-Q 1216 710 1606 710 
-Q 2003 710 2272 995 
-Q 2541 1280 2541 1690 
+M 703 1600 
+Q 1084 1394 1388 1106 
+L 5006 1106 
+Q 5309 1394 5691 1600 
+Q 5309 1806 5006 2094 
+L 1388 2094 
+Q 1084 1806 703 1600 
 z
 " transform="scale(0.015625)"/>
       <path id="Georgia-219" d="M 1650 -81 
@@ -1109,36 +1126,36 @@ z
      <use xlink:href="#Cmr10-84" transform="translate(277.548943 0.03125)"/>
      <use xlink:href="#Cmmi10-26" transform="translate(333.327318 0.03125)"/>
      <use xlink:href="#Georgia-3" transform="translate(377.712084 0.03125)"/>
-     <use xlink:href="#STIXGeneral-Regular-66" transform="translate(401.833178 0.03125)"/>
-     <use xlink:href="#Georgia-3" transform="translate(451.833132 0.03125)"/>
-     <use xlink:href="#Cmmi10-57" transform="translate(475.954226 0.03125)"/>
-     <use xlink:href="#Georgia-3" transform="translate(524.831179 0.03125)"/>
-     <use xlink:href="#Georgia-219" transform="translate(548.952273 0.03125)"/>
-     <use xlink:href="#Georgia-21a" transform="translate(594.362429 0.03125)"/>
-     <use xlink:href="#Georgia-208" transform="translate(641.432741 0.03125)"/>
-     <use xlink:href="#Georgia-213" transform="translate(691.823366 0.03125)"/>
-     <use xlink:href="#Georgia-208" transform="translate(749.928835 0.03125)"/>
-     <use xlink:href="#Georgia-3" transform="translate(800.31946 0.03125)"/>
-     <use xlink:href="#Georgia-215" transform="translate(824.440554 0.03125)"/>
-     <use xlink:href="#Georgia-208" transform="translate(885.329226 0.03125)"/>
-     <use xlink:href="#Georgia-3" transform="translate(935.719851 0.03125)"/>
-     <use xlink:href="#Georgia-212" transform="translate(959.840944 0.03125)"/>
-     <use xlink:href="#Georgia-216" transform="translate(1014.967898 0.03125)"/>
-     <use xlink:href="#Georgia-20e" transform="translate(1068.874148 0.03125)"/>
-     <use xlink:href="#Georgia-215" transform="translate(1147.585085 0.03125)"/>
-     <use xlink:href="#Georgia-22d" transform="translate(1208.473757 0.03125)"/>
-     <use xlink:href="#Georgia-211" transform="translate(1237.770632 0.03125)"/>
-     <use xlink:href="#Georgia-3" transform="translate(1299.001101 0.03125)"/>
-     <use xlink:href="#Georgia-212" transform="translate(1323.122194 0.03125)"/>
-     <use xlink:href="#Georgia-216" transform="translate(1378.249148 0.03125)"/>
-     <use xlink:href="#Georgia-214" transform="translate(1432.155398 0.03125)"/>
-     <use xlink:href="#Georgia-217" transform="translate(1503.688601 0.03125)"/>
-     <use xlink:href="#Georgia-216" transform="translate(1563.844851 0.03125)"/>
-     <use xlink:href="#Georgia-215" transform="translate(1617.751101 0.03125)"/>
-     <use xlink:href="#Georgia-20d" transform="translate(1678.639773 0.03125)"/>
-     <use xlink:href="#Georgia-215" transform="translate(1726.979616 0.03125)"/>
-     <use xlink:href="#Georgia-21a" transform="translate(1787.868288 0.03125)"/>
-     <use xlink:href="#Georgia-22d" transform="translate(1834.938601 0.03125)"/>
+     <use xlink:href="#Cmsy10-33" transform="translate(421.833235 0.03125)"/>
+     <use xlink:href="#Georgia-3" transform="translate(541.833292 0.03125)"/>
+     <use xlink:href="#Cmmi10-57" transform="translate(565.954386 0.03125)"/>
+     <use xlink:href="#Georgia-3" transform="translate(614.831339 0.03125)"/>
+     <use xlink:href="#Georgia-219" transform="translate(638.952433 0.03125)"/>
+     <use xlink:href="#Georgia-21a" transform="translate(684.362589 0.03125)"/>
+     <use xlink:href="#Georgia-208" transform="translate(731.432902 0.03125)"/>
+     <use xlink:href="#Georgia-213" transform="translate(781.823527 0.03125)"/>
+     <use xlink:href="#Georgia-208" transform="translate(839.928995 0.03125)"/>
+     <use xlink:href="#Georgia-3" transform="translate(890.31962 0.03125)"/>
+     <use xlink:href="#Georgia-215" transform="translate(914.440714 0.03125)"/>
+     <use xlink:href="#Georgia-208" transform="translate(975.329386 0.03125)"/>
+     <use xlink:href="#Georgia-3" transform="translate(1025.720011 0.03125)"/>
+     <use xlink:href="#Georgia-212" transform="translate(1049.841105 0.03125)"/>
+     <use xlink:href="#Georgia-216" transform="translate(1104.968058 0.03125)"/>
+     <use xlink:href="#Georgia-20e" transform="translate(1158.874308 0.03125)"/>
+     <use xlink:href="#Georgia-215" transform="translate(1237.585245 0.03125)"/>
+     <use xlink:href="#Georgia-22d" transform="translate(1298.473917 0.03125)"/>
+     <use xlink:href="#Georgia-211" transform="translate(1327.770792 0.03125)"/>
+     <use xlink:href="#Georgia-3" transform="translate(1389.001261 0.03125)"/>
+     <use xlink:href="#Georgia-212" transform="translate(1413.122355 0.03125)"/>
+     <use xlink:href="#Georgia-216" transform="translate(1468.249308 0.03125)"/>
+     <use xlink:href="#Georgia-214" transform="translate(1522.155558 0.03125)"/>
+     <use xlink:href="#Georgia-217" transform="translate(1593.688761 0.03125)"/>
+     <use xlink:href="#Georgia-216" transform="translate(1653.845011 0.03125)"/>
+     <use xlink:href="#Georgia-215" transform="translate(1707.751261 0.03125)"/>
+     <use xlink:href="#Georgia-20d" transform="translate(1768.639933 0.03125)"/>
+     <use xlink:href="#Georgia-215" transform="translate(1816.979777 0.03125)"/>
+     <use xlink:href="#Georgia-21a" transform="translate(1877.868448 0.03125)"/>
+     <use xlink:href="#Georgia-22d" transform="translate(1924.938761 0.03125)"/>
     </g>
    </g>
    <g id="text_2">

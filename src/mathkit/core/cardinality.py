@@ -209,13 +209,23 @@ def cantor_to_unit(digits: str) -> Fraction:
 # ── алгебраїчні числа за висотою Кантора ─────────────────────────────────────
 
 
+def _signed_compositions(length: int, budget: int) -> Iterator[tuple[int, ...]]:
+    """Цілі набори довжини length ≥ 1 з Σ|cᵢ| = budget, у лексикографічному порядку."""
+    if length == 1:
+        yield from ((-budget,), (budget,)) if budget else ((0,),)
+        return
+    for c in range(-budget, budget + 1):
+        for rest in _signed_compositions(length - 1, budget - abs(c)):
+            yield (c, *rest)
+
+
 def integer_polynomials(height: int) -> Iterator[tuple[int, ...]]:
     """Многочлени a_n x^n + … + a_0, a_n > 0, з висотою Кантора n + Σ|a_i| = height, n ≥ 1."""
     for n in range(1, height):
         budget = height - n
-        for coeffs in itertools.product(range(-budget, budget + 1), repeat=n + 1):
-            if coeffs[0] > 0 and sum(abs(c) for c in coeffs) == budget:
-                yield coeffs
+        for lead in range(1, budget + 1):
+            for rest in _signed_compositions(n, budget - lead):
+                yield (lead, *rest)
 
 
 def algebraic_numbers(max_height: int, real_only: bool = False, tol: float = 1e-9) -> np.ndarray:

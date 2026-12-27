@@ -518,8 +518,8 @@ L 293.07125 224.15082
 " style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_12">
-    <!-- (а) ℝ: $|x^2+1|\geq 1$ -->
-    <g style="fill: #2b2b2b" transform="translate(111.71125 19.44) scale(0.12 -0.12)">
+    <!-- (а) $\mathbb{R}$: $|x^2+1|\geq 1$ -->
+    <g style="fill: #2b2b2b" transform="translate(110.57125 19.44) scale(0.12 -0.12)">
      <defs>
       <path id="Georgia-b" d="M 2191 -1025 
 Q 1338 -919 852 -165 
@@ -605,37 +605,47 @@ Q 2034 3159 2034 1863
 z
 " transform="scale(0.015625)"/>
       <path id="Georgia-3" transform="scale(0.015625)"/>
-      <path id="STIXGeneral-Regular-66" d="M 3341 256 
-L 3034 -64 
-L 2406 563 
-Q 2029 301 1606 301 
-Q 1171 301 794 563 
-L 179 -64 
-L -141 256 
-L 486 870 
-Q 224 1248 224 1677 
-Q 224 2118 486 2483 
-L -141 3110 
-L 179 3418 
-L 794 2803 
-Q 1184 3053 1606 3053 
-Q 2048 3053 2406 2803 
-L 3034 3418 
-L 3341 3110 
-L 2726 2483 
-Q 2976 2112 2976 1683 
-Q 2976 1261 2726 870 
-L 3341 256 
+      <path id="STIXGeneral-Italic-2dd" d="M 1229 4179 
+L 3360 4179 
+Q 3827 4179 4108 3894 
+Q 4390 3610 4390 3142 
+Q 4390 2554 4060 2186 
+Q 3731 1818 3149 1715 
+L 4026 0 
+L 2925 0 
+L 2125 1690 
+L 1549 1690 
+L 1094 0 
+L 109 0 
+L 1229 4179 
 z
-M 2541 1690 
-Q 2541 2086 2265 2364 
-Q 1990 2643 1594 2643 
-Q 1210 2643 934 2361 
-Q 659 2080 659 1683 
-Q 659 1280 937 995 
-Q 1216 710 1606 710 
-Q 2003 710 2272 995 
-Q 2541 1280 2541 1690 
+M 3866 3821 
+L 3392 2022 
+Q 3770 2144 3962 2438 
+Q 4154 2733 4154 3136 
+Q 4154 3584 3866 3821 
+z
+M 3142 1978 
+L 3648 3872 
+Q 3450 3942 3296 3942 
+L 2150 3942 
+L 1613 1926 
+L 2630 1926 
+Q 2957 1926 3142 1978 
+z
+M 3629 237 
+L 2899 1696 
+Q 2829 1683 2682 1683 
+Q 2630 1683 2531 1686 
+Q 2432 1690 2387 1690 
+L 3072 237 
+L 3629 237 
+z
+M 1907 3942 
+L 1408 3942 
+L 416 237 
+L 915 237 
+L 1907 3942 
 z
 " transform="scale(0.015625)"/>
       <path id="Georgia-1d" d="M 1428 2666 
@@ -852,17 +862,17 @@ z
      <use xlink:href="#Georgia-208" transform="translate(37.5 0.084203)"/>
      <use xlink:href="#Georgia-c" transform="translate(87.890625 0.084203)"/>
      <use xlink:href="#Georgia-3" transform="translate(125.390625 0.084203)"/>
-     <use xlink:href="#STIXGeneral-Regular-66" transform="translate(149.511719 0.084203)"/>
-     <use xlink:href="#Georgia-1d" transform="translate(199.511673 0.084203)"/>
-     <use xlink:href="#Georgia-3" transform="translate(230.761673 0.084203)"/>
-     <use xlink:href="#Cmsy10-2f" transform="translate(254.882767 0.084203)"/>
-     <use xlink:href="#Cmmi10-3f" transform="translate(282.568314 0.084203)"/>
-     <use xlink:href="#Cmr10-31" transform="translate(350.908574 41.373437) scale(0.7)"/>
-     <use xlink:href="#Cmr10-4c" transform="translate(411.629046 0.084203)"/>
-     <use xlink:href="#Cmr10-64" transform="translate(509.31465 0.084203)"/>
-     <use xlink:href="#Cmsy10-2f" transform="translate(559.31465 0.084203)"/>
-     <use xlink:href="#Cmsy10-1d" transform="translate(607.000254 0.084203)"/>
-     <use xlink:href="#Cmr10-64" transform="translate(704.685859 0.084203)"/>
+     <use xlink:href="#STIXGeneral-Italic-2dd" transform="translate(149.511719 0.084203)"/>
+     <use xlink:href="#Georgia-1d" transform="translate(218.211655 0.084203)"/>
+     <use xlink:href="#Georgia-3" transform="translate(249.461655 0.084203)"/>
+     <use xlink:href="#Cmsy10-2f" transform="translate(273.582748 0.084203)"/>
+     <use xlink:href="#Cmmi10-3f" transform="translate(301.268295 0.084203)"/>
+     <use xlink:href="#Cmr10-31" transform="translate(369.608555 41.373437) scale(0.7)"/>
+     <use xlink:href="#Cmr10-4c" transform="translate(430.329028 0.084203)"/>
+     <use xlink:href="#Cmr10-64" transform="translate(528.014632 0.084203)"/>
+     <use xlink:href="#Cmsy10-2f" transform="translate(578.014632 0.084203)"/>
+     <use xlink:href="#Cmsy10-1d" transform="translate(625.700236 0.084203)"/>
+     <use xlink:href="#Cmr10-64" transform="translate(723.38584 0.084203)"/>
     </g>
    </g>
   </g>
@@ -1722,8 +1732,8 @@ L 606.39125 224.15082
 " style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_25">
-    <!-- (б) ℚ: $\min_{p}|(p/q)^2-2| \to 0$ -->
-    <g style="fill: #2b2b2b" transform="translate(402.95125 17.76) scale(0.12 -0.12)">
+    <!-- (б) $\mathbb{Q}$: $\min_{p}|(p/q)^2-2| \to 0$ -->
+    <g style="fill: #2b2b2b" transform="translate(401.63125 17.76) scale(0.12 -0.12)">
      <defs>
       <path id="Georgia-209" d="M 2381 566 
 Q 2491 778 2541 1018 
@@ -1782,6 +1792,55 @@ Q 881 3453 812 3300
 Q 744 3147 706 3031 
 Q 647 2834 608 2651 
 Q 569 2469 553 2284 
+z
+" transform="scale(0.015625)"/>
+      <path id="STIXGeneral-Italic-2db" d="M 3878 -122 
+L 3930 -333 
+Q 3693 -454 3405 -454 
+Q 3194 -454 3002 -326 
+Q 2810 -198 2701 0 
+Q 2317 -115 1907 -115 
+Q 1133 -115 678 291 
+Q 224 698 224 1459 
+Q 224 2221 553 2861 
+Q 883 3501 1497 3881 
+Q 2112 4262 2880 4262 
+Q 3654 4262 4108 3856 
+Q 4563 3450 4563 2688 
+Q 4563 1830 4134 1120 
+Q 3706 410 2944 90 
+Q 3136 -218 3437 -218 
+Q 3674 -218 3878 -122 
+z
+M 4102 3462 
+L 3328 557 
+Q 3808 902 4067 1446 
+Q 4326 1990 4326 2598 
+Q 4326 3066 4102 3462 
+z
+M 3053 384 
+L 3923 3661 
+Q 3744 3834 3459 3930 
+Q 3174 4026 2906 4026 
+Q 2195 4026 1741 3770 
+L 864 480 
+Q 1011 339 1210 262 
+Q 1536 659 2048 659 
+Q 2310 659 2473 572 
+Q 2637 486 2810 269 
+Q 2944 320 3053 384 
+z
+M 685 691 
+L 1459 3597 
+Q 979 3238 720 2697 
+Q 461 2157 461 1549 
+Q 461 1037 685 691 
+z
+M 2554 192 
+Q 2349 422 2029 422 
+Q 1683 422 1453 179 
+Q 1677 122 1901 122 
+Q 2214 122 2554 192 
 z
 " transform="scale(0.015625)"/>
       <path id="Cmr10-38" d="M 191 0 
@@ -2132,25 +2191,25 @@ z
      <use xlink:href="#Georgia-209" transform="translate(37.5 0.084203)"/>
      <use xlink:href="#Georgia-c" transform="translate(91.552734 0.084203)"/>
      <use xlink:href="#Georgia-3" transform="translate(129.052734 0.084203)"/>
-     <use xlink:href="#STIXGeneral-Regular-66" transform="translate(153.173828 0.084203)"/>
-     <use xlink:href="#Georgia-1d" transform="translate(203.173782 0.084203)"/>
-     <use xlink:href="#Georgia-3" transform="translate(234.423782 0.084203)"/>
-     <use xlink:href="#Cmr10-38" transform="translate(258.544876 0.084203)"/>
-     <use xlink:href="#Cmr10-24" transform="translate(341.845657 0.084203)"/>
-     <use xlink:href="#Cmr10-74" transform="translate(369.531204 0.084203)"/>
-     <use xlink:href="#Cmmi10-80" transform="translate(324.544876 -49.597047) scale(0.7)"/>
-     <use xlink:href="#Cmsy10-2f" transform="translate(441.71583 0.084203)"/>
-     <use xlink:href="#Cmr10-77" transform="translate(469.401377 0.084203)"/>
-     <use xlink:href="#Cmmi10-80" transform="translate(508.219736 0.084203)"/>
-     <use xlink:href="#Cmmi10-62" transform="translate(558.512705 0.084203)"/>
-     <use xlink:href="#Cmmi10-52" transform="translate(608.512705 0.084203)"/>
-     <use xlink:href="#Cmr10-44" transform="translate(653.092783 0.084203)"/>
-     <use xlink:href="#Cmr10-31" transform="translate(695.915433 41.373437) scale(0.7)"/>
-     <use xlink:href="#Cmsy10-11" transform="translate(756.635906 0.084203)"/>
-     <use xlink:href="#Cmr10-31" transform="translate(854.32151 0.084203)"/>
-     <use xlink:href="#Cmsy10-2f" transform="translate(904.32151 0.084203)"/>
-     <use xlink:href="#Cmsy10-c" transform="translate(952.007114 0.084203)"/>
-     <use xlink:href="#Cmr10-28" transform="translate(1072.007171 0.084203)"/>
+     <use xlink:href="#STIXGeneral-Italic-2db" transform="translate(153.173828 0.084203)"/>
+     <use xlink:href="#Georgia-1d" transform="translate(225.473755 0.084203)"/>
+     <use xlink:href="#Georgia-3" transform="translate(256.723755 0.084203)"/>
+     <use xlink:href="#Cmr10-38" transform="translate(280.844849 0.084203)"/>
+     <use xlink:href="#Cmr10-24" transform="translate(364.14563 0.084203)"/>
+     <use xlink:href="#Cmr10-74" transform="translate(391.831177 0.084203)"/>
+     <use xlink:href="#Cmmi10-80" transform="translate(346.844849 -49.597047) scale(0.7)"/>
+     <use xlink:href="#Cmsy10-2f" transform="translate(464.015803 0.084203)"/>
+     <use xlink:href="#Cmr10-77" transform="translate(491.701349 0.084203)"/>
+     <use xlink:href="#Cmmi10-80" transform="translate(530.519709 0.084203)"/>
+     <use xlink:href="#Cmmi10-62" transform="translate(580.812678 0.084203)"/>
+     <use xlink:href="#Cmmi10-52" transform="translate(630.812678 0.084203)"/>
+     <use xlink:href="#Cmr10-44" transform="translate(675.392756 0.084203)"/>
+     <use xlink:href="#Cmr10-31" transform="translate(718.215406 41.373437) scale(0.7)"/>
+     <use xlink:href="#Cmsy10-11" transform="translate(778.935879 0.084203)"/>
+     <use xlink:href="#Cmr10-31" transform="translate(876.621483 0.084203)"/>
+     <use xlink:href="#Cmsy10-2f" transform="translate(926.621483 0.084203)"/>
+     <use xlink:href="#Cmsy10-c" transform="translate(974.307087 0.084203)"/>
+     <use xlink:href="#Cmr10-28" transform="translate(1094.307144 0.084203)"/>
     </g>
    </g>
   </g>
@@ -3552,7 +3611,7 @@ L 679.49125 39.809824
 " style="fill: none; stroke: #2f5d8a; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_39">
-     <!-- $|e^{x}|$, x $\in$ ℝ -->
+     <!-- $|e^{x}|$, x $\in$ $\mathbb{R}$ -->
      <g style="fill: #2b2b2b" transform="translate(688.29125 43.659824) scale(0.11 -0.11)">
       <defs>
        <path id="Georgia-5b" d="M 3194 0 
@@ -3655,7 +3714,7 @@ z
       <use xlink:href="#Georgia-3" transform="translate(260.354621 0)"/>
       <use xlink:href="#Cmsy10-3b" transform="translate(304.475772 0)"/>
       <use xlink:href="#Georgia-3" transform="translate(391.077391 0)"/>
-      <use xlink:href="#STIXGeneral-Regular-66" transform="translate(415.198485 0)"/>
+      <use xlink:href="#STIXGeneral-Italic-2dd" transform="translate(415.198485 0)"/>
      </g>
     </g>
    </g>

@@ -147,7 +147,7 @@ def theorem14(rng: np.random.Generator) -> plt.Figure:
     axs[0].plot(x, x * np.abs(x), color=BLUE, label="$f=x|x|$")
     axs[0].plot(x, 2 * np.abs(x), color=RUST, label="$f'=2|x|$")
     axs[0].plot([0], [0], "o", color=RUST)
-    axs[0].set(title="$f'(x)\\to0$ ⇒ $f'(0)=0$")
+    axs[0].set(title="$f'(x)\\to0$ $\\Rightarrow$ $f'(0)=0$")
     x = np.linspace(-0.3, 0.3, 6001)
     x = x[x != 0]
     axs[1].plot(x, 2 * x * np.sin(1 / x) - np.cos(1 / x), color=RUST, lw=0.5, label="$f'(x)$")

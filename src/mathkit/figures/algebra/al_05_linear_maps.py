@@ -306,7 +306,9 @@ def task_incidence(rng: np.random.Generator) -> plt.Figure:
     ax0.set_xlim(-0.4, 6.3)
     ax0.set_ylim(-0.4, 1.2)
     ax0.axis("off")
-    ax0.set_title(r"$f\in\mathrm{Ker}\,\delta$ ⇔ $f$ стала на кожній компоненті", fontsize=11)
+    ax0.set_title(
+        r"$f\in\mathrm{Ker}\,\delta$ $\Leftrightarrow$ $f$ стала на кожній компоненті", fontsize=11
+    )
     d = np.array(L.incidence_matrix(9, edges))
     ax1.imshow(d, cmap="RdBu", vmin=-1.6, vmax=1.6)
     ax1.set_xticks(range(9))
@@ -329,7 +331,9 @@ def task_bottleneck(rng: np.random.Generator) -> plt.Figure:
     fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(12, 4.3))
     s1 = np.linalg.svd(w2 @ w1, compute_uv=False)
     s2 = np.linalg.svd(full, compute_uv=False)
-    ax0.semilogy(range(1, 11), np.maximum(s1, 1e-17), "o-", color=RUST, label=r"$W_2W_1$ (10→3→10)")
+    ax0.semilogy(
+        range(1, 11), np.maximum(s1, 1e-17), "o-", color=RUST, label=r"$W_2W_1$ (10$\to$3$\to$10)"
+    )
     ax0.semilogy(range(1, 11), s2, "s-", color=BLUE, label="випадкова 10×10")
     ax0.axvline(3.5, color=GREY, ls="--", lw=1)
     ax0.set_xlabel("номер сингулярного числа")

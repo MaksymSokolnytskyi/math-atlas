@@ -173,17 +173,17 @@ def counterexamples(rng: np.random.Generator) -> plt.Figure:
     x = np.linspace(-2, 2, 300)
     ax.plot(x, x**2 + 1, color=BLUE, lw=2)
     ax.plot(0, 1, "o", color=RUST)
-    ax.set(ylim=(0, 5), title="(а) ℝ: $|x^2+1|\\geq 1$")
+    ax.set(ylim=(0, 5), title="(а) $\\mathbb{R}$: $|x^2+1|\\geq 1$")
     _spines(ax)
     ax = axes[1]
     qs = np.arange(1, 60)
     best = [min(abs((p / q) ** 2 - 2) for p in range(q, 2 * q)) for q in qs]
     ax.semilogy(qs, best, ".", color=BLUE)
-    ax.set(xlabel="знаменник q", title="(б) ℚ: $\\min_{p}|(p/q)^2-2| \\to 0$")
+    ax.set(xlabel="знаменник q", title="(б) $\\mathbb{Q}$: $\\min_{p}|(p/q)^2-2| \\to 0$")
     _spines(ax)
     ax = axes[2]
     x = np.linspace(-8, 2, 300)
-    ax.semilogy(x, np.exp(x), color=BLUE, lw=2, label="$|e^{x}|$, x $\\in$ ℝ")
+    ax.semilogy(x, np.exp(x), color=BLUE, lw=2, label="$|e^{x}|$, x $\\in$ $\\mathbb{R}$")
     ax.set(xlabel="Re z", title="(в) $|e^z|=e^{\\mathrm{Re}\\,z}$, inf = 0 не досягається")
     ax.legend(frameon=False)
     _spines(ax)

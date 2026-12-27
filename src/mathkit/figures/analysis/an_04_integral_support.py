@@ -234,10 +234,10 @@ def gluing_measures(rng: np.random.Generator) -> plt.Figure:
     ax = axes[0]
     ax.plot(x, phi, color=INK, lw=2, label=r"$\varphi$")
     ax.fill_between(
-        x, al[0] * phi, color=BLUE, alpha=0.3, lw=0, label=r"$\alpha_1\varphi$ → $\mu_1$"
+        x, al[0] * phi, color=BLUE, alpha=0.3, lw=0, label=r"$\alpha_1\varphi$ $\to$ $\mu_1$"
     )
     ax.fill_between(
-        x, al[1] * phi, color=RUST, alpha=0.3, lw=0, label=r"$\alpha_2\varphi$ → $\mu_2$"
+        x, al[1] * phi, color=RUST, alpha=0.3, lw=0, label=r"$\alpha_2\varphi$ $\to$ $\mu_2$"
     )
     _stems(ax, [0.0], [1.15], BLUE)
     _stems(ax, [2.0], [1.15], RUST)
