@@ -254,7 +254,7 @@ tags: [moc, generated]
 
 ## Диференціальні рівняння
 
-**36 §, 315 с.** · пройдено 132 с. (41.9%) · —: 25 · читаю: 0 · чернетка: 11 · ✓ перевірено: 0
+**36 §, 315 с.** · пройдено 147 с. (46.7%) · —: 24 · читаю: 0 · чернетка: 12 · ✓ перевірено: 0
 
 ### 1. Основні поняття · *Basic concepts*
 
@@ -276,7 +276,7 @@ tags: [moc, generated]
 | [[de.02.09 The phase curves of an autonomous system\|02.09]] | Фазові криві автономної системи | arnold-ode с. 120–124 | 5 | чернетка |
 | [[de.02.10 The derivative along a vector field and first integrals\|02.10]] | Похідна вздовж векторного поля й перші інтеграли | arnold-ode с. 124–132 | 9 | чернетка |
 | [[de.02.11 First-order linear and quasi-linear partial differential equations\|02.11]] | Лінійні й квазілінійні рівняння з частинними похідними першого порядку | arnold-ode с. 132–142 | 11 | чернетка |
-| 02.12 | Консервативна система з одним ступенем вільності | arnold-ode с. 142–157 | 16 | — |
+| [[de.02.12 The conservative system with one degree of freedom\|02.12]] | Консервативна система з одним ступенем вільності | arnold-ode с. 142–157 | 16 | чернетка |
 
 ### 3. Лінійні системи · *Linear systems*
 

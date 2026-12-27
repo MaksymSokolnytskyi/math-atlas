@@ -4,7 +4,7 @@ uk: "Відображення Пуанкаре"
 ru: "Функция последования, отображение Пуанкаре"
 fr: "Application de Poincaré"
 nodes: [de.01.01]
-aliases: [відображення Пуанкаре, функція послідовності, first-return map, Poincaré map, діаграма Ламерея, сходи Ламерея, Lamerey diagram, cobweb diagram, граничний цикл, limit cycle, автоколивання, self-sustained oscillation, монодромія]
+aliases: [відображення Пуанкаре, функція послідовності, first-return map, Poincaré map, діаграма Ламерея, сходи Ламерея, Lamerey diagram, cobweb diagram, монодромія]
 ---
 
 # Poincare map — відображення Пуанкаре
@@ -26,4 +26,4 @@ aliases: [відображення Пуанкаре, функція послід
 
 ## Пов'язане
 
-- [[Ordinary differential equation]] · [[Contraction mapping]]
+- [[Ordinary differential equation]] · [[Contraction mapping]] · [[Limit cycle]]

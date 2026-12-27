@@ -145,4 +145,5 @@ import MathAtlas.Ode.Ch02.HigherOrder
 import MathAtlas.Ode.Ch02.PhaseCurves
 import MathAtlas.Ode.Ch02.FirstIntegrals
 import MathAtlas.Ode.Ch02.FirstOrderPde
+import MathAtlas.Ode.Ch02.Conservative
 import MathAtlas.Ode.Ch01.PhaseSpaces

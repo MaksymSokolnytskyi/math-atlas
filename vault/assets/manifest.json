@@ -19417,5 +19417,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.02.12-almost": {
+    "file": "de.02.12-almost.svg",
+    "node": "de.02.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "40890aeccc7ea0df",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-clock": {
+    "file": "de.02.12-clock.svg",
+    "node": "de.02.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e6257212d6457b0f",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-cylinder": {
+    "file": "de.02.12-cylinder.webp",
+    "node": "de.02.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "0bc24617d4429bbe",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-grid": {
+    "file": "de.02.12-grid.webp",
+    "node": "de.02.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "840ecd023b5d2f96",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-hole": {
+    "file": "de.02.12-hole.webp",
+    "node": "de.02.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "eeac14a490896180",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-molecule": {
+    "file": "de.02.12-molecule.svg",
+    "node": "de.02.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c971a6b357caaea1",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-morse": {
+    "file": "de.02.12-morse.svg",
+    "node": "de.02.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "978429f2fba2a44d",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-quiz": {
+    "file": "de.02.12-quiz.svg",
+    "node": "de.02.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "96e512a29b49e6bf",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-torque": {
+    "file": "de.02.12-torque.svg",
+    "node": "de.02.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cdce8a1b4d957c2b",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-vanderpol": {
+    "file": "de.02.12-vanderpol.webp",
+    "node": "de.02.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5848b937ff19be09",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.12-wells": {
+    "file": "de.02.12-wells.webp",
+    "node": "de.02.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b7aafedccc59a288",
+    "source": "src/mathkit/figures/ode/de_02_conservative.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
