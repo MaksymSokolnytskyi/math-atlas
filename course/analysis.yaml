@@ -103,7 +103,7 @@ chapters:
       - {n: 2, slug: orientation-vector-spaces, uk: "Орієнтація скінченновимірного простору над ℝ", en: "Orientation of a finite-dimensional real vector space", src: ["schwartz-2:6.2"], status: drafted}
       - {n: 3, slug: differential-forms, uk: "Диференціальні форми в афінному просторі", en: "Differential forms on an affine space", src: ["schwartz-2:6.3"], status: drafted}
       - {n: 4, slug: exterior-derivative, uk: "Кограниця, або зовнішній диференціал", en: "Coboundary (exterior derivative)", src: ["schwartz-2:6.4"], status: drafted}
-      - {n: 5, slug: orientation-manifolds, uk: "Орієнтація диференційовних многовидів", en: "Orientation of differentiable manifolds", src: ["schwartz-2:6.5"], status: todo}
+      - {n: 5, slug: orientation-manifolds, uk: "Орієнтація диференційовних многовидів", en: "Orientation of differentiable manifolds", src: ["schwartz-2:6.5"], status: drafted}
       - {n: 6, slug: integration-of-forms, uk: "Інтегрування форм на орієнтованому многовиді", en: "Integration of forms on an oriented manifold", src: ["schwartz-2:6.6"], status: todo}
       - {n: 7, slug: stokes, uk: "Формула Стокса", en: "Stokes' formula", src: ["schwartz-2:6.7"], status: todo}
       - {n: 8, slug: algebraic-topology, uk: "Застосування форм до алгебраїчної топології", en: "Applications of forms to algebraic topology", src: ["schwartz-2:6.8"], status: todo}

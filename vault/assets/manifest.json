@@ -14951,5 +14951,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.06.05-cut": {
+    "file": "an.06.05-cut.webp",
+    "node": "an.06.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e7ed5abebe53ef3a",
+    "source": "src/mathkit/figures/analysis/an_06_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.05-director": {
+    "file": "an.06.05-director.webp",
+    "node": "an.06.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3ae8eb2c558c5c80",
+    "source": "src/mathkit/figures/analysis/an_06_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.05-mesh": {
+    "file": "an.06.05-mesh.webp",
+    "node": "an.06.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "02a67415e88fb16f",
+    "source": "src/mathkit/figures/analysis/an_06_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.05-outward": {
+    "file": "an.06.05-outward.webp",
+    "node": "an.06.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d939896972d871a3",
+    "source": "src/mathkit/figures/analysis/an_06_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.05-parity": {
+    "file": "an.06.05-parity.webp",
+    "node": "an.06.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f13166026a8f408c",
+    "source": "src/mathkit/figures/analysis/an_06_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.05-regions": {
+    "file": "an.06.05-regions.svg",
+    "node": "an.06.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "874362236ac53238",
+    "source": "src/mathkit/figures/analysis/an_06_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.05-sides": {
+    "file": "an.06.05-sides.webp",
+    "node": "an.06.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ba615019aa04ac5d",
+    "source": "src/mathkit/figures/analysis/an_06_manifolds.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

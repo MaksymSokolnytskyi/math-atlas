@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 484 з 484 пунктів.**
+**Відкрито 488 з 488 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -65,6 +65,7 @@ tags: [moc, generated]
 | [[an.06.02 Orientation of a finite-dimensional real vector space#Перевірка\|§06.02]] | чернетка | 4 / 4 | с. 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110 |
 | [[an.06.03 Differential forms on an affine space#Перевірка\|§06.03]] | чернетка | 4 / 4 | с. 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127 |
 | [[an.06.04 Coboundary (exterior derivative)#Перевірка\|§06.04]] | чернетка | 4 / 4 | с. 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150 |
+| [[an.06.05 Orientation of differentiable manifolds#Перевірка\|§06.05]] | чернетка | 4 / 4 | с. 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -652,6 +653,15 @@ tags: [moc, generated]
 - ☐ Доведення: [[an.06.04 Coboundary (exterior derivative)#^proof-15|теорема 15]], [[an.06.04 Coboundary (exterior derivative)#^proof-16|16]], [[an.06.04 Coboundary (exterior derivative)#^proof-17|17]], [[an.06.04 Coboundary (exterior derivative)#^proof-18|18]], [[an.06.04 Coboundary (exterior derivative)#^proof-volume|дивергенція]], [[an.06.04 Coboundary (exterior derivative)#^proof-spherical|сферичні координати]], [[an.06.04 Coboundary (exterior derivative)#^proof-19|Пуанкаре]].
 - ☐ Наші доповнення: [[an.06.04 Coboundary (exterior derivative)#^gap-antisym|навіщо антисиметризація]], [[an.06.04 Coboundary (exterior derivative)#^prop-lame|ортогональні координати]], [[an.06.04 Coboundary (exterior derivative)#^proof-cone|формула конуса]], [[an.06.04 Coboundary (exterior derivative)#^gap-de-rham|когомології]].
 - ☐ Вправи 1–3, задачі 1–6 (наші).
+
+## §06.05 Орієнтація диференційовних многовидів
+
+Сторінки скану: с. 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183 · `uv run mathkit review an.06.05 --render`
+
+- ☐ Формули зі скану: [[an.06.05 Orientation of differentiable manifolds#^verify-p150|с. 150–167]], [[an.06.05 Orientation of differentiable manifolds#^verify-p168|с. 168–183]], [[an.06.05 Orientation of differentiable manifolds#^verify-terms|термінологія]].
+- ☐ Доведення: [[an.06.05 Orientation of differentiable manifolds#^proof-20|теорема 20]], [[an.06.05 Orientation of differentiable manifolds#^proof-21|21]], [[an.06.05 Orientation of differentiable manifolds#^proof-atlas|$21_2$]], [[an.06.05 Orientation of differentiable manifolds#^proof-22|22–23]], [[an.06.05 Orientation of differentiable manifolds#^proof-mobius|$23_2$]], [[an.06.05 Orientation of differentiable manifolds#^proof-24|24]], [[an.06.05 Orientation of differentiable manifolds#^proof-26|26]], [[an.06.05 Orientation of differentiable manifolds#^proof-28|28]], [[an.06.05 Orientation of differentiable manifolds#^proof-29|29]], [[an.06.05 Orientation of differentiable manifolds#^proof-30|30]].
+- ☐ Наші доповнення: [[an.06.05 Orientation of differentiable manifolds#^gap-parity|«щонайменше дві області»]], [[an.06.05 Orientation of differentiable manifolds#^ex-meshes|поверхні з трикутників]], [[an.06.05 Orientation of differentiable manifolds#^gap-universe|Всесвіт]].
+- ☐ Вправи 1–3, задачі 1–5 (наші).
 
 ## §01.01 Вступ
 
