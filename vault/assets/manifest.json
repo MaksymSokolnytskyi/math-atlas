@@ -6831,6 +6831,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.10.06-bch": {
+    "file": "al.10.06-bch.svg",
+    "node": "al.10.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0327fd1bd10e59fb",
+    "source": "src/mathkit/figures/algebra/al_10_galois.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.06-centrifuge": {
+    "file": "al.10.06-centrifuge.svg",
+    "node": "al.10.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9ec332bed2553f2c",
+    "source": "src/mathkit/figures/algebra/al_10_galois.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.06-chain": {
+    "file": "al.10.06-chain.webp",
+    "node": "al.10.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e7ae06b97a664295",
+    "source": "src/mathkit/figures/algebra/al_10_galois.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.06-groups": {
+    "file": "al.10.06-groups.svg",
+    "node": "al.10.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8844803d44da2a04",
+    "source": "src/mathkit/figures/algebra/al_10_galois.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.06-period": {
+    "file": "al.10.06-period.webp",
+    "node": "al.10.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d4015d2d9efcf5de",
+    "source": "src/mathkit/figures/algebra/al_10_galois.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.06-tower": {
+    "file": "al.10.06-tower.svg",
+    "node": "al.10.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d711cdf1666a54df",
+    "source": "src/mathkit/figures/algebra/al_10_galois.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

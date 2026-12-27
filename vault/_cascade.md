@@ -1791,6 +1791,15 @@ flowchart TB
     al_10_05_def_psl["озн.: def-psl"]:::def
     al_10_05_thm_so3["теорема: Простота"]:::thm
   end
+  subgraph al_10_06["al.10.06 Розширення Галуа"]
+    al_10_06_prop_1["твердж.: Речення 1"]:::prop
+    al_10_06_thm_1["теорема: Теорема 1"]:::thm
+    al_10_06_lem_1["лема: Лема 1"]:::lemma
+    al_10_06_def_galois["озн.: Означення 1"]:::def
+    al_10_06_def_separable["озн.: Сепарабельний многочлен"]:::def
+    al_10_06_prop_2["твердж.: Речення 2 і 3"]:::prop
+    al_10_06_thm_2["теорема: Теорема 2"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5161,6 +5170,15 @@ flowchart TB
   al_10_05_lem_1 --> al_10_05_prop_1
   al_10_05_def_simple --> al_10_05_def_psl
   al_10_05_def_simple --> al_10_05_thm_so3
+  al_09_05_thm_3 --> al_10_06_prop_1
+  al_10_06_prop_1 --> al_10_06_thm_1
+  al_09_01_thm_7 --> al_10_06_thm_1
+  al_10_06_prop_1 --> al_10_06_def_galois
+  al_10_06_thm_1 --> al_10_06_def_galois
+  al_09_05_def_splitting --> al_10_06_def_separable
+  al_10_06_def_separable --> al_10_06_prop_2
+  al_09_05_thm_6 --> al_10_06_thm_2
+  al_10_06_prop_1 --> al_10_06_thm_2
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -7128,7 +7146,7 @@ flowchart TB
 | [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | озн. | — | [[al.09.03 Modules over principal ideal domains#^def-primary\|Означення 2]], [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] |
 | [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] | теорема | [[al.09.01 Finitely generated abelian groups#^thm-5\|Теорема 5]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.09.03 Modules over principal ideal domains#^thm-5\|Теорема 5]], [[al.09.05 Algebraic extensions#^thm-integers\|Кільце цілих; задачі 2–3]], [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.04.03 Cyclic groups#^def-order\|Порядок елемента]] | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] |
-| [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]], [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]], [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]], [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]] |
+| [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | теорема | [[al.09.01 Finitely generated abelian groups#^prop-3\|Означення 7, пропозиція 3 і наслідок]], [[al.03.02 General properties of polynomial roots#^thm-root-count\|Теорема 2]] | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]], [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]], [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]], [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]], [[al.10.06 Galois extensions#^thm-1\|Теорема 1]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] | [[al.09.02 Ideals and quotient rings#^prop-units-n\|Задачі 1–2 Вінберга]] |
 | [[al.09.01 Finitely generated abelian groups#^prop-x4\|Задача 13]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | — |
 
@@ -7194,11 +7212,11 @@ flowchart TB
 | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]], [[al.09.05 Algebraic extensions#^prop-sum\|Як знайти многочлен для]], [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] |
 | [[al.09.05 Algebraic extensions#^def-minimal\|Мінімальний многочлен, степінь елемента]] | озн. | [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]] | [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-transcendence\|Означення 1]] |
 | [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]] | теорема | [[al.09.05 Algebraic extensions#^def-minimal\|Мінімальний многочлен, степінь елемента]], [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^thm-5\|Теореми 4–5]] |
-| [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]] | теорема | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-5\|Теореми 4–5]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-3\|Теорема 3 і наслідок]] |
+| [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]] | теорема | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-5\|Теореми 4–5]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-3\|Теорема 3 і наслідок]], [[al.10.06 Galois extensions#^prop-1\|Речення 1]] |
 | [[al.09.05 Algebraic extensions#^thm-5\|Теореми 4–5]] | теорема | [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]], [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-1-2\|Пропозиції 1–2, наслідок]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-3\|Пропозиція 3]] |
 | [[al.09.05 Algebraic extensions#^prop-sum\|Як знайти многочлен для]] | твердж. | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]] | — |
-| [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | озн. | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]] |
-| [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]] | теорема | [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]] |
+| [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | озн. | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]], [[al.10.06 Galois extensions#^def-separable\|Сепарабельний многочлен]] |
+| [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]] | теорема | [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]], [[al.10.06 Galois extensions#^thm-2\|Теорема 2]] |
 | [[al.09.05 Algebraic extensions#^thm-7\|Теорема 7]] | теорема | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]], [[al.01.05 Residue rings#^thm-frobenius\|«Мрія першокурсника»]], [[al.04.05 Partition into cosets#^cor-lagrange\|Наслідки 1–4]], [[al.03.02 General properties of polynomial roots#^thm-multiplicity-derivative\|Теорема 4 і наслідок]], [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | — |
 | [[al.09.05 Algebraic extensions#^def-trace\|Слід елемента]] | озн. | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]] |
 | [[al.09.05 Algebraic extensions#^def-integral\|Цілий елемент; означення 3]] | озн. | [[al.09.03 Modules over principal ideal domains#^def-module\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-2\|Теорема 2]] |
@@ -7305,3 +7323,15 @@ flowchart TB
 | [[al.10.05 Simple groups#^prop-1\|Речення 1]] | теорема | [[al.10.05 Simple groups#^lem-1\|Лема 1]] | — |
 | [[al.10.05 Simple groups#^def-psl\|def-psl]] | озн. | [[al.10.05 Simple groups#^def-simple\|Означення 1]] | — |
 | [[al.10.05 Simple groups#^thm-so3\|Простота]] | теорема | [[al.10.05 Simple groups#^def-simple\|Означення 1]] | — |
+
+## [[al.10.06 Galois extensions\|al.10.06 Розширення Галуа]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.10.06 Galois extensions#^prop-1\|Речення 1]] | твердж. | [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]] | [[al.10.06 Galois extensions#^thm-1\|Теорема 1]], [[al.10.06 Galois extensions#^def-galois\|Означення 1]], [[al.10.06 Galois extensions#^thm-2\|Теорема 2]] |
+| [[al.10.06 Galois extensions#^thm-1\|Теорема 1]] | теорема | [[al.10.06 Galois extensions#^prop-1\|Речення 1]], [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | [[al.10.06 Galois extensions#^def-galois\|Означення 1]] |
+| [[al.10.06 Galois extensions#^lem-1\|Лема 1]] | лема | — | — |
+| [[al.10.06 Galois extensions#^def-galois\|Означення 1]] | озн. | [[al.10.06 Galois extensions#^prop-1\|Речення 1]], [[al.10.06 Galois extensions#^thm-1\|Теорема 1]] | — |
+| [[al.10.06 Galois extensions#^def-separable\|Сепарабельний многочлен]] | озн. | [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | [[al.10.06 Galois extensions#^prop-2\|Речення 2 і 3]] |
+| [[al.10.06 Galois extensions#^prop-2\|Речення 2 і 3]] | твердж. | [[al.10.06 Galois extensions#^def-separable\|Сепарабельний многочлен]] | — |
+| [[al.10.06 Galois extensions#^thm-2\|Теорема 2]] | теорема | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]], [[al.10.06 Galois extensions#^prop-1\|Речення 1]] | — |
