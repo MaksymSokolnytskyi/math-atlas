@@ -158,7 +158,7 @@ chapters:
     uk: Групи Лі
     en: Lie groups
     sections:
-      - {n: 1, slug: lie-groups, uk: "Означення й найпростіші властивості груп Лі", en: "Definition and basic properties of Lie groups", src: ["vinberg:12.1"], status: todo}
-      - {n: 2, slug: exponential-map, uk: "Експоненційне відображення", en: "The exponential map", src: ["vinberg:12.2"], status: todo}
-      - {n: 3, slug: lie-algebra-adjoint, uk: "Дотична алгебра Лі і приєднане представлення", en: "Tangent Lie algebra and the adjoint representation", src: ["vinberg:12.3"], status: todo}
-      - {n: 4, slug: lie-group-reps, uk: "Лінійні представлення груп Лі", en: "Linear representations of Lie groups", src: ["vinberg:12.4"], status: todo}
+      - {n: 1, slug: lie-groups, uk: "Означення й найпростіші властивості груп Лі", en: "Definition and basic properties of Lie groups", src: ["vinberg:12.1"], status: drafted}
+      - {n: 2, slug: exponential-map, uk: "Експоненційне відображення", en: "The exponential map", src: ["vinberg:12.2"], status: drafted}
+      - {n: 3, slug: lie-algebra-adjoint, uk: "Дотична алгебра Лі і приєднане представлення", en: "Tangent Lie algebra and the adjoint representation", src: ["vinberg:12.3"], status: drafted}
+      - {n: 4, slug: lie-group-reps, uk: "Лінійні представлення груп Лі", en: "Linear representations of Lie groups", src: ["vinberg:12.4"], status: drafted}
