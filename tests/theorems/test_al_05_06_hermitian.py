@@ -6,7 +6,7 @@ import math
 
 import numpy as np
 import pytest
-from hypothesis import given, settings
+from hypothesis import assume, example, given, settings
 from hypothesis import strategies as st
 
 from mathkit.core import hermitian as H
@@ -114,12 +114,17 @@ def test_35_normal_form(a):
 
 @settings(max_examples=40, deadline=None)
 @given(herm(3), mat(3))
+@example(np.diag([0, 0, 2e-5]).astype(complex), np.diag([1, 1, 0.0625]).astype(complex))
 def test_law_of_inertia(a, c):
     """Закон інерції: (k, l) не залежать від базису (C невироджена)."""
     if abs(np.linalg.det(c)) < 1e-2:
         c = c + 3 * np.eye(3)
     if abs(np.linalg.det(c)) < 1e-2:
         return
+    # C стискає власні числа не більш ніж у σ_min² разів; майже нульові для допуску нерозрізненні
+    size = np.abs(np.linalg.eigvalsh(a))
+    shrink = min(1.0, np.linalg.svd(c, compute_uv=False)[-1] ** 2)
+    assume(np.all((size < 1e-12) | (size * shrink > 1e-5)))
     assert H.inertia(H.change_basis(a, c), tol=1e-7) == H.inertia(a, tol=1e-7)
 
 
