@@ -16365,5 +16365,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.07.03-disks": {
+    "file": "an.07.03-disks.webp",
+    "node": "an.07.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3ed7344e8f1ace71",
+    "source": "src/mathkit/figures/analysis/an_07_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.03-kepler": {
+    "file": "an.07.03-kepler.webp",
+    "node": "an.07.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4b1ffaff79f930d6",
+    "source": "src/mathkit/figures/analysis/an_07_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.03-landscape": {
+    "file": "an.07.03-landscape.webp",
+    "node": "an.07.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "31cdd6b3d91ede70",
+    "source": "src/mathkit/figures/analysis/an_07_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.03-powers": {
+    "file": "an.07.03-powers.svg",
+    "node": "an.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d03352d8d6bc0c31",
+    "source": "src/mathkit/figures/analysis/an_07_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.03-singular": {
+    "file": "an.07.03-singular.svg",
+    "node": "an.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0541cc5ce11ad6e4",
+    "source": "src/mathkit/figures/analysis/an_07_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.03-steps": {
+    "file": "an.07.03-steps.svg",
+    "node": "an.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0fec482fcbd08aa9",
+    "source": "src/mathkit/figures/analysis/an_07_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.03-stick": {
+    "file": "an.07.03-stick.svg",
+    "node": "an.07.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "72df29bab96025df",
+    "source": "src/mathkit/figures/analysis/an_07_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

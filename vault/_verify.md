@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 541 з 541 пунктів.**
+**Відкрито 547 з 547 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -71,6 +71,7 @@ tags: [moc, generated]
 | [[an.06.08 Applications of forms to algebraic topology#Перевірка\|§06.08]] | чернетка | 6 / 6 | с. 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324 |
 | [[an.07.01 Real vs complex differentiability#Перевірка\|§07.01]] | чернетка | 4 / 4 | с. 325, 326, 327, 328, 329, 330, 331, 332 |
 | [[an.07.02 Holomorphic functions. Cauchy integral formulas#Перевірка\|§07.02]] | чернетка | 4 / 4 | с. 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343 |
+| [[an.07.03 Consequences of Cauchy's second integral formula#Перевірка\|§07.03]] | чернетка | 6 / 6 | с. 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -721,6 +722,17 @@ tags: [moc, generated]
 - ☐ Формули зі скану: [[an.07.02 Holomorphic functions. Cauchy integral formulas#^verify-2pii|(3)]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^verify-p332|описки]] (шість), [[an.07.02 Holomorphic functions. Cauchy integral formulas#^verify-terms|термінологія]].
 - ☐ Доведення: [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-5|5]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-6|6]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-7|7]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-8|8]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-9|9]].
 - ☐ [[an.07.02 Holomorphic functions. Cauchy integral formulas#^proof-jump|Стрибок на контурі]] — доведення наше, для наближення не по дотичній.
+- ☐ Вправи 1–4, задачі 1–4 (наші).
+
+## §07.03 Наслідки другої інтегральної формули Коші
+
+Сторінки скану: с. 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372 · `uv run mathkit review an.07.03 --render`
+
+- ☐ Формули зі скану: [[an.07.03 Consequences of Cauchy's second integral formula#^verify-p348|описки]] (чотири), [[an.07.03 Consequences of Cauchy's second integral formula#^verify-terms|термінологія]].
+- ☐ Похідні й оцінки: [[an.07.03 Consequences of Cauchy's second integral formula#^proof-10|10]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-smooth|наслідки 1–3]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-exp|4]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-cauchy|5]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-cauchy-normed|5₂]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-strict|6]].
+- ☐ Ряд Тейлора: [[an.07.03 Consequences of Cauchy's second integral formula#^proof-11|11]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-analytic|аналітичність]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-identity|єдиність]].
+- ☐ Середнє й максимум: [[an.07.03 Consequences of Cauchy's second integral formula#^proof-12|12]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-maximum|1–4]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-dalembert|Даламбер]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-boundary|6]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-compact|7]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-lp|9₂]].
+- ☐ Ліувілль, Гельфанд, Вейєрштрасс: [[an.07.03 Consequences of Cauchy's second integral formula#^proof-13|13]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-liouville|наслідок]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-14|14]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-mazur|Мазур]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-15|15]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-cor-15|ряди й добутки]].
 - ☐ Вправи 1–4, задачі 1–4 (наші).
 
 ## §01.01 Вступ
