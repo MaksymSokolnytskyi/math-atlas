@@ -6257,6 +6257,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.09.07-cone": {
+    "file": "al.09.07-cone.webp",
+    "node": "al.09.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a87d726f2fbad5eb",
+    "source": "src/mathkit/figures/algebra/al_09_factorization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.07-fermions": {
+    "file": "al.09.07-fermions.svg",
+    "node": "al.09.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "144c09d77765eeaa",
+    "source": "src/mathkit/figures/algebra/al_09_factorization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.07-forms": {
+    "file": "al.09.07-forms.webp",
+    "node": "al.09.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "516cf231550d1a1e",
+    "source": "src/mathkit/figures/algebra/al_09_factorization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.07-ideals": {
+    "file": "al.09.07-ideals.svg",
+    "node": "al.09.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1f9441da996bcaca",
+    "source": "src/mathkit/figures/algebra/al_09_factorization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.07-spiral": {
+    "file": "al.09.07-spiral.svg",
+    "node": "al.09.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0c8e976f009822c8",
+    "source": "src/mathkit/figures/algebra/al_09_factorization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.07-surface": {
+    "file": "al.09.07-surface.webp",
+    "node": "al.09.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "21551cea5c1d8dac",
+    "source": "src/mathkit/figures/algebra/al_09_factorization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

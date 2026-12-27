@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 488 з 488 пунктів.**
+**Відкрито 492 з 492 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -122,6 +122,7 @@ tags: [moc, generated]
 | [[al.09.04 Noetherian rings#Перевірка\|§09.04]] | чернетка | 4 / 4 | с. 403, 404, 405, 406, 407 |
 | [[al.09.05 Algebraic extensions#Перевірка\|§09.05]] | чернетка | 5 / 5 | с. 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420 |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#Перевірка\|§09.06]] | чернетка | 4 / 4 | с. 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431 |
+| [[al.09.07 Factorization into primes#Перевірка\|§09.07]] | чернетка | 4 / 4 | с. 431, 432, 433, 434, 435, 436, 437, 438, 439, 440 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1152,4 +1153,13 @@ tags: [moc, generated]
 - ☐ Формули зі скану: [[al.09.06 Finitely generated algebras and affine algebraic varieties#^verify-p420|с. 420–431]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^verify-terms|термінологія]].
 - ☐ Доведення: [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-1-2|пропозиції 1–2]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-3|3]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-thm1|теорема 1]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-2|2]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-thm3|3]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-thm4|4]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-5|5]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-6|6]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-prop4|пропозиція 4]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-7|теорема 7]].
 - ☐ Наші доповнення: [[al.09.06 Finitely generated algebras and affine algebraic varieties#^gap-jacobian|ранг Якобі]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^gap-nagata|скінченне поле]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^gap-double|подвійні точки]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^gap-hilbert|функція Гільберта]].
+- ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §09.07 Розклад на прості множники
+
+Сторінки скану: с. 431, 432, 433, 434, 435, 436, 437, 438, 439, 440 · `uv run mathkit review al.09.07 --render`
+
+- ☐ Формули зі скану: [[al.09.07 Factorization into primes#^verify-p431|с. 431–440]], [[al.09.07 Factorization into primes#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.09.07 Factorization into primes#^proof-1|теорема 1]], [[al.09.07 Factorization into primes#^proof-2|2]], [[al.09.07 Factorization into primes#^proof-3|3]], [[al.09.07 Factorization into primes#^proof-lemma1|лема 1]], [[al.09.07 Factorization into primes#^proof-4|теорема 4]], [[al.09.07 Factorization into primes#^proof-lemma2|лема 2]], [[al.09.07 Factorization into primes#^proof-5|теорема 5]], [[al.09.07 Factorization into primes#^proof-6|6]].
+- ☐ Наші доповнення: [[al.09.07 Factorization into primes#^gap-cone|параметризація конуса]], [[al.09.07 Factorization into primes#^ex-gauss-fails|лема Гаусса над $\mathbb Z[\sqrt{-5}]$]].
 - ☐ Вправи 1–3, задачі 1–5 (наші).

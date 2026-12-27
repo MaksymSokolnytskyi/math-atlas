@@ -1663,6 +1663,19 @@ flowchart TB
     al_09_06_def_dimension["озн.: Означення 5"]:::def
     al_09_06_thm_7["теорема: Теорема 7"]:::thm
   end
+  subgraph al_09_07["al.09.07 Розклад на прості множники"]
+    al_09_07_thm_1["теорема: Теорема 1"]:::thm
+    al_09_07_thm_2["теорема: Теорема 2"]:::thm
+    al_09_07_def_factorial["озн.: Означення 1"]:::def
+    al_09_07_thm_3["теорема: Теорема 3"]:::thm
+    al_09_07_lemma_1["лема: Лема 1"]:::lemma
+    al_09_07_thm_4["теорема: Теорема 4 і наслідок"]:::thm
+    al_09_07_lemma_2["лема: Лема 2"]:::lemma
+    al_09_07_thm_5["теорема: Теорема 5"]:::thm
+    al_09_07_def_valuation["озн.: Нормування, прості дивізори"]:::def
+    al_09_07_thm_6["теорема: Теорема 6, лема 3, наслідки"]:::thm
+    al_09_07_thm_dedekind["теорема: Єдиність розкладу ідеалів"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -4804,6 +4817,28 @@ flowchart TB
   al_09_06_thm_1 --> al_09_06_def_dimension
   al_09_06_thm_6 --> al_09_06_def_dimension
   al_09_06_def_dimension --> al_09_06_thm_7
+  al_09_04_def_noetherian --> al_09_07_thm_1
+  al_03_05_def_prime --> al_09_07_thm_1
+  al_03_05_thm_ufd --> al_09_07_thm_2
+  al_09_04_def_prime --> al_09_07_thm_2
+  al_09_02_def_pid --> al_09_07_def_factorial
+  al_09_07_thm_2 --> al_09_07_def_factorial
+  al_09_02_thm_3 --> al_09_07_def_factorial
+  al_09_05_def_normal --> al_09_07_thm_3
+  al_09_07_def_factorial --> al_09_07_thm_3
+  al_03_06_thm_rational_roots --> al_09_07_thm_3
+  al_03_06_thm_gauss --> al_09_07_lemma_1
+  al_09_07_thm_2 --> al_09_07_lemma_1
+  al_09_07_lemma_1 --> al_09_07_thm_4
+  al_03_07_thm_functions --> al_09_07_lemma_2
+  al_09_07_thm_4 --> al_09_07_thm_5
+  al_09_06_thm_5 --> al_09_07_thm_5
+  al_09_06_thm_7 --> al_09_07_thm_5
+  al_09_04_def_prime --> al_09_07_def_valuation
+  al_09_05_def_normal --> al_09_07_def_valuation
+  al_09_05_thm_integers --> al_09_07_thm_6
+  al_09_04_def_prime --> al_09_07_thm_6
+  al_09_07_thm_6 --> al_09_07_thm_dedekind
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6160,19 +6195,19 @@ flowchart TB
 | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-division\|Теорема 2]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.09.02 Ideals and quotient rings#^thm-2\|Теорема 2]] |
 | [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]], [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]] |
 | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-reduced\|Пропозиція 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]] |
-| [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.10 The field of rational functions#^def-simple\|Означення 1]], [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] |
+| [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-associates\|Подільність і асоційованість]] | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.10 The field of rational functions#^def-simple\|Означення 1]], [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]], [[al.09.07 Factorization into primes#^thm-1\|Теорема 1]] |
 | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^prop-coprime\|Пропозиція 3]], [[al.04.03 Cyclic groups#^thm-order-power\|Пропозиція 2]] |
-| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^thm-partial\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^thm-two-squares\|Задачі 4–5 Вінберга]] |
+| [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]], [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]], [[al.03.10 The field of rational functions#^thm-partial\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^thm-two-squares\|Задачі 4–5 Вінберга]], [[al.09.07 Factorization into primes#^thm-2\|Теорема 2]] |
 | [[al.03.05 Divisibility in Euclidean rings#^cor-divisors\|Наслідок]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |
 
 ## [[al.03.06 Polynomials with rational coefficients\|al.03.06 Многочлени з раціональними коефіцієнтами]]
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | [[al.03.06 Polynomials with rational coefficients#^cor-monic\|Наслідок]] |
+| [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-euclid\|Теорема 1]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.03.05 Divisibility in Euclidean rings#^lem-euclid\|Лема 1]] | [[al.03.06 Polynomials with rational coefficients#^cor-monic\|Наслідок]], [[al.09.07 Factorization into primes#^thm-3\|Теорема 3]] |
 | [[al.03.06 Polynomials with rational coefficients#^cor-monic\|Наслідок]] | теорема | [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] | — |
 | [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]] | озн. | [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]] | [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] |
-| [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] | теорема | [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]] |
+| [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] | теорема | [[al.03.06 Polynomials with rational coefficients#^def-primitive\|Означення]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]], [[al.09.07 Factorization into primes#^lemma-1\|Лема 1]] |
 | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]] | теорема | [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]] | [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] |
 | [[al.03.06 Polynomials with rational coefficients#^thm-kronecker\|Метод Кронекера]] | теорема | [[al.03.06 Polynomials with rational coefficients#^cor-gauss\|Наслідок]], [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-interpolation\|Задача 1]] | — |
 
@@ -6183,7 +6218,7 @@ flowchart TB
 | [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | озн. | — | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] |
 | [[al.03.07 Polynomials in several variables#^def-homogeneous\|Однорідність і степінь]] | озн. | [[al.03.07 Polynomials in several variables#^def-mv-algebra\|Означення]] | [[al.05.01 Subspaces#^def-grading\|Градуювання]] |
 | [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-degree\|Властивості степеня]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]], [[al.07.05 Quadrics#^thm-1\|Теорема 1]] |
-| [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] |
+| [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] | теорема | [[al.03.01 Construction and basic properties of the polynomial algebra#^thm-infinite-field\|Теорема 1]] | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]], [[al.09.07 Factorization into primes#^lemma-2\|Лема 2]] |
 | [[al.03.07 Polynomials in several variables#^cor-dense\|Наслідок]] | теорема | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]], [[al.03.07 Polynomials in several variables#^prop-domain\|Пропозиція 1]] | [[al.07.05 Quadrics#^thm-1\|Теорема 1]] |
 | [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | озн. | — | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]], [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]], [[al.09.04 Noetherian rings#^def-groebner\|Старший моном, базис Ґребнера]] |
 | [[al.03.07 Polynomials in several variables#^prop-lex\|Пропозиція 2]] | теорема | [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] |
@@ -6704,9 +6739,9 @@ flowchart TB
 | [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] | [[al.09.02 Ideals and quotient rings#^thm-5\|Теорема 5]], [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]] |
 | [[al.09.02 Ideals and quotient rings#^def-sum\|Означення 1–2]] | озн. | [[al.09.01 Finitely generated abelian groups#^def-sum\|Пряма сума]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | — |
 | [[al.09.02 Ideals and quotient rings#^prop-units-n\|Задачі 1–2 Вінберга]] | твердж. | [[al.09.01 Finitely generated abelian groups#^prop-units\|Задачі 11–12]] | — |
-| [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]], [[al.09.05 Algebraic extensions#^def-minimal\|Мінімальний многочлен, степінь елемента]] |
+| [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]] | озн. | [[al.03.05 Divisibility in Euclidean rings#^def-integral-domain\|Означення 1]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]], [[al.09.05 Algebraic extensions#^def-minimal\|Мінімальний многочлен, степінь елемента]], [[al.09.07 Factorization into primes#^def-factorial\|Означення 1]] |
 | [[al.09.02 Ideals and quotient rings#^thm-2\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^def-euclidean\|Означення 2]] | — |
-| [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]] | теорема | [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.02 Ideals and quotient rings#^thm-5\|Теорема 5]], [[al.09.03 Modules over principal ideal domains#^thm-4\|Теорема 4]] |
+| [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]] | теорема | [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]], [[al.03.05 Divisibility in Euclidean rings#^def-gcd\|Означення 3]] | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.02 Ideals and quotient rings#^thm-5\|Теорема 5]], [[al.09.03 Modules over principal ideal domains#^thm-4\|Теорема 4]], [[al.09.07 Factorization into primes#^def-factorial\|Означення 1]] |
 | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]], [[al.01.05 Residue rings#^thm-field-iff-prime\|Теорема 1]] | [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]], [[al.09.03 Modules over principal ideal domains#^thm-3\|Теорема 3]], [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]] |
 | [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | [[al.09.02 Ideals and quotient rings#^thm-two-squares\|Задачі 4–5 Вінберга]] |
 | [[al.09.02 Ideals and quotient rings#^thm-two-squares\|Задачі 4–5 Вінберга]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-gauss\|Приклад 13]], [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]] | — |
@@ -6736,7 +6771,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]] | озн. | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.04 Noetherian rings#^prop-1\|Пропозиція 1]], [[al.09.04 Noetherian rings#^thm-2\|Теорема 2]], [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] |
+| [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]] | озн. | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.04 Noetherian rings#^prop-1\|Пропозиція 1]], [[al.09.04 Noetherian rings#^thm-2\|Теорема 2]], [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]], [[al.09.07 Factorization into primes#^thm-1\|Теорема 1]] |
 | [[al.09.04 Noetherian rings#^prop-1\|Пропозиція 1]] | теорема | [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]], [[al.09.02 Ideals and quotient rings#^def-quotient\|Факторкільце]] | [[al.09.04 Noetherian rings#^thm-1\|Теорема 1]], [[al.09.04 Noetherian rings#^cor-2\|Наслідки 1–2, зауваження 2]] |
 | [[al.09.04 Noetherian rings#^thm-1\|Теорема 1]] | теорема | [[al.09.04 Noetherian rings#^prop-1\|Пропозиція 1]], [[al.09.03 Modules over principal ideal domains#^thm-2\|Теорема 2]] | [[al.09.04 Noetherian rings#^thm-2\|Теорема 2]], [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]], [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]] |
 | [[al.09.04 Noetherian rings#^thm-2\|Теорема 2]] | теорема | [[al.09.04 Noetherian rings#^thm-1\|Теорема 1]], [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]] | [[al.09.04 Noetherian rings#^cor-2\|Наслідки 1–2, зауваження 2]], [[al.09.04 Noetherian rings#^prop-groebner\|Що дає такий базис]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-variety\|Означення 2; алгебра многочленів на]] |
@@ -6744,7 +6779,7 @@ flowchart TB
 | [[al.09.04 Noetherian rings#^def-groebner\|Старший моном, базис Ґребнера]] | озн. | [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]], [[al.09.04 Noetherian rings#^cor-2\|Наслідки 1–2, зауваження 2]] | [[al.09.04 Noetherian rings#^prop-groebner\|Що дає такий базис]] |
 | [[al.09.04 Noetherian rings#^prop-groebner\|Що дає такий базис]] | твердж. | [[al.09.04 Noetherian rings#^def-groebner\|Старший моном, базис Ґребнера]], [[al.09.04 Noetherian rings#^thm-2\|Теорема 2]] | — |
 | [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]] | озн. | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.04 Noetherian rings#^thm-3\|Теорема 3]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]] |
-| [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] | озн. | [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.09.04 Noetherian rings#^prop-2\|Пропозиція 2 і наслідок]] |
+| [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] | озн. | [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | [[al.09.04 Noetherian rings#^prop-2\|Пропозиція 2 і наслідок]], [[al.09.07 Factorization into primes#^thm-2\|Теорема 2]], [[al.09.07 Factorization into primes#^def-valuation\|Нормування, прості дивізори]], [[al.09.07 Factorization into primes#^thm-6\|Теорема 6, лема 3, наслідки]] |
 | [[al.09.04 Noetherian rings#^prop-2\|Пропозиція 2 і наслідок]] | теорема | [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] | [[al.09.04 Noetherian rings#^thm-3\|Теорема 3]] |
 | [[al.09.04 Noetherian rings#^thm-3\|Теорема 3]] | теорема | [[al.09.04 Noetherian rings#^cor-2\|Наслідки 1–2, зауваження 2]], [[al.09.04 Noetherian rings#^prop-2\|Пропозиція 2 і наслідок]], [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]] | — |
 
@@ -6765,9 +6800,9 @@ flowchart TB
 | [[al.09.05 Algebraic extensions#^def-trace\|Слід елемента]] | озн. | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]] |
 | [[al.09.05 Algebraic extensions#^def-integral\|Цілий елемент; означення 3]] | озн. | [[al.09.03 Modules over principal ideal domains#^def-module\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-2\|Теорема 2]] |
 | [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]] | теорема | [[al.09.05 Algebraic extensions#^def-integral\|Цілий елемент; означення 3]], [[al.09.04 Noetherian rings#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]], [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-2\|Теорема 2]] |
-| [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]] | озн. | [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]] |
+| [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]] | озн. | [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]], [[al.03.10 The field of rational functions#^def-quot\|Поле відношень]] | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]], [[al.09.07 Factorization into primes#^thm-3\|Теорема 3]], [[al.09.07 Factorization into primes#^def-valuation\|Нормування, прості дивізори]] |
 | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]] | теорема | [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]], [[al.09.05 Algebraic extensions#^def-trace\|Слід елемента]], [[al.09.05 Algebraic extensions#^thm-8-11\|Теореми 8–11]], [[al.09.04 Noetherian rings#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^thm-integers\|Кільце цілих; задачі 2–3]] |
-| [[al.09.05 Algebraic extensions#^thm-integers\|Кільце цілих; задачі 2–3]] | теорема | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] | — |
+| [[al.09.05 Algebraic extensions#^thm-integers\|Кільце цілих; задачі 2–3]] | теорема | [[al.09.05 Algebraic extensions#^thm-12\|Теорема 12]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]] | [[al.09.07 Factorization into primes#^thm-6\|Теорема 6, лема 3, наслідки]] |
 
 ## [[al.09.06 Finitely generated algebras and affine algebraic varieties\|al.09.06 Скінченнопороджені алгебри й афінні алгебраїчні многовиди]]
 
@@ -6781,7 +6816,7 @@ flowchart TB
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-3\|Теорема 3 і наслідок]] | теорема | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-2\|Теорема 2]], [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-4\|Теорема 4]] |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-4\|Теорема 4]] | теорема | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-3\|Теорема 3 і наслідок]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]] |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-points\|Точки ↔ гомоморфізми]] | твердж. | [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]] |
-| [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]] | теорема | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-4\|Теорема 4]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-points\|Точки ↔ гомоморфізми]], [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^cor-certificate\|Наслідок]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-dictionary\|Словник]] |
+| [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]] | теорема | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-4\|Теорема 4]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-points\|Точки ↔ гомоморфізми]], [[al.09.04 Noetherian rings#^def-radical\|Нільпотенти, радикал]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^cor-certificate\|Наслідок]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-dictionary\|Словник]], [[al.09.07 Factorization into primes#^thm-5\|Теорема 5]] |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^cor-certificate\|Наслідок]] | теорема | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]] | — |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-variety\|Означення 2; алгебра многочленів на]] | озн. | [[al.09.04 Noetherian rings#^thm-2\|Теорема 2]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-dictionary\|Словник]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-zariski\|Топологія Зариського; означення 3–4]] |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-dictionary\|Словник]] | твердж. | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-variety\|Означення 2; алгебра многочленів на]] | — |
@@ -6789,4 +6824,20 @@ flowchart TB
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-6\|Теорема 6]] | теорема | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-zariski\|Топологія Зариського; означення 3–4]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-dimension\|Означення 5]] |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-4\|Пропозиція 4]] | твердж. | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-zariski\|Топологія Зариського; означення 3–4]] | — |
 | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-dimension\|Означення 5]] | озн. | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-1\|Теорема 1]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-6\|Теорема 6]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-7\|Теорема 7]] |
-| [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-7\|Теорема 7]] | теорема | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-dimension\|Означення 5]] | — |
+| [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-7\|Теорема 7]] | теорема | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-dimension\|Означення 5]] | [[al.09.07 Factorization into primes#^thm-5\|Теорема 5]] |
+
+## [[al.09.07 Factorization into primes\|al.09.07 Розклад на прості множники]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.09.07 Factorization into primes#^thm-1\|Теорема 1]] | теорема | [[al.09.04 Noetherian rings#^def-noetherian\|Означення 1]], [[al.03.05 Divisibility in Euclidean rings#^def-prime\|Означення 4]] | — |
+| [[al.09.07 Factorization into primes#^thm-2\|Теорема 2]] | теорема | [[al.03.05 Divisibility in Euclidean rings#^thm-ufd\|Теорема 2]], [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] | [[al.09.07 Factorization into primes#^def-factorial\|Означення 1]], [[al.09.07 Factorization into primes#^lemma-1\|Лема 1]] |
+| [[al.09.07 Factorization into primes#^def-factorial\|Означення 1]] | озн. | [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]], [[al.09.07 Factorization into primes#^thm-2\|Теорема 2]], [[al.09.02 Ideals and quotient rings#^thm-3\|Теорема 3]] | [[al.09.07 Factorization into primes#^thm-3\|Теорема 3]] |
+| [[al.09.07 Factorization into primes#^thm-3\|Теорема 3]] | теорема | [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]], [[al.09.07 Factorization into primes#^def-factorial\|Означення 1]], [[al.03.06 Polynomials with rational coefficients#^thm-rational-roots\|Теорема 1]] | — |
+| [[al.09.07 Factorization into primes#^lemma-1\|Лема 1]] | лема | [[al.03.06 Polynomials with rational coefficients#^thm-gauss\|Теорема 2]], [[al.09.07 Factorization into primes#^thm-2\|Теорема 2]] | [[al.09.07 Factorization into primes#^thm-4\|Теорема 4 і наслідок]] |
+| [[al.09.07 Factorization into primes#^thm-4\|Теорема 4 і наслідок]] | теорема | [[al.09.07 Factorization into primes#^lemma-1\|Лема 1]] | [[al.09.07 Factorization into primes#^thm-5\|Теорема 5]] |
+| [[al.09.07 Factorization into primes#^lemma-2\|Лема 2]] | лема | [[al.03.07 Polynomials in several variables#^thm-functions\|Теорема 1]] | — |
+| [[al.09.07 Factorization into primes#^thm-5\|Теорема 5]] | теорема | [[al.09.07 Factorization into primes#^thm-4\|Теорема 4 і наслідок]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-5\|Теорема 5]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-7\|Теорема 7]] | — |
+| [[al.09.07 Factorization into primes#^def-valuation\|Нормування, прості дивізори]] | озн. | [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]], [[al.09.05 Algebraic extensions#^def-normal\|Нормальне кільце]] | — |
+| [[al.09.07 Factorization into primes#^thm-6\|Теорема 6, лема 3, наслідки]] | теорема | [[al.09.05 Algebraic extensions#^thm-integers\|Кільце цілих; задачі 2–3]], [[al.09.04 Noetherian rings#^def-prime\|Означення 2; максимальний ідеал]] | [[al.09.07 Factorization into primes#^thm-dedekind\|Єдиність розкладу ідеалів]] |
+| [[al.09.07 Factorization into primes#^thm-dedekind\|Єдиність розкладу ідеалів]] | теорема | [[al.09.07 Factorization into primes#^thm-6\|Теорема 6, лема 3, наслідки]] | — |

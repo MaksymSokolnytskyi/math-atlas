@@ -107,3 +107,4 @@ import MathAtlas.Algebra.Ch09.PidModules
 import MathAtlas.Algebra.Ch09.Noetherian
 import MathAtlas.Algebra.Ch09.Extensions
 import MathAtlas.Algebra.Ch09.AffineVarieties
+import MathAtlas.Algebra.Ch09.Factorization
