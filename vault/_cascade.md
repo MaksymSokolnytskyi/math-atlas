@@ -2044,6 +2044,21 @@ flowchart TB
     de_01_02_thm_robust["теорема: Рівновага груба, а замкненість — ні"]:::thm
     de_01_02_thm_cycle_robust["теорема: Невироджений цикл грубий"]:::thm
   end
+  subgraph de_01_03["de.01.03 Лінійні рівняння"]
+    de_01_03_def_homogeneous["озн.: Лінійне однорідне рівняння"]:::def
+    de_01_03_thm_homogeneous["теорема: Формула розв'язку"]:::thm
+    de_01_03_def_multiplier["озн.: Монодромія, мультиплікатор"]:::def
+    de_01_03_thm_multiplier["теорема: Мультиплікатор вирішує все"]:::thm
+    de_01_03_prop_cycle_stability["твердж.: Стійкість циклу за мультиплікатором"]:::prop
+    de_01_03_thm_general["теорема: Загальний розв'язок = частинний + однорідний"]:::thm
+    de_01_03_thm_variation["теорема: Варіація сталої"]:::thm
+    de_01_03_prop_superposition["твердж.: Принцип суперпозиції"]:::prop
+    de_01_03_def_delta["озн.: δ-подібна послідовність"]:::def
+    de_01_03_prop_delta["твердж.: Границя під інтегралом"]:::prop
+    de_01_03_thm_influence["теорема: Функція впливу"]:::thm
+    de_01_03_thm_periodic["теорема: Єдиний періодичний розв'язок"]:::thm
+    de_01_03_prop_variations["твердж.: Рівняння у варіаціях"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5807,6 +5822,22 @@ flowchart TB
   de_01_01_prop_successor --> de_01_02_thm_cycle_robust
   an_03_08_thm_diff --> de_01_02_thm_cycle_robust
   an_05_03_thm_15_2 --> de_01_02_thm_cycle_robust
+  de_01_02_thm_separable --> de_01_03_thm_homogeneous
+  an_05_03_thm_10 --> de_01_03_thm_homogeneous
+  de_01_03_thm_homogeneous --> de_01_03_thm_multiplier
+  an_05_03_prop_floquet --> de_01_03_thm_multiplier
+  de_01_01_prop_successor --> de_01_03_prop_cycle_stability
+  de_01_03_thm_multiplier --> de_01_03_prop_cycle_stability
+  an_05_02_thm_5 --> de_01_03_prop_cycle_stability
+  an_05_03_thm_14 --> de_01_03_thm_general
+  de_01_03_thm_homogeneous --> de_01_03_thm_variation
+  an_05_03_thm_15 --> de_01_03_thm_variation
+  de_01_03_def_delta --> de_01_03_prop_delta
+  de_01_03_thm_variation --> de_01_03_thm_influence
+  de_01_03_prop_delta --> de_01_03_thm_influence
+  de_01_03_thm_multiplier --> de_01_03_thm_periodic
+  de_01_03_thm_general --> de_01_03_thm_periodic
+  an_05_03_thm_15_2 --> de_01_03_prop_variations
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6786,7 +6817,7 @@ flowchart TB
 | [[an.05.02 Existence and uniqueness theorems#^thm-3\|Теорема 3]] | теорема | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]] | [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] |
 | [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-3\|Теорема 3]] | [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[an.05.02 Existence and uniqueness theorems#^thm-6\|Теорема 6]] |
 | [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] | [[an.05.02 Existence and uniqueness theorems#^thm-6\|Теорема 6]], [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]] |
-| [[an.05.02 Existence and uniqueness theorems#^thm-5\|Теорема 5]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]], [[an.02.12 Fixed-point theorem#^thm-parameter\|Теорема 46₂]] | [[an.05.02 Existence and uniqueness theorems#^thm-manifold\|Теорема 8₂]] |
+| [[an.05.02 Existence and uniqueness theorems#^thm-5\|Теорема 5]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]], [[an.02.12 Fixed-point theorem#^thm-parameter\|Теорема 46₂]] | [[an.05.02 Existence and uniqueness theorems#^thm-manifold\|Теорема 8₂]], [[de.01.03 Linear equations#^prop-cycle-stability\|Стійкість циклу за мультиплікатором]] |
 | [[an.05.02 Existence and uniqueness theorems#^thm-6\|Теорема 6]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]] | [[an.05.03 Linear differential equations#^def-resolvent\|Резольвента]] |
 | [[an.05.02 Existence and uniqueness theorems#^thm-8\|Теорема 8]] | теорема | [[an.05.01 Setting of the problem#^prop-c1\|Розв'язок належить до]], [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]] | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]] |
 | [[an.05.02 Existence and uniqueness theorems#^def-first-integral\|Перший інтеграл]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | [[de.01.02 Vector fields on the line#^thm-predator-prey\|Фазові криві Лотки — Вольтерра замкнені]] |
@@ -6799,7 +6830,7 @@ flowchart TB
 |---|---|---|---|
 | [[an.05.03 Linear differential equations#^def-linear-ode\|Лінійне рівняння]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-operator-space\|Теорема 48]] | [[an.05.03 Linear differential equations#^prop-reduction\|Зниження порядку]], [[an.05.04 Linear equations with constant coefficients#^def-char\|Характеристичний многочлен рівняння]] |
 | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]] | теорема | [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[an.05.02 Existence and uniqueness theorems#^thm-8\|Теорема 8]] | [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]], [[an.05.03 Linear differential equations#^thm-12\|Теорема 12]] |
-| [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]] | теорема | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]], [[an.03.03 Derivative of a map between affine spaces#^thm-linearity\|Теорема 8₃]] | [[an.05.03 Linear differential equations#^cor-10\|Наслідки 1–2]], [[an.05.03 Linear differential equations#^def-resolvent\|Резольвента]], [[an.05.03 Linear differential equations#^thm-14\|Теорема 14]] |
+| [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]] | теорема | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]], [[an.03.03 Derivative of a map between affine spaces#^thm-linearity\|Теорема 8₃]] | [[an.05.03 Linear differential equations#^cor-10\|Наслідки 1–2]], [[an.05.03 Linear differential equations#^def-resolvent\|Резольвента]], [[an.05.03 Linear differential equations#^thm-14\|Теорема 14]], [[de.01.03 Linear equations#^thm-homogeneous\|Формула розв'язку]] |
 | [[an.05.03 Linear differential equations#^cor-10\|Наслідки 1–2]] | теорема | [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[an.05.04 Linear equations with constant coefficients#^thm-18\|Теорема 18 і наслідок]] |
 | [[an.05.03 Linear differential equations#^prop-reduction\|Зниження порядку]] | твердж. | [[an.05.03 Linear differential equations#^def-linear-ode\|Лінійне рівняння]] | — |
 | [[an.05.03 Linear differential equations#^def-resolvent\|Резольвента]] | озн. | [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]], [[an.05.02 Existence and uniqueness theorems#^thm-6\|Теорема 6]] | [[an.05.03 Linear differential equations#^thm-11\|Теорема 11]] |
@@ -6807,11 +6838,11 @@ flowchart TB
 | [[an.05.03 Linear differential equations#^thm-12\|Теорема 12]] | теорема | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-L-complete\|Теорема 50]] | [[an.05.03 Linear differential equations#^thm-13\|Теорема 13]], [[an.05.03 Linear differential equations#^thm-liouville\|Формула Ліувілля — Остроградського]], [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]], [[an.05.03 Linear differential equations#^prop-floquet\|Монодромія]], [[an.05.04 Linear equations with constant coefficients#^thm-16\|Теорема 16]] |
 | [[an.05.03 Linear differential equations#^thm-13\|Теорема 13]] | теорема | [[an.05.03 Linear differential equations#^thm-11\|Теорема 11]], [[an.05.03 Linear differential equations#^thm-12\|Теорема 12]], [[an.03.08 Implicit function theorem#^thm-inverse-op\|Теорема 27]] | [[an.05.03 Linear differential equations#^prop-adjoint\|Чутливість назад у часі]] |
 | [[an.05.03 Linear differential equations#^thm-liouville\|Формула Ліувілля — Остроградського]] | теорема | [[an.05.03 Linear differential equations#^thm-12\|Теорема 12]], [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]] | — |
-| [[an.05.03 Linear differential equations#^thm-14\|Теорема 14]] | теорема | [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]] | — |
-| [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]] | теорема | [[an.05.03 Linear differential equations#^thm-12\|Теорема 12]], [[an.03.04 Chain rule#^thm-bilinear-comp\|Теорема 12]], [[an.04.01 Riemann integral on the line#^thm-linear-map\|Теорема 6]] | [[an.05.03 Linear differential equations#^thm-green\|Одна функція замість резольвенти]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]], [[an.05.03 Linear differential equations#^prop-adjoint\|Чутливість назад у часі]], [[an.05.04 Linear equations with constant coefficients#^thm-16\|Теорема 16]] |
+| [[an.05.03 Linear differential equations#^thm-14\|Теорема 14]] | теорема | [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]] | [[de.01.03 Linear equations#^thm-general\|Загальний розв'язок = частинний + однорідний]] |
+| [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]] | теорема | [[an.05.03 Linear differential equations#^thm-12\|Теорема 12]], [[an.03.04 Chain rule#^thm-bilinear-comp\|Теорема 12]], [[an.04.01 Riemann integral on the line#^thm-linear-map\|Теорема 6]] | [[an.05.03 Linear differential equations#^thm-green\|Одна функція замість резольвенти]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]], [[an.05.03 Linear differential equations#^prop-adjoint\|Чутливість назад у часі]], [[an.05.04 Linear equations with constant coefficients#^thm-16\|Теорема 16]], [[de.01.03 Linear equations#^thm-variation\|Варіація сталої]] |
 | [[an.05.03 Linear differential equations#^thm-green\|Одна функція замість резольвенти]] | теорема | [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]] | [[an.05.04 Linear equations with constant coefficients#^thm-19\|Теорема 19]] |
-| [[an.05.03 Linear differential equations#^prop-floquet\|Монодромія]] | твердж. | [[an.05.03 Linear differential equations#^thm-11\|Теорема 11]], [[an.05.03 Linear differential equations#^thm-12\|Теорема 12]] | — |
-| [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] | теорема | [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]], [[an.03.08 Implicit function theorem#^thm-implicit\|Теорема 28]], [[an.03.11 Calculus of variations#^thm-superposition\|Теорема 42]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]] | [[an.05.03 Linear differential equations#^prop-adjoint\|Чутливість назад у часі]], [[de.01.02 Vector fields on the line#^thm-cycle-robust\|Невироджений цикл грубий]] |
+| [[an.05.03 Linear differential equations#^prop-floquet\|Монодромія]] | твердж. | [[an.05.03 Linear differential equations#^thm-11\|Теорема 11]], [[an.05.03 Linear differential equations#^thm-12\|Теорема 12]] | [[de.01.03 Linear equations#^thm-multiplier\|Мультиплікатор вирішує все]] |
+| [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] | теорема | [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]], [[an.03.08 Implicit function theorem#^thm-implicit\|Теорема 28]], [[an.03.11 Calculus of variations#^thm-superposition\|Теорема 42]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]] | [[an.05.03 Linear differential equations#^prop-adjoint\|Чутливість назад у часі]], [[de.01.02 Vector fields on the line#^thm-cycle-robust\|Невироджений цикл грубий]], [[de.01.03 Linear equations#^prop-variations\|Рівняння у варіаціях]] |
 | [[an.05.03 Linear differential equations#^prop-adjoint\|Чутливість назад у часі]] | твердж. | [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]], [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]], [[an.05.03 Linear differential equations#^thm-13\|Теорема 13]] | — |
 
 ## [[an.05.04 Linear equations with constant coefficients\|an.05.04 Лінійні рівняння зі сталими коефіцієнтами]]
@@ -8245,7 +8276,7 @@ flowchart TB
 | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | теорема | [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] |
 | [[de.01.01 Phase spaces#^def-extended\|Рівняння в]] | озн. | — | — |
 | [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | озн. | — | [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] |
-| [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] | твердж. | [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | [[de.01.02 Vector fields on the line#^thm-cycle-robust\|Невироджений цикл грубий]] |
+| [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] | твердж. | [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | [[de.01.02 Vector fields on the line#^thm-cycle-robust\|Невироджений цикл грубий]], [[de.01.03 Linear equations#^prop-cycle-stability\|Стійкість циклу за мультиплікатором]] |
 | [[de.01.01 Phase spaces#^prop-oscillator\|Малі коливання]] | твердж. | — | [[de.01.01 Phase spaces#^thm-hopf\|Задачі 1–4 автора]] |
 | [[de.01.01 Phase spaces#^thm-hopf\|Задачі 1–4 автора]] | теорема | [[de.01.01 Phase spaces#^prop-oscillator\|Малі коливання]], [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]] | — |
 
@@ -8258,9 +8289,27 @@ flowchart TB
 | [[de.01.02 Vector fields on the line#^def-product\|Прямий добуток рівнянь]] | озн. | — | [[de.01.02 Vector fields on the line#^thm-product\|Розв'язки прямого добутку]] |
 | [[de.01.02 Vector fields on the line#^thm-product\|Розв'язки прямого добутку]] | теорема | [[de.01.02 Vector fields on the line#^def-product\|Прямий добуток рівнянь]] | [[de.01.02 Vector fields on the line#^thm-separable\|Зведення до прямого добутку]] |
 | [[de.01.02 Vector fields on the line#^def-separable\|Рівняння з відокремлюваними змінними]] | озн. | — | — |
-| [[de.01.02 Vector fields on the line#^thm-separable\|Зведення до прямого добутку]] | теорема | [[de.01.02 Vector fields on the line#^thm-product\|Розв'язки прямого добутку]], [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] | [[de.01.02 Vector fields on the line#^thm-predator-prey\|Фазові криві Лотки — Вольтерра замкнені]] |
+| [[de.01.02 Vector fields on the line#^thm-separable\|Зведення до прямого добутку]] | теорема | [[de.01.02 Vector fields on the line#^thm-product\|Розв'язки прямого добутку]], [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] | [[de.01.02 Vector fields on the line#^thm-predator-prey\|Фазові криві Лотки — Вольтерра замкнені]], [[de.01.03 Linear equations#^thm-homogeneous\|Формула розв'язку]] |
 | [[de.01.02 Vector fields on the line#^thm-predator-prey\|Фазові криві Лотки — Вольтерра замкнені]] | теорема | [[de.01.02 Vector fields on the line#^thm-separable\|Зведення до прямого добутку]], [[an.05.02 Existence and uniqueness theorems#^def-first-integral\|Перший інтеграл]] | [[de.01.02 Vector fields on the line#^prop-averages\|Закон середніх Вольтерра]], [[de.01.02 Vector fields on the line#^thm-robust\|Рівновага груба, а замкненість — ні]] |
 | [[de.01.02 Vector fields on the line#^prop-averages\|Закон середніх Вольтерра]] | твердж. | [[de.01.02 Vector fields on the line#^thm-predator-prey\|Фазові криві Лотки — Вольтерра замкнені]] | — |
 | [[de.01.02 Vector fields on the line#^def-robust\|Груба властивість]] | озн. | — | — |
 | [[de.01.02 Vector fields on the line#^thm-robust\|Рівновага груба, а замкненість — ні]] | теорема | [[an.03.08 Implicit function theorem#^thm-diff\|Теорема 26]], [[de.01.02 Vector fields on the line#^thm-predator-prey\|Фазові криві Лотки — Вольтерра замкнені]] | — |
 | [[de.01.02 Vector fields on the line#^thm-cycle-robust\|Невироджений цикл грубий]] | теорема | [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]], [[an.03.08 Implicit function theorem#^thm-diff\|Теорема 26]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] | — |
+
+## [[de.01.03 Linear equations\|de.01.03 Лінійні рівняння]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.01.03 Linear equations#^def-homogeneous\|Лінійне однорідне рівняння]] | озн. | — | — |
+| [[de.01.03 Linear equations#^thm-homogeneous\|Формула розв'язку]] | теорема | [[de.01.02 Vector fields on the line#^thm-separable\|Зведення до прямого добутку]], [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]] | [[de.01.03 Linear equations#^thm-multiplier\|Мультиплікатор вирішує все]], [[de.01.03 Linear equations#^thm-variation\|Варіація сталої]] |
+| [[de.01.03 Linear equations#^def-multiplier\|Монодромія, мультиплікатор]] | озн. | — | — |
+| [[de.01.03 Linear equations#^thm-multiplier\|Мультиплікатор вирішує все]] | теорема | [[de.01.03 Linear equations#^thm-homogeneous\|Формула розв'язку]], [[an.05.03 Linear differential equations#^prop-floquet\|Монодромія]] | [[de.01.03 Linear equations#^prop-cycle-stability\|Стійкість циклу за мультиплікатором]], [[de.01.03 Linear equations#^thm-periodic\|Єдиний періодичний розв'язок]] |
+| [[de.01.03 Linear equations#^prop-cycle-stability\|Стійкість циклу за мультиплікатором]] | твердж. | [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]], [[de.01.03 Linear equations#^thm-multiplier\|Мультиплікатор вирішує все]], [[an.05.02 Existence and uniqueness theorems#^thm-5\|Теорема 5]] | — |
+| [[de.01.03 Linear equations#^thm-general\|Загальний розв'язок = частинний + однорідний]] | теорема | [[an.05.03 Linear differential equations#^thm-14\|Теорема 14]] | [[de.01.03 Linear equations#^thm-periodic\|Єдиний періодичний розв'язок]] |
+| [[de.01.03 Linear equations#^thm-variation\|Варіація сталої]] | теорема | [[de.01.03 Linear equations#^thm-homogeneous\|Формула розв'язку]], [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]] | [[de.01.03 Linear equations#^thm-influence\|Функція впливу]] |
+| [[de.01.03 Linear equations#^prop-superposition\|Принцип суперпозиції]] | твердж. | — | — |
+| [[de.01.03 Linear equations#^def-delta\|δ-подібна послідовність]] | озн. | — | [[de.01.03 Linear equations#^prop-delta\|Границя під інтегралом]] |
+| [[de.01.03 Linear equations#^prop-delta\|Границя під інтегралом]] | твердж. | [[de.01.03 Linear equations#^def-delta\|δ-подібна послідовність]] | [[de.01.03 Linear equations#^thm-influence\|Функція впливу]] |
+| [[de.01.03 Linear equations#^thm-influence\|Функція впливу]] | теорема | [[de.01.03 Linear equations#^thm-variation\|Варіація сталої]], [[de.01.03 Linear equations#^prop-delta\|Границя під інтегралом]] | — |
+| [[de.01.03 Linear equations#^thm-periodic\|Єдиний періодичний розв'язок]] | теорема | [[de.01.03 Linear equations#^thm-multiplier\|Мультиплікатор вирішує все]], [[de.01.03 Linear equations#^thm-general\|Загальний розв'язок = частинний + однорідний]] | — |
+| [[de.01.03 Linear equations#^prop-variations\|Рівняння у варіаціях]] | твердж. | [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] | — |

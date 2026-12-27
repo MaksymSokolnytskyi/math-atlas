@@ -18129,5 +18129,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.01.03-adam": {
+    "file": "de.01.03-adam.svg",
+    "node": "de.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7a8948d19d70ffb5",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-brownian": {
+    "file": "de.01.03-brownian.webp",
+    "node": "de.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "32c4d33bf543adb2",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-cycle": {
+    "file": "de.01.03-cycle.svg",
+    "node": "de.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cf42606fa5e71aad",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-doses": {
+    "file": "de.01.03-doses.svg",
+    "node": "de.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2fe6f7cb132c656c",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-forced": {
+    "file": "de.01.03-forced.webp",
+    "node": "de.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b4b75b9b8e9da0a5",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-impulse": {
+    "file": "de.01.03-impulse.webp",
+    "node": "de.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a9cc8e66fb176ead",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-multiplier": {
+    "file": "de.01.03-multiplier.svg",
+    "node": "de.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a8b2a6d8a8e226ce",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-seasons": {
+    "file": "de.01.03-seasons.svg",
+    "node": "de.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "944f37d84d3e3915",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-stretch": {
+    "file": "de.01.03-stretch.webp",
+    "node": "de.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f82455b41ec6581f",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.03-superposition": {
+    "file": "de.01.03-superposition.webp",
+    "node": "de.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "24aa04d490d1f9f7",
+    "source": "src/mathkit/figures/ode/de_01_linear_equations.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

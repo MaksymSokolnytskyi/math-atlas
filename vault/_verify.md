@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 619 з 619 пунктів.**
+**Відкрито 622 з 622 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -152,6 +152,7 @@ tags: [moc, generated]
 | [[al.12.04 Linear representations of Lie groups#Перевірка\|§12.04]] | чернетка | 4 / 4 | с. 555, 556, 557, 558, 559, 560, 561, 562 |
 | [[de.01.01 Phase spaces#Перевірка\|§01.01]] | чернетка | 3 / 3 | с. 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 |
 | [[de.01.02 Vector fields on the line#Перевірка\|§01.02]] | чернетка | 3 / 3 | с. 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48 |
+| [[de.01.03 Linear equations#Перевірка\|§01.03]] | чернетка | 3 / 3 | с. 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1464,3 +1465,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.01.02 Vector fields on the line#^verify-p35|с. 35–48]], [[de.01.02 Vector fields on the line#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.01.02 Vector fields on the line#^proof-uniqueness|єдиність]], [[de.01.02 Vector fields on the line#^proof-osgood|критерій Осгуда]], [[de.01.02 Vector fields on the line#^proof-separable|відокремлення змінних]], [[de.01.02 Vector fields on the line#^proof-predator-prey|замкненість циклів]], [[de.01.02 Vector fields on the line#^proof-robust|що переживає збурення]].
 - ☐ Вправи 1–5 (з книги), задачі 1–4 (наші).
+
+## §01.03 Лінійні рівняння
+
+Сторінки скану: с. 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 · `uv run mathkit review de.01.03 --render`
+
+- ☐ Звірка зі сканом: [[de.01.03 Linear equations#^verify-p49|с. 49–58]], [[de.01.03 Linear equations#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.01.03 Linear equations#^proof-homogeneous|однорідне рівняння]], [[de.01.03 Linear equations#^proof-multiplier|мультиплікатор]], [[de.01.03 Linear equations#^proof-cycle-stability|стійкість циклу]], [[de.01.03 Linear equations#^proof-variation|варіація сталої]], [[de.01.03 Linear equations#^proof-delta|границя під інтегралом]], [[de.01.03 Linear equations#^proof-influence|функція впливу]], [[de.01.03 Linear equations#^proof-periodic|вимушені коливання]], [[de.01.03 Linear equations#^proof-variations|рівняння у варіаціях]].
+- ☐ Вправи 1–5 (1–3 — з книги), задачі 1–4 (наші).
