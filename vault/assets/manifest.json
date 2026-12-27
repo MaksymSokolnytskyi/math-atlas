@@ -6915,6 +6915,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.10.07-diffuser": {
+    "file": "al.10.07-diffuser.svg",
+    "node": "al.10.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5a497814b1acd0d0",
+    "source": "src/mathkit/figures/algebra/al_10_galois_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.07-fold": {
+    "file": "al.10.07-fold.webp",
+    "node": "al.10.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a9fc35d52bff787e",
+    "source": "src/mathkit/figures/algebra/al_10_galois_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.07-lattice": {
+    "file": "al.10.07-lattice.svg",
+    "node": "al.10.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1d25e9fafa0556db",
+    "source": "src/mathkit/figures/algebra/al_10_galois_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.07-median": {
+    "file": "al.10.07-median.webp",
+    "node": "al.10.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "01a2db172b14fee0",
+    "source": "src/mathkit/figures/algebra/al_10_galois_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.07-norm": {
+    "file": "al.10.07-norm.svg",
+    "node": "al.10.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "85a6feeaa48782b9",
+    "source": "src/mathkit/figures/algebra/al_10_galois_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.10.07-periods": {
+    "file": "al.10.07-periods.webp",
+    "node": "al.10.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "bd304c518256c318",
+    "source": "src/mathkit/figures/algebra/al_10_galois_theorem.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

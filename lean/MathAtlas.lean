@@ -118,3 +118,4 @@ import MathAtlas.Algebra.Ch10.Actions
 import MathAtlas.Algebra.Ch10.Sylow
 import MathAtlas.Algebra.Ch10.Simple
 import MathAtlas.Algebra.Ch10.Galois
+import MathAtlas.Algebra.Ch10.GaloisTheorem

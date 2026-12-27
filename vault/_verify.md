@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 533 з 533 пунктів.**
+**Відкрито 537 з 537 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -133,6 +133,7 @@ tags: [moc, generated]
 | [[al.10.04 Sylow theorems#Перевірка\|§10.04]] | чернетка | 4 / 4 | с. 458, 459, 460, 461 |
 | [[al.10.05 Simple groups#Перевірка\|§10.05]] | чернетка | 4 / 4 | с. 461, 462, 463, 464, 465 |
 | [[al.10.06 Galois extensions#Перевірка\|§10.06]] | чернетка | 4 / 4 | с. 465, 466, 467, 468, 469, 470, 471 |
+| [[al.10.07 The fundamental theorem of Galois theory#Перевірка\|§10.07]] | чернетка | 4 / 4 | с. 471, 472, 473, 474, 475, 476, 477 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1264,3 +1265,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.10.06 Galois extensions#^proof-prop-1|речення 1]], [[al.10.06 Galois extensions#^proof-1|теорема 1]] (крок 5!), [[al.10.06 Galois extensions#^proof-prop-2|сепарабельність]], [[al.10.06 Galois extensions#^proof-2|теорема 2]].
 - ☐ Приклади: [[al.10.06 Galois extensions#^proof-cyclotomic|кругове поле]], [[al.10.06 Galois extensions#^proof-general|загальне рівняння]].
 - ☐ Вправи 1–4, задачі 1–4 (наші); теореми Чеботарьова й Лама — Леунга процитовано без доведення.
+
+## §10.07 Основна теорема теорії Галуа
+
+Сторінки скану: с. 471, 472, 473, 474, 475, 476, 477 · `uv run mathkit review al.10.07 --render`
+
+- ☐ Формули зі скану: [[al.10.07 The fundamental theorem of Galois theory#^verify-p471|с. 471–477]], [[al.10.07 The fundamental theorem of Galois theory#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.10.07 The fundamental theorem of Galois theory#^proof-1|теорема 1]], [[al.10.07 The fundamental theorem of Galois theory#^proof-3|теорема 3]], [[al.10.07 The fundamental theorem of Galois theory#^proof-fta|основна теорема алгебри]].
+- ☐ [[al.10.07 The fundamental theorem of Galois theory#^proof-2|Теорема 2]]: у книзі лише ідея, доведення повністю наше — перевірте кроки 2 і 7.
+- ☐ Вправи 1–4, задачі 1–4 (наші).

@@ -1800,6 +1800,14 @@ flowchart TB
     al_10_06_prop_2["твердж.: Речення 2 і 3"]:::prop
     al_10_06_thm_2["теорема: Теорема 2"]:::thm
   end
+  subgraph al_10_07["al.10.07 Основна теорема теорії Галуа"]
+    al_10_07_thm_1["теорема: Теорема 1"]:::thm
+    al_10_07_def_radicals["озн.: Розв'язність у радикалах"]:::def
+    al_10_07_thm_2["теорема: Теорема 2"]:::thm
+    al_10_07_cor_general["наслідок: Загальне рівняння"]:::cor
+    al_10_07_thm_3["теорема: Теорема 3"]:::thm
+    al_10_07_thm_fta["теорема: Основна теорема алгебри ще раз"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5179,6 +5187,23 @@ flowchart TB
   al_10_06_def_separable --> al_10_06_prop_2
   al_09_05_thm_6 --> al_10_06_thm_2
   al_10_06_prop_1 --> al_10_06_thm_2
+  al_10_06_thm_1 --> al_10_07_thm_1
+  al_10_06_def_galois --> al_10_07_thm_1
+  al_04_06_thm_first_iso --> al_10_07_thm_1
+  al_09_05_def_finite --> al_10_07_def_radicals
+  al_10_02_def_solvable --> al_10_07_thm_2
+  al_10_07_thm_1 --> al_10_07_thm_2
+  al_10_07_def_radicals --> al_10_07_thm_2
+  al_10_02_prop_solvable --> al_10_07_thm_2
+  al_10_06_thm_2 --> al_10_07_thm_2
+  al_10_07_thm_2 --> al_10_07_cor_general
+  al_10_07_thm_1 --> al_10_07_thm_3
+  al_09_05_thm_3 --> al_10_07_thm_3
+  al_10_05_thm_jordan_holder --> al_10_07_thm_3
+  al_10_04_cor_1 --> al_10_07_thm_3
+  al_10_07_thm_1 --> al_10_07_thm_fta
+  al_10_07_thm_3 --> al_10_07_thm_fta
+  al_10_04_thm_2 --> al_10_07_thm_fta
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6745,7 +6770,7 @@ flowchart TB
 | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] |
 | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]], [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
 | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | [[al.10.05 Simple groups#^lem-1\|Лема 1]] |
-| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^thm-1\|Теорема 1]], [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]], [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]], [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]] |
+| [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]], [[al.09.03 Modules over principal ideal domains#^thm-1\|Теорема 1]], [[al.10.01 Direct and semidirect products#^thm-inner\|Внутрішні автоморфізми]], [[al.10.01 Direct and semidirect products#^thm-external\|Зовнішній напівпрямий добуток]], [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]], [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]], [[al.10.07 The fundamental theorem of Galois theory#^thm-1\|Теорема 1]] |
 | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |
 
 ## [[al.05.01 Subspaces\|al.05.01 Підпростори]]
@@ -7208,11 +7233,11 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | озн. | [[al.01.03 Rings and fields#^def-subfield\|Підполе]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]], [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]], [[al.09.05 Algebraic extensions#^def-trace\|Слід елемента]] |
+| [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | озн. | [[al.01.03 Rings and fields#^def-subfield\|Підполе]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]], [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]], [[al.09.05 Algebraic extensions#^def-trace\|Слід елемента]], [[al.10.07 The fundamental theorem of Galois theory#^def-radicals\|Розв'язність у радикалах]] |
 | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]] | теорема | [[al.09.02 Ideals and quotient rings#^thm-4\|Теорема 4]], [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]], [[al.09.05 Algebraic extensions#^prop-sum\|Як знайти многочлен для]], [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] |
 | [[al.09.05 Algebraic extensions#^def-minimal\|Мінімальний многочлен, степінь елемента]] | озн. | [[al.09.02 Ideals and quotient rings#^def-pid\|Означення 3]] | [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^def-transcendence\|Означення 1]] |
 | [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]] | теорема | [[al.09.05 Algebraic extensions#^def-minimal\|Мінімальний многочлен, степінь елемента]], [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^thm-5\|Теореми 4–5]] |
-| [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]] | теорема | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-5\|Теореми 4–5]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-3\|Теорема 3 і наслідок]], [[al.10.06 Galois extensions#^prop-1\|Речення 1]] |
+| [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]] | теорема | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.09.05 Algebraic extensions#^thm-5\|Теореми 4–5]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^thm-3\|Теорема 3 і наслідок]], [[al.10.06 Galois extensions#^prop-1\|Речення 1]], [[al.10.07 The fundamental theorem of Galois theory#^thm-3\|Теорема 3]] |
 | [[al.09.05 Algebraic extensions#^thm-5\|Теореми 4–5]] | теорема | [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]], [[al.09.05 Algebraic extensions#^thm-2\|Теорема 2]] | [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-1-2\|Пропозиції 1–2, наслідок]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^prop-3\|Пропозиція 3]] |
 | [[al.09.05 Algebraic extensions#^prop-sum\|Як знайти многочлен для]] | твердж. | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]] | — |
 | [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | озн. | [[al.09.05 Algebraic extensions#^thm-1\|Теорема 1]] | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]], [[al.10.06 Galois extensions#^def-separable\|Сепарабельний многочлен]] |
@@ -7284,8 +7309,8 @@ flowchart TB
 | [[al.10.02 The commutator subgroup#^thm-1\|Теорема 1]] | теорема | [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |
 | [[al.10.02 The commutator subgroup#^prop-1\|Речення 1]] | твердж. | [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | — |
 | [[al.10.02 The commutator subgroup#^prop-2\|Речення 2]] | твердж. | [[al.04.04 Generating sets#^thm-elementary\|Теорема 2]], [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | — |
-| [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]] | озн. | [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]], [[al.10.05 Simple groups#^prop-abelian\|Абелеві атоми]] |
-| [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | твердж. | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] | [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] |
+| [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]] | озн. | [[al.10.02 The commutator subgroup#^def-commutator\|Комутатор, комутант]] | [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]], [[al.10.05 Simple groups#^prop-abelian\|Абелеві атоми]], [[al.10.07 The fundamental theorem of Galois theory#^thm-2\|Теорема 2]] |
+| [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | твердж. | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.10.02 The commutator subgroup#^prop-basic\|Властивості]] | [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]], [[al.10.07 The fundamental theorem of Galois theory#^thm-2\|Теорема 2]] |
 
 ## [[al.10.03 Group actions\|al.10.03 Дії]]
 
@@ -7305,9 +7330,9 @@ flowchart TB
 |---|---|---|---|
 | [[al.10.04 Sylow theorems#^lem-count\|Лічба за модулем]] | лема | [[al.10.03 Group actions#^thm-1\|Теорема 1 і наслідки]] | [[al.10.04 Sylow theorems#^thm-1\|Теорема 1]], [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]] |
 | [[al.10.04 Sylow theorems#^thm-1\|Теорема 1]] | теорема | [[al.10.04 Sylow theorems#^lem-count\|Лічба за модулем]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] | [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] |
-| [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] | наслідок | [[al.10.04 Sylow theorems#^thm-1\|Теорема 1]], [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | — |
+| [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] | наслідок | [[al.10.04 Sylow theorems#^thm-1\|Теорема 1]], [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]] | [[al.10.07 The fundamental theorem of Galois theory#^thm-3\|Теорема 3]] |
 | [[al.10.04 Sylow theorems#^def-sylow\|Силовська -підгрупа]] | озн. | — | [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] |
-| [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] | теорема | [[al.10.04 Sylow theorems#^def-sylow\|Силовська -підгрупа]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]] |
+| [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] | теорема | [[al.10.04 Sylow theorems#^def-sylow\|Силовська -підгрупа]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.01 Finitely generated abelian groups#^def-torsion\|Примарна група; кручення]] | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]], [[al.10.07 The fundamental theorem of Galois theory#^thm-fta\|Основна теорема алгебри ще раз]] |
 | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]] | теорема | [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]], [[al.10.04 Sylow theorems#^lem-count\|Лічба за модулем]] | [[al.10.04 Sylow theorems#^thm-4\|Теорема 4]] |
 | [[al.10.04 Sylow theorems#^thm-4\|Теорема 4]] | теорема | [[al.10.04 Sylow theorems#^thm-3\|Теорема 3]], [[al.10.03 Group actions#^def-centralizer\|Централізатор, нормалізатор]] | — |
 
@@ -7318,7 +7343,7 @@ flowchart TB
 | [[al.10.05 Simple groups#^def-simple\|Означення 1]] | озн. | [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.10.05 Simple groups#^prop-abelian\|Абелеві атоми]], [[al.10.05 Simple groups#^def-series\|Композиційний ряд]], [[al.10.05 Simple groups#^def-psl\|def-psl]], [[al.10.05 Simple groups#^thm-so3\|Простота]] |
 | [[al.10.05 Simple groups#^prop-abelian\|Абелеві атоми]] | твердж. | [[al.10.05 Simple groups#^def-simple\|Означення 1]], [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]] | — |
 | [[al.10.05 Simple groups#^def-series\|Композиційний ряд]] | озн. | [[al.10.05 Simple groups#^def-simple\|Означення 1]] | [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]] |
-| [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]] | теорема | [[al.10.05 Simple groups#^def-series\|Композиційний ряд]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | — |
+| [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]] | теорема | [[al.10.05 Simple groups#^def-series\|Композиційний ряд]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.10.07 The fundamental theorem of Galois theory#^thm-3\|Теорема 3]] |
 | [[al.10.05 Simple groups#^lem-1\|Лема 1]] | лема | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | [[al.10.05 Simple groups#^prop-1\|Речення 1]] |
 | [[al.10.05 Simple groups#^prop-1\|Речення 1]] | теорема | [[al.10.05 Simple groups#^lem-1\|Лема 1]] | — |
 | [[al.10.05 Simple groups#^def-psl\|def-psl]] | озн. | [[al.10.05 Simple groups#^def-simple\|Означення 1]] | — |
@@ -7329,9 +7354,20 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.10.06 Galois extensions#^prop-1\|Речення 1]] | твердж. | [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]] | [[al.10.06 Galois extensions#^thm-1\|Теорема 1]], [[al.10.06 Galois extensions#^def-galois\|Означення 1]], [[al.10.06 Galois extensions#^thm-2\|Теорема 2]] |
-| [[al.10.06 Galois extensions#^thm-1\|Теорема 1]] | теорема | [[al.10.06 Galois extensions#^prop-1\|Речення 1]], [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | [[al.10.06 Galois extensions#^def-galois\|Означення 1]] |
+| [[al.10.06 Galois extensions#^thm-1\|Теорема 1]] | теорема | [[al.10.06 Galois extensions#^prop-1\|Речення 1]], [[al.09.01 Finitely generated abelian groups#^thm-7\|Теорема 7]] | [[al.10.06 Galois extensions#^def-galois\|Означення 1]], [[al.10.07 The fundamental theorem of Galois theory#^thm-1\|Теорема 1]] |
 | [[al.10.06 Galois extensions#^lem-1\|Лема 1]] | лема | — | — |
-| [[al.10.06 Galois extensions#^def-galois\|Означення 1]] | озн. | [[al.10.06 Galois extensions#^prop-1\|Речення 1]], [[al.10.06 Galois extensions#^thm-1\|Теорема 1]] | — |
+| [[al.10.06 Galois extensions#^def-galois\|Означення 1]] | озн. | [[al.10.06 Galois extensions#^prop-1\|Речення 1]], [[al.10.06 Galois extensions#^thm-1\|Теорема 1]] | [[al.10.07 The fundamental theorem of Galois theory#^thm-1\|Теорема 1]] |
 | [[al.10.06 Galois extensions#^def-separable\|Сепарабельний многочлен]] | озн. | [[al.09.05 Algebraic extensions#^def-splitting\|Означення 2]] | [[al.10.06 Galois extensions#^prop-2\|Речення 2 і 3]] |
 | [[al.10.06 Galois extensions#^prop-2\|Речення 2 і 3]] | твердж. | [[al.10.06 Galois extensions#^def-separable\|Сепарабельний многочлен]] | — |
-| [[al.10.06 Galois extensions#^thm-2\|Теорема 2]] | теорема | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]], [[al.10.06 Galois extensions#^prop-1\|Речення 1]] | — |
+| [[al.10.06 Galois extensions#^thm-2\|Теорема 2]] | теорема | [[al.09.05 Algebraic extensions#^thm-6\|Теорема 6]], [[al.10.06 Galois extensions#^prop-1\|Речення 1]] | [[al.10.07 The fundamental theorem of Galois theory#^thm-2\|Теорема 2]] |
+
+## [[al.10.07 The fundamental theorem of Galois theory\|al.10.07 Основна теорема теорії Галуа]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[al.10.07 The fundamental theorem of Galois theory#^thm-1\|Теорема 1]] | теорема | [[al.10.06 Galois extensions#^thm-1\|Теорема 1]], [[al.10.06 Galois extensions#^def-galois\|Означення 1]], [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | [[al.10.07 The fundamental theorem of Galois theory#^thm-2\|Теорема 2]], [[al.10.07 The fundamental theorem of Galois theory#^thm-3\|Теорема 3]], [[al.10.07 The fundamental theorem of Galois theory#^thm-fta\|Основна теорема алгебри ще раз]] |
+| [[al.10.07 The fundamental theorem of Galois theory#^def-radicals\|Розв'язність у радикалах]] | озн. | [[al.09.05 Algebraic extensions#^def-finite\|Означення 1]] | [[al.10.07 The fundamental theorem of Galois theory#^thm-2\|Теорема 2]] |
+| [[al.10.07 The fundamental theorem of Galois theory#^thm-2\|Теорема 2]] | теорема | [[al.10.02 The commutator subgroup#^def-solvable\|Розв'язна група]], [[al.10.07 The fundamental theorem of Galois theory#^thm-1\|Теорема 1]], [[al.10.07 The fundamental theorem of Galois theory#^def-radicals\|Розв'язність у радикалах]], [[al.10.02 The commutator subgroup#^prop-solvable\|Успадкування]], [[al.10.06 Galois extensions#^thm-2\|Теорема 2]] | [[al.10.07 The fundamental theorem of Galois theory#^cor-general\|Загальне рівняння]] |
+| [[al.10.07 The fundamental theorem of Galois theory#^cor-general\|Загальне рівняння]] | наслідок | [[al.10.07 The fundamental theorem of Galois theory#^thm-2\|Теорема 2]] | — |
+| [[al.10.07 The fundamental theorem of Galois theory#^thm-3\|Теорема 3]] | теорема | [[al.10.07 The fundamental theorem of Galois theory#^thm-1\|Теорема 1]], [[al.09.05 Algebraic extensions#^thm-3\|Теорема 3]], [[al.10.05 Simple groups#^thm-jordan-holder\|Теорема Жордана — Гьольдера]], [[al.10.04 Sylow theorems#^cor-1\|Наслідки 1 і 2]] | [[al.10.07 The fundamental theorem of Galois theory#^thm-fta\|Основна теорема алгебри ще раз]] |
+| [[al.10.07 The fundamental theorem of Galois theory#^thm-fta\|Основна теорема алгебри ще раз]] | теорема | [[al.10.07 The fundamental theorem of Galois theory#^thm-1\|Теорема 1]], [[al.10.07 The fundamental theorem of Galois theory#^thm-3\|Теорема 3]], [[al.10.04 Sylow theorems#^thm-2\|Теорема 2]] | — |
