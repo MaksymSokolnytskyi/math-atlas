@@ -15749,5 +15749,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.06.08-chern": {
+    "file": "an.06.08-chern.webp",
+    "node": "an.06.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2226ac7216c540b2",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.08-hair": {
+    "file": "an.06.08-hair.webp",
+    "node": "an.06.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3ae1391143bb2e6c",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.08-index": {
+    "file": "an.06.08-index.svg",
+    "node": "an.06.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ed9f397c6b557098",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.08-leash": {
+    "file": "an.06.08-leash.webp",
+    "node": "an.06.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9434652fb2a45582",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.08-roots": {
+    "file": "an.06.08-roots.svg",
+    "node": "an.06.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "310210e3aebf7ff4",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.08-skyrmion": {
+    "file": "an.06.08-skyrmion.webp",
+    "node": "an.06.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fb0ba998b3de8dd0",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.08-sweep": {
+    "file": "an.06.08-sweep.webp",
+    "node": "an.06.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "67db8ad4bd04245d",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.08-toric": {
+    "file": "an.06.08-toric.webp",
+    "node": "an.06.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1cb68927cb71821c",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.08-vortices": {
+    "file": "an.06.08-vortices.svg",
+    "node": "an.06.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8b75762388d48c2b",
+    "source": "src/mathkit/figures/analysis/an_06_topology.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
