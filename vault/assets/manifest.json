@@ -18381,5 +18381,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.01.05-comet": {
+    "file": "de.01.05-comet.webp",
+    "node": "de.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b4646e4556f63e8b",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-conjugate": {
+    "file": "de.01.05-conjugate.webp",
+    "node": "de.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "906becdb36f8bfe7",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-cusp": {
+    "file": "de.01.05-cusp.webp",
+    "node": "de.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3e12e2da80f21f06",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-image": {
+    "file": "de.01.05-image.webp",
+    "node": "de.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2ef1145b8ebc748a",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-newton": {
+    "file": "de.01.05-newton.svg",
+    "node": "de.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1cf77d6d0c6346cf",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-obstacles": {
+    "file": "de.01.05-obstacles.svg",
+    "node": "de.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8d234a509a532514",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-phase": {
+    "file": "de.01.05-phase.svg",
+    "node": "de.01.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cab7ad1099fab743",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-polar": {
+    "file": "de.01.05-polar.webp",
+    "node": "de.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3e3925992ce56f31",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-pool": {
+    "file": "de.01.05-pool.webp",
+    "node": "de.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f5d2423de3ce108c",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.05-straighten": {
+    "file": "de.01.05-straighten.webp",
+    "node": "de.01.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "74b641e1da49c34d",
+    "source": "src/mathkit/figures/ode/de_01_diffeo_action.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

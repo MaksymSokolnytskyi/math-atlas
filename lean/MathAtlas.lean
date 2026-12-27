@@ -138,4 +138,5 @@ import MathAtlas.Algebra.Ch12.Sl2Representations
 import MathAtlas.Ode.Ch01.FieldsOnLine
 import MathAtlas.Ode.Ch01.LinearEquations
 import MathAtlas.Ode.Ch01.PhaseFlows
+import MathAtlas.Ode.Ch01.DiffeoAction
 import MathAtlas.Ode.Ch01.PhaseSpaces

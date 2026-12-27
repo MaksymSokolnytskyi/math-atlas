@@ -2068,6 +2068,17 @@ flowchart TB
     de_01_04_prop_projective["твердж.: Проєктивна пряма рятує"]:::prop
     de_01_04_prop_linear_growth["твердж.: Коли потік є"]:::prop
   end
+  subgraph de_01_05["de.01.05 Дія дифеоморфізмів на векторні поля й поля напрямів"]
+    de_01_05_def_image["озн.: Образ вектора; похідна відображення"]:::def
+    de_01_05_prop_image["твердж.: Коректність, лінійність, координати"]:::prop
+    de_01_05_def_pushforward["озн.: Образ поля при дифеоморфізмі"]:::def
+    de_01_05_thm_change["теорема: Розв'язки переходять у розв'язки"]:::thm
+    de_01_05_thm_direction["теорема: Інтегральні криві переходять в інтегральні криві"]:::thm
+    de_01_05_prop_straighten["твердж.: Випрямлення — явно"]:::prop
+    de_01_05_def_conjugate["озн.: Спряжені потоки"]:::def
+    de_01_05_thm_conjugate["теорема: Спряженість потоків = образ полів"]:::thm
+    de_01_05_prop_five["твердж.: П'ять полів на прямій"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5859,6 +5870,22 @@ flowchart TB
   de_01_01_thm_barrow --> de_01_04_prop_projective
   an_05_02_thm_4 --> de_01_04_prop_linear_growth
   de_01_04_thm_velocity --> de_01_04_prop_linear_growth
+  an_03_03_def_contingent --> de_01_05_def_image
+  de_01_05_def_image --> de_01_05_prop_image
+  de_01_05_def_image --> de_01_05_def_pushforward
+  an_03_08_def_diffeo --> de_01_05_def_pushforward
+  de_01_05_def_pushforward --> de_01_05_thm_change
+  de_01_05_def_image --> de_01_05_thm_change
+  de_01_05_thm_change --> de_01_05_thm_direction
+  de_01_01_def_integral_curve --> de_01_05_thm_direction
+  de_01_05_thm_direction --> de_01_05_prop_straighten
+  de_01_01_thm_barrow --> de_01_05_prop_straighten
+  de_01_04_def_smooth_flow --> de_01_05_def_conjugate
+  de_01_05_def_conjugate --> de_01_05_thm_conjugate
+  de_01_05_thm_change --> de_01_05_thm_conjugate
+  de_01_04_thm_velocity --> de_01_05_thm_conjugate
+  de_01_05_thm_conjugate --> de_01_05_prop_five
+  de_01_01_thm_barrow --> de_01_05_prop_five
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6309,7 +6336,7 @@ flowchart TB
 | [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]] | озн. | [[an.02.13 Normed vector spaces and Banach spaces#^def-operator-norm\|Норма оператора]], [[an.02.04 Metric spaces and topological spaces#^thm-norm-equivalence\|Теорема 12]] | [[an.03.03 Derivative of a map between affine spaces#^thm-total\|Теорема 8]], [[an.03.03 Derivative of a map between affine spaces#^def-differential\|Диференціал]], [[an.03.03 Derivative of a map between affine spaces#^thm-contingent\|Теорема 8A]], [[an.03.03 Derivative of a map between affine spaces#^def-gradient\|Градієнт]], [[an.03.03 Derivative of a map between affine spaces#^thm-affine-deriv\|Теорема 8₂]], [[an.03.03 Derivative of a map between affine spaces#^thm-linearity\|Теорема 8₃]], [[an.03.03 Derivative of a map between affine spaces#^thm-partial-maps\|Теорема 9]], [[an.03.03 Derivative of a map between affine spaces#^def-c1\|Диференційовна, неперервно диференційовна]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]], [[an.03.05 Mean value inequality#^lemma-curve\|Лема]], [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]], [[an.03.08 Implicit function theorem#^thm-diff\|Теорема 26]], [[an.03.09 Differentiable manifolds#^cor-tangent\|Наслідки теореми 33₄]], [[an.06.03 Differential forms on an affine space#^def-df\|Диференціал функції]], [[an.06.03 Differential forms on an affine space#^def-pullback\|Прообраз форми]], [[an.07.01 Real vs complex differentiability#^cor-cr\|Наслідки 1–3: умови Коші — Рімана]], [[an.07.01 Real vs complex differentiability#^def-wirtinger\|Похідні за і]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^def-holomorphic\|-голоморфна функція]] |
 | [[an.03.03 Derivative of a map between affine spaces#^thm-total\|Теорема 8]] | теорема | [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]], [[an.03.03 Derivative of a map between affine spaces#^def-directional\|Похідна вздовж вектора]] | [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] |
 | [[an.03.03 Derivative of a map between affine spaces#^def-differential\|Диференціал]] | озн. | [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]] | — |
-| [[an.03.03 Derivative of a map between affine spaces#^def-contingent\|Дотичний вектор, контингенція]] | озн. | [[an.02.05 Sequences. Limits. Convergence#^def-real-limits\|Границі функцій дійсної змінної]] | [[an.03.03 Derivative of a map between affine spaces#^thm-contingent\|Теорема 8A]] |
+| [[an.03.03 Derivative of a map between affine spaces#^def-contingent\|Дотичний вектор, контингенція]] | озн. | [[an.02.05 Sequences. Limits. Convergence#^def-real-limits\|Границі функцій дійсної змінної]] | [[an.03.03 Derivative of a map between affine spaces#^thm-contingent\|Теорема 8A]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-image\|Образ вектора; похідна відображення]] |
 | [[an.03.03 Derivative of a map between affine spaces#^thm-contingent\|Теорема 8A]] | теорема | [[an.03.03 Derivative of a map between affine spaces#^def-contingent\|Дотичний вектор, контингенція]], [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]], [[an.02.06 Product topology#^thm-product-convergence\|Теорема 17]] | [[an.03.09 Differentiable manifolds#^def-manifold\|Многовид класу]], [[an.03.09 Differentiable manifolds#^thm-tangent\|Теорема 33₄]] |
 | [[an.03.03 Derivative of a map between affine spaces#^def-gradient\|Градієнт]] | озн. | [[an.03.01 Affine spaces#^thm-riesz\|Теорема 2₄]], [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]] | [[an.06.05 Orientation of differentiable manifolds#^thm-26\|Теорема 26 і наслідки]] |
 | [[an.03.03 Derivative of a map between affine spaces#^thm-affine-deriv\|Теорема 8₂]] | теорема | [[an.03.01 Affine spaces#^def-affine-map\|Афінне відображення]], [[an.03.03 Derivative of a map between affine spaces#^def-total\|Повна похідна, похідне відображення]] | [[an.03.03 Derivative of a map between affine spaces#^thm-bilinear\|Теорема 9₂]], [[an.03.04 Chain rule#^cor-linear\|Наслідок 1]], [[an.03.04 Chain rule#^cor-inverse\|Наслідок 4]], [[an.03.11 Calculus of variations#^thm-evaluation\|Теорема 44]] |
@@ -6398,7 +6425,7 @@ flowchart TB
 | [[an.03.08 Implicit function theorem#^thm-open-maps\|Твердження A–D]] | теорема | [[an.03.08 Implicit function theorem#^thm-inverse-function\|Теорема 29]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-homeomorphism\|Теорема 11]] | [[an.03.08 Implicit function theorem#^thm-surjective\|Теорема 30]] |
 | [[an.03.08 Implicit function theorem#^thm-surjective\|Теорема 30]] | теорема | [[an.03.08 Implicit function theorem#^thm-inverse-function\|Теорема 29]], [[an.02.11 Complete metric spaces#^thm-balls-compact-complete\|Теорема 41]], [[an.03.08 Implicit function theorem#^thm-open-maps\|Твердження A–D]] | [[an.03.09 Differentiable manifolds#^def-dependent\|Незалежні й залежні функції]] |
 | [[an.03.08 Implicit function theorem#^thm-implicit-cm\|Теорема 31]] | теорема | [[an.03.08 Implicit function theorem#^thm-implicit\|Теорема 28]], [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]], [[an.03.06 Higher-order derivatives#^thm-leibniz\|Теорема 18]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-evaluation\|Теорема 54]] | [[an.03.09 Differentiable manifolds#^thm-implicit-eqs\|Теорема 33₂]], [[an.03.09 Differentiable manifolds#^thm-constant-rank\|Теорема 33₅]] |
-| [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]] | озн. | [[an.03.06 Higher-order derivatives#^def-cm\|Клас]] | [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] |
+| [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]] | озн. | [[an.03.06 Higher-order derivatives#^def-cm\|Клас]] | [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-pushforward\|Образ поля при дифеоморфізмі]] |
 
 ## [[an.03.09 Differentiable manifolds\|an.03.09 Диференційовні многовиди]]
 
@@ -8292,9 +8319,9 @@ flowchart TB
 |---|---|---|---|
 | [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | озн. | — | [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] |
 | [[de.01.01 Phase spaces#^thm-wagons\|Вози Константинова]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] | — |
-| [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] |
+| [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-direction\|Інтегральні криві переходять в інтегральні криві]] |
 | [[de.01.01 Phase spaces#^def-autonomous\|Автономне рівняння, рівновага]] | озн. | — | — |
-| [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | теорема | [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]], [[de.01.04 Phase flows#^prop-projective\|Проєктивна пряма рятує]] |
+| [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | теорема | [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]], [[de.01.04 Phase flows#^prop-projective\|Проєктивна пряма рятує]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^prop-straighten\|Випрямлення — явно]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^prop-five\|П'ять полів на прямій]] |
 | [[de.01.01 Phase spaces#^def-extended\|Рівняння в]] | озн. | — | — |
 | [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | озн. | — | [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] |
 | [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] | твердж. | [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | [[de.01.02 Vector fields on the line#^thm-cycle-robust\|Невироджений цикл грубий]], [[de.01.03 Linear equations#^prop-cycle-stability\|Стійкість циклу за мультиплікатором]] |
@@ -8341,8 +8368,22 @@ flowchart TB
 |---|---|---|---|
 | [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | озн. | [[al.10.03 Group actions#^def-action\|Дія]], [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | [[de.01.04 Phase flows#^prop-flow\|Друга вимога зайва; орбіти не перетинаються]], [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] |
 | [[de.01.04 Phase flows#^prop-flow\|Друга вимога зайва; орбіти не перетинаються]] | твердж. | [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | — |
-| [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] | озн. | [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]], [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | [[de.01.04 Phase flows#^def-velocity\|Поле фазової швидкості]] |
+| [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] | озн. | [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]], [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | [[de.01.04 Phase flows#^def-velocity\|Поле фазової швидкості]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-conjugate\|Спряжені потоки]] |
 | [[de.01.04 Phase flows#^def-velocity\|Поле фазової швидкості]] | озн. | [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] | [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] |
-| [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] | теорема | [[de.01.04 Phase flows#^def-velocity\|Поле фазової швидкості]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] | [[de.01.04 Phase flows#^prop-linear-growth\|Коли потік є]] |
+| [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] | теорема | [[de.01.04 Phase flows#^def-velocity\|Поле фазової швидкості]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[de.01.02 Vector fields on the line#^thm-uniqueness\|Існування та єдиність на прямій]] | [[de.01.04 Phase flows#^prop-linear-growth\|Коли потік є]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-conjugate\|Спряженість потоків = образ полів]] |
 | [[de.01.04 Phase flows#^prop-projective\|Проєктивна пряма рятує]] | твердж. | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | — |
 | [[de.01.04 Phase flows#^prop-linear-growth\|Коли потік є]] | твердж. | [[an.05.02 Existence and uniqueness theorems#^thm-4\|Теорема 4]], [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] | — |
+
+## [[de.01.05 The action of diffeomorphisms on vector fields and direction fields\|de.01.05 Дія дифеоморфізмів на векторні поля й поля напрямів]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-image\|Образ вектора; похідна відображення]] | озн. | [[an.03.03 Derivative of a map between affine spaces#^def-contingent\|Дотичний вектор, контингенція]] | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^prop-image\|Коректність, лінійність, координати]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-pushforward\|Образ поля при дифеоморфізмі]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-change\|Розв'язки переходять у розв'язки]] |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^prop-image\|Коректність, лінійність, координати]] | твердж. | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-image\|Образ вектора; похідна відображення]] | — |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-pushforward\|Образ поля при дифеоморфізмі]] | озн. | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-image\|Образ вектора; похідна відображення]], [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]] | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-change\|Розв'язки переходять у розв'язки]] |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-change\|Розв'язки переходять у розв'язки]] | теорема | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-pushforward\|Образ поля при дифеоморфізмі]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-image\|Образ вектора; похідна відображення]] | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-direction\|Інтегральні криві переходять в інтегральні криві]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-conjugate\|Спряженість потоків = образ полів]] |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-direction\|Інтегральні криві переходять в інтегральні криві]] | теорема | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-change\|Розв'язки переходять у розв'язки]], [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^prop-straighten\|Випрямлення — явно]] |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^prop-straighten\|Випрямлення — явно]] | твердж. | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-direction\|Інтегральні криві переходять в інтегральні криві]], [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | — |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-conjugate\|Спряжені потоки]] | озн. | [[de.01.04 Phase flows#^def-smooth-flow\|Однопараметрична група дифеоморфізмів]] | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-conjugate\|Спряженість потоків = образ полів]] |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-conjugate\|Спряженість потоків = образ полів]] | теорема | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-conjugate\|Спряжені потоки]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-change\|Розв'язки переходять у розв'язки]], [[de.01.04 Phase flows#^thm-velocity\|Рух точки — розв'язок]] | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^prop-five\|П'ять полів на прямій]] |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^prop-five\|П'ять полів на прямій]] | твердж. | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-conjugate\|Спряженість потоків = образ полів]], [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | — |

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 625 з 625 пунктів.**
+**Відкрито 628 з 628 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -154,6 +154,7 @@ tags: [moc, generated]
 | [[de.01.02 Vector fields on the line#Перевірка\|§01.02]] | чернетка | 3 / 3 | с. 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48 |
 | [[de.01.03 Linear equations#Перевірка\|§01.03]] | чернетка | 3 / 3 | с. 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 |
 | [[de.01.04 Phase flows#Перевірка\|§01.04]] | чернетка | 3 / 3 | с. 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68 |
+| [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#Перевірка\|§01.05]] | чернетка | 3 / 3 | с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1482,3 +1483,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.01.04 Phase flows#^verify-p58|с. 58–68]], [[de.01.04 Phase flows#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.01.04 Phase flows#^proof-flow|наслідки групового закону]], [[de.01.04 Phase flows#^proof-velocity|рух — розв'язок]], [[de.01.04 Phase flows#^proof-projective|проєктивна пряма]], [[de.01.04 Phase flows#^proof-linear-growth|лінійний ріст]].
 - ☐ Вправи 1–5 (1–4 — з книги), задачі 1–4 (наші).
+
+## §01.05 Дія дифеоморфізмів на векторні поля й поля напрямів
+
+Сторінки скану: с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78 · `uv run mathkit review de.01.05 --render`
+
+- ☐ Звірка зі сканом: [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^verify-p68|с. 68–78]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^proof-image|похідна]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^proof-change|заміна змінних]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^proof-direction|поля напрямів]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^proof-straighten|випрямлення]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^proof-conjugate|спряженість]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^proof-five|п'ять полів]].
+- ☐ Вправи 1–5 (1–3 — з книги), задачі 1–4 (наші).
