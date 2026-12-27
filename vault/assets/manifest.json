@@ -6999,6 +6999,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.11.01-blocks": {
+    "file": "al.11.01-blocks.svg",
+    "node": "al.11.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "982245b51d7383f1",
+    "source": "src/mathkit/figures/algebra/al_11_invariant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.01-channel": {
+    "file": "al.11.01-channel.svg",
+    "node": "al.11.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "43239e222bb28a6c",
+    "source": "src/mathkit/figures/algebra/al_11_invariant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.01-elastic": {
+    "file": "al.11.01-elastic.webp",
+    "node": "al.11.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c2323ae8fd4baacf",
+    "source": "src/mathkit/figures/algebra/al_11_invariant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.01-lines": {
+    "file": "al.11.01-lines.webp",
+    "node": "al.11.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "bbd3e52c9a2490b0",
+    "source": "src/mathkit/figures/algebra/al_11_invariant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.01-masses": {
+    "file": "al.11.01-masses.svg",
+    "node": "al.11.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9249e4b6a96740a5",
+    "source": "src/mathkit/figures/algebra/al_11_invariant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.01-mug": {
+    "file": "al.11.01-mug.webp",
+    "node": "al.11.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "92e36dc083fe8a04",
+    "source": "src/mathkit/figures/algebra/al_11_invariant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.11.01-vote": {
+    "file": "al.11.01-vote.webp",
+    "node": "al.11.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "375fc1317e170420",
+    "source": "src/mathkit/figures/algebra/al_11_invariant.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",

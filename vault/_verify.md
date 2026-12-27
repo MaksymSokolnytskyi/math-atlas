@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 547 з 547 пунктів.**
+**Відкрито 553 з 553 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -136,6 +136,7 @@ tags: [moc, generated]
 | [[al.10.05 Simple groups#Перевірка\|§10.05]] | чернетка | 4 / 4 | с. 461, 462, 463, 464, 465 |
 | [[al.10.06 Galois extensions#Перевірка\|§10.06]] | чернетка | 4 / 4 | с. 465, 466, 467, 468, 469, 470, 471 |
 | [[al.10.07 The fundamental theorem of Galois theory#Перевірка\|§10.07]] | чернетка | 4 / 4 | с. 471, 472, 473, 474, 475, 476, 477 |
+| [[al.11.01 Invariant subspaces#Перевірка\|§11.01]] | чернетка | 6 / 6 | с. 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1296,3 +1297,14 @@ tags: [moc, generated]
 - ☐ Доведення: [[al.10.07 The fundamental theorem of Galois theory#^proof-1|теорема 1]], [[al.10.07 The fundamental theorem of Galois theory#^proof-3|теорема 3]], [[al.10.07 The fundamental theorem of Galois theory#^proof-fta|основна теорема алгебри]].
 - ☐ [[al.10.07 The fundamental theorem of Galois theory#^proof-2|Теорема 2]]: у книзі лише ідея, доведення повністю наше — перевірте кроки 2 і 7.
 - ☐ Вправи 1–4, задачі 1–4 (наші).
+
+## §11.01 Інваріантні підпростори
+
+Сторінки скану: с. 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491 · `uv run mathkit review al.11.01 --render`
+
+- ☐ Формули зі скану: [[al.11.01 Invariant subspaces#^verify-p478|(1)–(8)]], [[al.11.01 Invariant subspaces#^verify-terms|термінологія]].
+- ☐ Основи: [[al.11.01 Invariant subspaces#^proof-1|1]], [[al.11.01 Invariant subspaces#^proof-2|2]], [[al.11.01 Invariant subspaces#^proof-standard|приклади 3–4]].
+- ☐ Шур: [[al.11.01 Invariant subspaces#^proof-thm-1|теорема 1]], [[al.11.01 Invariant subspaces#^proof-schur|теорема 2]], [[al.11.01 Invariant subspaces#^proof-cor-schur|наслідки]].
+- ☐ Цілком звідні: [[al.11.01 Invariant subspaces#^proof-3|пропозиція 3]], [[al.11.01 Invariant subspaces#^proof-thm-3|теорема 3]], [[al.11.01 Invariant subspaces#^proof-sum|суми]].
+- ☐ Ізотипні: [[al.11.01 Invariant subspaces#^proof-isotypic|компоненти]], [[al.11.01 Invariant subspaces#^proof-thm-4|теорема 4]], [[al.11.01 Invariant subspaces#^proof-burnside|Бернсайд]], [[al.11.01 Invariant subspaces#^proof-prop-4|пропозиція 4]].
+- ☐ Вправи 1–4 (задачі автора), задачі 1–4 (наші).

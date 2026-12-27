@@ -146,7 +146,7 @@ chapters:
     uk: Лінійні представлення й асоціативні алгебри
     en: Linear representations and associative algebras
     sections:
-      - {n: 1, slug: invariant-subspaces, uk: "Інваріантні підпростори", en: "Invariant subspaces", src: ["vinberg:11.1"], status: todo}
+      - {n: 1, slug: invariant-subspaces, uk: "Інваріантні підпростори", en: "Invariant subspaces", src: ["vinberg:11.1"], status: drafted}
       - {n: 2, slug: complete-reducibility, uk: "Повна звідність представлень скінченних і компактних груп", en: "Complete reducibility of representations of finite and compact groups", src: ["vinberg:11.2"], status: todo}
       - {n: 3, slug: associative-algebras, uk: "Скінченновимірні асоціативні алгебри", en: "Finite-dimensional associative algebras", src: ["vinberg:11.3"], status: todo}
       - {n: 4, slug: finite-group-reps, uk: "Лінійні представлення скінченних груп", en: "Linear representations of finite groups", src: ["vinberg:11.4"], status: todo}
