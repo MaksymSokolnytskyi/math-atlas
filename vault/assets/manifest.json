@@ -18829,5 +18829,173 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.02.08-cap": {
+    "file": "de.02.08-cap.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1a3f4f7de3ee7e30",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-clairaut": {
+    "file": "de.02.08-clairaut.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6593cbac23123070",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-docking": {
+    "file": "de.02.08-docking.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b8256f4deb7162c7",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-dual": {
+    "file": "de.02.08-dual.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "56ac0124b837debe",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-fan": {
+    "file": "de.02.08-fan.svg",
+    "node": "de.02.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "82eadca21e38c715",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-fold": {
+    "file": "de.02.08-fold.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ff31e14babf04d0b",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-ladder": {
+    "file": "de.02.08-ladder.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5c54e84b0298b2fe",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-lift": {
+    "file": "de.02.08-lift.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "da32da83e3a70fd8",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-schuler": {
+    "file": "de.02.08-schuler.svg",
+    "node": "de.02.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "105d9b39d8927738",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-shaft": {
+    "file": "de.02.08-shaft.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7f28907fdc81f56c",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-surface": {
+    "file": "de.02.08-surface.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7038dc46bcfa3a49",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.08-tower": {
+    "file": "de.02.08-tower.webp",
+    "node": "de.02.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ba2be1fd3872e2d3",
+    "source": "src/mathkit/figures/ode/de_02_higher_order.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

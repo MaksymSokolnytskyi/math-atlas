@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 634 з 634 пунктів.**
+**Відкрито 637 з 637 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -157,6 +157,7 @@ tags: [moc, generated]
 | [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#Перевірка\|§01.05]] | чернетка | 3 / 3 | с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78 |
 | [[de.01.06 Symmetries#Перевірка\|§01.06]] | чернетка | 3 / 3 | с. 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 |
 | [[de.02.07 Rectification theorems#Перевірка\|§02.07]] | чернетка | 3 / 3 | с. 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106 |
+| [[de.02.08 Applications to equations of higher order#Перевірка\|§02.08]] | чернетка | 3 / 3 | с. 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1509,3 +1510,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.02.07 Rectification theorems#^verify-p91|с. 91–106]], [[de.02.07 Rectification theorems#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.02.07 Rectification theorems#^proof-rectification|основна теорема]], [[de.02.07 Rectification theorems#^proof-initial|наслідок 4]], [[de.02.07 Rectification theorems#^proof-transition|наслідок 5]], [[de.02.07 Rectification theorems#^proof-parameter|наслідок 6]], [[de.02.07 Rectification theorems#^proof-continuation|продовження]], [[de.02.07 Rectification theorems#^proof-growth|лінійний ріст]], [[de.02.07 Rectification theorems#^proof-box|випрямлення поля]].
 - ☐ Вправи 1–5 (1, 4 — з книги), задачі 1–4 (наші).
+
+## §02.08 Застосування до рівнянь вищих порядків
+
+Сторінки скану: с. 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120 · `uv run mathkit review de.02.08 --render`
+
+- ☐ Звірка зі сканом: [[de.02.08 Applications to equations of higher order#^verify-p107|с. 107–120]] (дві описки), [[de.02.08 Applications to equations of higher order#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.02.08 Applications to equations of higher order#^proof-system|еквівалентність]], [[de.02.08 Applications to equations of higher order#^proof-differences|різниці]], [[de.02.08 Applications to equations of higher order#^proof-forever|продовження]], [[de.02.08 Applications to equations of higher order#^proof-newton|Гамільтон]], [[de.02.08 Applications to equations of higher order#^proof-shaft|камінь крізь Землю]], [[de.02.08 Applications to equations of higher order#^proof-relative|заглушка]], [[de.02.08 Applications to equations of higher order#^proof-traces|поле слідів]], [[de.02.08 Applications to equations of higher order#^proof-clairaut|Клеро]], [[de.02.08 Applications to equations of higher order#^proof-legendre|Лежандр]].
+- ☐ Вправи 1–5 (1, 2, 4 — з книги), задачі 1–4 (наші).
