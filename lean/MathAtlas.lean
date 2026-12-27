@@ -57,6 +57,7 @@ import MathAtlas.Analysis.Ch06.Topology
 import MathAtlas.Analysis.Ch07.CauchyRiemann
 import MathAtlas.Analysis.Ch07.Cauchy
 import MathAtlas.Analysis.Ch07.Analytic
+import MathAtlas.Analysis.Ch07.Meromorphic
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields

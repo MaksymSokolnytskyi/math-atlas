@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 558 з 558 пунктів.**
+**Відкрито 564 з 564 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -72,6 +72,7 @@ tags: [moc, generated]
 | [[an.07.01 Real vs complex differentiability#Перевірка\|§07.01]] | чернетка | 4 / 4 | с. 325, 326, 327, 328, 329, 330, 331, 332 |
 | [[an.07.02 Holomorphic functions. Cauchy integral formulas#Перевірка\|§07.02]] | чернетка | 4 / 4 | с. 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343 |
 | [[an.07.03 Consequences of Cauchy's second integral formula#Перевірка\|§07.03]] | чернетка | 6 / 6 | с. 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372 |
+| [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#Перевірка\|§07.04]] | чернетка | 6 / 6 | с. 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 412, 413, 415, 418, 424, 425 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -736,6 +737,17 @@ tags: [moc, generated]
 - ☐ Середнє й максимум: [[an.07.03 Consequences of Cauchy's second integral formula#^proof-12|12]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-maximum|1–4]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-dalembert|Даламбер]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-boundary|6]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-compact|7]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-lp|9₂]].
 - ☐ Ліувілль, Гельфанд, Вейєрштрасс: [[an.07.03 Consequences of Cauchy's second integral formula#^proof-13|13]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-liouville|наслідок]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-14|14]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-mazur|Мазур]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-15|15]], [[an.07.03 Consequences of Cauchy's second integral formula#^proof-cor-15|ряди й добутки]].
 - ☐ Вправи 1–4, задачі 1–4 (наші).
+
+## §07.04 Мероморфні функції. Полюси, істотно особливі точки, лишки
+
+Сторінки скану: с. 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 412, 413, 415, 418, 424, 425 · `uv run mathkit review an.07.04 --render`
+
+- ☐ Звірка зі сканом: [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-p374|с. 374–386]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-p398|398]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-p401|401]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-p412|412–413 (знак тангенса)]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-p415|415]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-p418|418]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-p424|424 (знак в інтерполяції)]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-p425|425]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^verify-terms|термінологія]].
+- ☐ Лоран і особливості: [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-16|теорема 16]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-cor-16|наслідки]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-17|теорема 17]].
+- ☐ Лишки: [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-19|19]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-19-2|19₂]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-20|20]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-22|22]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-23|23]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-24|24]].
+- ☐ Корені: [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-25|25–26]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-hurwitz|Гурвіц]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-open|відкритість]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-27|27]].
+- ☐ Розклади: [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-28|28]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-29|29]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-zeta|дзета]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-30|30]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^proof-cor-30|наслідки]].
+- ☐ Вправи 1–5, задачі 1–4 (наші).
 
 ## §01.01 Вступ
 

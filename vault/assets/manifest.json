@@ -16659,5 +16659,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.07.04-beads": {
+    "file": "an.07.04-beads.webp",
+    "node": "an.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "257e9f24a3c75540",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-energy": {
+    "file": "an.07.04-energy.svg",
+    "node": "an.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4b9c56067780f20d",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-essential": {
+    "file": "an.07.04-essential.webp",
+    "node": "an.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "11d7b32a7655902d",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-expansions": {
+    "file": "an.07.04-expansions.svg",
+    "node": "an.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f65b8803d4350050",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-howl": {
+    "file": "an.07.04-howl.webp",
+    "node": "an.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3e569a97df5efbf7",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-laurent": {
+    "file": "an.07.04-laurent.svg",
+    "node": "an.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "021370bff3c73216",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-pairing": {
+    "file": "an.07.04-pairing.webp",
+    "node": "an.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "512a6bce5cb9e65c",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-sphere": {
+    "file": "an.07.04-sphere.webp",
+    "node": "an.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e601b449a6a18046",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-street": {
+    "file": "an.07.04-street.svg",
+    "node": "an.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "48d6f0fa2a16b905",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.04-swap": {
+    "file": "an.07.04-swap.webp",
+    "node": "an.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e041947760fc46e5",
+    "source": "src/mathkit/figures/analysis/an_07_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

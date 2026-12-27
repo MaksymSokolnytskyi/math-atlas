@@ -116,7 +116,7 @@ chapters:
       - {n: 1, slug: real-vs-complex-differentiability, uk: "Диференційовність над ℝ і над ℂ", en: "Real vs complex differentiability", src: ["schwartz-2:7.1"], status: drafted}
       - {n: 2, slug: holomorphic-cauchy, uk: "Голоморфні функції. Інтегральні формули Коші", en: "Holomorphic functions. Cauchy integral formulas", src: ["schwartz-2:7.2"], status: drafted}
       - {n: 3, slug: cauchy-consequences, uk: "Наслідки другої інтегральної формули Коші", en: "Consequences of Cauchy's second integral formula", src: ["schwartz-2:7.3"], status: drafted}
-      - {n: 4, slug: meromorphic-residues, uk: "Мероморфні функції. Полюси, істотно особливі точки, лишки", en: "Meromorphic functions. Poles, essential singularities, residues", src: ["schwartz-2:7.4"], status: todo}
+      - {n: 4, slug: meromorphic-residues, uk: "Мероморфні функції. Полюси, істотно особливі точки, лишки", en: "Meromorphic functions. Poles, essential singularities, residues", src: ["schwartz-2:7.4"], status: drafted}
       - {n: 5, slug: residue-integrals, uk: "Обчислення визначених інтегралів лишками", en: "Definite integrals by residues", src: ["schwartz-2:7.5"], status: todo}
       - {n: 6, slug: ascoli-montel, uk: "Доповнення з топології. Теореми Асколі й Монтеля", en: "Supplement: Ascoli and Montel theorems", src: ["schwartz-2:7.6"], status: todo}
 
