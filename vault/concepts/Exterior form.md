@@ -30,4 +30,4 @@ aliases: [Зовнішня форма, exterior form, p-форма, ковект
 
 ## Пов'язане
 
-- [[Exterior algebra]] · [[Tensor]] · [[al.02.04 Determinants|визначник]]
+- [[Differential form]] · [[Exterior algebra]] · [[Tensor]] · [[al.02.04 Determinants|визначник]]

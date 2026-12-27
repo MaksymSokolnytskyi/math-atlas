@@ -14587,5 +14587,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.06.03-angle-form": {
+    "file": "an.06.03-angle-form.webp",
+    "node": "an.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "43691bf9a97f76f9",
+    "source": "src/mathkit/figures/analysis/an_06_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.03-moving-charge": {
+    "file": "an.06.03-moving-charge.webp",
+    "node": "an.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f7c2b1c004cee18f",
+    "source": "src/mathkit/figures/analysis/an_06_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.03-one-forms": {
+    "file": "an.06.03-one-forms.svg",
+    "node": "an.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ce549b83dc8c00e4",
+    "source": "src/mathkit/figures/analysis/an_06_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.03-polar-pullback": {
+    "file": "an.06.03-polar-pullback.webp",
+    "node": "an.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d8acd915b126d27b",
+    "source": "src/mathkit/figures/analysis/an_06_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.03-spherical-cell": {
+    "file": "an.06.03-spherical-cell.webp",
+    "node": "an.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9c8a34ca2480a77c",
+    "source": "src/mathkit/figures/analysis/an_06_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.03-task-box-muller": {
+    "file": "an.06.03-task-box-muller.svg",
+    "node": "an.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9557acd1c1302992",
+    "source": "src/mathkit/figures/analysis/an_06_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.03-task-heat": {
+    "file": "an.06.03-task-heat.svg",
+    "node": "an.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "47a78bbe86ecc7b3",
+    "source": "src/mathkit/figures/analysis/an_06_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

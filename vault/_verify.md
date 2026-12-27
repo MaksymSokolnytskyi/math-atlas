@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 467 з 467 пунктів.**
+**Відкрито 471 з 471 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -63,6 +63,7 @@ tags: [moc, generated]
 | [[an.05.04 Linear equations with constant coefficients#Перевірка\|§05.04]] | чернетка | 4 / 4 | с. 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 |
 | [[an.06.01 Alternating multilinear maps#Перевірка\|§06.01]] | чернетка | 4 / 4 | с. 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97 |
 | [[an.06.02 Orientation of a finite-dimensional real vector space#Перевірка\|§06.02]] | чернетка | 4 / 4 | с. 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110 |
+| [[an.06.03 Differential forms on an affine space#Перевірка\|§06.03]] | чернетка | 4 / 4 | с. 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -630,6 +631,15 @@ tags: [moc, generated]
 - ☐ Доведення з книги: [[an.06.02 Orientation of a finite-dimensional real vector space#^proof-two-classes|два класи]], [[an.06.02 Orientation of a finite-dimensional real vector space#^proof-forms|базиси й форми]], [[an.06.02 Orientation of a finite-dimensional real vector space#^proof-10|теорема 10]], [[an.06.02 Orientation of a finite-dimensional real vector space#^proof-alpha|форма $\alpha$]], [[an.06.02 Orientation of a finite-dimensional real vector space#^proof-11|теорема 11]].
 - ☐ Наші доповнення: [[an.06.02 Orientation of a finite-dimensional real vector space#^gap-components|компоненти $GL_N$]], таблиця контрприкладів.
 - ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §06.03 Диференціальні форми в афінному просторі
+
+Сторінки скану: с. 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127 · `uv run mathkit review an.06.03 --render`
+
+- ☐ Формули зі скану: [[an.06.03 Differential forms on an affine space#^verify-p111|с. 111–119]], [[an.06.03 Differential forms on an affine space#^verify-p120|с. 120–127]], [[an.06.03 Differential forms on an affine space#^verify-terms|термінологія]].
+- ☐ Доведення: [[an.06.03 Differential forms on an affine space#^proof-12|теорема 12]], [[an.06.03 Differential forms on an affine space#^proof-13|теорема 13]], [[an.06.03 Differential forms on an affine space#^proof-14|теорема 14]], [[an.06.03 Differential forms on an affine space#^proof-cor-14|наслідки]], [[an.06.03 Differential forms on an affine space#^proof-14-2|теорема $14_2$]].
+- ☐ Наші пояснення: [[an.06.03 Differential forms on an affine space#^gap-three-meanings|три значення $dx$]], [[an.06.03 Differential forms on an affine space#^gap-direction|чому назад]], [[an.06.03 Differential forms on an affine space#^gap-plane|пастка $N=2$]], [[an.06.03 Differential forms on an affine space#^ex-angle|форма кута]].
+- ☐ Вправи 1–3, задачі 1–6 (наші).
 
 ## §01.01 Вступ
 
