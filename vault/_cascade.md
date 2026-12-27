@@ -2019,6 +2019,18 @@ flowchart TB
     al_12_04_thm_sl2["теорема: Класифікація"]:::thm
     al_12_04_prop_so3["твердж.: Повороти: задачі 5–7 автора"]:::prop
   end
+  subgraph de_01_01["de.01.01 Фазові простори"]
+    de_01_01_def_phase_space["озн.: Фазовий простір"]:::def
+    de_01_01_thm_wagons["теорема: Вози Константинова"]:::thm
+    de_01_01_def_integral_curve["озн.: Інтегральна крива; розв'язок"]:::def
+    de_01_01_def_autonomous["озн.: Автономне рівняння, рівновага"]:::def
+    de_01_01_thm_barrow["теорема: Формула Барроу"]:::thm
+    de_01_01_def_extended["озн.: Рівняння в"]:::def
+    de_01_01_def_successor["озн.: Функція послідовності"]:::def
+    de_01_01_prop_successor["твердж.: Як читати діаграму"]:::prop
+    de_01_01_prop_oscillator["твердж.: Малі коливання"]:::prop
+    de_01_01_thm_hopf["теорема: Задачі 1–4 автора"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -5763,6 +5775,12 @@ flowchart TB
   al_12_04_thm_2 --> al_12_04_thm_sl2
   al_12_04_thm_sl2 --> al_12_04_prop_so3
   al_12_03_thm_su2 --> al_12_04_prop_so3
+  an_06_08_cor_68 --> de_01_01_thm_wagons
+  an_05_01_def_ode --> de_01_01_def_integral_curve
+  de_01_01_def_integral_curve --> de_01_01_thm_barrow
+  de_01_01_def_successor --> de_01_01_prop_successor
+  de_01_01_prop_oscillator --> de_01_01_thm_hopf
+  an_06_08_thm_54 --> de_01_01_thm_hopf
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6721,7 +6739,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]], [[an.02.03 Continuous maps. Homeomorphisms#^def-continuity\|Неперервність у точці]] | [[an.05.01 Setting of the problem#^prop-c1\|Розв'язок належить до]], [[an.05.01 Setting of the problem#^thm-reduction\|Зведення до першого порядку]], [[an.05.01 Setting of the problem#^def-regular\|Регулярне рівняння]], [[an.05.01 Setting of the problem#^def-cauchy-condition\|Умова Коші]], [[an.05.02 Existence and uniqueness theorems#^def-safety\|Інтервал і куля безпеки]], [[an.05.02 Existence and uniqueness theorems#^def-lipschitz\|Локальна умова Ліпшиця за]], [[an.05.02 Existence and uniqueness theorems#^thm-3\|Теорема 3]], [[an.05.02 Existence and uniqueness theorems#^def-first-integral\|Перший інтеграл]], [[an.05.03 Linear differential equations#^def-linear-ode\|Лінійне рівняння]] |
+| [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | озн. | [[an.03.01 Affine spaces#^def-affine\|Афінний простір]], [[an.03.03 Derivative of a map between affine spaces#^def-derivative-vector\|Похідний вектор]], [[an.02.03 Continuous maps. Homeomorphisms#^def-continuity\|Неперервність у точці]] | [[an.05.01 Setting of the problem#^prop-c1\|Розв'язок належить до]], [[an.05.01 Setting of the problem#^thm-reduction\|Зведення до першого порядку]], [[an.05.01 Setting of the problem#^def-regular\|Регулярне рівняння]], [[an.05.01 Setting of the problem#^def-cauchy-condition\|Умова Коші]], [[an.05.02 Existence and uniqueness theorems#^def-safety\|Інтервал і куля безпеки]], [[an.05.02 Existence and uniqueness theorems#^def-lipschitz\|Локальна умова Ліпшиця за]], [[an.05.02 Existence and uniqueness theorems#^thm-3\|Теорема 3]], [[an.05.02 Existence and uniqueness theorems#^def-first-integral\|Перший інтеграл]], [[an.05.03 Linear differential equations#^def-linear-ode\|Лінійне рівняння]], [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] |
 | [[an.05.01 Setting of the problem#^prop-c1\|Розв'язок належить до]] | твердж. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-composition\|Теорема 10]], [[an.03.06 Higher-order derivatives#^thm-comp-cm\|Теорема 19]] | [[an.05.01 Setting of the problem#^prop-integral\|Інтегральна форма]], [[an.05.02 Existence and uniqueness theorems#^thm-8\|Теорема 8]] |
 | [[an.05.01 Setting of the problem#^thm-reduction\|Зведення до першого порядку]] | теорема | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]], [[an.03.03 Derivative of a map between affine spaces#^thm-product-target\|Теорема 8₄]], [[an.03.06 Higher-order derivatives#^def-second\|Друга похідна]] | [[an.05.01 Setting of the problem#^def-regular\|Регулярне рівняння]], [[an.05.01 Setting of the problem#^def-cauchy-condition\|Умова Коші]] |
 | [[an.05.01 Setting of the problem#^def-regular\|Регулярне рівняння]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]], [[an.05.01 Setting of the problem#^thm-reduction\|Зведення до першого порядку]] | — |
@@ -6916,7 +6934,7 @@ flowchart TB
 | [[an.06.08 Applications of forms to algebraic topology#^thm-49\|Теорема 49]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-41\|Теорема 41]], [[an.06.08 Applications of forms to algebraic topology#^def-homology\|Гомологія]], [[an.06.06 Integration of forms on an oriented manifold#^thm-35\|Теорема 35 і наслідок]] | [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]], [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]] |
 | [[an.06.08 Applications of forms to algebraic topology#^def-homotopy\|Гомотопія]] | озн. | [[an.02.09 Connected spaces#^def-path\|Шлях]] | [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.06.08 Applications of forms to algebraic topology#^def-simply\|Однозв'язність, -зв'язність]], [[an.06.08 Applications of forms to algebraic topology#^thm-55\|Теорема 55]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-homotopy\|Гомотопія]], [[an.04.02 Radon measures on a locally compact space#^thm-partition\|Теорема 11]], [[an.02.08 Continuous functions on compact spaces#^prop-set-distance\|Відстань між множинами]] | [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]], [[an.06.08 Applications of forms to algebraic topology#^cor-54\|Наслідки 2–6]], [[an.06.08 Applications of forms to algebraic topology#^thm-57\|Теореми 56 і 57]], [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]] |
-| [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.06.08 Applications of forms to algebraic topology#^thm-47\|Теореми 46–48]], [[an.06.08 Applications of forms to algebraic topology#^thm-49\|Теорема 49]] | [[an.06.08 Applications of forms to algebraic topology#^cor-54\|Наслідки 2–6]], [[an.06.08 Applications of forms to algebraic topology#^thm-59\|Теорема 59]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]] |
+| [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.06.08 Applications of forms to algebraic topology#^thm-47\|Теореми 46–48]], [[an.06.08 Applications of forms to algebraic topology#^thm-49\|Теорема 49]] | [[an.06.08 Applications of forms to algebraic topology#^cor-54\|Наслідки 2–6]], [[an.06.08 Applications of forms to algebraic topology#^thm-59\|Теорема 59]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[de.01.01 Phase spaces#^thm-hopf\|Задачі 1–4 автора]] |
 | [[an.06.08 Applications of forms to algebraic topology#^cor-54\|Наслідки 2–6]] | наслідок | [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]], [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.06.07 Stokes' formula#^thm-39\|Теорема 39]] | [[an.06.08 Applications of forms to algebraic topology#^cor-61\|Наслідок]] |
 | [[an.06.08 Applications of forms to algebraic topology#^def-simply\|Однозв'язність, -зв'язність]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^def-homotopy\|Гомотопія]] | [[an.06.08 Applications of forms to algebraic topology#^thm-59\|Теорема 59]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-55\|Теорема 55]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-homotopy\|Гомотопія]], [[an.02.08 Continuous functions on compact spaces#^thm-heine-cantor\|Теорема 31]] | [[an.06.08 Applications of forms to algebraic topology#^cor-58\|Наслідки 1–5]] |
@@ -6934,7 +6952,7 @@ flowchart TB
 | [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^thm-49\|Теорема 49]] | [[an.07.02 Holomorphic functions. Cauchy integral formulas#^cor-index\|Довільний цикл]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19\|Теореми 18 і 19]] |
 | [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.07 Stokes' formula#^def-boundary\|Многовид із краєм]] | [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] |
-| [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] | наслідок | [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]], [[an.02.04 Metric spaces and topological spaces#^def-equivalent\|Еквівалентні метрики й норми]] | [[an.07.03 Consequences of Cauchy's second integral formula#^cor-dalembert\|Наслідок 5]] |
+| [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] | наслідок | [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]], [[an.02.04 Metric spaces and topological spaces#^def-equivalent\|Еквівалентні метрики й норми]] | [[an.07.03 Consequences of Cauchy's second integral formula#^cor-dalembert\|Наслідок 5]], [[de.01.01 Phase spaces#^thm-wagons\|Вози Константинова]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-58\|Теорема 58]] | — |
 
 ## [[an.07.01 Real vs complex differentiability\|an.07.01 Диференційовність над ℝ і над ℂ]]
@@ -8189,3 +8207,18 @@ flowchart TB
 | [[al.12.04 Linear representations of Lie groups#^lem-ladder\|Леми 1–3]] | лема | — | [[al.12.04 Linear representations of Lie groups#^thm-sl2\|Класифікація]] |
 | [[al.12.04 Linear representations of Lie groups#^thm-sl2\|Класифікація]] | теорема | [[al.12.04 Linear representations of Lie groups#^lem-ladder\|Леми 1–3]], [[al.12.04 Linear representations of Lie groups#^thm-1\|Теорема 1 і наслідок]], [[al.12.04 Linear representations of Lie groups#^thm-2\|Теореми 2 і 3]] | [[al.12.04 Linear representations of Lie groups#^prop-so3\|Повороти: задачі 5–7 автора]] |
 | [[al.12.04 Linear representations of Lie groups#^prop-so3\|Повороти: задачі 5–7 автора]] | твердж. | [[al.12.04 Linear representations of Lie groups#^thm-sl2\|Класифікація]], [[al.12.03 Tangent Lie algebra and the adjoint representation#^thm-su2\|Приклад 4]] | — |
+
+## [[de.01.01 Phase spaces\|de.01.01 Фазові простори]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | озн. | — | — |
+| [[de.01.01 Phase spaces#^thm-wagons\|Вози Константинова]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] | — |
+| [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] |
+| [[de.01.01 Phase spaces#^def-autonomous\|Автономне рівняння, рівновага]] | озн. | — | — |
+| [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | теорема | [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | — |
+| [[de.01.01 Phase spaces#^def-extended\|Рівняння в]] | озн. | — | — |
+| [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | озн. | — | [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] |
+| [[de.01.01 Phase spaces#^prop-successor\|Як читати діаграму]] | твердж. | [[de.01.01 Phase spaces#^def-successor\|Функція послідовності]] | — |
+| [[de.01.01 Phase spaces#^prop-oscillator\|Малі коливання]] | твердж. | — | [[de.01.01 Phase spaces#^thm-hopf\|Задачі 1–4 автора]] |
+| [[de.01.01 Phase spaces#^thm-hopf\|Задачі 1–4 автора]] | теорема | [[de.01.01 Phase spaces#^prop-oscillator\|Малі коливання]], [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]] | — |

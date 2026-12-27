@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 613 з 613 пунктів.**
+**Відкрито 616 з 616 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -150,6 +150,7 @@ tags: [moc, generated]
 | [[al.12.02 The exponential map#Перевірка\|§12.02]] | чернетка | 4 / 4 | с. 545, 546, 547, 548, 549 |
 | [[al.12.03 Tangent Lie algebra and the adjoint representation#Перевірка\|§12.03]] | чернетка | 4 / 4 | с. 549, 550, 551, 552, 553, 554, 555 |
 | [[al.12.04 Linear representations of Lie groups#Перевірка\|§12.04]] | чернетка | 4 / 4 | с. 555, 556, 557, 558, 559, 560, 561, 562 |
+| [[de.01.01 Phase spaces#Перевірка\|§01.01]] | чернетка | 3 / 3 | с. 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1446,3 +1447,11 @@ tags: [moc, generated]
 - ☐ Загальне: [[al.12.04 Linear representations of Lie groups#^proof-thm-1|теорема 1]], [[al.12.04 Linear representations of Lie groups#^proof-ideals|ідеали]], [[al.12.04 Linear representations of Lie groups#^proof-thm-2|унітарний прийом]].
 - ☐ $SL_2$: [[al.12.04 Linear representations of Lie groups#^proof-ladder|леми]], [[al.12.04 Linear representations of Lie groups#^proof-sl2|класифікація]], [[al.12.04 Linear representations of Lie groups#^proof-so3|повороти]].
 - ☐ Вправи 1–4, задачі 1–4 (наші).
+
+## §01.01 Фазові простори
+
+Сторінки скану: с. 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 · `uv run mathkit review de.01.01 --render`
+
+- ☐ Звірка зі сканом: [[de.01.01 Phase spaces#^verify-p18|с. 11–35]], [[de.01.01 Phase spaces#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.01.01 Phase spaces#^proof-wagons|вози]], [[de.01.01 Phase spaces#^proof-barrow|формула (3)]], [[de.01.01 Phase spaces#^proof-successor|діаграма Ламерея]], [[de.01.01 Phase spaces#^proof-oscillator|малі коливання]], [[de.01.01 Phase spaces#^proof-hopf|зчеплені кола]].
+- ☐ Вправи 1–5 (1–4 — з книги), задачі 1–4 (наші).

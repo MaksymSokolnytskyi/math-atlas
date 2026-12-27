@@ -17821,5 +17821,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.01.01-bottleneck": {
+    "file": "de.01.01-bottleneck.svg",
+    "node": "de.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1009946957b9bacc",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-clock": {
+    "file": "de.01.01-clock.webp",
+    "node": "de.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ae8dff7141ed3df8",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-cylinder": {
+    "file": "de.01.01-cylinder.webp",
+    "node": "de.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b4d1068a52ae63a6",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-directions": {
+    "file": "de.01.01-directions.svg",
+    "node": "de.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "37e1237b5d90c2a7",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-doomsday": {
+    "file": "de.01.01-doomsday.svg",
+    "node": "de.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6a7667197c3788bf",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-growth": {
+    "file": "de.01.01-growth.svg",
+    "node": "de.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "58b49f9a2267ffd1",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-harvest": {
+    "file": "de.01.01-harvest.webp",
+    "node": "de.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2084d00fbac8168e",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-hopf": {
+    "file": "de.01.01-hopf.webp",
+    "node": "de.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "808f7b9142623f7e",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-neutron": {
+    "file": "de.01.01-neutron.svg",
+    "node": "de.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b4e503e5782a13c8",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-poincare": {
+    "file": "de.01.01-poincare.svg",
+    "node": "de.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5babb625282235f4",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.01.01-wagons": {
+    "file": "de.01.01-wagons.webp",
+    "node": "de.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b73069dc5fff2aa3",
+    "source": "src/mathkit/figures/ode/de_01_phase_spaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

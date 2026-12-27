@@ -79,6 +79,10 @@ uv run mathkit find supremum              # що вже є в базі (твер
   тести `tests/theorems/test_al_<глава>_<§>_<slug>.py`. У PDF є текстовий шар, але цифри набрані
   окремим шрифтом (U+F639…U+F6DC) — текст для чернетки, формули звіряти з рендером `mathkit pages`.
   Спільне з аналізом — посиланнями в каскаді (напр. фактормножина an.01.03 ↔ кільця лишків al.01.05).
+- Трек «Диференціальні рівняння» — за Арнольдом (`arnold-ode`, вузли `de.<глава>.<§>`, § нумеровані наскрізно 1–36:
+  глава 2 починається з `de.02.07`): `course/ode.yaml`, рисунки `figures/ode/de_<глава>_<slug>.py`, тести
+  `test_de_<глава>_<§>_<slug>.py`, Lean `MathAtlas/Ode/ChNN/…`, простір імен `Atlas.DeNNSS`. PDF лежить у `library/analysis/`;
+  цифри в текстовому шарі — той самий окремий шрифт, що й у Вінберга.
 - Lean 4 + mathlib — у `lean/` (elan у `~/.elan`). Файл на параграф `MathAtlas/Analysis/ChNN/<Slug>.lean`
   (алгебра — `MathAtlas/Algebra/ChNN/…`), простір імен `Atlas.AnNNSS` / `Atlas.AlNNSS`; у нотатці — блок `[!lean]` з іменами в бектиках (`check` звіряє їх із файлами).
   Збірка: `cd lean; lake build` (перший раз — `lake exe cache get`).

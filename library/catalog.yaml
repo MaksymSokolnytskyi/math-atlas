@@ -76,15 +76,16 @@ books:
 
   arnold-ode:
     track: analysis
-    role: companion        # паралельно до гл. V Шварца
+    role: spine            # хребет треку «Диференціальні рівняння» (course/ode.yaml); файл лишається в теці аналізу
     authors: [В. И. Арнольд]
     title: Обыкновенные дифференциальные уравнения
     title_en: Ordinary Differential Equations
     publisher: МЦНМО (электронное издание)
     year: 2014
     lang: ru
+    # Цифри в текстовому шарі — окремим шрифтом (U+F6DC=1, U+F639=0, U+F63A…U+F641 = 2…9); формули читати з рендеру.
     volumes:
-      - {id: arnold-ode, file: "Arnold - Ordinary Differential Equations (2014, ru).pdf", pages: 342, text_layer: true, page_offset: null}
+      - {id: arnold-ode, file: "Arnold - Ordinary Differential Equations (2014, ru).pdf", pages: 342, text_layer: true, page_offset: 1, toc: toc.yaml}
 
   rudin-fa:
     track: analysis

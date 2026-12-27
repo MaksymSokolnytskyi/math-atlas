@@ -3,7 +3,7 @@ type: def
 uk: "Звичайне диференціальне рівняння"
 ru: "Обыкновенное дифференциальное уравнение"
 fr: "Équation différentielle ordinaire"
-nodes: [an.05.01]
+nodes: [an.05.01, de.01.01]
 aliases: [Диференціальне рівняння, звичайне диференціальне рівняння, умова Коші, задача Коші, ODE, фазовий простір, поле напрямів]
 ---
 
@@ -22,8 +22,9 @@ aliases: [Диференціальне рівняння, звичайне диф
 ## Де зустрічається
 
 - Шварц, [[an.05.01 Setting of the problem#^def-ode|§05.01]]: [[an.05.01 Setting of the problem#^thm-reduction|зведення порядку]], [[an.05.01 Setting of the problem#^def-cauchy-condition|умова Коші]].
+- Арнольд, [[de.01.01 Phase spaces#^def-phase-space|§01.01]]: фазовий простір і [[de.01.01 Phase spaces#^thm-barrow|рівняння на прямій]].
 - Код: `mathkit.core.ode`; Lean: `Atlas.An0501`.
 
 ## Пов'язане
 
-- [[Contraction mapping]] · [[Matrix exponential]] · [[Euler-Lagrange equation]]
+- [[Contraction mapping]] · [[Matrix exponential]] · [[Euler-Lagrange equation]] · [[Poincare map]]
