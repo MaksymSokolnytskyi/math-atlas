@@ -19277,5 +19277,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.02.11-blood": {
+    "file": "de.02.11-blood.svg",
+    "node": "de.02.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d153aead395c3bb3",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-carry": {
+    "file": "de.02.11-carry.webp",
+    "node": "de.02.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4efb3306585002f3",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-cauchy": {
+    "file": "de.02.11-cauchy.svg",
+    "node": "de.02.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "95915712eaba3438",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-cutter": {
+    "file": "de.02.11-cutter.svg",
+    "node": "de.02.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2e8ab3a3b80521c3",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-distance": {
+    "file": "de.02.11-distance.webp",
+    "node": "de.02.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a461b9d989985112",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-dust": {
+    "file": "de.02.11-dust.webp",
+    "node": "de.02.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e5af3b2557afaf86",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-queue": {
+    "file": "de.02.11-queue.svg",
+    "node": "de.02.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c0834753a4f4ffd4",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-sound": {
+    "file": "de.02.11-sound.svg",
+    "node": "de.02.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a00fd73cffd9c485",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-steepen": {
+    "file": "de.02.11-steepen.webp",
+    "node": "de.02.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "89912bec4bdaa1d2",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.11-woven": {
+    "file": "de.02.11-woven.webp",
+    "node": "de.02.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4de8e0c8884b4c5b",
+    "source": "src/mathkit/figures/ode/de_02_first_order_pde.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 644 з 644 пунктів.**
+**Відкрито 648 з 648 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -160,6 +160,7 @@ tags: [moc, generated]
 | [[de.02.08 Applications to equations of higher order#Перевірка\|§02.08]] | чернетка | 3 / 3 | с. 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120 |
 | [[de.02.09 The phase curves of an autonomous system#Перевірка\|§02.09]] | чернетка | 3 / 3 | с. 120, 121, 122, 123, 124 |
 | [[de.02.10 The derivative along a vector field and first integrals#Перевірка\|§02.10]] | чернетка | 4 / 4 | с. 124, 125, 126, 127, 128, 129, 130, 131, 132 |
+| [[de.02.11 First-order linear and quasi-linear partial differential equations#Перевірка\|§02.11]] | чернетка | 4 / 4 | с. 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1537,3 +1538,12 @@ tags: [moc, generated]
 - ☐ Знак у задачі 8 на с. 128: [[de.02.10 The derivative along a vector field and first integrals#^gap-sign|розбір]].
 - ☐ Доведення: [[de.02.10 The derivative along a vector field and first integrals#^proof-natural|природність]], [[de.02.10 The derivative along a vector field and first integrals#^proof-derivation|властивості]], [[de.02.10 The derivative along a vector field and first integrals#^proof-derivations|поля — диференціювання]], [[de.02.10 The derivative along a vector field and first integrals#^proof-bracket|комутатор]], [[de.02.10 The derivative along a vector field and first integrals#^proof-commute|потоки]], [[de.02.10 The derivative along a vector field and first integrals#^proof-local|локальні інтеграли]], [[de.02.10 The derivative along a vector field and first integrals#^proof-time|з часом]], [[de.02.10 The derivative along a vector field and first integrals#^proof-central|центральні поля]].
 - ☐ Вправи 1–5 (3 — за книгою), задачі 1–4 (наші).
+
+## §02.11 Лінійні й квазілінійні рівняння з частинними похідними першого порядку
+
+Сторінки скану: с. 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142 · `uv run mathkit review de.02.11 --render`
+
+- ☐ Звірка зі сканом: [[de.02.11 First-order linear and quasi-linear partial differential equations#^verify-p132|с. 132–142]], [[de.02.11 First-order linear and quasi-linear partial differential equations#^verify-terms|термінологія]].
+- ☐ Момент зламу на с. 137: [[de.02.11 First-order linear and quasi-linear partial differential equations#^gap-breaking|розбір]].
+- ☐ Доведення: [[de.02.11 First-order linear and quasi-linear partial differential equations#^proof-cauchy|задача Коші]], [[de.02.11 First-order linear and quasi-linear partial differential equations#^proof-nonhomogeneous|неоднорідне]], [[de.02.11 First-order linear and quasi-linear partial differential equations#^proof-breaking|злам]], [[de.02.11 First-order linear and quasi-linear partial differential equations#^proof-integral-surface|інтегральна поверхня]], [[de.02.11 First-order linear and quasi-linear partial differential equations#^proof-quasi-cauchy|квазілінійна задача Коші]], [[de.02.11 First-order linear and quasi-linear partial differential equations#^proof-nonlinear|нелінійні характеристики]], [[de.02.11 First-order linear and quasi-linear partial differential equations#^proof-hamilton-jacobi|Гамільтон — Якобі]].
+- ☐ Вправи 1–5 (2 — за книгою), задачі 1–4 (наші).
