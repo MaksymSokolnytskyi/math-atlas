@@ -222,7 +222,7 @@ def liouville(rng):
     for k, col in enumerate((BLUE, RUST)):
         ax[k].set(
             xlim=(-0.62, 0.62),
-            ylim=(-0.45, 0.45),
+            ylim=(-0.52, 0.52),
             aspect="equal",
             xlabel=f"$q_{k + 1}$",
             ylabel=f"$p_{k + 1}$",

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 455 з 455 пунктів.**
+**Відкрито 459 з 459 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -114,6 +114,7 @@ tags: [moc, generated]
 | [[al.08.04 The Grassmann algebra#Перевірка\|§08.04]] | чернетка | 4 / 4 | с. 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371 |
 | [[al.09.01 Finitely generated abelian groups#Перевірка\|§09.01]] | чернетка | 4 / 4 | с. 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386 |
 | [[al.09.02 Ideals and quotient rings#Перевірка\|§09.02]] | чернетка | 5 / 5 | с. 386, 387, 388, 389, 390, 391, 392, 393, 394, 395 |
+| [[al.09.03 Modules over principal ideal domains#Перевірка\|§09.03]] | чернетка | 4 / 4 | с. 395, 396, 397, 398, 399, 400, 401, 402, 403 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1072,3 +1073,12 @@ tags: [moc, generated]
 - ☐ Наші розв'язки задач Вінберга: [[al.09.02 Ideals and quotient rings#^proof-units-n|1–2]], [[al.09.02 Ideals and quotient rings#^task-carmichael|3]], [[al.09.02 Ideals and quotient rings#^proof-7|4–5]].
 - ☐ Наші доповнення: [[al.09.02 Ideals and quotient rings#^gap-planes|три площини]], [[al.09.02 Ideals and quotient rings#^gap-geometry|простір з алгебри функцій]], [[al.09.02 Ideals and quotient rings#^gap-ufd|існування розкладу]], [[al.09.02 Ideals and quotient rings#^gap-maximal|максимальні ідеали]], [[al.09.02 Ideals and quotient rings#^prop-fourier|теорема про згортку]].
 - ☐ Вправи 1–3, задачі 1–3, 5–6 (наші).
+
+## §09.03 Модулі над кільцями головних ідеалів
+
+Сторінки скану: с. 395, 396, 397, 398, 399, 400, 401, 402, 403 · `uv run mathkit review al.09.03 --render`
+
+- ☐ Формули й формулювання зі скану: [[al.09.03 Modules over principal ideal domains#^verify-p395|с. 395–403]], [[al.09.03 Modules over principal ideal domains#^verify-terms|термінологія]]. Там же описка с. 401.
+- ☐ Доведення з книги: [[al.09.03 Modules over principal ideal domains#^proof-1|теорема 1]], [[al.09.03 Modules over principal ideal domains#^proof-2|2]], [[al.09.03 Modules over principal ideal domains#^proof-3|3]], [[al.09.03 Modules over principal ideal domains#^proof-4|4]], [[al.09.03 Modules over principal ideal domains#^proof-5|5]] (крок 5 розписаний нами), [[al.09.03 Modules over principal ideal domains#^proof-6|6]].
+- ☐ Задачі книги: [[al.09.03 Modules over principal ideal domains#^proof-problems-1-2|1–2]], [[al.09.03 Modules over principal ideal domains#^proof-real|3]], [[al.09.03 Modules over principal ideal domains#^task-f2|4]].
+- ☐ Наші доповнення: [[al.09.03 Modules over principal ideal domains#^proof-relation|матриця співвідношень]], [[al.09.03 Modules over principal ideal domains#^gap-uniqueness|єдиність]], таблиця контрприкладів, вправи 1–3, задачі 1–5.

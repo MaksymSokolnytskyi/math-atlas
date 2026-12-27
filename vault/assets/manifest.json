@@ -5935,6 +5935,76 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.09.03-f2-graphs": {
+    "file": "al.09.03-f2-graphs.svg",
+    "node": "al.09.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fd8b8d983b940407",
+    "source": "src/mathkit/figures/algebra/al_09_modules.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.03-krylov": {
+    "file": "al.09.03-krylov.webp",
+    "node": "al.09.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "95d09587805ffe8a",
+    "source": "src/mathkit/figures/algebra/al_09_modules.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.03-smith-steps": {
+    "file": "al.09.03-smith-steps.svg",
+    "node": "al.09.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c4e97866dc0382ef",
+    "source": "src/mathkit/figures/algebra/al_09_modules.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.03-task-decouple": {
+    "file": "al.09.03-task-decouple.svg",
+    "node": "al.09.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b1ac0fdd43ac4f90",
+    "source": "src/mathkit/figures/algebra/al_09_modules.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.03-two-decompositions": {
+    "file": "al.09.03-two-decompositions.svg",
+    "node": "al.09.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5625379eff584309",
+    "source": "src/mathkit/figures/algebra/al_09_modules.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
@@ -14271,7 +14341,7 @@
     "node": "an.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "e7bc00fc455df60c",
+    "hash": "3f1a864a81317163",
     "source": "src/mathkit/figures/analysis/an_06_alternating.py",
     "versions": {
       "python": "3.12.12",
@@ -14285,7 +14355,7 @@
     "node": "an.06.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "66c8ce76be71e884",
+    "hash": "ec3b361ee78d1a0c",
     "source": "src/mathkit/figures/analysis/an_06_alternating.py",
     "versions": {
       "python": "3.12.12",
@@ -14299,7 +14369,7 @@
     "node": "an.06.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "848f306d5e2c063d",
+    "hash": "fe8e2925b3366929",
     "source": "src/mathkit/figures/analysis/an_06_alternating.py",
     "versions": {
       "python": "3.12.12",
@@ -14313,7 +14383,7 @@
     "node": "an.06.01",
     "kind": "webp",
     "seed": 0,
-    "hash": "b181c03c768e3915",
+    "hash": "e0789cb1448bd874",
     "source": "src/mathkit/figures/analysis/an_06_alternating.py",
     "versions": {
       "python": "3.12.12",
@@ -14327,7 +14397,7 @@
     "node": "an.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "1da4db94f5fd860e",
+    "hash": "636de78444bfec65",
     "source": "src/mathkit/figures/analysis/an_06_alternating.py",
     "versions": {
       "python": "3.12.12",
@@ -14341,7 +14411,7 @@
     "node": "an.06.01",
     "kind": "svg",
     "seed": 0,
-    "hash": "6fc8356d4057effe",
+    "hash": "ef2a2125a7d4f666",
     "source": "src/mathkit/figures/analysis/an_06_alternating.py",
     "versions": {
       "python": "3.12.12",
