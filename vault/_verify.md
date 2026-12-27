@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 480 з 480 пунктів.**
+**Відкрито 484 з 484 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -120,6 +120,7 @@ tags: [moc, generated]
 | [[al.09.03 Modules over principal ideal domains#Перевірка\|§09.03]] | чернетка | 4 / 4 | с. 395, 396, 397, 398, 399, 400, 401, 402, 403 |
 | [[al.09.04 Noetherian rings#Перевірка\|§09.04]] | чернетка | 4 / 4 | с. 403, 404, 405, 406, 407 |
 | [[al.09.05 Algebraic extensions#Перевірка\|§09.05]] | чернетка | 5 / 5 | с. 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420 |
+| [[al.09.06 Finitely generated algebras and affine algebraic varieties#Перевірка\|§09.06]] | чернетка | 4 / 4 | с. 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1132,4 +1133,13 @@ tags: [moc, generated]
 - ☐ Доведення про поля: [[al.09.05 Algebraic extensions#^proof-1|1]], [[al.09.05 Algebraic extensions#^proof-2|2]], [[al.09.05 Algebraic extensions#^proof-3|3]], [[al.09.05 Algebraic extensions#^proof-5|4–5]], [[al.09.05 Algebraic extensions#^proof-lem-1|лема]], [[al.09.05 Algebraic extensions#^proof-6|6]], [[al.09.05 Algebraic extensions#^proof-ex-3|критерій $D\in K^2$]], [[al.09.05 Algebraic extensions#^proof-7|7]].
 - ☐ Доведення про кільця: [[al.09.05 Algebraic extensions#^proof-8-11|8–11]], [[al.09.05 Algebraic extensions#^proof-12|12]], [[al.09.05 Algebraic extensions#^proof-integers|задачі 2–3]].
 - ☐ Наші доповнення: [[al.09.05 Algebraic extensions#^prop-sum|многочлен для суми]], [[al.09.05 Algebraic extensions#^gap-determinant|визначниковий трюк]].
+- ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §09.06 Скінченнопороджені алгебри й афінні алгебраїчні многовиди
+
+Сторінки скану: с. 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431 · `uv run mathkit review al.09.06 --render`
+
+- ☐ Формули зі скану: [[al.09.06 Finitely generated algebras and affine algebraic varieties#^verify-p420|с. 420–431]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^verify-terms|термінологія]].
+- ☐ Доведення: [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-1-2|пропозиції 1–2]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-3|3]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-thm1|теорема 1]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-2|2]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-thm3|3]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-thm4|4]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-5|5]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-6|6]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-prop4|пропозиція 4]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^proof-7|теорема 7]].
+- ☐ Наші доповнення: [[al.09.06 Finitely generated algebras and affine algebraic varieties#^gap-jacobian|ранг Якобі]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^gap-nagata|скінченне поле]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^gap-double|подвійні точки]], [[al.09.06 Finitely generated algebras and affine algebraic varieties#^gap-hilbert|функція Гільберта]].
 - ☐ Вправи 1–3, задачі 1–5 (наші).

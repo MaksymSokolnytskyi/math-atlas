@@ -6173,6 +6173,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.09.06-complex-points": {
+    "file": "al.09.06-complex-points.webp",
+    "node": "al.09.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "dc5256f04f3ceb7e",
+    "source": "src/mathkit/figures/algebra/al_09_varieties.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.06-dimension": {
+    "file": "al.09.06-dimension.svg",
+    "node": "al.09.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0a53f9b7926f3115",
+    "source": "src/mathkit/figures/algebra/al_09_varieties.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.06-independence": {
+    "file": "al.09.06-independence.webp",
+    "node": "al.09.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ae7a55b07da45052",
+    "source": "src/mathkit/figures/algebra/al_09_varieties.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.06-kepler": {
+    "file": "al.09.06-kepler.webp",
+    "node": "al.09.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "12d60b4ba45e5189",
+    "source": "src/mathkit/figures/algebra/al_09_varieties.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.06-projections": {
+    "file": "al.09.06-projections.webp",
+    "node": "al.09.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5c92b52181515ee3",
+    "source": "src/mathkit/figures/algebra/al_09_varieties.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.06-twisted-cubic": {
+    "file": "al.09.06-twisted-cubic.webp",
+    "node": "al.09.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "60a12f6ee3611461",
+    "source": "src/mathkit/figures/algebra/al_09_varieties.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
