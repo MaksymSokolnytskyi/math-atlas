@@ -20,10 +20,15 @@ theorem lorentz_total : ∫ x : ℝ, (1 + x ^ 2)⁻¹ = Real.pi :=
 theorem reflection (z : ℂ) : Gamma z * Gamma (1 - z) = Real.pi / sin (Real.pi * z) :=
   Complex.Gamma_mul_Gamma_one_sub z
 
-/-- (VII, 5; 69): промінь інтегрування можна повернути в межах півплощини. -/
-theorem rotated_ray {a r : ℂ} (ha : 0 < a.re) (hr : 0 < r.re) :
+/-- (VII, 5; 69) для дійсного додатного `r`: розтяг променя. -/
+theorem scaled_ray {a : ℂ} {r : ℝ} (ha : 0 < a.re) (hr : 0 < r) :
     ∫ t : ℝ in Ioi 0, (t : ℂ) ^ (a - 1) * exp (-(r * t)) = (1 / r) ^ a * Gamma a :=
   Complex.integral_cpow_mul_exp_neg_mul_Ioi ha hr
+
+/-- (VII, 5; 69) при `α = 1/2` після заміни `r = t²`: промінь можна повернути (`b` комплексне). -/
+theorem rotated_ray {b : ℂ} (hb : 0 < b.re) :
+    ∫ t : ℝ in Ioi 0, exp (-b * (t : ℂ) ^ 2) = (Real.pi / b) ^ (1 / 2 : ℂ) / 2 :=
+  integral_gaussian_complex_Ioi hb
 
 /-- (VII, 5; 21): лишки згортки протилежні. -/
 theorem convolution_fraction {x t a b : ℂ} (h1 : t - a ≠ 0) (h2 : x - t - b ≠ 0)

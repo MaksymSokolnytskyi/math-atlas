@@ -218,7 +218,7 @@ tags: [section]
 > 1. Функція $e^{-z}z^{\alpha-1}$ голоморфна в секторі. Інтеграл по межі секторної дуги нульовий. Велика дуга гасне, бо $|e^{-z}|\le e^{-A\cos\theta}$; мала — бо $\operatorname{Re}\alpha>0$.
 > 2. При $\theta=\frac\pi2$ загасання вже немає, збіжність лише умовна. Шварц доводить, що вона **рівномірна** за $\theta\in[0,\frac\pi2]$: біля нуля кутів — абсолютна оцінка, далі — критерій Абеля з оцінкою $\frac{2}{\sin\theta_0}A^{\operatorname{Re}\alpha-1}$. Тому інтеграл неперервний за $\theta$, а він сталий при $\theta<\frac\pi2$.
 > 3. Беремо $\theta=\pm\frac\pi2$, пів суми й пів різниці. Для синуса обидві частини голоморфні в смузі $-1<\operatorname{Re}\alpha<1$ — *полюс $\Gamma$ у нулі знищує нуль синуса* — і збігаються на її половині.
-> 4. $\alpha=\frac12$, $r=t^2$ — інтеграли Френеля. $\alpha=0$ — знову $\int\frac{\sin r}r=\frac\pi2$. ∎ Тест `test_thm37_euler_integrals`; Lean: `Atlas.An0705.rotated_ray`.
+> 4. $\alpha=\frac12$, $r=t^2$ — інтеграли Френеля. $\alpha=0$ — знову $\int\frac{\sin r}r=\frac\pi2$. ∎ Тест `test_thm37_euler_integrals`; Lean: `Atlas.An0705.rotated_ray` (лише $\alpha=\frac12$, $|\theta|<\frac\pi2$).
 
 ^proof-thm-37
 
@@ -301,7 +301,7 @@ tags: [section]
 - Рисунки: `src/mathkit/figures/analysis/an_07_contours.py` (9, з них 6 анімацій).
 
 > [!lean] Формалізація: `lean/MathAtlas/Analysis/Ch07/Contours.lean`
-> - `Atlas.An0705.lorentz_total`, `Atlas.An0705.reflection`, `Atlas.An0705.rotated_ray` (через mathlib), `Atlas.An0705.convolution_fraction`.
+> - `Atlas.An0705.lorentz_total`, `Atlas.An0705.reflection`, `Atlas.An0705.scaled_ray` (будь-яке $\alpha$, але розтяг лише дійсний), `Atlas.An0705.rotated_ray` (поворот, але лише $\alpha=\frac12$ після заміни $r=t^2$), `Atlas.An0705.convolution_fraction`. Теорема 37 для довільного $\alpha$ у Lean не доведена.
 > - Задачі: `Atlas.An0705.beam_poles`, `Atlas.An0705.order_steady`.
 
 ## Вправи
