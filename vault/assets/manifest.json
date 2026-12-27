@@ -6005,6 +6005,90 @@
       "matplotlib": "3.11.2"
     }
   },
+  "al.09.04-arm": {
+    "file": "al.09.04-arm.webp",
+    "node": "al.09.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a37732f6eb9f0b89",
+    "source": "src/mathkit/figures/algebra/al_09_noetherian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.04-chain": {
+    "file": "al.09.04-chain.svg",
+    "node": "al.09.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1119a67b927de6cd",
+    "source": "src/mathkit/figures/algebra/al_09_noetherian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.04-elimination": {
+    "file": "al.09.04-elimination.svg",
+    "node": "al.09.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "94de73c91aed4b24",
+    "source": "src/mathkit/figures/algebra/al_09_noetherian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.04-invariants": {
+    "file": "al.09.04-invariants.webp",
+    "node": "al.09.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b615df090a3c0913",
+    "source": "src/mathkit/figures/algebra/al_09_noetherian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.04-nodal-cubic": {
+    "file": "al.09.04-nodal-cubic.webp",
+    "node": "al.09.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "211135924783d591",
+    "source": "src/mathkit/figures/algebra/al_09_noetherian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "al.09.04-staircase": {
+    "file": "al.09.04-staircase.webp",
+    "node": "al.09.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "eeb965d2514e2ea5",
+    "source": "src/mathkit/figures/algebra/al_09_noetherian.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "an.01.01-de-morgan-venn": {
     "file": "an.01.01-de-morgan-venn.svg",
     "node": "an.01.01",
