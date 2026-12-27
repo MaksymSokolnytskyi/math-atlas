@@ -119,7 +119,7 @@ $$R(x)=\begin{pmatrix}R_U(x)&*\\0&R_{V/U}(x)\end{pmatrix}.$$
 
 ^proof-standard
 
-> [!counter] Якщо характеристика ділить $n$
+> [!counterex] Якщо характеристика ділить $n$
 > Над полем із трьох елементів при $n=3$ вектор $(1,1,1)$ сам лежить у $V_0$: $1+1+1=0$. Тоді $V_0$ звідний, і доповнення до нього немає. Тест `test_ex4_fails_when_characteristic_divides_n`.
 
 ^ex-modular

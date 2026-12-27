@@ -122,7 +122,7 @@ $$\sum_{d\ge0}\dim K[V]^G_d\,t^d=\frac1{|G|}\sum_{g\in G}\frac1{\det(E-tg)} .$$
 
 ^proof-thm-3
 
-> [!counter] Над $\mathbb C$ теорема хибна
+> [!counterex] Над $\mathbb C$ теорема хибна
 > Коло $\mathbb T$ діє на $\mathbb C$ множенням. Орбіти — кола $|z|=r$. Інваріантних многочленів від $z$ немає, крім сталих: $z^k$ множиться на $e^{ik\theta}$. Многочлен $|z|^2=x^2+y^2$ дійсний, від $x,y$. Тест `test_remark_2_circle_on_the_complex_line`.
 
 ^ex-circle
