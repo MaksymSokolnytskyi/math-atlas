@@ -54,6 +54,7 @@ import MathAtlas.Analysis.Ch06.ManifoldOrientation
 import MathAtlas.Analysis.Ch06.IntegrationOfForms
 import MathAtlas.Analysis.Ch06.Stokes
 import MathAtlas.Analysis.Ch06.Topology
+import MathAtlas.Analysis.Ch07.CauchyRiemann
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields

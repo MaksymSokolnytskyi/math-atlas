@@ -15987,5 +15987,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.07.01-conjugate": {
+    "file": "an.07.01-conjugate.webp",
+    "node": "an.07.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fe0951d96704f02b",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.01-grid": {
+    "file": "an.07.01-grid.webp",
+    "node": "an.07.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4c90e779fc367e3b",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.01-landau": {
+    "file": "an.07.01-landau.webp",
+    "node": "an.07.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "69769a877c4dea04",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.01-linear": {
+    "file": "an.07.01-linear.webp",
+    "node": "an.07.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7ad4f7aff161d634",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.01-maps": {
+    "file": "an.07.01-maps.svg",
+    "node": "an.07.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f8d9f35c6027bdb9",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.01-retrieval": {
+    "file": "an.07.01-retrieval.svg",
+    "node": "an.07.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a1592173bb3b2e88",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.07.01-wing": {
+    "file": "an.07.01-wing.webp",
+    "node": "an.07.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a11c9ec8276b59cf",
+    "source": "src/mathkit/figures/analysis/an_07_cauchy_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
