@@ -46,6 +46,7 @@ import MathAtlas.Analysis.Ch05.Setting
 import MathAtlas.Analysis.Ch05.ExistenceUniqueness
 import MathAtlas.Analysis.Ch05.LinearEquations
 import MathAtlas.Analysis.Ch05.ConstantCoefficients
+import MathAtlas.Analysis.Ch06.AlternatingMaps
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields

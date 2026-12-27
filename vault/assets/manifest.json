@@ -14265,5 +14265,89 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "an.06.01-boost": {
+    "file": "an.06.01-boost.svg",
+    "node": "an.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e7bc00fc455df60c",
+    "source": "src/mathkit/figures/analysis/an_06_alternating.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.01-flux": {
+    "file": "an.06.01-flux.webp",
+    "node": "an.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "66c8ce76be71e884",
+    "source": "src/mathkit/figures/analysis/an_06_alternating.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.01-liouville": {
+    "file": "an.06.01-liouville.webp",
+    "node": "an.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "848f306d5e2c063d",
+    "source": "src/mathkit/figures/analysis/an_06_alternating.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.01-one-form": {
+    "file": "an.06.01-one-form.webp",
+    "node": "an.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b181c03c768e3915",
+    "source": "src/mathkit/figures/analysis/an_06_alternating.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.01-task-carnot": {
+    "file": "an.06.01-task-carnot.svg",
+    "node": "an.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1da4db94f5fd860e",
+    "source": "src/mathkit/figures/analysis/an_06_alternating.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "an.06.01-two-form": {
+    "file": "an.06.01-two-form.svg",
+    "node": "an.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6fc8356d4057effe",
+    "source": "src/mathkit/figures/analysis/an_06_alternating.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

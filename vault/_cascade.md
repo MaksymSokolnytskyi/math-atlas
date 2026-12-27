@@ -880,6 +880,22 @@ flowchart TB
     an_05_04_cor_21["теорема: Наслідок"]:::thm
     an_05_04_prop_modes["твердж.: Малі коливання"]:::prop
   end
+  subgraph an_06_01["an.06.01 Мультилінійні альтернуючі відображення"]
+    an_06_01_thm_1["теорема: Теорема 1"]:::thm
+    an_06_01_def_antisymmetric["озн.: Дія перестановки, симетричність"]:::def
+    an_06_01_thm_2["теорема: Теорема 2"]:::thm
+    an_06_01_def_form["озн.: Альтернуюче відображення; зовнішня форма"]:::def
+    an_06_01_thm_3["теорема: Теорема 3"]:::thm
+    an_06_01_thm_4["теорема: Теорема 4"]:::thm
+    an_06_01_thm_5["теорема: Теорема 5"]:::thm
+    an_06_01_cor_5["теорема: Наслідки 1–3"]:::thm
+    an_06_01_def_wedge["озн.: Зовнішній добуток"]:::def
+    an_06_01_thm_6["теорема: Теорема 6"]:::thm
+    an_06_01_thm_7_8["теорема: Теореми 7–8"]:::thm
+    an_06_01_cor_8["теорема: Наслідки теореми 8"]:::thm
+    an_06_01_thm_9["теорема: Теорема 9"]:::thm
+    an_06_01_def_wedge_b["озн.: Добуток відносно білінійного відображення"]:::def
+  end
   subgraph al_01_01["al.01.01 Вступ"]
     al_01_01_def_operation["озн.: Операція"]:::def
     al_01_01_def_operation_properties["озн.: Властивості операції"]:::def
@@ -3373,6 +3389,31 @@ flowchart TB
   an_05_04_thm_18 --> an_05_04_thm_21
   an_05_04_thm_21 --> an_05_04_cor_21
   an_05_04_cor_21 --> an_05_04_prop_modes
+  al_04_06_thm_sign --> an_06_01_thm_1
+  al_02_04_prop_transposition --> an_06_01_thm_1
+  an_06_01_thm_1 --> an_06_01_def_antisymmetric
+  an_06_01_def_antisymmetric --> an_06_01_thm_2
+  an_06_01_def_antisymmetric --> an_06_01_def_form
+  al_08_04_def_skew --> an_06_01_def_form
+  an_06_01_def_form --> an_06_01_thm_3
+  an_06_01_thm_2 --> an_06_01_thm_4
+  al_02_04_def_determinant --> an_06_01_thm_4
+  an_06_01_thm_3 --> an_06_01_thm_5
+  an_06_01_thm_4 --> an_06_01_thm_5
+  an_06_01_thm_5 --> an_06_01_cor_5
+  an_06_01_thm_2 --> an_06_01_def_wedge
+  an_06_01_thm_4 --> an_06_01_def_wedge
+  an_06_01_thm_5 --> an_06_01_thm_6
+  an_06_01_def_wedge --> an_06_01_thm_6
+  an_06_01_thm_6 --> an_06_01_thm_7_8
+  an_06_01_def_wedge --> an_06_01_thm_7_8
+  al_08_04_thm_super --> an_06_01_thm_7_8
+  an_06_01_thm_7_8 --> an_06_01_cor_8
+  an_06_01_thm_3 --> an_06_01_cor_8
+  an_06_01_def_wedge --> an_06_01_thm_9
+  an_06_01_cor_8 --> an_06_01_thm_9
+  al_08_04_thm_1 --> an_06_01_thm_9
+  an_06_01_def_wedge --> an_06_01_def_wedge_b
   an_01_02_def_map --> al_01_01_def_operation
   an_01_01_def_cartesian_product --> al_01_01_def_operation
   al_01_01_def_operation --> al_01_01_def_operation_properties
@@ -5455,6 +5496,25 @@ flowchart TB
 | [[an.05.04 Linear equations with constant coefficients#^cor-21\|Наслідок]] | теорема | [[an.05.04 Linear equations with constant coefficients#^thm-21\|Теорема 21]] | [[an.05.04 Linear equations with constant coefficients#^prop-modes\|Малі коливання]] |
 | [[an.05.04 Linear equations with constant coefficients#^prop-modes\|Малі коливання]] | твердж. | [[an.05.04 Linear equations with constant coefficients#^cor-21\|Наслідок]] | — |
 
+## [[an.06.01 Alternating multilinear maps\|an.06.01 Мультилінійні альтернуючі відображення]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^def-antisymmetric\|Дія перестановки, симетричність]] |
+| [[an.06.01 Alternating multilinear maps#^def-antisymmetric\|Дія перестановки, симетричність]] | озн. | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]] | [[an.06.01 Alternating multilinear maps#^thm-2\|Теорема 2]], [[an.06.01 Alternating multilinear maps#^def-form\|Альтернуюче відображення; зовнішня форма]] |
+| [[an.06.01 Alternating multilinear maps#^thm-2\|Теорема 2]] | теорема | [[an.06.01 Alternating multilinear maps#^def-antisymmetric\|Дія перестановки, симетричність]] | [[an.06.01 Alternating multilinear maps#^thm-4\|Теорема 4]], [[an.06.01 Alternating multilinear maps#^def-wedge\|Зовнішній добуток]] |
+| [[an.06.01 Alternating multilinear maps#^def-form\|Альтернуюче відображення; зовнішня форма]] | озн. | [[an.06.01 Alternating multilinear maps#^def-antisymmetric\|Дія перестановки, симетричність]], [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] | [[an.06.01 Alternating multilinear maps#^thm-3\|Теорема 3]] |
+| [[an.06.01 Alternating multilinear maps#^thm-3\|Теорема 3]] | теорема | [[an.06.01 Alternating multilinear maps#^def-form\|Альтернуюче відображення; зовнішня форма]] | [[an.06.01 Alternating multilinear maps#^thm-5\|Теорема 5]], [[an.06.01 Alternating multilinear maps#^cor-8\|Наслідки теореми 8]] |
+| [[an.06.01 Alternating multilinear maps#^thm-4\|Теорема 4]] | теорема | [[an.06.01 Alternating multilinear maps#^thm-2\|Теорема 2]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[an.06.01 Alternating multilinear maps#^thm-5\|Теорема 5]], [[an.06.01 Alternating multilinear maps#^def-wedge\|Зовнішній добуток]] |
+| [[an.06.01 Alternating multilinear maps#^thm-5\|Теорема 5]] | теорема | [[an.06.01 Alternating multilinear maps#^thm-3\|Теорема 3]], [[an.06.01 Alternating multilinear maps#^thm-4\|Теорема 4]] | [[an.06.01 Alternating multilinear maps#^cor-5\|Наслідки 1–3]], [[an.06.01 Alternating multilinear maps#^thm-6\|Теорема 6]] |
+| [[an.06.01 Alternating multilinear maps#^cor-5\|Наслідки 1–3]] | теорема | [[an.06.01 Alternating multilinear maps#^thm-5\|Теорема 5]] | — |
+| [[an.06.01 Alternating multilinear maps#^def-wedge\|Зовнішній добуток]] | озн. | [[an.06.01 Alternating multilinear maps#^thm-2\|Теорема 2]], [[an.06.01 Alternating multilinear maps#^thm-4\|Теорема 4]] | [[an.06.01 Alternating multilinear maps#^thm-6\|Теорема 6]], [[an.06.01 Alternating multilinear maps#^thm-7-8\|Теореми 7–8]], [[an.06.01 Alternating multilinear maps#^thm-9\|Теорема 9]], [[an.06.01 Alternating multilinear maps#^def-wedge-b\|Добуток відносно білінійного відображення]] |
+| [[an.06.01 Alternating multilinear maps#^thm-6\|Теорема 6]] | теорема | [[an.06.01 Alternating multilinear maps#^thm-5\|Теорема 5]], [[an.06.01 Alternating multilinear maps#^def-wedge\|Зовнішній добуток]] | [[an.06.01 Alternating multilinear maps#^thm-7-8\|Теореми 7–8]] |
+| [[an.06.01 Alternating multilinear maps#^thm-7-8\|Теореми 7–8]] | теорема | [[an.06.01 Alternating multilinear maps#^thm-6\|Теорема 6]], [[an.06.01 Alternating multilinear maps#^def-wedge\|Зовнішній добуток]], [[al.08.04 The Grassmann algebra#^thm-super\|Суперкомутативність]] | [[an.06.01 Alternating multilinear maps#^cor-8\|Наслідки теореми 8]] |
+| [[an.06.01 Alternating multilinear maps#^cor-8\|Наслідки теореми 8]] | теорема | [[an.06.01 Alternating multilinear maps#^thm-7-8\|Теореми 7–8]], [[an.06.01 Alternating multilinear maps#^thm-3\|Теорема 3]] | [[an.06.01 Alternating multilinear maps#^thm-9\|Теорема 9]] |
+| [[an.06.01 Alternating multilinear maps#^thm-9\|Теорема 9]] | теорема | [[an.06.01 Alternating multilinear maps#^def-wedge\|Зовнішній добуток]], [[an.06.01 Alternating multilinear maps#^cor-8\|Наслідки теореми 8]], [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] | — |
+| [[an.06.01 Alternating multilinear maps#^def-wedge-b\|Добуток відносно білінійного відображення]] | озн. | [[an.06.01 Alternating multilinear maps#^def-wedge\|Зовнішній добуток]] | — |
+
 ## [[al.01.01 Introduction\|al.01.01 Вступ]]
 
 | Твердження | Тип | Спирається на | Використовується в |
@@ -5623,8 +5683,8 @@ flowchart TB
 |---|---|---|---|
 | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.06.02 Eigenvectors#^thm-minors\|Задача 1 Вінберга]] |
 | [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | теорема | [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] |
-| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] |
-| [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]], [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
+| [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | теорема | — | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]], [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]], [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] |
+| [[al.02.04 Determinants#^def-determinant\|Означення 3]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^thm-4\|Теорема 4]], [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]], [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]], [[al.02.04 Determinants#^lem-sign\|Лема 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]], [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
 | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]], [[al.02.04 Determinants#^rem-char2\|Зауваження 1]] | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.04 Determinants#^lem-cofactor\|Лема 2]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]], [[al.02.04 Determinants#^thm-product\|Теорема 6]] |
 | [[al.02.04 Determinants#^prop-type1\|Пропозиція 2]] | теорема | [[al.02.04 Determinants#^thm-characterisation\|Теорема 1]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.09.01 Finitely generated abelian groups#^thm-minors\|Задача 3 і зауваження 2]] |
 | [[al.02.04 Determinants#^prop-triangular\|Пропозиція 3]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.02.04 Determinants#^thm-block\|Теорема 4]], [[al.02.05 Some applications of determinants#^thm-cramer\|Теорема 1]], [[al.05.04 Bilinear and quadratic functions#^thm-2\|Теорема 2]] |
@@ -5831,7 +5891,7 @@ flowchart TB
 | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] | озн. | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.09.01 Finitely generated abelian groups#^prop-2\|Пропозиція 2]] |
 | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]] | твердж. | [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.05 Partition into cosets#^def-normal\|Нормальна підгрупа]] | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.05.02 Linear maps#^def-linear\|Означення 1]], [[al.05.02 Linear maps#^def-ker-im\|Образ і ядро]] |
 | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]] | озн. | [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] |
-| [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
+| [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | теорема | [[al.04.06 Homomorphisms#^def-sign\|Знак підстановки]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^thm-1\|Теорема 1]], [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] |
 | [[al.04.06 Homomorphisms#^prop-sign-cycles\|Задача 1: знак через цикли]] | твердж. | [[al.04.06 Homomorphisms#^thm-sign\|Приклад 6: — гомоморфізм]] | — |
 | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]] | теорема | [[al.04.06 Homomorphisms#^prop-hom\|Властивості 1)–5)]], [[al.04.05 Partition into cosets#^thm-normal\|Теорема 3]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]] | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]], [[al.07.04 Euclidean affine spaces#^def-sym\|Група симетрій]], [[al.09.01 Finitely generated abelian groups#^thm-6\|Теорема 6]], [[al.09.02 Ideals and quotient rings#^thm-1\|Теорема 1]] |
 | [[al.04.06 Homomorphisms#^thm-sym-perm\|Приклади 14, 15, 19: симетрії й підстановки]] | теорема | [[al.04.06 Homomorphisms#^thm-first-iso\|Теорема 1]], [[al.04.04 Generating sets#^thm-transpositions\|Теорема 1]], [[al.04.05 Partition into cosets#^thm-orbit-stabilizer\|Теорема 2 і наслідок]], [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]] | — |
@@ -6197,15 +6257,15 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] | озн. | [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]] |
+| [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] | озн. | [[al.08.01 Tensor product of vector spaces#^def-multilinear\|Полілінійне відображення]], [[al.02.04 Determinants#^prop-transposition\|Пропозиція 1]] | [[an.06.01 Alternating multilinear maps#^def-form\|Альтернуюче відображення; зовнішня форма]], [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]] |
 | [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]] | озн. | [[al.08.04 The Grassmann algebra#^def-skew\|Кососиметричне полілінійне відображення]] | [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]], [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] |
 | [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]] | теорема | [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]] | [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]], [[al.08.04 The Grassmann algebra#^prop-2\|Пропозиція 2]], [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]] |
 | [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] | озн. | [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]], [[al.08.02 The tensor algebra of a vector space#^def-external-sum\|Зовнішня пряма сума]] | [[al.08.04 The Grassmann algebra#^thm-super\|Суперкомутативність]], [[al.08.04 The Grassmann algebra#^def-pfaffian\|Пфаффіан]] |
-| [[al.08.04 The Grassmann algebra#^thm-super\|Суперкомутативність]] | теорема | [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] | — |
+| [[al.08.04 The Grassmann algebra#^thm-super\|Суперкомутативність]] | теорема | [[al.08.04 The Grassmann algebra#^def-exterior-algebra\|Алгебра Грассмана]] | [[an.06.01 Alternating multilinear maps#^thm-7-8\|Теореми 7–8]] |
 | [[al.08.04 The Grassmann algebra#^def-alt\|Альтернування]] | озн. | [[al.08.03 The symmetric algebra#^def-sym\|Симетричний тензор, симетрування]] | [[al.08.04 The Grassmann algebra#^prop-2\|Пропозиція 2]] |
 | [[al.08.04 The Grassmann algebra#^prop-2\|Пропозиція 2]] | теорема | [[al.08.04 The Grassmann algebra#^def-alt\|Альтернування]], [[al.08.04 The Grassmann algebra#^prop-1\|Коректність, розмірність і універсальність]] | [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]] |
 | [[al.08.04 The Grassmann algebra#^thm-60\|Зовнішній добуток функцій]] | теорема | [[al.08.04 The Grassmann algebra#^prop-2\|Пропозиція 2]], [[al.08.02 The tensor algebra of a vector space#^thm-34\|Множення полілінійних функцій]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | — |
-| [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] | теорема | [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[al.08.04 The Grassmann algebra#^prop-annihilator\|Критерій розкладності]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
+| [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] | теорема | [[al.08.04 The Grassmann algebra#^def-exterior-power\|Зовнішній степінь]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]] | [[an.06.01 Alternating multilinear maps#^thm-9\|Теорема 9]], [[al.08.04 The Grassmann algebra#^prop-annihilator\|Критерій розкладності]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
 | [[al.08.04 The Grassmann algebra#^prop-annihilator\|Критерій розкладності]] | твердж. | [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]] | — |
 | [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] | теорема | [[al.08.04 The Grassmann algebra#^thm-1\|Теорема 1]], [[al.02.04 Determinants#^def-determinant\|Означення 3]], [[al.07.06 Projective spaces#^def-1\|Означення 1]] | [[al.08.04 The Grassmann algebra#^thm-2\|Теорема 2. Співвідношення Плюккера]], [[al.08.04 The Grassmann algebra#^thm-operator\|Функторіальність, визначник, слід]] |
 | [[al.08.04 The Grassmann algebra#^thm-2\|Теорема 2. Співвідношення Плюккера]] | теорема | [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]], [[al.02.04 Determinants#^thm-laplace\|Теорема 5]] | — |

@@ -27,4 +27,4 @@ aliases: [Алгебра Грассмана, Зовнішня алгебра, Ex
 
 ## Пов'язане
 
-- [[Symmetric algebra]] · [[Tensor product]]
+- [[Symmetric algebra]] · [[Tensor product]] · [[Exterior form]]
