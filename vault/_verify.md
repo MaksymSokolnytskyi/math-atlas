@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 426 з 426 пунктів.**
+**Відкрито 430 з 430 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -58,6 +58,7 @@ tags: [moc, generated]
 | [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#Перевірка\|§04.10]] | чернетка | 4 / 4 | с. 742, 743, 744, 745, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777 |
 | [[an.04.11 Functions defined by series or integrals#Перевірка\|§04.11]] | чернетка | 6 / 6 | с. 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810 |
 | [[an.05.01 Setting of the problem#Перевірка\|§05.01]] | чернетка | 4 / 4 | с. 5, 6, 7 |
+| [[an.05.02 Existence and uniqueness theorems#Перевірка\|§05.02]] | чернетка | 4 / 4 | с. 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37 |
 | [[al.01.01 Introduction#Перевірка\|§01.01]] | чернетка | 7 / 7 | с. 9, 10, 11, 12 |
 | [[al.01.02 Abelian groups#Перевірка\|§01.02]] | чернетка | 7 / 7 | с. 12, 13, 16, 17 |
 | [[al.01.03 Rings and fields#Перевірка\|§01.03]] | чернетка | 6 / 6 | с. 17, 18, 19, 20, 21, 22 |
@@ -575,6 +576,15 @@ tags: [moc, generated]
 - ☐ Доведення: [[an.05.01 Setting of the problem#^proof-c1|$f\in C^1$]], [[an.05.01 Setting of the problem#^proof-reduction|зведення до першого порядку]].
 - ☐ Наші доповнення: [[an.05.01 Setting of the problem#^proof-integral|інтегральна форма]], [[an.05.01 Setting of the problem#^gap-total|повні диференціали]], [[an.05.01 Setting of the problem#^gap-autonomous|автономізація]], контрприклади.
 - ☐ Вправи 1–3, задачі 1–5 (наші).
+
+## §05.02 Теореми існування та єдиності
+
+Сторінки скану: с. 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37 · `uv run mathkit review an.05.02 --render`
+
+- ☐ Формули й формулювання зі скану: [[an.05.02 Existence and uniqueness theorems#^verify-p8|с. 8–24]], [[an.05.02 Existence and uniqueness theorems#^verify-p24|с. 24–30]], [[an.05.02 Existence and uniqueness theorems#^verify-p30|с. 30–37]], [[an.05.02 Existence and uniqueness theorems#^verify-terms|термінологія]]. Там же перелік помічених описок.
+- ☐ Доведення з книги: [[an.05.02 Existence and uniqueness theorems#^proof-1|теорема 1]], [[an.05.02 Existence and uniqueness theorems#^proof-2|2]], [[an.05.02 Existence and uniqueness theorems#^proof-maximal|максимальний інтервал]], [[an.05.02 Existence and uniqueness theorems#^proof-3|3]], [[an.05.02 Existence and uniqueness theorems#^proof-gronwall|оцінка (36)]], [[an.05.02 Existence and uniqueness theorems#^proof-4|4]], [[an.05.02 Existence and uniqueness theorems#^proof-5|5]], [[an.05.02 Existence and uniqueness theorems#^proof-6|6]], [[an.05.02 Existence and uniqueness theorems#^proof-manifold|8₂]], [[an.05.02 Existence and uniqueness theorems#^proof-invariant|наслідок]].
+- ☐ Наші доповнення: [[an.05.02 Existence and uniqueness theorems#^gap-peano|приклад Дьєдонне]], [[an.05.02 Existence and uniqueness theorems#^gap-boundary|границя на межі $\Omega$]], [[an.05.02 Existence and uniqueness theorems#^gap-one-sided|одностороння умова росту]], обмотка тора, найкраще $\beta=\frac c4$.
+- ☐ Вправи 1–3, задачі 1–6 (наші).
 
 ## §01.01 Вступ
 

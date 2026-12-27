@@ -92,6 +92,7 @@ tags: [moc, generated]
 | [[Banach-Steinhaus theorem\|Теорема Банаха — Штейнгауза]] | *Banach-Steinhaus theorem* | Теорема Банаха — Штейнгауза | Théorème de Banach-Steinhaus | thm |
 | [[Cantor's theorem\|Теорема Кантора]] | *Cantor's theorem* | Теорема Кантора | Théorème de Cantor | thm |
 | [[Cantor-Bernstein theorem\|Теорема Кантора–Бернштейна]] | *Cantor-Bernstein theorem* | Теорема Кантора–Бернштейна | Théorème de Cantor–Bernstein | thm |
+| [[Picard-Lindelof theorem\|Теорема Коші — Пікара; нерівність Гронуолла]] | *Picard-Lindelof theorem* | Теорема Коши — Пикара; неравенство Гронуолла | Théorème de Cauchy-Lipschitz ; inégalité de Gronwall | thm |
 | [[Radon-Nikodym theorem\|Теорема Радона — Нікодима]] | *Radon-Nikodym theorem* | Теорема Лебега — Никодима | Théorème de Lebesgue–Nikodym | thm |
 | [[Implicit function theorem\|Теорема про неявну функцію]] | *Implicit function theorem* | Теорема о неявной функции | Théorème des fonctions implicites | thm |
 | [[Topological vector space\|Топологічний векторний простір]] | *Topological vector space* | Топологическое векторное пространство | Espace vectoriel topologique | def |

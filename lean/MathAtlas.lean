@@ -43,6 +43,7 @@ import MathAtlas.Analysis.Ch04.MeasuresOnLine
 import MathAtlas.Analysis.Ch04.ChangeOfVariables
 import MathAtlas.Analysis.Ch04.SeriesAndIntegrals
 import MathAtlas.Analysis.Ch05.Setting
+import MathAtlas.Analysis.Ch05.ExistenceUniqueness
 import MathAtlas.Algebra.Ch01.Intro
 import MathAtlas.Algebra.Ch01.AbelianGroups
 import MathAtlas.Algebra.Ch01.RingsFields
