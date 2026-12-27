@@ -38,7 +38,7 @@ chapters:
     sections:
       - {n: 7, slug: rectification, uk: "Теореми про випрямлення", en: "Rectification theorems", src: ["arnold-ode:2.7"], status: drafted}
       - {n: 8, slug: higher-order, uk: "Застосування до рівнянь вищих порядків", en: "Applications to equations of higher order", src: ["arnold-ode:2.8"], status: drafted}
-      - {n: 9, slug: autonomous-curves, uk: "Фазові криві автономної системи", en: "The phase curves of an autonomous system", src: ["arnold-ode:2.9"], status: todo}
+      - {n: 9, slug: autonomous-curves, uk: "Фазові криві автономної системи", en: "The phase curves of an autonomous system", src: ["arnold-ode:2.9"], status: drafted}
       - {n: 10, slug: first-integrals, uk: "Похідна вздовж векторного поля й перші інтеграли", en: "The derivative along a vector field and first integrals", src: ["arnold-ode:2.10"], status: todo}
       - {n: 11, slug: first-order-pde, uk: "Лінійні й квазілінійні рівняння з частинними похідними першого порядку", en: "First-order linear and quasi-linear partial differential equations", src: ["arnold-ode:2.11"], status: todo}
       - {n: 12, slug: conservative, uk: "Консервативна система з одним ступенем вільності", en: "The conservative system with one degree of freedom", src: ["arnold-ode:2.12"], status: todo}

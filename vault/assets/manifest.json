@@ -18997,5 +18997,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.02.09-cross": {
+    "file": "de.02.09-cross.webp",
+    "node": "de.02.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "19110e2dd9665ecc",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-kinds": {
+    "file": "de.02.09-kinds.svg",
+    "node": "de.02.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "90a9de4b05d5808e",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-logo": {
+    "file": "de.02.09-logo.webp",
+    "node": "de.02.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9de842fd9d8e4905",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-rho": {
+    "file": "de.02.09-rho.svg",
+    "node": "de.02.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "498660aec3fa525a",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-ring": {
+    "file": "de.02.09-ring.webp",
+    "node": "de.02.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "88c21d8799cf3b79",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-saros": {
+    "file": "de.02.09-saros.svg",
+    "node": "de.02.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "dcfba330e7b87271",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-shift": {
+    "file": "de.02.09-shift.webp",
+    "node": "de.02.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cc1f245453ebe813",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-springs": {
+    "file": "de.02.09-springs.webp",
+    "node": "de.02.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9d0035a8e4d4261d",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-subgroups": {
+    "file": "de.02.09-subgroups.svg",
+    "node": "de.02.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "74d63cd330e36cc2",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.02.09-torus": {
+    "file": "de.02.09-torus.webp",
+    "node": "de.02.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "965c73709ea67f6d",
+    "source": "src/mathkit/figures/ode/de_02_phase_curves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
