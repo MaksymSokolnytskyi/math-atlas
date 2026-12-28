@@ -20187,5 +20187,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.18-blocks": {
+    "file": "de.03.18-blocks.svg",
+    "node": "de.03.18",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2111a98bf53c56aa",
+    "source": "src/mathkit/figures/ode/de_03_complexification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.18-image": {
+    "file": "de.03.18-image.svg",
+    "node": "de.03.18",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b2e5977ab7441904",
+    "source": "src/mathkit/figures/ode/de_03_complexification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.18-lens": {
+    "file": "de.03.18-lens.svg",
+    "node": "de.03.18",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cab7097975e0d453",
+    "source": "src/mathkit/figures/ode/de_03_complexification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.18-motor": {
+    "file": "de.03.18-motor.webp",
+    "node": "de.03.18",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9712e47bf151df2e",
+    "source": "src/mathkit/figures/ode/de_03_complexification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.18-split": {
+    "file": "de.03.18-split.webp",
+    "node": "de.03.18",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "19aaaf448b6c3797",
+    "source": "src/mathkit/figures/ode/de_03_complexification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.18-step": {
+    "file": "de.03.18-step.svg",
+    "node": "de.03.18",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d68471d323db88fe",
+    "source": "src/mathkit/figures/ode/de_03_complexification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.18-structure": {
+    "file": "de.03.18-structure.svg",
+    "node": "de.03.18",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0835b8df6fcf8e45",
+    "source": "src/mathkit/figures/ode/de_03_complexification.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

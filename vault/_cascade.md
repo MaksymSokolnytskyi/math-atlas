@@ -2222,6 +2222,17 @@ flowchart TB
     de_03_17_prop_overshoot["твердж.: Коливань немає"]:::prop
     de_03_17_thm_recurrence["теорема: Рекурентні послідовності"]:::thm
   end
+  subgraph de_03_18["de.03.18 Комплексифікація й оречевлення"]
+    de_03_18_def_realification["озн.: Оречевлення"]:::def
+    de_03_18_prop_blocks["твердж.: Матриця оречевлення"]:::prop
+    de_03_18_def_complexification["озн.: Комплексифікація"]:::def
+    de_03_18_def_structure["озн.: Оператори і"]:::def
+    de_03_18_prop_criteria["твердж.: Два критерії"]:::prop
+    de_03_18_prop_conjugate["твердж.: Спряжений оператор"]:::prop
+    de_03_18_thm_invariants["теорема: Що відбувається з, і"]:::thm
+    de_03_18_thm_split["теорема: Дійсний оператор площини"]:::thm
+    de_03_18_thm_derivative["теорема: Похідні"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6231,6 +6242,20 @@ flowchart TB
   de_03_17_thm_recipe --> de_03_17_cor_entries
   de_03_17_thm_recipe --> de_03_17_prop_overshoot
   de_03_17_thm_recipe --> de_03_17_thm_recurrence
+  al_06_01_def_operator --> de_03_18_def_realification
+  de_03_18_def_realification --> de_03_18_prop_blocks
+  al_06_02_def_complexification --> de_03_18_def_complexification
+  de_03_18_def_complexification --> de_03_18_def_structure
+  de_03_18_prop_blocks --> de_03_18_def_structure
+  de_03_18_def_structure --> de_03_18_prop_criteria
+  de_03_18_def_structure --> de_03_18_prop_conjugate
+  al_01_04_prop_conjugation --> de_03_18_prop_conjugate
+  de_03_18_prop_blocks --> de_03_18_thm_invariants
+  de_03_14_def_exp --> de_03_18_thm_invariants
+  de_03_16_thm_main --> de_03_18_thm_invariants
+  de_03_18_prop_criteria --> de_03_18_thm_split
+  de_03_15_thm_group --> de_03_18_thm_derivative
+  de_03_18_thm_invariants --> de_03_18_thm_derivative
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -7595,7 +7620,7 @@ flowchart TB
 | [[al.01.04 The field of complex numbers#^prop-unique-form\|Однозначність алгебраїчної форми]] | твердж. | [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]] | [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] |
 | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]] | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]] |
 | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] | теорема | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]], [[al.01.04 The field of complex numbers#^thm-unique\|Існування і єдиність]] |
-| [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]] |
+| [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | [[al.03.04 Roots of polynomials with real coefficients#^thm-conjugate\|Теорема 1]], [[de.03.18 Complexification and realification#^prop-conjugate\|Спряжений оператор]] |
 | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | теорема | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] |
 | [[al.01.04 The field of complex numbers#^thm-roots\|Корені -го степеня]] | теорема | [[al.01.04 The field of complex numbers#^thm-de-moivre\|Множення в тригонометричній формі; формула Муавра]] | [[al.03.03 Fundamental theorem of algebra#^lem-dalembert\|Лема 6]], [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]], [[al.09.02 Ideals and quotient rings#^prop-fourier\|Теорема про згортку]] |
 | [[al.01.04 The field of complex numbers#^prop-real-rigid\|Зауваження 1: ізоморфізм між моделями єдиний]] | твердж. | [[al.01.01 Introduction#^def-isomorphism\|Ізоморфізм]] | — |
@@ -8017,7 +8042,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]] | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]] |
+| [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]] | озн. | [[al.05.02 Linear maps#^def-linear\|Означення 1]] | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[de.03.18 Complexification and realification#^def-realification\|Оречевлення]] |
 | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]], [[al.05.02 Linear maps#^def-matrix\|Матриця відображення]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]], [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] |
 | [[al.06.01 The matrix of a linear operator#^thm-matrix-determines\|Оператор визначається матрицею; координати образу]] | теорема | [[al.05.02 Linear maps#^prop-basis\|Лінійне відображення задається образами базису]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | — |
 | [[al.06.01 The matrix of a linear operator#^thm-5\|Формула]] | теорема | [[al.06.01 The matrix of a linear operator#^def-matrix\|Означення 2]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]] | [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] |
@@ -8033,7 +8058,7 @@ flowchart TB
 | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]] | озн. | [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]], [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.06.02 Eigenvectors#^thm-minors\|Задача 1 Вінберга]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] |
 | [[al.06.02 Eigenvectors#^thm-minors\|Задача 1 Вінберга]] | теорема | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.02.04 Determinants#^def-multilinear\|Означення 1–2]] | [[de.03.16 The determinant of an exponential#^def-trace\|Слід оператора]], [[de.03.16 The determinant of an exponential#^prop-vieta\|Слід і власні числа]] |
 | [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] | теорема | [[al.06.02 Eigenvectors#^def-charpoly\|Означення 2]], [[al.02.04 Determinants#^thm-nondegenerate\|Теорема 2]], [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.07.06 Projective spaces#^thm-task3\|Задача 3 Вінберга]], [[al.11.01 Invariant subspaces#^thm-schur\|Теорема 2]] |
-| [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]] | озн. | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]] | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-complex-euclid\|Комплексифікація евклідового простору]], [[al.11.01 Invariant subspaces#^prop-2\|Пропозиція 2]] |
+| [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]] | озн. | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]] | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-complex-euclid\|Комплексифікація евклідового простору]], [[al.11.01 Invariant subspaces#^prop-2\|Пропозиція 2]], [[de.03.18 Complexification and realification#^def-complexification\|Комплексифікація]] |
 | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]] | теорема | [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]], [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]] | [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]], [[al.11.02 Complete reducibility of representations of finite and compact groups#^ex-cube\|Приклад 1]] |
 | [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]] | теорема | [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]], [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-2\|Теорема 2]] |
 | [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] | теорема | [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.02.02 Basis and dimension of a vector space#^thm-dimension\|Теорема 2]] | [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]], [[al.06.04 Jordan normal form#^prop-2\|Пропозиція 2]], [[al.07.06 Projective spaces#^lem-1\|Лема 1]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recipe\|Розв'язок у власному базисі]] |
@@ -8864,7 +8889,7 @@ flowchart TB
 |---|---|---|---|
 | [[de.03.14 The exponential function#^def-norm\|Норма оператора]] | озн. | [[an.02.13 Normed vector spaces and Banach spaces#^def-operator-norm\|Норма оператора]] | [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] |
 | [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] | теорема | [[de.03.14 The exponential function#^def-norm\|Норма оператора]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-operator-space\|Теорема 48]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-L-complete\|Теорема 50]] | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]], [[de.03.14 The exponential function#^thm-exp\|Збіжність]] |
-| [[de.03.14 The exponential function#^def-exp\|Експонента оператора]] | озн. | [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] | [[de.03.14 The exponential function#^thm-exp\|Збіжність]], [[de.03.14 The exponential function#^thm-shift\|Формула Тейлора]], [[de.03.14 The exponential function#^prop-diagonal\|Експонента діагонального оператора]], [[de.03.14 The exponential function#^prop-nilpotent\|Ряд обривається]], [[de.03.15 Properties of the exponential#^thm-euler\|Експонента комплексного числа]] |
+| [[de.03.14 The exponential function#^def-exp\|Експонента оператора]] | озн. | [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] | [[de.03.14 The exponential function#^thm-exp\|Збіжність]], [[de.03.14 The exponential function#^thm-shift\|Формула Тейлора]], [[de.03.14 The exponential function#^prop-diagonal\|Експонента діагонального оператора]], [[de.03.14 The exponential function#^prop-nilpotent\|Ряд обривається]], [[de.03.15 Properties of the exponential#^thm-euler\|Експонента комплексного числа]], [[de.03.18 Complexification and realification#^thm-invariants\|Що відбувається з, і]] |
 | [[de.03.14 The exponential function#^thm-exp\|Збіжність]] | теорема | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]], [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] | [[de.03.15 Properties of the exponential#^thm-group\|— однопараметрична група]], [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]] |
 | [[de.03.14 The exponential function#^thm-shift\|Формула Тейлора]] | теорема | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-polynomial\|Теорема 22]] | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] |
 | [[de.03.14 The exponential function#^prop-diagonal\|Експонента діагонального оператора]] | твердж. | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]] | [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recipe\|Розв'язок у власному базисі]] |
@@ -8878,7 +8903,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[de.03.15 Properties of the exponential#^thm-group\|— однопараметрична група]] | теорема | [[de.03.14 The exponential function#^thm-exp\|Збіжність]], [[an.04.11 Functions defined by series or integrals#^cor-111\|Наслідки 1–2]] | [[de.03.15 Properties of the exponential#^thm-main\|Розв'язок лінійного рівняння]], [[de.03.15 Properties of the exponential#^thm-chernoff\|Підійде будь-який крок першого порядку]] |
+| [[de.03.15 Properties of the exponential#^thm-group\|— однопараметрична група]] | теорема | [[de.03.14 The exponential function#^thm-exp\|Збіжність]], [[an.04.11 Functions defined by series or integrals#^cor-111\|Наслідки 1–2]] | [[de.03.15 Properties of the exponential#^thm-main\|Розв'язок лінійного рівняння]], [[de.03.15 Properties of the exponential#^thm-chernoff\|Підійде будь-який крок першого порядку]], [[de.03.18 Complexification and realification#^thm-derivative\|Похідні]] |
 | [[de.03.15 Properties of the exponential#^thm-main\|Розв'язок лінійного рівняння]] | теорема | [[de.03.15 Properties of the exponential#^thm-group\|— однопараметрична група]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | [[de.03.15 Properties of the exponential#^thm-one-parameter\|Усі лінійні однопараметричні групи]], [[de.03.16 The determinant of an exponential#^cor-liouville\|Формула Ліувілля]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recipe\|Розв'язок у власному базисі]] |
 | [[de.03.15 Properties of the exponential#^thm-one-parameter\|Усі лінійні однопараметричні групи]] | теорема | [[de.03.13 Linear problems#^thm-group\|Лінійна група задає лінійне рівняння]], [[de.03.15 Properties of the exponential#^thm-main\|Розв'язок лінійного рівняння]] | — |
 | [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]] | теорема | [[de.03.14 The exponential function#^thm-exp\|Збіжність]] | [[de.03.15 Properties of the exponential#^thm-euler\|Експонента комплексного числа]], [[de.03.15 Properties of the exponential#^thm-polygons\|Збіжність для лінійного рівняння]], [[de.03.16 The determinant of an exponential#^thm-main\|Визначник експоненти]] |
@@ -8898,7 +8923,7 @@ flowchart TB
 | [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]] | теорема | [[de.03.16 The determinant of an exponential#^prop-vieta\|Слід і власні числа]], [[de.03.16 The determinant of an exponential#^def-trace\|Слід оператора]] | [[de.03.16 The determinant of an exponential#^cor-edges\|Що важить при малій зміні ребер]], [[de.03.16 The determinant of an exponential#^thm-jacobi\|Похідна визначника в довільній точці]], [[de.03.16 The determinant of an exponential#^thm-main\|Визначник експоненти]], [[de.03.16 The determinant of an exponential#^prop-divergence\|Нелінійне поле]] |
 | [[de.03.16 The determinant of an exponential#^cor-edges\|Що важить при малій зміні ребер]] | наслідок | [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]] | — |
 | [[de.03.16 The determinant of an exponential#^thm-jacobi\|Похідна визначника в довільній точці]] | теорема | [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]] | — |
-| [[de.03.16 The determinant of an exponential#^thm-main\|Визначник експоненти]] | теорема | [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]], [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]] | [[de.03.16 The determinant of an exponential#^cor-liouville\|Формула Ліувілля]] |
+| [[de.03.16 The determinant of an exponential#^thm-main\|Визначник експоненти]] | теорема | [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]], [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]] | [[de.03.16 The determinant of an exponential#^cor-liouville\|Формула Ліувілля]], [[de.03.18 Complexification and realification#^thm-invariants\|Що відбувається з, і]] |
 | [[de.03.16 The determinant of an exponential#^cor-liouville\|Формула Ліувілля]] | наслідок | [[de.03.16 The determinant of an exponential#^thm-main\|Визначник експоненти]], [[de.03.16 The determinant of an exponential#^thm-ratio\|Коефіцієнт зміни об'єму]], [[de.03.15 Properties of the exponential#^thm-main\|Розв'язок лінійного рівняння]] | — |
 | [[de.03.16 The determinant of an exponential#^prop-divergence\|Нелінійне поле]] | твердж. | [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^thm-102\|Теорема 102]] | — |
 
@@ -8911,3 +8936,17 @@ flowchart TB
 | [[de.03.17 Computing the exponential for real and distinct eigenvalues#^prop-node\|Вузол]] | твердж. | — | — |
 | [[de.03.17 Computing the exponential for real and distinct eigenvalues#^prop-overshoot\|Коливань немає]] | твердж. | [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recipe\|Розв'язок у власному базисі]] | — |
 | [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recurrence\|Рекурентні послідовності]] | теорема | [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recipe\|Розв'язок у власному базисі]] | — |
+
+## [[de.03.18 Complexification and realification\|de.03.18 Комплексифікація й оречевлення]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.03.18 Complexification and realification#^def-realification\|Оречевлення]] | озн. | [[al.06.01 The matrix of a linear operator#^def-operator\|Означення 1]] | [[de.03.18 Complexification and realification#^prop-blocks\|Матриця оречевлення]] |
+| [[de.03.18 Complexification and realification#^prop-blocks\|Матриця оречевлення]] | твердж. | [[de.03.18 Complexification and realification#^def-realification\|Оречевлення]] | [[de.03.18 Complexification and realification#^def-structure\|Оператори і]], [[de.03.18 Complexification and realification#^thm-invariants\|Що відбувається з, і]] |
+| [[de.03.18 Complexification and realification#^def-complexification\|Комплексифікація]] | озн. | [[al.06.02 Eigenvectors#^def-complexification\|Комплексифікація]] | [[de.03.18 Complexification and realification#^def-structure\|Оператори і]] |
+| [[de.03.18 Complexification and realification#^def-structure\|Оператори і]] | озн. | [[de.03.18 Complexification and realification#^def-complexification\|Комплексифікація]], [[de.03.18 Complexification and realification#^prop-blocks\|Матриця оречевлення]] | [[de.03.18 Complexification and realification#^prop-criteria\|Два критерії]], [[de.03.18 Complexification and realification#^prop-conjugate\|Спряжений оператор]] |
+| [[de.03.18 Complexification and realification#^prop-criteria\|Два критерії]] | твердж. | [[de.03.18 Complexification and realification#^def-structure\|Оператори і]] | [[de.03.18 Complexification and realification#^thm-split\|Дійсний оператор площини]] |
+| [[de.03.18 Complexification and realification#^prop-conjugate\|Спряжений оператор]] | твердж. | [[de.03.18 Complexification and realification#^def-structure\|Оператори і]], [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | — |
+| [[de.03.18 Complexification and realification#^thm-invariants\|Що відбувається з, і]] | теорема | [[de.03.18 Complexification and realification#^prop-blocks\|Матриця оречевлення]], [[de.03.14 The exponential function#^def-exp\|Експонента оператора]], [[de.03.16 The determinant of an exponential#^thm-main\|Визначник експоненти]] | [[de.03.18 Complexification and realification#^thm-derivative\|Похідні]] |
+| [[de.03.18 Complexification and realification#^thm-split\|Дійсний оператор площини]] | теорема | [[de.03.18 Complexification and realification#^prop-criteria\|Два критерії]] | — |
+| [[de.03.18 Complexification and realification#^thm-derivative\|Похідні]] | теорема | [[de.03.15 Properties of the exponential#^thm-group\|— однопараметрична група]], [[de.03.18 Complexification and realification#^thm-invariants\|Що відбувається з, і]] | — |

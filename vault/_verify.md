@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 668 з 668 пунктів.**
+**Відкрито 671 з 671 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -167,6 +167,7 @@ tags: [moc, generated]
 | [[de.03.15 Properties of the exponential#Перевірка\|§03.15]] | чернетка | 3 / 3 | с. 167, 168, 169, 170, 171, 172 |
 | [[de.03.16 The determinant of an exponential#Перевірка\|§03.16]] | чернетка | 3 / 3 | с. 172, 173, 174, 175, 176, 177 |
 | [[de.03.17 Computing the exponential for real and distinct eigenvalues#Перевірка\|§03.17]] | чернетка | 4 / 4 | с. 177, 178, 179, 180 |
+| [[de.03.18 Complexification and realification#Перевірка\|§03.18]] | чернетка | 3 / 3 | с. 180, 181, 182, 183, 184 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1603,3 +1604,11 @@ tags: [moc, generated]
 - ☐ Доведення: [[de.03.17 Computing the exponential for real and distinct eigenvalues#^proof-recipe|рецепт]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^proof-overshoot|один проскок]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^proof-recurrence|рекурентні послідовності]].
 - ☐ Три рухи маятника (задача 1 автора) і перевернутий маятник (задача 2).
 - ☐ Вправи 1–5 і задачі 1–4 (наші; вправа 2 — за задачею автора).
+
+## §03.18 Комплексифікація й оречевлення
+
+Сторінки скану: с. 180, 181, 182, 183, 184 · `uv run mathkit review de.03.18 --render`
+
+- ☐ Звірка зі сканом: [[de.03.18 Complexification and realification#^verify-p180|с. 180–184]] (зокрема помилка на с. 182), [[de.03.18 Complexification and realification#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.18 Complexification and realification#^proof-blocks|блоки]], [[de.03.18 Complexification and realification#^proof-criteria|критерії]], [[de.03.18 Complexification and realification#^proof-conjugate|спряжений оператор]], [[de.03.18 Complexification and realification#^proof-invariants|інваріанти]], [[de.03.18 Complexification and realification#^proof-split|розклад]], [[de.03.18 Complexification and realification#^proof-derivative|похідна]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
