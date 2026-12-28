@@ -152,4 +152,5 @@ import MathAtlas.Ode.Ch03.ExponentialGroup
 import MathAtlas.Ode.Ch03.VolumeFlow
 import MathAtlas.Ode.Ch03.RealDistinct
 import MathAtlas.Ode.Ch03.Complexification
+import MathAtlas.Ode.Ch03.ComplexLine
 import MathAtlas.Ode.Ch01.PhaseSpaces

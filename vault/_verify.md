@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 671 з 671 пунктів.**
+**Відкрито 674 з 674 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -168,6 +168,7 @@ tags: [moc, generated]
 | [[de.03.16 The determinant of an exponential#Перевірка\|§03.16]] | чернетка | 3 / 3 | с. 172, 173, 174, 175, 176, 177 |
 | [[de.03.17 Computing the exponential for real and distinct eigenvalues#Перевірка\|§03.17]] | чернетка | 4 / 4 | с. 177, 178, 179, 180 |
 | [[de.03.18 Complexification and realification#Перевірка\|§03.18]] | чернетка | 3 / 3 | с. 180, 181, 182, 183, 184 |
+| [[de.03.19 The linear equation with a complex phase space#Перевірка\|§03.19]] | чернетка | 3 / 3 | с. 184, 185, 186, 187, 188 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1611,4 +1612,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.03.18 Complexification and realification#^verify-p180|с. 180–184]] (зокрема помилка на с. 182), [[de.03.18 Complexification and realification#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.18 Complexification and realification#^proof-blocks|блоки]], [[de.03.18 Complexification and realification#^proof-criteria|критерії]], [[de.03.18 Complexification and realification#^proof-conjugate|спряжений оператор]], [[de.03.18 Complexification and realification#^proof-invariants|інваріанти]], [[de.03.18 Complexification and realification#^proof-split|розклад]], [[de.03.18 Complexification and realification#^proof-derivative|похідна]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §03.19 Лінійне рівняння з комплексним фазовим простором
+
+Сторінки скану: с. 184, 185, 186, 187, 188 · `uv run mathkit review de.03.19 --render`
+
+- ☐ Звірка зі сканом: [[de.03.19 The linear equation with a complex phase space#^verify-p184|с. 184–188]], [[de.03.19 The linear equation with a complex phase space#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.19 The linear equation with a complex phase space#^proof-main|головна теорема]], [[de.03.19 The linear equation with a complex phase space#^proof-decomposition|розклад]], [[de.03.19 The linear equation with a complex phase space#^proof-line|$\dot z=\lambda z$]], [[de.03.19 The linear equation with a complex phase space#^proof-real|дійсна частина]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

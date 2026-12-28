@@ -20285,5 +20285,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.19-atlas": {
+    "file": "de.03.19-atlas.svg",
+    "node": "de.03.19",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5336bb7cd11f20cd",
+    "source": "src/mathkit/figures/ode/de_03_complex_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.19-aurora": {
+    "file": "de.03.19-aurora.webp",
+    "node": "de.03.19",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f7d6cb7f0dba4ad9",
+    "source": "src/mathkit/figures/ode/de_03_complex_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.19-chain": {
+    "file": "de.03.19-chain.webp",
+    "node": "de.03.19",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3f8d2cdc94cdddef",
+    "source": "src/mathkit/figures/ode/de_03_complex_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.19-ekman": {
+    "file": "de.03.19-ekman.webp",
+    "node": "de.03.19",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "29bd9f1871f1b1b0",
+    "source": "src/mathkit/figures/ode/de_03_complex_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.19-helices": {
+    "file": "de.03.19-helices.webp",
+    "node": "de.03.19",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a2113fd8749f571d",
+    "source": "src/mathkit/figures/ode/de_03_complex_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.19-memory": {
+    "file": "de.03.19-memory.svg",
+    "node": "de.03.19",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "32c92b1622d83ed7",
+    "source": "src/mathkit/figures/ode/de_03_complex_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.19-signals": {
+    "file": "de.03.19-signals.svg",
+    "node": "de.03.19",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "eceaaeacf22de778",
+    "source": "src/mathkit/figures/ode/de_03_complex_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.19-tower": {
+    "file": "de.03.19-tower.svg",
+    "node": "de.03.19",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "34886c95010c94b4",
+    "source": "src/mathkit/figures/ode/de_03_complex_line.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

@@ -54,7 +54,7 @@ chapters:
       - {n: 16, slug: exponential-determinant, uk: "Визначник експоненти", en: "The determinant of an exponential", src: ["arnold-ode:3.16"], status: drafted}
       - {n: 17, slug: real-distinct, uk: "Практичне обчислення експоненти: дійсні різні власні числа", en: "Computing the exponential for real and distinct eigenvalues", src: ["arnold-ode:3.17"], status: drafted}
       - {n: 18, slug: complexification, uk: "Комплексифікація й оречевлення", en: "Complexification and realification", src: ["arnold-ode:3.18"], status: drafted}
-      - {n: 19, slug: complex-phase-space, uk: "Лінійне рівняння з комплексним фазовим простором", en: "The linear equation with a complex phase space", src: ["arnold-ode:3.19"], status: todo}
+      - {n: 19, slug: complex-phase-space, uk: "Лінійне рівняння з комплексним фазовим простором", en: "The linear equation with a complex phase space", src: ["arnold-ode:3.19"], status: drafted}
       - {n: 20, slug: complexified-equation, uk: "Комплексифікація дійсного лінійного рівняння", en: "The complexification of a real linear equation", src: ["arnold-ode:3.20"], status: todo}
       - {n: 21, slug: singular-points, uk: "Класифікація особливих точок лінійних систем", en: "The classification of singular points of linear systems", src: ["arnold-ode:3.21"], status: todo}
       - {n: 22, slug: topological-classification, uk: "Топологічна класифікація особливих точок", en: "The topological classification of singular points", src: ["arnold-ode:3.22"], status: todo}
