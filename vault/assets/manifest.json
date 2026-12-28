@@ -21979,5 +21979,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.05.33-atlas": {
+    "file": "de.05.33-atlas.webp",
+    "node": "de.05.33",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "abd0ec5235dc011a",
+    "source": "src/mathkit/figures/ode/de_05_atlases.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.33-cells": {
+    "file": "de.05.33-cells.webp",
+    "node": "de.05.33",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c3e3f588448fc979",
+    "source": "src/mathkit/figures/ode/de_05_atlases.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.33-checker": {
+    "file": "de.05.33-checker.svg",
+    "node": "de.05.33",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a3c23b817219aa3d",
+    "source": "src/mathkit/figures/ode/de_05_atlases.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.33-codes": {
+    "file": "de.05.33-codes.svg",
+    "node": "de.05.33",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "abd2edfeca06e2ef",
+    "source": "src/mathkit/figures/ode/de_05_atlases.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.33-faces": {
+    "file": "de.05.33-faces.webp",
+    "node": "de.05.33",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2821da3c40bbe03a",
+    "source": "src/mathkit/figures/ode/de_05_atlases.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.33-linkage": {
+    "file": "de.05.33-linkage.webp",
+    "node": "de.05.33",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7bd3fc7250e2f901",
+    "source": "src/mathkit/figures/ode/de_05_atlases.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.33-sensor": {
+    "file": "de.05.33-sensor.webp",
+    "node": "de.05.33",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "280bafaebb679d8f",
+    "source": "src/mathkit/figures/ode/de_05_atlases.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
