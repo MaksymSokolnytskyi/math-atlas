@@ -161,4 +161,5 @@ import MathAtlas.Ode.Ch03.TorusWinding
 import MathAtlas.Ode.Ch03.MultipleRoots
 import MathAtlas.Ode.Ch03.QuasiPolynomials
 import MathAtlas.Ode.Ch03.VariableCoefficients
+import MathAtlas.Ode.Ch03.PeriodicCoefficients
 import MathAtlas.Ode.Ch01.PhaseSpaces

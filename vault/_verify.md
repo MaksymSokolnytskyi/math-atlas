@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 698 з 698 пунктів.**
+**Відкрито 701 з 701 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -177,6 +177,7 @@ tags: [moc, generated]
 | [[de.03.25 The case of multiple eigenvalues#Перевірка\|§03.25]] | чернетка | 3 / 3 | с. 225, 226, 227, 228, 229, 230, 231, 232, 233, 234 |
 | [[de.03.26 Quasi-polynomials#Перевірка\|§03.26]] | чернетка | 3 / 3 | с. 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246 |
 | [[de.03.27 Nonautonomous linear equations#Перевірка\|§03.27]] | чернетка | 3 / 3 | с. 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260 |
+| [[de.03.28 Linear equations with periodic coefficients#Перевірка\|§03.28]] | чернетка | 3 / 3 | с. 260, 261, 262, 263, 264, 265, 266, 267 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1692,4 +1693,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.03.27 Nonautonomous linear equations#^verify-p246|с. 246–260]] (три друкарські неточності), [[de.03.27 Nonautonomous linear equations#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.27 Nonautonomous linear equations#^proof-space|оцінка]], [[de.03.27 Nonautonomous linear equations#^proof-point|вронскіан]], [[de.03.27 Nonautonomous linear equations#^proof-liouville|Ліувілль]], [[de.03.27 Nonautonomous linear equations#^proof-swing|гойдалка]], [[de.03.27 Nonautonomous linear equations#^proof-angle|кут]], [[de.03.27 Nonautonomous linear equations#^proof-separation|чергування]], [[de.03.27 Nonautonomous linear equations#^proof-comparison|порівняння]], [[de.03.27 Nonautonomous linear equations#^proof-spectrum|спектр]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §03.28 Лінійні рівняння з періодичними коефіцієнтами
+
+Сторінки скану: с. 260, 261, 262, 263, 264, 265, 266, 267 · `uv run mathkit review de.03.28 --render`
+
+- ☐ Звірка зі сканом: [[de.03.28 Linear equations with periodic coefficients#^verify-p260|с. 260–267]] (дві неточності на с. 266), [[de.03.28 Linear equations with periodic coefficients#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.28 Linear equations with periodic coefficients#^proof-shift|леми]], [[de.03.28 Linear equations with periodic coefficients#^proof-map|рівняння й відображення]], [[de.03.28 Linear equations with periodic coefficients#^proof-trace|слід]], [[de.03.28 Linear equations with periodic coefficients#^proof-resonance|резонанс]], [[de.03.28 Linear equations with periodic coefficients#^proof-kapitza|Капіца]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

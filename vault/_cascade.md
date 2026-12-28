@@ -2321,6 +2321,16 @@ flowchart TB
     de_03_27_cor_spacing["наслідок: Відстань між нулями"]:::cor
     de_03_27_thm_spectrum["теорема: Задача Штурма — Ліувілля"]:::thm
   end
+  subgraph de_03_28["de.03.28 Лінійні рівняння з періодичними коефіцієнтами"]
+    de_03_28_def_monodromy["озн.: Монодромія"]:::def
+    de_03_28_prop_shift["твердж.: Леми 1–2"]:::prop
+    de_03_28_thm_map["теорема: Рівняння й відображення"]:::thm
+    de_03_28_thm_trace["теорема: Умова стійкості"]:::thm
+    de_03_28_def_strong["озн.: Сильна стійкість"]:::def
+    de_03_28_cor_strong["наслідок: с. 263"]:::cor
+    de_03_28_thm_resonance["теорема: Де чекати резонансу"]:::thm
+    de_03_28_thm_kapitza["теорема: Маятник Капіци"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6459,6 +6469,14 @@ flowchart TB
   de_03_27_thm_comparison --> de_03_27_cor_spacing
   de_03_27_prop_angle --> de_03_27_thm_spectrum
   de_03_27_cor_spacing --> de_03_27_thm_spectrum
+  de_02_07_cor_transition --> de_03_28_prop_shift
+  de_03_28_prop_shift --> de_03_28_thm_map
+  de_03_23_def_stable --> de_03_28_thm_map
+  de_03_27_thm_liouville --> de_03_28_thm_map
+  de_03_28_thm_map --> de_03_28_thm_trace
+  de_03_28_thm_trace --> de_03_28_cor_strong
+  de_03_28_cor_strong --> de_03_28_thm_resonance
+  de_03_28_thm_trace --> de_03_28_thm_kapitza
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -8990,7 +9008,7 @@ flowchart TB
 | [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | теорема | [[de.02.07 Rectification theorems#^thm-rectification\|Основна теорема; три формулювання]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-direction\|Інтегральні криві переходять в інтегральні криві]] | [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]], [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]], [[de.02.09 The phase curves of an autonomous system#^cor-one-curve\|Наслідок]], [[de.02.09 The phase curves of an autonomous system#^lem-return\|Лема 1]], [[de.02.12 The conservative system with one degree of freedom#^thm-critical\|Критичний рівень]], [[de.03.15 Properties of the exponential#^thm-main\|Розв'язок лінійного рівняння]] |
 | [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]] | теорема | [[de.02.07 Rectification theorems#^thm-rectification\|Основна теорема; три формулювання]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] | [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]], [[de.02.07 Rectification theorems#^cor-parameter\|Наслідок 6]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]], [[de.02.07 Rectification theorems#^cor-box\|Наслідки 10–12]], [[de.02.08 Applications to equations of higher order#^thm-relative\|Рух відносно станції]], [[de.03.13 Linear problems#^thm-flow-derivative\|Що саме наближає лінеаризація]], [[de.03.23 Stability of equilibrium positions#^def-stable\|Стійка рівновага]], [[de.03.26 Quasi-polynomials#^prop-period\|Період маятника]] |
 | [[de.02.07 Rectification theorems#^def-transition\|Перетворення]] | озн. | [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]], [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]], [[de.02.10 The derivative along a vector field and first integrals#^thm-time\|З часом їх]], [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]] |
-| [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]] | теорема | [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | [[de.02.07 Rectification theorems#^prop-growth\|Достатня умова необмеженого продовження]], [[de.02.07 Rectification theorems#^cor-box\|Наслідки 10–12]] |
+| [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]] | теорема | [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | [[de.02.07 Rectification theorems#^prop-growth\|Достатня умова необмеженого продовження]], [[de.02.07 Rectification theorems#^cor-box\|Наслідки 10–12]], [[de.03.28 Linear equations with periodic coefficients#^prop-shift\|Леми 1–2]] |
 | [[de.02.07 Rectification theorems#^cor-parameter\|Наслідок 6]] | теорема | [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]] | [[de.02.12 The conservative system with one degree of freedom#^thm-averaging\|Приріст енергії за оберт]] |
 | [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]] | теорема | [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]], [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]], [[an.05.02 Existence and uniqueness theorems#^cor-maximal\|Наслідок. Максимальний інтервал]] | [[de.02.07 Rectification theorems#^prop-growth\|Достатня умова необмеженого продовження]], [[de.02.12 The conservative system with one degree of freedom#^thm-forever\|Продовження]], [[de.03.13 Linear problems#^thm-flow-derivative\|Що саме наближає лінеаризація]], [[de.03.23 Stability of equilibrium positions#^thm-first\|Стійкість за першим наближенням]], [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]] |
 | [[de.02.07 Rectification theorems#^prop-growth\|Достатня умова необмеженого продовження]] | твердж. | [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]], [[an.05.02 Existence and uniqueness theorems#^thm-gronwall\|Оцінка при лінійному рості]], [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]] | [[de.02.08 Applications to equations of higher order#^prop-forever\|Коли розв'язки живуть вічно]] |
@@ -9208,7 +9226,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[de.03.23 Stability of equilibrium positions#^def-stable\|Стійка рівновага]] | озн. | [[de.01.01 Phase spaces#^def-autonomous\|Автономне рівняння, рівновага]], [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]] | [[de.03.23 Stability of equilibrium positions#^prop-remarks\|Два зауваження до означення]], [[de.03.23 Stability of equilibrium positions#^def-asymptotic\|Асимптотична стійкість]] |
+| [[de.03.23 Stability of equilibrium positions#^def-stable\|Стійка рівновага]] | озн. | [[de.01.01 Phase spaces#^def-autonomous\|Автономне рівняння, рівновага]], [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]] | [[de.03.23 Stability of equilibrium positions#^prop-remarks\|Два зауваження до означення]], [[de.03.23 Stability of equilibrium positions#^def-asymptotic\|Асимптотична стійкість]], [[de.03.28 Linear equations with periodic coefficients#^thm-map\|Рівняння й відображення]] |
 | [[de.03.23 Stability of equilibrium positions#^prop-remarks\|Два зауваження до означення]] | твердж. | [[de.03.23 Stability of equilibrium positions#^def-stable\|Стійка рівновага]] | — |
 | [[de.03.23 Stability of equilibrium positions#^def-asymptotic\|Асимптотична стійкість]] | озн. | [[de.03.23 Stability of equilibrium positions#^def-stable\|Стійка рівновага]] | — |
 | [[de.03.23 Stability of equilibrium positions#^thm-first\|Стійкість за першим наближенням]] | теорема | [[de.03.23 Stability of equilibrium positions#^lem-perturbation\|Лема]], [[de.03.22 The topological classification of singular points#^thm-lyapunov\|Функція Ляпунова]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]] | — |
@@ -9261,10 +9279,23 @@ flowchart TB
 | [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]] | теорема | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]], [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]], [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]] | [[de.03.27 Nonautonomous linear equations#^prop-point\|Наслідки 5–10]] |
 | [[de.03.27 Nonautonomous linear equations#^def-wronskian\|Визначник Вронського]] | озн. | — | — |
 | [[de.03.27 Nonautonomous linear equations#^prop-point\|Наслідки 5–10]] | твердж. | [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]], [[an.05.03 Linear differential equations#^cor-10\|Наслідки 1–2]] | [[de.03.27 Nonautonomous linear equations#^thm-separation\|Чергування нулів]] |
-| [[de.03.27 Nonautonomous linear equations#^thm-liouville\|Ліувілль]] | теорема | [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]], [[an.05.03 Linear differential equations#^thm-liouville\|Формула Ліувілля — Остроградського]] | [[de.03.27 Nonautonomous linear equations#^cor-swing\|Гойдалка ніколи не заспокоюється сама]] |
+| [[de.03.27 Nonautonomous linear equations#^thm-liouville\|Ліувілль]] | теорема | [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]], [[an.05.03 Linear differential equations#^thm-liouville\|Формула Ліувілля — Остроградського]] | [[de.03.27 Nonautonomous linear equations#^cor-swing\|Гойдалка ніколи не заспокоюється сама]], [[de.03.28 Linear equations with periodic coefficients#^thm-map\|Рівняння й відображення]] |
 | [[de.03.27 Nonautonomous linear equations#^cor-swing\|Гойдалка ніколи не заспокоюється сама]] | наслідок | [[de.03.27 Nonautonomous linear equations#^thm-liouville\|Ліувілль]] | — |
 | [[de.03.27 Nonautonomous linear equations#^prop-angle\|Кут Штурма]] | твердж. | — | [[de.03.27 Nonautonomous linear equations#^thm-separation\|Чергування нулів]], [[de.03.27 Nonautonomous linear equations#^thm-comparison\|Теорема порівняння]], [[de.03.27 Nonautonomous linear equations#^thm-spectrum\|Задача Штурма — Ліувілля]] |
 | [[de.03.27 Nonautonomous linear equations#^thm-separation\|Чергування нулів]] | теорема | [[de.03.27 Nonautonomous linear equations#^prop-angle\|Кут Штурма]], [[de.03.27 Nonautonomous linear equations#^prop-point\|Наслідки 5–10]] | — |
 | [[de.03.27 Nonautonomous linear equations#^thm-comparison\|Теорема порівняння]] | теорема | [[de.03.27 Nonautonomous linear equations#^prop-angle\|Кут Штурма]], [[de.01.03 Linear equations#^thm-variation\|Варіація сталої]] | [[de.03.27 Nonautonomous linear equations#^cor-spacing\|Відстань між нулями]] |
 | [[de.03.27 Nonautonomous linear equations#^cor-spacing\|Відстань між нулями]] | наслідок | [[de.03.27 Nonautonomous linear equations#^thm-comparison\|Теорема порівняння]] | [[de.03.27 Nonautonomous linear equations#^thm-spectrum\|Задача Штурма — Ліувілля]] |
 | [[de.03.27 Nonautonomous linear equations#^thm-spectrum\|Задача Штурма — Ліувілля]] | теорема | [[de.03.27 Nonautonomous linear equations#^prop-angle\|Кут Штурма]], [[de.03.27 Nonautonomous linear equations#^cor-spacing\|Відстань між нулями]] | — |
+
+## [[de.03.28 Linear equations with periodic coefficients\|de.03.28 Лінійні рівняння з періодичними коефіцієнтами]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.03.28 Linear equations with periodic coefficients#^def-monodromy\|Монодромія]] | озн. | — | — |
+| [[de.03.28 Linear equations with periodic coefficients#^prop-shift\|Леми 1–2]] | твердж. | [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]] | [[de.03.28 Linear equations with periodic coefficients#^thm-map\|Рівняння й відображення]] |
+| [[de.03.28 Linear equations with periodic coefficients#^thm-map\|Рівняння й відображення]] | теорема | [[de.03.28 Linear equations with periodic coefficients#^prop-shift\|Леми 1–2]], [[de.03.23 Stability of equilibrium positions#^def-stable\|Стійка рівновага]], [[de.03.27 Nonautonomous linear equations#^thm-liouville\|Ліувілль]] | [[de.03.28 Linear equations with periodic coefficients#^thm-trace\|Умова стійкості]] |
+| [[de.03.28 Linear equations with periodic coefficients#^thm-trace\|Умова стійкості]] | теорема | [[de.03.28 Linear equations with periodic coefficients#^thm-map\|Рівняння й відображення]] | [[de.03.28 Linear equations with periodic coefficients#^cor-strong\|с. 263]], [[de.03.28 Linear equations with periodic coefficients#^thm-kapitza\|Маятник Капіци]] |
+| [[de.03.28 Linear equations with periodic coefficients#^def-strong\|Сильна стійкість]] | озн. | — | — |
+| [[de.03.28 Linear equations with periodic coefficients#^cor-strong\|с. 263]] | наслідок | [[de.03.28 Linear equations with periodic coefficients#^thm-trace\|Умова стійкості]] | [[de.03.28 Linear equations with periodic coefficients#^thm-resonance\|Де чекати резонансу]] |
+| [[de.03.28 Linear equations with periodic coefficients#^thm-resonance\|Де чекати резонансу]] | теорема | [[de.03.28 Linear equations with periodic coefficients#^cor-strong\|с. 263]] | — |
+| [[de.03.28 Linear equations with periodic coefficients#^thm-kapitza\|Маятник Капіци]] | теорема | [[de.03.28 Linear equations with periodic coefficients#^thm-trace\|Умова стійкості]] | — |

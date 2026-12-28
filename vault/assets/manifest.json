@@ -21447,5 +21447,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.28-bands": {
+    "file": "de.03.28-bands.svg",
+    "node": "de.03.28",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bb49b567cabe5599",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-flapping": {
+    "file": "de.03.28-flapping.svg",
+    "node": "de.03.28",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "112b050f71151e3d",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-focus": {
+    "file": "de.03.28-focus.svg",
+    "node": "de.03.28",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f97df2309d507d43",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-kapitza": {
+    "file": "de.03.28-kapitza.webp",
+    "node": "de.03.28",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "434fedfee3a95857",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-multipliers": {
+    "file": "de.03.28-multipliers.webp",
+    "node": "de.03.28",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f3285d1132b14f4e",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-pumping": {
+    "file": "de.03.28-pumping.webp",
+    "node": "de.03.28",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c813291ef28d61cb",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-saddle": {
+    "file": "de.03.28-saddle.webp",
+    "node": "de.03.28",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "be653d13fc6721ae",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-spectrometer": {
+    "file": "de.03.28-spectrometer.svg",
+    "node": "de.03.28",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "12582423753f5ab2",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-strobe": {
+    "file": "de.03.28-strobe.webp",
+    "node": "de.03.28",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f984934360b2707a",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.28-tongues": {
+    "file": "de.03.28-tongues.svg",
+    "node": "de.03.28",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5a9b92274a519ea4",
+    "source": "src/mathkit/figures/ode/de_03_periodic_coefficients.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
