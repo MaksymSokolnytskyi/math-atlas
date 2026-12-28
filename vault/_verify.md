@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 723 з 723 пунктів.**
+**Відкрито 726 з 726 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -185,6 +185,7 @@ tags: [moc, generated]
 | [[de.05.33 Differentiable manifolds#Перевірка\|§05.33]] | чернетка | 3 / 3 | с. 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301 |
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#Перевірка\|§05.34]] | чернетка | 3 / 3 | с. 301, 302, 303, 304, 305, 306, 307 |
 | [[de.05.35 The phase flow defined by a vector field#Перевірка\|§05.35]] | чернетка | 3 / 3 | с. 307, 308, 309, 310, 311 |
+| [[de.05.36 The indices of the singular points of a vector field#Перевірка\|§05.36]] | чернетка | 3 / 3 | с. 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1765,4 +1766,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.05.35 The phase flow defined by a vector field#^verify-p307|с. 307–311]], [[de.05.35 The phase flow defined by a vector field#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.05.35 The phase flow defined by a vector field#^proof-small|малий час]], [[de.05.35 The phase flow defined by a vector field#^proof-any|будь-який час]], [[de.05.35 The phase flow defined by a vector field#^proof-nonautonomous|змінне поле]], [[de.05.35 The phase flow defined by a vector field#^proof-infinity|нескінченність]], [[de.05.35 The phase flow defined by a vector field#^proof-linear|лінійне рівняння]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §05.36 Індекси особливих точок векторного поля
+
+Сторінки скану: с. 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325 · `uv run mathkit review de.05.36 --render`
+
+- ☐ Звірка зі сканом: [[de.05.36 The indices of the singular points of a vector field#^verify-p312|с. 312–325]], [[de.05.36 The indices of the singular points of a vector field#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.05.36 The indices of the singular points of a vector field#^proof-homotopy|деформація]], [[de.05.36 The indices of the singular points of a vector field#^proof-exists|є нуль]], [[de.05.36 The indices of the singular points of a vector field#^proof-three|три наслідки]], [[de.05.36 The indices of the singular points of a vector field#^proof-simple|прості точки]], [[de.05.36 The indices of the singular points of a vector field#^proof-sum|сума]], [[de.05.36 The indices of the singular points of a vector field#^proof-invariant|координати]], [[de.05.36 The indices of the singular points of a vector field#^proof-sphere|сфера]], [[de.05.36 The indices of the singular points of a vector field#^proof-euler|функції й грані]], [[de.05.36 The indices of the singular points of a vector field#^proof-green|Грін]], [[de.05.36 The indices of the singular points of a vector field#^proof-spheres|багатовимірні сфери]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

@@ -2389,6 +2389,23 @@ flowchart TB
     de_05_35_thm_infinity["теорема: Лінійне поле на нескінченності"]:::thm
     de_05_35_cor_linear["наслідок: Лінійне рівняння живе вічно"]:::cor
   end
+  subgraph de_05_36["de.05.36 Індекси особливих точок векторного поля"]
+    de_05_36_def_curve["озн.: Індекс кривої"]:::def
+    de_05_36_prop_homotopy["твердж.: Індекс не помічає деформацій"]:::prop
+    de_05_36_thm_exists["теорема: Ненульовий індекс — є особлива точка"]:::thm
+    de_05_36_cor_three["наслідок: Три наслідки"]:::cor
+    de_05_36_def_point["озн.: Індекс особливої точки"]:::def
+    de_05_36_prop_simple["твердж.: Проста точка"]:::prop
+    de_05_36_thm_sum["теорема: Сума індексів"]:::thm
+    de_05_36_prop_invariant["твердж.: Індекс не залежить від координат"]:::prop
+    de_05_36_thm_sphere["теорема: Сума індексів на сфері"]:::thm
+    de_05_36_cor_euler["наслідок: Ейлерова характеристика"]:::cor
+    de_05_36_def_form["озн.: Точне означення"]:::def
+    de_05_36_def_degree["озн.: Степінь відображення"]:::def
+    de_05_36_thm_degree["теорема: Степінь визначено коректно"]:::thm
+    de_05_36_def_index_n["озн.: Індекс у"]:::def
+    de_05_36_cor_spheres["наслідок: Сфери, проєктивні простори, тори"]:::cor
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6609,6 +6626,31 @@ flowchart TB
   de_05_35_thm_infinity --> de_05_35_cor_linear
   de_05_35_prop_nonautonomous --> de_05_35_cor_linear
   de_03_27_thm_space --> de_05_35_cor_linear
+  de_05_34_def_field --> de_05_36_def_curve
+  de_05_36_def_curve --> de_05_36_prop_homotopy
+  an_06_08_thm_62 --> de_05_36_prop_homotopy
+  de_05_36_prop_homotopy --> de_05_36_thm_exists
+  de_05_36_thm_exists --> de_05_36_cor_three
+  an_06_08_cor_68 --> de_05_36_cor_three
+  de_05_36_prop_homotopy --> de_05_36_def_point
+  de_05_36_def_point --> de_05_36_prop_simple
+  de_05_36_prop_homotopy --> de_05_36_prop_simple
+  de_05_36_def_point --> de_05_36_thm_sum
+  de_05_36_thm_exists --> de_05_36_thm_sum
+  de_05_36_def_point --> de_05_36_prop_invariant
+  de_05_34_def_tangent_map --> de_05_36_prop_invariant
+  de_05_36_thm_sum --> de_05_36_thm_sphere
+  de_05_36_prop_invariant --> de_05_36_thm_sphere
+  an_06_08_thm_69 --> de_05_36_cor_euler
+  de_05_36_thm_sphere --> de_05_36_cor_euler
+  de_05_36_prop_simple --> de_05_36_cor_euler
+  an_06_08_def_index --> de_05_36_def_form
+  an_06_08_thm_64 --> de_05_36_def_form
+  de_05_34_def_tangent_map --> de_05_36_def_degree
+  de_05_36_def_degree --> de_05_36_thm_degree
+  an_06_08_thm_68 --> de_05_36_thm_degree
+  de_05_36_def_degree --> de_05_36_def_index_n
+  de_05_36_def_index_n --> de_05_36_cor_spheres
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -7774,14 +7816,14 @@ flowchart TB
 | [[an.06.08 Applications of forms to algebraic topology#^thm-60\|Теорема 60]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-homology\|Гомологія]] | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-60\|Теорема 60]], [[an.06.08 Applications of forms to algebraic topology#^thm-58\|Теорема 58]], [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.03.08 Implicit function theorem#^thm-inverse-function\|Теорема 29]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^thm-102-2\|Теорема 102₂]] | [[an.06.08 Applications of forms to algebraic topology#^cor-61\|Наслідок]], [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-63\|Теорема 63 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]], [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] |
 | [[an.06.08 Applications of forms to algebraic topology#^cor-61\|Наслідок]] | наслідок | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^cor-54\|Наслідки 2–6]] | — |
-| [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^cor-index\|Довільний цикл]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19\|Теореми 18 і 19]] |
-| [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]] | [[an.06.08 Applications of forms to algebraic topology#^thm-63\|Теорема 63 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]] |
+| [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^cor-index\|Довільний цикл]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19\|Теореми 18 і 19]], [[de.05.36 The indices of the singular points of a vector field#^def-form\|Точне означення]] |
+| [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]] | [[an.06.08 Applications of forms to algebraic topology#^thm-63\|Теорема 63 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]], [[de.05.36 The indices of the singular points of a vector field#^prop-homotopy\|Індекс не помічає деформацій]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-63\|Теорема 63 і наслідки]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.05 Orientation of differentiable manifolds#^thm-28\|Теорема 28]] | — |
-| [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^thm-49\|Теорема 49]] | [[an.07.02 Holomorphic functions. Cauchy integral formulas#^cor-index\|Довільний цикл]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19\|Теореми 18 і 19]] |
+| [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^thm-49\|Теорема 49]] | [[an.07.02 Holomorphic functions. Cauchy integral formulas#^cor-index\|Довільний цикл]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19\|Теореми 18 і 19]], [[de.05.36 The indices of the singular points of a vector field#^def-form\|Точне означення]] |
 | [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.07 Stokes' formula#^def-boundary\|Многовид із краєм]] | [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] |
-| [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] |
-| [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] | наслідок | [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]], [[an.02.04 Metric spaces and topological spaces#^def-equivalent\|Еквівалентні метрики й норми]] | [[an.07.03 Consequences of Cauchy's second integral formula#^cor-dalembert\|Наслідок 5]], [[de.01.01 Phase spaces#^thm-wagons\|Вози Константинова]] |
-| [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-58\|Теорема 58]] | [[de.05.34 The tangent bundle. Vector fields on a manifold#^cor-hedgehog\|Їжака не причесати]] |
+| [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]], [[de.05.36 The indices of the singular points of a vector field#^thm-degree\|Степінь визначено коректно]] |
+| [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] | наслідок | [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]], [[an.02.04 Metric spaces and topological spaces#^def-equivalent\|Еквівалентні метрики й норми]] | [[an.07.03 Consequences of Cauchy's second integral formula#^cor-dalembert\|Наслідок 5]], [[de.01.01 Phase spaces#^thm-wagons\|Вози Константинова]], [[de.05.36 The indices of the singular points of a vector field#^cor-three\|Три наслідки]] |
+| [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-58\|Теорема 58]] | [[de.05.34 The tangent bundle. Vector fields on a manifold#^cor-hedgehog\|Їжака не причесати]], [[de.05.36 The indices of the singular points of a vector field#^cor-euler\|Ейлерова характеристика]] |
 
 ## [[an.07.01 Real vs complex differentiability\|an.07.01 Диференційовність над ℝ і над ℂ]]
 
@@ -9497,9 +9539,9 @@ flowchart TB
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-parallelizable\|Паралелізовність]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-bundle\|def-bundle]] | — |
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#^thm-spheres\|Сфери]] | теорема | [[de.05.33 Differentiable manifolds#^thm-five\|Відповідь на задачу 1]] | [[de.05.34 The tangent bundle. Vector fields on a manifold#^cor-hedgehog\|Їжака не причесати]] |
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#^cor-hedgehog\|Їжака не причесати]] | наслідок | [[de.05.34 The tangent bundle. Vector fields on a manifold#^thm-spheres\|Сфери]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]] | — |
-| [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-tangent-map\|def-tangent-map]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-bundle\|def-bundle]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-image\|Образ вектора; похідна відображення]] | [[de.05.34 The tangent bundle. Vector fields on a manifold#^prop-functor\|Правило ланцюжка]] |
+| [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-tangent-map\|def-tangent-map]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-bundle\|def-bundle]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-image\|Образ вектора; похідна відображення]] | [[de.05.34 The tangent bundle. Vector fields on a manifold#^prop-functor\|Правило ланцюжка]], [[de.05.36 The indices of the singular points of a vector field#^prop-invariant\|Індекс не залежить від координат]], [[de.05.36 The indices of the singular points of a vector field#^def-degree\|Степінь відображення]] |
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#^prop-functor\|Правило ланцюжка]] | твердж. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-tangent-map\|def-tangent-map]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | — |
-| [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-field\|Векторне поле на многовиді]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-bundle\|def-bundle]] | [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]] |
+| [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-field\|Векторне поле на многовиді]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-bundle\|def-bundle]] | [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]], [[de.05.36 The indices of the singular points of a vector field#^def-curve\|Індекс кривої]] |
 
 ## [[de.05.35 The phase flow defined by a vector field\|de.05.35 Фазовий потік, заданий векторним полем]]
 
@@ -9510,3 +9552,23 @@ flowchart TB
 | [[de.05.35 The phase flow defined by a vector field#^prop-nonautonomous\|Змінне поле]] | твердж. | [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]] | [[de.05.35 The phase flow defined by a vector field#^cor-linear\|Лінійне рівняння живе вічно]] |
 | [[de.05.35 The phase flow defined by a vector field#^thm-infinity\|Лінійне поле на нескінченності]] | теорема | — | [[de.05.35 The phase flow defined by a vector field#^cor-linear\|Лінійне рівняння живе вічно]] |
 | [[de.05.35 The phase flow defined by a vector field#^cor-linear\|Лінійне рівняння живе вічно]] | наслідок | [[de.05.35 The phase flow defined by a vector field#^thm-infinity\|Лінійне поле на нескінченності]], [[de.05.35 The phase flow defined by a vector field#^prop-nonautonomous\|Змінне поле]], [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]] | — |
+
+## [[de.05.36 The indices of the singular points of a vector field\|de.05.36 Індекси особливих точок векторного поля]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.05.36 The indices of the singular points of a vector field#^def-curve\|Індекс кривої]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-field\|Векторне поле на многовиді]] | [[de.05.36 The indices of the singular points of a vector field#^prop-homotopy\|Індекс не помічає деформацій]] |
+| [[de.05.36 The indices of the singular points of a vector field#^prop-homotopy\|Індекс не помічає деформацій]] | твердж. | [[de.05.36 The indices of the singular points of a vector field#^def-curve\|Індекс кривої]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]] | [[de.05.36 The indices of the singular points of a vector field#^thm-exists\|Ненульовий індекс — є особлива точка]], [[de.05.36 The indices of the singular points of a vector field#^def-point\|Індекс особливої точки]], [[de.05.36 The indices of the singular points of a vector field#^prop-simple\|Проста точка]] |
+| [[de.05.36 The indices of the singular points of a vector field#^thm-exists\|Ненульовий індекс — є особлива точка]] | теорема | [[de.05.36 The indices of the singular points of a vector field#^prop-homotopy\|Індекс не помічає деформацій]] | [[de.05.36 The indices of the singular points of a vector field#^cor-three\|Три наслідки]], [[de.05.36 The indices of the singular points of a vector field#^thm-sum\|Сума індексів]] |
+| [[de.05.36 The indices of the singular points of a vector field#^cor-three\|Три наслідки]] | наслідок | [[de.05.36 The indices of the singular points of a vector field#^thm-exists\|Ненульовий індекс — є особлива точка]], [[an.06.08 Applications of forms to algebraic topology#^cor-68\|Два знамениті наслідки]] | — |
+| [[de.05.36 The indices of the singular points of a vector field#^def-point\|Індекс особливої точки]] | озн. | [[de.05.36 The indices of the singular points of a vector field#^prop-homotopy\|Індекс не помічає деформацій]] | [[de.05.36 The indices of the singular points of a vector field#^prop-simple\|Проста точка]], [[de.05.36 The indices of the singular points of a vector field#^thm-sum\|Сума індексів]], [[de.05.36 The indices of the singular points of a vector field#^prop-invariant\|Індекс не залежить від координат]] |
+| [[de.05.36 The indices of the singular points of a vector field#^prop-simple\|Проста точка]] | твердж. | [[de.05.36 The indices of the singular points of a vector field#^def-point\|Індекс особливої точки]], [[de.05.36 The indices of the singular points of a vector field#^prop-homotopy\|Індекс не помічає деформацій]] | [[de.05.36 The indices of the singular points of a vector field#^cor-euler\|Ейлерова характеристика]] |
+| [[de.05.36 The indices of the singular points of a vector field#^thm-sum\|Сума індексів]] | теорема | [[de.05.36 The indices of the singular points of a vector field#^def-point\|Індекс особливої точки]], [[de.05.36 The indices of the singular points of a vector field#^thm-exists\|Ненульовий індекс — є особлива точка]] | [[de.05.36 The indices of the singular points of a vector field#^thm-sphere\|Сума індексів на сфері]] |
+| [[de.05.36 The indices of the singular points of a vector field#^prop-invariant\|Індекс не залежить від координат]] | твердж. | [[de.05.36 The indices of the singular points of a vector field#^def-point\|Індекс особливої точки]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-tangent-map\|def-tangent-map]] | [[de.05.36 The indices of the singular points of a vector field#^thm-sphere\|Сума індексів на сфері]] |
+| [[de.05.36 The indices of the singular points of a vector field#^thm-sphere\|Сума індексів на сфері]] | теорема | [[de.05.36 The indices of the singular points of a vector field#^thm-sum\|Сума індексів]], [[de.05.36 The indices of the singular points of a vector field#^prop-invariant\|Індекс не залежить від координат]] | [[de.05.36 The indices of the singular points of a vector field#^cor-euler\|Ейлерова характеристика]] |
+| [[de.05.36 The indices of the singular points of a vector field#^cor-euler\|Ейлерова характеристика]] | наслідок | [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]], [[de.05.36 The indices of the singular points of a vector field#^thm-sphere\|Сума індексів на сфері]], [[de.05.36 The indices of the singular points of a vector field#^prop-simple\|Проста точка]] | — |
+| [[de.05.36 The indices of the singular points of a vector field#^def-form\|Точне означення]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]] | — |
+| [[de.05.36 The indices of the singular points of a vector field#^def-degree\|Степінь відображення]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-tangent-map\|def-tangent-map]] | [[de.05.36 The indices of the singular points of a vector field#^thm-degree\|Степінь визначено коректно]], [[de.05.36 The indices of the singular points of a vector field#^def-index-n\|Індекс у]] |
+| [[de.05.36 The indices of the singular points of a vector field#^thm-degree\|Степінь визначено коректно]] | теорема | [[de.05.36 The indices of the singular points of a vector field#^def-degree\|Степінь відображення]], [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] | — |
+| [[de.05.36 The indices of the singular points of a vector field#^def-index-n\|Індекс у]] | озн. | [[de.05.36 The indices of the singular points of a vector field#^def-degree\|Степінь відображення]] | [[de.05.36 The indices of the singular points of a vector field#^cor-spheres\|Сфери, проєктивні простори, тори]] |
+| [[de.05.36 The indices of the singular points of a vector field#^cor-spheres\|Сфери, проєктивні простори, тори]] | наслідок | [[de.05.36 The indices of the singular points of a vector field#^def-index-n\|Індекс у]] | — |

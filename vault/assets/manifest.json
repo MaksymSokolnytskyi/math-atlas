@@ -22273,5 +22273,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.05.36-dipole": {
+    "file": "de.05.36-dipole.webp",
+    "node": "de.05.36",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "de8b20433f2f0338",
+    "source": "src/mathkit/figures/ode/de_05_vector_index.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.36-fingerprint": {
+    "file": "de.05.36-fingerprint.svg",
+    "node": "de.05.36",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "17be7e504b362509",
+    "source": "src/mathkit/figures/ode/de_05_vector_index.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.36-hunt": {
+    "file": "de.05.36-hunt.svg",
+    "node": "de.05.36",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ab45998eeb7fd871",
+    "source": "src/mathkit/figures/ode/de_05_vector_index.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.36-lens": {
+    "file": "de.05.36-lens.webp",
+    "node": "de.05.36",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fb79f55577af9dd5",
+    "source": "src/mathkit/figures/ode/de_05_vector_index.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.36-planet": {
+    "file": "de.05.36-planet.webp",
+    "node": "de.05.36",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "debe75bbe866f940",
+    "source": "src/mathkit/figures/ode/de_05_vector_index.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.36-tokamak": {
+    "file": "de.05.36-tokamak.webp",
+    "node": "de.05.36",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "bc3cdd2402eb255b",
+    "source": "src/mathkit/figures/ode/de_05_vector_index.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.36-turning": {
+    "file": "de.05.36-turning.webp",
+    "node": "de.05.36",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a1224ffc452841a1",
+    "source": "src/mathkit/figures/ode/de_05_vector_index.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
