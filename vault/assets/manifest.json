@@ -20523,5 +20523,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.21-car": {
+    "file": "de.03.21-car.svg",
+    "node": "de.03.21",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2bbbbcdcde943ba3",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-commute": {
+    "file": "de.03.21-commute.svg",
+    "node": "de.03.21",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6488fea143a9b9a0",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-degenerate": {
+    "file": "de.03.21-degenerate.webp",
+    "node": "de.03.21",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1598501882d8c8ed",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-drain": {
+    "file": "de.03.21-drain.webp",
+    "node": "de.03.21",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "67d1ae0a0f7e80d7",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-foci": {
+    "file": "de.03.21-foci.webp",
+    "node": "de.03.21",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8806e7db4dc722b6",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-invariants": {
+    "file": "de.03.21-invariants.svg",
+    "node": "de.03.21",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "17efbc961ac57153",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-limits": {
+    "file": "de.03.21-limits.svg",
+    "node": "de.03.21",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7b030e8df8448f9e",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-nodes": {
+    "file": "de.03.21-nodes.webp",
+    "node": "de.03.21",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "70e21a9b21582624",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-smooth": {
+    "file": "de.03.21-smooth.svg",
+    "node": "de.03.21",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a5cc04b70af3eeb2",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-spectra": {
+    "file": "de.03.21-spectra.svg",
+    "node": "de.03.21",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "83f8627112020b86",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.21-twins": {
+    "file": "de.03.21-twins.svg",
+    "node": "de.03.21",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "13ec36dd0d1b415b",
+    "source": "src/mathkit/figures/ode/de_03_flow_equivalence.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

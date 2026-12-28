@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 677 з 677 пунктів.**
+**Відкрито 680 з 680 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -170,6 +170,7 @@ tags: [moc, generated]
 | [[de.03.18 Complexification and realification#Перевірка\|§03.18]] | чернетка | 3 / 3 | с. 180, 181, 182, 183, 184 |
 | [[de.03.19 The linear equation with a complex phase space#Перевірка\|§03.19]] | чернетка | 3 / 3 | с. 184, 185, 186, 187, 188 |
 | [[de.03.20 The complexification of a real linear equation#Перевірка\|§03.20]] | чернетка | 3 / 3 | с. 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198 |
+| [[de.03.21 The classification of singular points of linear systems#Перевірка\|§03.21]] | чернетка | 3 / 3 | с. 198, 199, 200, 201, 202, 203 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1630,3 +1631,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.03.20 The complexification of a real linear equation#^verify-p188|с. 188–198]] (зокрема рис. 140), [[de.03.20 The complexification of a real linear equation#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.20 The complexification of a real linear equation#^proof-conjugate|спряжені розв'язки]], [[de.03.20 The complexification of a real linear equation#^proof-decomposition|розклад]], [[de.03.20 The complexification of a real linear equation#^proof-plane|площина]], [[de.03.20 The complexification of a real linear equation#^proof-general|загальний розв'язок]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші; вправа 4 — за задачею автора).
+
+## §03.21 Класифікація особливих точок лінійних систем
+
+Сторінки скану: с. 198, 199, 200, 201, 202, 203 · `uv run mathkit review de.03.21 --render`
+
+- ☐ Звірка зі сканом: [[de.03.21 The classification of singular points of linear systems#^verify-p198|с. 198–203]], [[de.03.21 The classification of singular points of linear systems#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.21 The classification of singular points of linear systems#^proof-ten|десять випадків]], [[de.03.21 The classification of singular points of linear systems#^proof-relations|властивості]], [[de.03.21 The classification of singular points of linear systems#^proof-linear|лінійна класифікація]], [[de.03.21 The classification of singular points of linear systems#^proof-smooth|гладка класифікація]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
