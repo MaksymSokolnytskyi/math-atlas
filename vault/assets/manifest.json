@@ -20831,5 +20831,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.23-basin": {
+    "file": "de.03.23-basin.svg",
+    "node": "de.03.23",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e864749ebbc24fa2",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.23-governor": {
+    "file": "de.03.23-governor.webp",
+    "node": "de.03.23",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9fa959bb7ac66bf3",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.23-kinds": {
+    "file": "de.03.23-kinds.webp",
+    "node": "de.03.23",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "183fbd43c1658722",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.23-loop": {
+    "file": "de.03.23-loop.svg",
+    "node": "de.03.23",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "59445099e5b22d7a",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.23-memory": {
+    "file": "de.03.23-memory.webp",
+    "node": "de.03.23",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "560290180c620412",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.23-powers": {
+    "file": "de.03.23-powers.svg",
+    "node": "de.03.23",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "46932997279ae0c5",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.23-region": {
+    "file": "de.03.23-region.webp",
+    "node": "de.03.23",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c43e36de6fe471e5",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.23-stall": {
+    "file": "de.03.23-stall.svg",
+    "node": "de.03.23",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c9dca5675fb3a009",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.23-stick": {
+    "file": "de.03.23-stick.svg",
+    "node": "de.03.23",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6cd6a6de9e85553a",
+    "source": "src/mathkit/figures/ode/de_03_stability.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

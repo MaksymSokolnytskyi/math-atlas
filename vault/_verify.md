@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 683 з 683 пунктів.**
+**Відкрито 686 з 686 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -172,6 +172,7 @@ tags: [moc, generated]
 | [[de.03.20 The complexification of a real linear equation#Перевірка\|§03.20]] | чернетка | 3 / 3 | с. 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198 |
 | [[de.03.21 The classification of singular points of linear systems#Перевірка\|§03.21]] | чернетка | 3 / 3 | с. 198, 199, 200, 201, 202, 203 |
 | [[de.03.22 The topological classification of singular points#Перевірка\|§03.22]] | чернетка | 3 / 3 | с. 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214 |
+| [[de.03.23 Stability of equilibrium positions#Перевірка\|§03.23]] | чернетка | 3 / 3 | с. 214, 215, 216, 217, 218, 219 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1648,3 +1649,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.03.22 The topological classification of singular points#^verify-p203|с. 203–214]] (зокрема друкарська помилка на с. 211), [[de.03.22 The topological classification of singular points#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.22 The topological classification of singular points#^proof-lyapunov|функція Ляпунова]], [[de.03.22 The topological classification of singular points#^proof-almost|майже власний базис]], [[de.03.22 The topological classification of singular points#^proof-open|відкритість]], [[de.03.22 The topological classification of singular points#^proof-equation|рівняння Ляпунова]], [[de.03.22 The topological classification of singular points#^proof-standard|гомеоморфізм]], [[de.03.22 The topological classification of singular points#^proof-main|інваріантність $m_-$]], [[de.03.22 The topological classification of singular points#^proof-maps|відображення]] (ідея).
 - ☐ Вправи 1–5 (3 — задача автора) і задачі 1–4 (наші).
+
+## §03.23 Стійкість положень рівноваги
+
+Сторінки скану: с. 214, 215, 216, 217, 218, 219 · `uv run mathkit review de.03.23 --render`
+
+- ☐ Звірка зі сканом: [[de.03.23 Stability of equilibrium positions#^verify-p214|с. 214–219]] (дві друкарські неточності), [[de.03.23 Stability of equilibrium positions#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.23 Stability of equilibrium positions#^proof-remarks|зауваження]], [[de.03.23 Stability of equilibrium positions#^proof-perturbation|лема]], [[de.03.23 Stability of equilibrium positions#^proof-first|теорема]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
