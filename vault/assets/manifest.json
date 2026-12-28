@@ -21685,5 +21685,89 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.04.30-cobweb": {
+    "file": "de.04.30-cobweb.svg",
+    "node": "de.04.30",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "105928fed3aab2ea",
+    "source": "src/mathkit/figures/ode/de_04_contractions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.30-floor": {
+    "file": "de.04.30-floor.webp",
+    "node": "de.04.30",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9ba6643d4da891a1",
+    "source": "src/mathkit/figures/ode/de_04_contractions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.30-magnet": {
+    "file": "de.04.30-magnet.svg",
+    "node": "de.04.30",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3b985786b7af8dae",
+    "source": "src/mathkit/figures/ode/de_04_contractions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.30-metric": {
+    "file": "de.04.30-metric.svg",
+    "node": "de.04.30",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "192ed1664c23148c",
+    "source": "src/mathkit/figures/ode/de_04_contractions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.30-storm": {
+    "file": "de.04.30-storm.svg",
+    "node": "de.04.30",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c2bf8b5934efb164",
+    "source": "src/mathkit/figures/ode/de_04_contractions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.30-waves": {
+    "file": "de.04.30-waves.webp",
+    "node": "de.04.30",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "98bc3e0005a6d9e0",
+    "source": "src/mathkit/figures/ode/de_04_contractions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

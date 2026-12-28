@@ -163,4 +163,5 @@ import MathAtlas.Ode.Ch03.QuasiPolynomials
 import MathAtlas.Ode.Ch03.VariableCoefficients
 import MathAtlas.Ode.Ch03.PeriodicCoefficients
 import MathAtlas.Ode.Ch03.VariationOfConstants
+import MathAtlas.Ode.Ch04.Contractions
 import MathAtlas.Ode.Ch01.PhaseSpaces

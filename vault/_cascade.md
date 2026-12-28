@@ -2335,6 +2335,11 @@ flowchart TB
     de_03_29_thm_variation["теорема: Варіація сталих"]:::thm
     de_03_29_prop_duhamel["твердж.: Той самий інтеграл як сума поштовхів"]:::prop
   end
+  subgraph de_04_30["de.04.30 Стискальні відображення"]
+    de_04_30_def_contraction["озн.: Стиск"]:::def
+    de_04_30_prop_metric["твердж.: Метрика, у якій матриця стискає"]:::prop
+    de_04_30_thm_contraction["теорема: Теорема про стискальні відображення"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6486,6 +6491,10 @@ flowchart TB
   an_05_03_thm_15 --> de_03_29_thm_variation
   de_03_29_thm_variation --> de_03_29_prop_duhamel
   de_02_07_cor_transition --> de_03_29_prop_duhamel
+  an_02_12_def_contraction --> de_04_30_def_contraction
+  de_03_14_def_norm --> de_04_30_prop_metric
+  de_04_30_def_contraction --> de_04_30_thm_contraction
+  an_02_12_thm_banach --> de_04_30_thm_contraction
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -6809,8 +6818,8 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[an.02.12 Fixed-point theorem#^def-contraction\|Стиск, нерухома точка]] | озн. | [[an.02.01 Metric spaces. Elementary examples#^def-metric\|Метричний простір]], [[an.02.08 Continuous functions on compact spaces#^def-holder\|Умова Гельдера / Ліпшиця]], [[an.02.08 Continuous functions on compact spaces#^def-uniform-continuity\|Рівномірна неперервність]] | [[an.02.12 Fixed-point theorem#^thm-banach\|Теорема 46]] |
-| [[an.02.12 Fixed-point theorem#^thm-banach\|Теорема 46]] | теорема | [[an.02.12 Fixed-point theorem#^def-contraction\|Стиск, нерухома точка]], [[an.02.11 Complete metric spaces#^def-cauchy\|Послідовність Коші]], [[an.02.11 Complete metric spaces#^def-complete\|Повний метричний простір]], [[an.02.05 Sequences. Limits. Convergence#^thm-sequential-continuity\|Теорема 16]], [[an.02.05 Sequences. Limits. Convergence#^thm-limit-unique\|Теорема 14]] | [[an.02.12 Fixed-point theorem#^thm-iterate\|Зауваження 2°]], [[an.02.12 Fixed-point theorem#^thm-parameter\|Теорема 46₂]], [[an.03.08 Implicit function theorem#^thm-existence\|Теорема 25]] |
+| [[an.02.12 Fixed-point theorem#^def-contraction\|Стиск, нерухома точка]] | озн. | [[an.02.01 Metric spaces. Elementary examples#^def-metric\|Метричний простір]], [[an.02.08 Continuous functions on compact spaces#^def-holder\|Умова Гельдера / Ліпшиця]], [[an.02.08 Continuous functions on compact spaces#^def-uniform-continuity\|Рівномірна неперервність]] | [[an.02.12 Fixed-point theorem#^thm-banach\|Теорема 46]], [[de.04.30 Contraction mappings#^def-contraction\|Стиск]] |
+| [[an.02.12 Fixed-point theorem#^thm-banach\|Теорема 46]] | теорема | [[an.02.12 Fixed-point theorem#^def-contraction\|Стиск, нерухома точка]], [[an.02.11 Complete metric spaces#^def-cauchy\|Послідовність Коші]], [[an.02.11 Complete metric spaces#^def-complete\|Повний метричний простір]], [[an.02.05 Sequences. Limits. Convergence#^thm-sequential-continuity\|Теорема 16]], [[an.02.05 Sequences. Limits. Convergence#^thm-limit-unique\|Теорема 14]] | [[an.02.12 Fixed-point theorem#^thm-iterate\|Зауваження 2°]], [[an.02.12 Fixed-point theorem#^thm-parameter\|Теорема 46₂]], [[an.03.08 Implicit function theorem#^thm-existence\|Теорема 25]], [[de.04.30 Contraction mappings#^thm-contraction\|Теорема про стискальні відображення]] |
 | [[an.02.12 Fixed-point theorem#^thm-iterate\|Зауваження 2°]] | теорема | [[an.02.12 Fixed-point theorem#^thm-banach\|Теорема 46]] | [[an.05.02 Existence and uniqueness theorems#^thm-1\|Теорема 1]] |
 | [[an.02.12 Fixed-point theorem#^thm-parameter\|Теорема 46₂]] | теорема | [[an.02.12 Fixed-point theorem#^thm-banach\|Теорема 46]], [[an.02.03 Continuous maps. Homeomorphisms#^def-continuity\|Неперервність у точці]] | [[an.03.08 Implicit function theorem#^thm-existence\|Теорема 25]], [[an.05.02 Existence and uniqueness theorems#^thm-5\|Теорема 5]] |
 
@@ -9117,7 +9126,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[de.03.14 The exponential function#^def-norm\|Норма оператора]] | озн. | [[an.02.13 Normed vector spaces and Banach spaces#^def-operator-norm\|Норма оператора]] | [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] |
+| [[de.03.14 The exponential function#^def-norm\|Норма оператора]] | озн. | [[an.02.13 Normed vector spaces and Banach spaces#^def-operator-norm\|Норма оператора]] | [[de.03.14 The exponential function#^thm-norm\|Властивості норми]], [[de.04.30 Contraction mappings#^prop-metric\|Метрика, у якій матриця стискає]] |
 | [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] | теорема | [[de.03.14 The exponential function#^def-norm\|Норма оператора]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-operator-space\|Теорема 48]], [[an.02.13 Normed vector spaces and Banach spaces#^thm-L-complete\|Теорема 50]] | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]], [[de.03.14 The exponential function#^thm-exp\|Збіжність]] |
 | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]] | озн. | [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] | [[de.03.14 The exponential function#^thm-exp\|Збіжність]], [[de.03.14 The exponential function#^thm-shift\|Формула Тейлора]], [[de.03.14 The exponential function#^prop-diagonal\|Експонента діагонального оператора]], [[de.03.14 The exponential function#^prop-nilpotent\|Ряд обривається]], [[de.03.15 Properties of the exponential#^thm-euler\|Експонента комплексного числа]], [[de.03.18 Complexification and realification#^thm-invariants\|Що відбувається з, і]] |
 | [[de.03.14 The exponential function#^thm-exp\|Збіжність]] | теорема | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]], [[de.03.14 The exponential function#^thm-norm\|Властивості норми]] | [[de.03.15 Properties of the exponential#^thm-group\|— однопараметрична група]], [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]] |
@@ -9315,3 +9324,11 @@ flowchart TB
 |---|---|---|---|
 | [[de.03.29 Variation of constants#^thm-variation\|Варіація сталих]] | теорема | [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]], [[de.01.03 Linear equations#^thm-variation\|Варіація сталої]], [[an.05.03 Linear differential equations#^thm-15\|Теорема 15]] | [[de.03.29 Variation of constants#^prop-duhamel\|Той самий інтеграл як сума поштовхів]] |
 | [[de.03.29 Variation of constants#^prop-duhamel\|Той самий інтеграл як сума поштовхів]] | твердж. | [[de.03.29 Variation of constants#^thm-variation\|Варіація сталих]], [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]] | — |
+
+## [[de.04.30 Contraction mappings\|de.04.30 Стискальні відображення]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.04.30 Contraction mappings#^def-contraction\|Стиск]] | озн. | [[an.02.12 Fixed-point theorem#^def-contraction\|Стиск, нерухома точка]] | [[de.04.30 Contraction mappings#^thm-contraction\|Теорема про стискальні відображення]] |
+| [[de.04.30 Contraction mappings#^prop-metric\|Метрика, у якій матриця стискає]] | твердж. | [[de.03.14 The exponential function#^def-norm\|Норма оператора]] | — |
+| [[de.04.30 Contraction mappings#^thm-contraction\|Теорема про стискальні відображення]] | теорема | [[de.04.30 Contraction mappings#^def-contraction\|Стиск]], [[an.02.12 Fixed-point theorem#^thm-banach\|Теорема 46]] | — |
