@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 701 з 701 пунктів.**
+**Відкрито 705 з 705 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -178,6 +178,7 @@ tags: [moc, generated]
 | [[de.03.26 Quasi-polynomials#Перевірка\|§03.26]] | чернетка | 3 / 3 | с. 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246 |
 | [[de.03.27 Nonautonomous linear equations#Перевірка\|§03.27]] | чернетка | 3 / 3 | с. 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260 |
 | [[de.03.28 Linear equations with periodic coefficients#Перевірка\|§03.28]] | чернетка | 3 / 3 | с. 260, 261, 262, 263, 264, 265, 266, 267 |
+| [[de.03.29 Variation of constants#Перевірка\|§03.29]] | чернетка | 4 / 4 | с. 268, 269 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1702,3 +1703,12 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.03.28 Linear equations with periodic coefficients#^verify-p260|с. 260–267]] (дві неточності на с. 266), [[de.03.28 Linear equations with periodic coefficients#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.28 Linear equations with periodic coefficients#^proof-shift|леми]], [[de.03.28 Linear equations with periodic coefficients#^proof-map|рівняння й відображення]], [[de.03.28 Linear equations with periodic coefficients#^proof-trace|слід]], [[de.03.28 Linear equations with periodic coefficients#^proof-resonance|резонанс]], [[de.03.28 Linear equations with periodic coefficients#^proof-kapitza|Капіца]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §03.29 Варіація сталих
+
+Сторінки скану: с. 268, 269 · `uv run mathkit review de.03.29 --render`
+
+- ☐ Звірка зі сканом: [[de.03.29 Variation of constants#^verify-p268|с. 268–269]], [[de.03.29 Variation of constants#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.29 Variation of constants#^proof-variation|варіація сталих]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+- ☐ Розділ 3 завершено: що взяти з собою? $e^{tA}$ (§14–15), слід і об'єм (§16, §27), власні числа й картини (§21–25), монодромія (§28), варіація сталих (§29).

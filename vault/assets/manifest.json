@@ -21587,5 +21587,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.29-clock": {
+    "file": "de.03.29-clock.webp",
+    "node": "de.03.29",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "76bc471a2b7abd50",
+    "source": "src/mathkit/figures/ode/de_03_variation_of_constants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.29-drift": {
+    "file": "de.03.29-drift.webp",
+    "node": "de.03.29",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "edb9afa2c2c37980",
+    "source": "src/mathkit/figures/ode/de_03_variation_of_constants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.29-impulses": {
+    "file": "de.03.29-impulses.svg",
+    "node": "de.03.29",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "943742f7502dd89d",
+    "source": "src/mathkit/figures/ode/de_03_variation_of_constants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.29-perihelion": {
+    "file": "de.03.29-perihelion.webp",
+    "node": "de.03.29",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f70ab0e965543863",
+    "source": "src/mathkit/figures/ode/de_03_variation_of_constants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.29-quake": {
+    "file": "de.03.29-quake.svg",
+    "node": "de.03.29",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "55e9f0cf57004b97",
+    "source": "src/mathkit/figures/ode/de_03_variation_of_constants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.29-ranking": {
+    "file": "de.03.29-ranking.svg",
+    "node": "de.03.29",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d9ad0ca8c1757199",
+    "source": "src/mathkit/figures/ode/de_03_variation_of_constants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.29-straighten": {
+    "file": "de.03.29-straighten.webp",
+    "node": "de.03.29",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5a01d1aa28a78975",
+    "source": "src/mathkit/figures/ode/de_03_variation_of_constants.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
