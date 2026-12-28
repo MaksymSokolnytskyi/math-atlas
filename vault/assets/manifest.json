@@ -21223,5 +21223,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.26-beats": {
+    "file": "de.03.26-beats.webp",
+    "node": "de.03.26",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2834d0c1923b1215",
+    "source": "src/mathkit/figures/ode/de_03_quasi_polynomials.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.26-expansion": {
+    "file": "de.03.26-expansion.webp",
+    "node": "de.03.26",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d4644003de9e1a86",
+    "source": "src/mathkit/figures/ode/de_03_quasi_polynomials.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.26-isolation": {
+    "file": "de.03.26-isolation.webp",
+    "node": "de.03.26",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e9e7d68ef6c3b841",
+    "source": "src/mathkit/figures/ode/de_03_quasi_polynomials.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.26-period": {
+    "file": "de.03.26-period.svg",
+    "node": "de.03.26",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8bfa042f582a040c",
+    "source": "src/mathkit/figures/ode/de_03_quasi_polynomials.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.26-plane": {
+    "file": "de.03.26-plane.webp",
+    "node": "de.03.26",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e9a696debcf26957",
+    "source": "src/mathkit/figures/ode/de_03_quasi_polynomials.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.26-recursion": {
+    "file": "de.03.26-recursion.svg",
+    "node": "de.03.26",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4ae701d5517ec8b9",
+    "source": "src/mathkit/figures/ode/de_03_quasi_polynomials.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.26-response": {
+    "file": "de.03.26-response.svg",
+    "node": "de.03.26",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "7287282444ea62fe",
+    "source": "src/mathkit/figures/ode/de_03_quasi_polynomials.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.26-ringdown": {
+    "file": "de.03.26-ringdown.svg",
+    "node": "de.03.26",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b98f9ec196a450f8",
+    "source": "src/mathkit/figures/ode/de_03_quasi_polynomials.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 692 з 692 пунктів.**
+**Відкрито 695 з 695 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -175,6 +175,7 @@ tags: [moc, generated]
 | [[de.03.23 Stability of equilibrium positions#Перевірка\|§03.23]] | чернетка | 3 / 3 | с. 214, 215, 216, 217, 218, 219 |
 | [[de.03.24 The case of purely imaginary eigenvalues#Перевірка\|§03.24]] | чернетка | 3 / 3 | с. 219, 220, 221, 222, 223, 224, 225 |
 | [[de.03.25 The case of multiple eigenvalues#Перевірка\|§03.25]] | чернетка | 3 / 3 | с. 225, 226, 227, 228, 229, 230, 231, 232, 233, 234 |
+| [[de.03.26 Quasi-polynomials#Перевірка\|§03.26]] | чернетка | 3 / 3 | с. 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1674,4 +1675,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.03.25 The case of multiple eigenvalues#^verify-p225|с. 225–234]] (три друкарські неточності), [[de.03.25 The case of multiple eigenvalues#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.25 The case of multiple eigenvalues#^proof-block|формула (1)]], [[de.03.25 The case of multiple eigenvalues#^proof-solutions|наслідки 1–3]], [[de.03.25 The case of multiple eigenvalues#^proof-single|наслідки 4–5]], [[de.03.25 The case of multiple eigenvalues#^proof-recurrent|рекурентні]], [[de.03.25 The case of multiple eigenvalues#^proof-oscillations|малі коливання]], [[de.03.25 The case of multiple eigenvalues#^proof-chebyshev|Чебишов]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §03.26 Про квазімногочлени
+
+Сторінки скану: с. 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246 · `uv run mathkit review de.03.26 --render`
+
+- ☐ Звірка зі сканом: [[de.03.26 Quasi-polynomials#^verify-p234|с. 234–246]], [[de.03.26 Quasi-polynomials#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.26 Quasi-polynomials#^proof-dimension|розмірність]], [[de.03.26 Quasi-polynomials#^proof-unique|єдиність]], [[de.03.26 Quasi-polynomials#^proof-shifts|зсуви]] (наше), [[de.03.26 Quasi-polynomials#^proof-limit|гранична площина]], [[de.03.26 Quasi-polynomials#^proof-particular|права частина]], [[de.03.26 Quasi-polynomials#^proof-forced|вимушені коливання]], [[de.03.26 Quasi-polynomials#^proof-period|період]], [[de.03.26 Quasi-polynomials#^proof-weak|загальний випадок]] (наше).
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

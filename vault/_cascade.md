@@ -2298,6 +2298,16 @@ flowchart TB
     de_03_25_thm_oscillations["теорема: Кліток немає"]:::thm
     de_03_25_prop_chebyshev["твердж.: Чебишов"]:::prop
   end
+  subgraph de_03_26["de.03.26 Про квазімногочлени"]
+    de_03_26_thm_dimension["теорема: Розмірність"]:::thm
+    de_03_26_cor_unique["наслідок: Однозначний запис"]:::cor
+    de_03_26_thm_shifts["теорема: Простори, інваріантні щодо зсувів"]:::thm
+    de_03_26_prop_limit["твердж.: Гранична площина"]:::prop
+    de_03_26_thm_particular["теорема: Права частина — квазімногочлен"]:::thm
+    de_03_26_thm_forced["теорема: Вимушені коливання"]:::thm
+    de_03_26_prop_period["твердж.: Період маятника"]:::prop
+    de_03_26_prop_weak["твердж.: Загальний випадок"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6411,6 +6421,15 @@ flowchart TB
   de_02_08_thm_system --> de_03_25_thm_single
   de_03_25_thm_single --> de_03_25_cor_recurrent
   al_06_03_cor_2 --> de_03_25_thm_oscillations
+  de_02_08_cor_existence --> de_03_26_thm_dimension
+  de_03_26_thm_dimension --> de_03_26_cor_unique
+  de_03_25_thm_single --> de_03_26_cor_unique
+  de_03_26_thm_dimension --> de_03_26_thm_shifts
+  de_03_26_cor_unique --> de_03_26_thm_particular
+  de_03_14_def_quasi --> de_03_26_thm_particular
+  de_03_26_thm_particular --> de_03_26_thm_forced
+  de_02_07_cor_initial --> de_03_26_prop_period
+  de_03_26_thm_particular --> de_03_26_prop_period
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -8940,7 +8959,7 @@ flowchart TB
 | [[de.02.07 Rectification theorems#^thm-rectification\|Основна теорема; три формулювання]] | теорема | [[de.02.07 Rectification theorems#^def-rectification\|Випрямлення]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]], [[an.03.08 Implicit function theorem#^thm-inverse-function\|Теорема 29]] | [[de.02.07 Rectification theorems#^prop-newton\|Ряд для розв'язку]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]], [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]], [[de.02.11 First-order linear and quasi-linear partial differential equations#^thm-integral-surface\|Графік зіткано з характеристик]] |
 | [[de.02.07 Rectification theorems#^prop-newton\|Ряд для розв'язку]] | твердж. | [[de.02.07 Rectification theorems#^thm-rectification\|Основна теорема; три формулювання]], [[an.05.02 Existence and uniqueness theorems#^thm-8\|Теорема 8]] | — |
 | [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | теорема | [[de.02.07 Rectification theorems#^thm-rectification\|Основна теорема; три формулювання]], [[an.05.02 Existence and uniqueness theorems#^thm-2\|Теорема 2]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^thm-direction\|Інтегральні криві переходять в інтегральні криві]] | [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]], [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]], [[de.02.09 The phase curves of an autonomous system#^cor-one-curve\|Наслідок]], [[de.02.09 The phase curves of an autonomous system#^lem-return\|Лема 1]], [[de.02.12 The conservative system with one degree of freedom#^thm-critical\|Критичний рівень]], [[de.03.15 Properties of the exponential#^thm-main\|Розв'язок лінійного рівняння]] |
-| [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]] | теорема | [[de.02.07 Rectification theorems#^thm-rectification\|Основна теорема; три формулювання]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] | [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]], [[de.02.07 Rectification theorems#^cor-parameter\|Наслідок 6]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]], [[de.02.07 Rectification theorems#^cor-box\|Наслідки 10–12]], [[de.02.08 Applications to equations of higher order#^thm-relative\|Рух відносно станції]], [[de.03.13 Linear problems#^thm-flow-derivative\|Що саме наближає лінеаризація]], [[de.03.23 Stability of equilibrium positions#^def-stable\|Стійка рівновага]] |
+| [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]] | теорема | [[de.02.07 Rectification theorems#^thm-rectification\|Основна теорема; три формулювання]], [[an.05.03 Linear differential equations#^thm-15-2\|Теорема 15₂]] | [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]], [[de.02.07 Rectification theorems#^cor-parameter\|Наслідок 6]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]], [[de.02.07 Rectification theorems#^cor-box\|Наслідки 10–12]], [[de.02.08 Applications to equations of higher order#^thm-relative\|Рух відносно станції]], [[de.03.13 Linear problems#^thm-flow-derivative\|Що саме наближає лінеаризація]], [[de.03.23 Stability of equilibrium positions#^def-stable\|Стійка рівновага]], [[de.03.26 Quasi-polynomials#^prop-period\|Період маятника]] |
 | [[de.02.07 Rectification theorems#^def-transition\|Перетворення]] | озн. | [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]], [[de.01.04 Phase flows#^def-flow\|Фазовий потік]] | [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]], [[de.02.10 The derivative along a vector field and first integrals#^thm-time\|З часом їх]] |
 | [[de.02.07 Rectification theorems#^cor-transition\|Наслідок 5]] | теорема | [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | [[de.02.07 Rectification theorems#^prop-growth\|Достатня умова необмеженого продовження]], [[de.02.07 Rectification theorems#^cor-box\|Наслідки 10–12]] |
 | [[de.02.07 Rectification theorems#^cor-parameter\|Наслідок 6]] | теорема | [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]] | [[de.02.12 The conservative system with one degree of freedom#^thm-averaging\|Приріст енергії за оберт]] |
@@ -8955,7 +8974,7 @@ flowchart TB
 | [[de.02.08 Applications to equations of higher order#^def-order-n\|Рівняння -го порядку]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | — |
 | [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]] | теорема | [[an.05.01 Setting of the problem#^thm-reduction\|Зведення до першого порядку]], [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]], [[de.02.08 Applications to equations of higher order#^thm-newton\|Розмірність фазового простору системи]], [[de.02.09 The phase curves of an autonomous system#^thm-shift\|Зсув розв'язку — розв'язок]], [[de.02.12 The conservative system with one degree of freedom#^def-conservative\|Консервативна система]], [[de.03.20 The complexification of a real linear equation#^cor-functions\|Вигляд розв'язків]], [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] |
 | [[de.02.08 Applications to equations of higher order#^prop-differences\|Різниці та многочлени]] | твердж. | — | — |
-| [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]] | теорема | [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | — |
+| [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]] | теорема | [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | [[de.03.26 Quasi-polynomials#^thm-dimension\|Розмірність]] |
 | [[de.02.08 Applications to equations of higher order#^prop-forever\|Коли розв'язки живуть вічно]] | твердж. | [[de.02.07 Rectification theorems#^prop-growth\|Достатня умова необмеженого продовження]], [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | — |
 | [[de.02.08 Applications to equations of higher order#^thm-newton\|Розмірність фазового простору системи]] | теорема | [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]] | [[de.02.08 Applications to equations of higher order#^thm-relative\|Рух відносно станції]], [[de.02.10 The derivative along a vector field and first integrals#^thm-energy\|Збереження енергії]] |
 | [[de.02.08 Applications to equations of higher order#^prop-shaft\|Камінь крізь Землю]] | твердж. | [[de.01.01 Phase spaces#^prop-oscillator\|Малі коливання]] | — |
@@ -9049,7 +9068,7 @@ flowchart TB
 | [[de.03.14 The exponential function#^thm-shift\|Формула Тейлора]] | теорема | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-polynomial\|Теорема 22]] | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] |
 | [[de.03.14 The exponential function#^prop-diagonal\|Експонента діагонального оператора]] | твердж. | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]] | [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recipe\|Розв'язок у власному базисі]] |
 | [[de.03.14 The exponential function#^prop-nilpotent\|Ряд обривається]] | твердж. | [[de.03.14 The exponential function#^def-exp\|Експонента оператора]], [[al.06.04 Jordan normal form#^def-nilpotent\|Означення 2]] | — |
-| [[de.03.14 The exponential function#^def-quasi\|Квазімногочлен]] | озн. | — | [[de.03.14 The exponential function#^prop-unique\|Вираз і функція — одне й те саме]] |
+| [[de.03.14 The exponential function#^def-quasi\|Квазімногочлен]] | озн. | — | [[de.03.14 The exponential function#^prop-unique\|Вираз і функція — одне й те саме]], [[de.03.26 Quasi-polynomials#^thm-particular\|Права частина — квазімногочлен]] |
 | [[de.03.14 The exponential function#^prop-unique\|Вираз і функція — одне й те саме]] | твердж. | [[de.03.14 The exponential function#^def-quasi\|Квазімногочлен]] | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] |
 | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] | теорема | [[de.03.14 The exponential function#^thm-shift\|Формула Тейлора]], [[de.03.14 The exponential function#^prop-unique\|Вираз і функція — одне й те саме]] | [[de.03.14 The exponential function#^prop-jordan\|Експонента жорданової клітки]] |
 | [[de.03.14 The exponential function#^prop-jordan\|Експонента жорданової клітки]] | твердж. | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] | [[de.03.25 The case of multiple eigenvalues#^thm-block\|Формула]] |
@@ -9187,7 +9206,20 @@ flowchart TB
 | [[de.03.25 The case of multiple eigenvalues#^prop-commuting\|Комутуючі оператори]] | твердж. | [[al.06.05 Functions of a linear operator#^thm-4\|Теорема 4 і група]] | [[de.03.25 The case of multiple eigenvalues#^thm-block\|Формула]] |
 | [[de.03.25 The case of multiple eigenvalues#^thm-block\|Формула]] | теорема | [[de.03.25 The case of multiple eigenvalues#^prop-commuting\|Комутуючі оператори]], [[de.03.14 The exponential function#^prop-jordan\|Експонента жорданової клітки]] | [[de.03.25 The case of multiple eigenvalues#^cor-solutions\|Наслідки 1–3]] |
 | [[de.03.25 The case of multiple eigenvalues#^cor-solutions\|Наслідки 1–3]] | наслідок | [[de.03.25 The case of multiple eigenvalues#^thm-block\|Формула]], [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] | [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] |
-| [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] | теорема | [[de.03.25 The case of multiple eigenvalues#^cor-solutions\|Наслідки 1–3]], [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]] | [[de.03.25 The case of multiple eigenvalues#^cor-recurrent\|Наслідок 6]] |
+| [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] | теорема | [[de.03.25 The case of multiple eigenvalues#^cor-solutions\|Наслідки 1–3]], [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]] | [[de.03.25 The case of multiple eigenvalues#^cor-recurrent\|Наслідок 6]], [[de.03.26 Quasi-polynomials#^cor-unique\|Однозначний запис]] |
 | [[de.03.25 The case of multiple eigenvalues#^cor-recurrent\|Наслідок 6]] | наслідок | [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] | — |
 | [[de.03.25 The case of multiple eigenvalues#^thm-oscillations\|Кліток немає]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]] | — |
 | [[de.03.25 The case of multiple eigenvalues#^prop-chebyshev\|Чебишов]] | твердж. | — | — |
+
+## [[de.03.26 Quasi-polynomials\|de.03.26 Про квазімногочлени]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.03.26 Quasi-polynomials#^thm-dimension\|Розмірність]] | теорема | [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]] | [[de.03.26 Quasi-polynomials#^cor-unique\|Однозначний запис]], [[de.03.26 Quasi-polynomials#^thm-shifts\|Простори, інваріантні щодо зсувів]] |
+| [[de.03.26 Quasi-polynomials#^cor-unique\|Однозначний запис]] | наслідок | [[de.03.26 Quasi-polynomials#^thm-dimension\|Розмірність]], [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] | [[de.03.26 Quasi-polynomials#^thm-particular\|Права частина — квазімногочлен]] |
+| [[de.03.26 Quasi-polynomials#^thm-shifts\|Простори, інваріантні щодо зсувів]] | теорема | [[de.03.26 Quasi-polynomials#^thm-dimension\|Розмірність]] | — |
+| [[de.03.26 Quasi-polynomials#^prop-limit\|Гранична площина]] | твердж. | — | — |
+| [[de.03.26 Quasi-polynomials#^thm-particular\|Права частина — квазімногочлен]] | теорема | [[de.03.26 Quasi-polynomials#^cor-unique\|Однозначний запис]], [[de.03.14 The exponential function#^def-quasi\|Квазімногочлен]] | [[de.03.26 Quasi-polynomials#^thm-forced\|Вимушені коливання]], [[de.03.26 Quasi-polynomials#^prop-period\|Період маятника]] |
+| [[de.03.26 Quasi-polynomials#^thm-forced\|Вимушені коливання]] | теорема | [[de.03.26 Quasi-polynomials#^thm-particular\|Права частина — квазімногочлен]] | — |
+| [[de.03.26 Quasi-polynomials#^prop-period\|Період маятника]] | твердж. | [[de.02.07 Rectification theorems#^cor-initial\|Наслідок 4]], [[de.03.26 Quasi-polynomials#^thm-particular\|Права частина — квазімногочлен]] | — |
+| [[de.03.26 Quasi-polynomials#^prop-weak\|Загальний випадок]] | твердж. | — | — |

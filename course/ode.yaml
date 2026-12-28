@@ -61,7 +61,7 @@ chapters:
       - {n: 23, slug: stability, uk: "Стійкість положень рівноваги", en: "Stability of equilibrium positions", src: ["arnold-ode:3.23"], status: drafted}
       - {n: 24, slug: imaginary-eigenvalues, uk: "Випадок суто уявних власних чисел", en: "The case of purely imaginary eigenvalues", src: ["arnold-ode:3.24"], status: drafted}
       - {n: 25, slug: multiple-eigenvalues, uk: "Випадок кратних власних чисел", en: "The case of multiple eigenvalues", src: ["arnold-ode:3.25"], status: drafted}
-      - {n: 26, slug: quasi-polynomials, uk: "Про квазімногочлени", en: "Quasi-polynomials", src: ["arnold-ode:3.26"], status: todo}
+      - {n: 26, slug: quasi-polynomials, uk: "Про квазімногочлени", en: "Quasi-polynomials", src: ["arnold-ode:3.26"], status: drafted}
       - {n: 27, slug: nonautonomous-linear, uk: "Лінійні неавтономні рівняння", en: "Nonautonomous linear equations", src: ["arnold-ode:3.27"], status: todo}
       - {n: 28, slug: periodic-coefficients, uk: "Лінійні рівняння з періодичними коефіцієнтами", en: "Linear equations with periodic coefficients", src: ["arnold-ode:3.28"], status: todo}
       - {n: 29, slug: variation-of-constants, uk: "Варіація сталих", en: "Variation of constants", src: ["arnold-ode:3.29"], status: todo}

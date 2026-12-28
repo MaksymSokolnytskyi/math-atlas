@@ -159,4 +159,5 @@ import MathAtlas.Ode.Ch03.TopologicalType
 import MathAtlas.Ode.Ch03.Stability
 import MathAtlas.Ode.Ch03.TorusWinding
 import MathAtlas.Ode.Ch03.MultipleRoots
+import MathAtlas.Ode.Ch03.QuasiPolynomials
 import MathAtlas.Ode.Ch01.PhaseSpaces
