@@ -2289,6 +2289,15 @@ flowchart TB
     de_03_24_thm_weyl["теорема: Вейль"]:::thm
     de_03_24_cor_digits["наслідок: Сімка частіша за вісімку"]:::cor
   end
+  subgraph de_03_25["de.03.25 Випадок кратних власних чисел"]
+    de_03_25_prop_commuting["твердж.: Комутуючі оператори"]:::prop
+    de_03_25_thm_block["теорема: Формула"]:::thm
+    de_03_25_cor_solutions["наслідок: Наслідки 1–3"]:::cor
+    de_03_25_thm_single["теорема: Наслідки 4–5"]:::thm
+    de_03_25_cor_recurrent["наслідок: Наслідок 6"]:::cor
+    de_03_25_thm_oscillations["теорема: Кліток немає"]:::thm
+    de_03_25_prop_chebyshev["твердж.: Чебишов"]:::prop
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6393,6 +6402,15 @@ flowchart TB
   an_04_08_thm_80_2 --> de_03_24_thm_weyl
   de_03_24_def_independence --> de_03_24_thm_weyl
   de_03_24_thm_weyl --> de_03_24_cor_digits
+  al_06_05_thm_4 --> de_03_25_prop_commuting
+  de_03_25_prop_commuting --> de_03_25_thm_block
+  de_03_14_prop_jordan --> de_03_25_thm_block
+  de_03_25_thm_block --> de_03_25_cor_solutions
+  al_06_04_thm_3 --> de_03_25_cor_solutions
+  de_03_25_cor_solutions --> de_03_25_thm_single
+  de_02_08_thm_system --> de_03_25_thm_single
+  de_03_25_thm_single --> de_03_25_cor_recurrent
+  al_06_03_cor_2 --> de_03_25_thm_oscillations
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -8212,7 +8230,7 @@ flowchart TB
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[al.06.01 The matrix of a linear operator#^def-invariant\|Означення 3]], [[al.05.04 Bilinear and quadratic functions#^prop-2\|Пропозиція 2]], [[al.06.01 The matrix of a linear operator#^thm-algebra\|Алгебра, група, ранг і визначник оператора]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-2\|Теорема 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-3\|Теорема 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-problem-1\|Задача 1 Вінберга]] |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]], [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-1\|Наслідок 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-3\|Пропозиція 3]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-problem-2\|Задача 2 Вінберга]], [[al.07.05 Quadrics#^cor-prop-6\|Наслідок]], [[al.11.05 Invariants#^ex-6\|Приклад 6]] |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-1\|Наслідок 1]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.02 Eigenvectors#^thm-4\|Теорема 4]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-3\|Пропозиція 3]] |
-| [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | — |
+| [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-1\|Теорема 1]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-phi-a\|Оператор як білінійна функція]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | [[de.03.25 The case of multiple eigenvalues#^thm-oscillations\|Кліток немає]] |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-2\|Пропозиція 2]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^def-types\|Три типи операторів]], [[an.03.10 Constrained extrema#^thm-lagrange\|Теорема 34]] | — |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-2\|Теорема 2]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.06.02 Eigenvectors#^thm-2\|Теорема 2]] | — |
 | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-3\|Теорема 3]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^prop-1\|Пропозиція 1]], [[al.04.01 Definition and examples#^thm-o2\|Опис]] | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-problem-1\|Задача 1 Вінберга]], [[al.07.04 Euclidean affine spaces#^thm-1\|Теорема 1]], [[al.07.04 Euclidean affine spaces#^prop-1\|Пропозиція 1]] |
@@ -8239,7 +8257,7 @@ flowchart TB
 | [[al.06.04 Jordan normal form#^prop-4\|Пропозиція 4]] | теорема | [[al.06.04 Jordan normal form#^prop-3\|Пропозиція 3]], [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] | [[al.06.04 Jordan normal form#^thm-2\|Теорема 2]] |
 | [[al.06.04 Jordan normal form#^thm-2\|Теорема 2]] | теорема | [[al.06.04 Jordan normal form#^prop-4\|Пропозиція 4]], [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] | [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] |
 | [[al.06.04 Jordan normal form#^def-jordan\|Означення 4]] | озн. | [[al.06.04 Jordan normal form#^def-cyclic\|Означення 3]] | — |
-| [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] | теорема | [[al.06.04 Jordan normal form#^thm-1\|Теорема 1]], [[al.06.04 Jordan normal form#^thm-2\|Теорема 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | [[al.06.04 Jordan normal form#^thm-problems-2-3\|Задачі 2–3 Вінберга]], [[al.06.05 Functions of a linear operator#^thm-1\|Теорема 1 і наслідки 1–3]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]], [[al.09.03 Modules over principal ideal domains#^thm-6\|Теорема 6]], [[de.03.22 The topological classification of singular points#^lem-almost\|Лема 4]] |
+| [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] | теорема | [[al.06.04 Jordan normal form#^thm-1\|Теорема 1]], [[al.06.04 Jordan normal form#^thm-2\|Теорема 2]], [[al.06.01 The matrix of a linear operator#^thm-blocks\|Блочний вигляд –]] | [[al.06.04 Jordan normal form#^thm-problems-2-3\|Задачі 2–3 Вінберга]], [[al.06.05 Functions of a linear operator#^thm-1\|Теорема 1 і наслідки 1–3]], [[al.08.01 Tensor product of vector spaces#^thm-trace-det\|Слід, визначник, власні значення]], [[al.09.03 Modules over principal ideal domains#^thm-6\|Теорема 6]], [[de.03.22 The topological classification of singular points#^lem-almost\|Лема 4]], [[de.03.25 The case of multiple eigenvalues#^cor-solutions\|Наслідки 1–3]] |
 | [[al.06.04 Jordan normal form#^thm-problems-2-3\|Задачі 2–3 Вінберга]] | теорема | [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]], [[al.06.04 Jordan normal form#^def-nilpotent\|Означення 2]] | — |
 
 ## [[al.06.05 Functions of a linear operator\|al.06.05 Функції від лінійного оператора]]
@@ -8256,7 +8274,7 @@ flowchart TB
 | [[al.06.05 Functions of a linear operator#^prop-5\|Означення 4 і пропозиція 5]] | озн. | [[al.06.05 Functions of a linear operator#^prop-2\|Пропозиція 2]], [[an.02.13 Normed vector spaces and Banach spaces#^def-operator-norm\|Норма оператора]] | [[al.06.05 Functions of a linear operator#^thm-2\|Теорема 2]], [[al.06.05 Functions of a linear operator#^thm-5\|Теорема 5]] |
 | [[al.06.05 Functions of a linear operator#^thm-2\|Теорема 2]] | теорема | [[al.06.05 Functions of a linear operator#^prop-5\|Означення 4 і пропозиція 5]], [[al.06.05 Functions of a linear operator#^prop-3-4\|Означення 3, пропозиції 3–4]], [[an.02.14 Series in normed spaces#^thm-absolute\|Теорема 55]] | [[al.06.05 Functions of a linear operator#^thm-3\|Теорема 3]], [[al.06.05 Functions of a linear operator#^thm-4\|Теорема 4 і група]], [[al.12.02 The exponential map#^def-exp\|Експоненційне відображення]] |
 | [[al.06.05 Functions of a linear operator#^thm-3\|Теорема 3]] | теорема | [[al.06.05 Functions of a linear operator#^prop-1\|Пропозиція 1]], [[al.06.05 Functions of a linear operator#^thm-2\|Теорема 2]], [[al.06.05 Functions of a linear operator#^thm-1\|Теорема 1 і наслідки 1–3]] | — |
-| [[al.06.05 Functions of a linear operator#^thm-4\|Теорема 4 і група]] | теорема | [[al.06.05 Functions of a linear operator#^prop-3-4\|Означення 3, пропозиції 3–4]], [[al.06.05 Functions of a linear operator#^thm-2\|Теорема 2]] | [[an.05.04 Linear equations with constant coefficients#^thm-16\|Теорема 16]], [[al.06.05 Functions of a linear operator#^thm-5\|Теорема 5]] |
+| [[al.06.05 Functions of a linear operator#^thm-4\|Теорема 4 і група]] | теорема | [[al.06.05 Functions of a linear operator#^prop-3-4\|Означення 3, пропозиції 3–4]], [[al.06.05 Functions of a linear operator#^thm-2\|Теорема 2]] | [[an.05.04 Linear equations with constant coefficients#^thm-16\|Теорема 16]], [[al.06.05 Functions of a linear operator#^thm-5\|Теорема 5]], [[de.03.25 The case of multiple eigenvalues#^prop-commuting\|Комутуючі оператори]] |
 | [[al.06.05 Functions of a linear operator#^thm-5\|Теорема 5]] | теорема | [[al.06.05 Functions of a linear operator#^thm-4\|Теорема 4 і група]], [[al.06.05 Functions of a linear operator#^prop-5\|Означення 4 і пропозиція 5]], [[al.06.05 Functions of a linear operator#^prop-3-4\|Означення 3, пропозиції 3–4]] | [[al.12.03 Tangent Lie algebra and the adjoint representation#^prop-1\|Речення 1]] |
 
 ## [[al.07.01 Affine spaces\|al.07.01 Афінні простори]]
@@ -8935,7 +8953,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[de.02.08 Applications to equations of higher order#^def-order-n\|Рівняння -го порядку]] | озн. | [[an.05.01 Setting of the problem#^def-ode\|Диференціальне рівняння і розв'язок]] | — |
-| [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]] | теорема | [[an.05.01 Setting of the problem#^thm-reduction\|Зведення до першого порядку]], [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]], [[de.02.08 Applications to equations of higher order#^thm-newton\|Розмірність фазового простору системи]], [[de.02.09 The phase curves of an autonomous system#^thm-shift\|Зсув розв'язку — розв'язок]], [[de.02.12 The conservative system with one degree of freedom#^def-conservative\|Консервативна система]], [[de.03.20 The complexification of a real linear equation#^cor-functions\|Вигляд розв'язків]] |
+| [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]] | теорема | [[an.05.01 Setting of the problem#^thm-reduction\|Зведення до першого порядку]], [[de.01.01 Phase spaces#^def-phase-space\|Фазовий простір]] | [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]], [[de.02.08 Applications to equations of higher order#^thm-newton\|Розмірність фазового простору системи]], [[de.02.09 The phase curves of an autonomous system#^thm-shift\|Зсув розв'язку — розв'язок]], [[de.02.12 The conservative system with one degree of freedom#^def-conservative\|Консервативна система]], [[de.03.20 The complexification of a real linear equation#^cor-functions\|Вигляд розв'язків]], [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] |
 | [[de.02.08 Applications to equations of higher order#^prop-differences\|Різниці та многочлени]] | твердж. | — | — |
 | [[de.02.08 Applications to equations of higher order#^cor-existence\|Наслідок]] | теорема | [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | — |
 | [[de.02.08 Applications to equations of higher order#^prop-forever\|Коли розв'язки живуть вічно]] | твердж. | [[de.02.07 Rectification theorems#^prop-growth\|Достатня умова необмеженого продовження]], [[de.01.01 Phase spaces#^thm-barrow\|Формула Барроу]] | — |
@@ -9034,7 +9052,7 @@ flowchart TB
 | [[de.03.14 The exponential function#^def-quasi\|Квазімногочлен]] | озн. | — | [[de.03.14 The exponential function#^prop-unique\|Вираз і функція — одне й те саме]] |
 | [[de.03.14 The exponential function#^prop-unique\|Вираз і функція — одне й те саме]] | твердж. | [[de.03.14 The exponential function#^def-quasi\|Квазімногочлен]] | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] |
 | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] | теорема | [[de.03.14 The exponential function#^thm-shift\|Формула Тейлора]], [[de.03.14 The exponential function#^prop-unique\|Вираз і функція — одне й те саме]] | [[de.03.14 The exponential function#^prop-jordan\|Експонента жорданової клітки]] |
-| [[de.03.14 The exponential function#^prop-jordan\|Експонента жорданової клітки]] | твердж. | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] | — |
+| [[de.03.14 The exponential function#^prop-jordan\|Експонента жорданової клітки]] | твердж. | [[de.03.14 The exponential function#^thm-quasi\|Зсув квазімногочленів]] | [[de.03.25 The case of multiple eigenvalues#^thm-block\|Формула]] |
 
 ## [[de.03.15 Properties of the exponential\|de.03.15 Властивості експоненти]]
 
@@ -9161,3 +9179,15 @@ flowchart TB
 | [[de.03.24 The case of purely imaginary eigenvalues#^def-equidistributed\|Рівномірний розподіл]] | озн. | — | — |
 | [[de.03.24 The case of purely imaginary eigenvalues#^thm-weyl\|Вейль]] | теорема | [[an.04.08 Product of measures. Multiple integrals#^thm-80-2\|Теорема 80₂]], [[de.03.24 The case of purely imaginary eigenvalues#^def-independence\|Раціональна незалежність]] | [[de.03.24 The case of purely imaginary eigenvalues#^cor-digits\|Сімка частіша за вісімку]] |
 | [[de.03.24 The case of purely imaginary eigenvalues#^cor-digits\|Сімка частіша за вісімку]] | наслідок | [[de.03.24 The case of purely imaginary eigenvalues#^thm-weyl\|Вейль]] | — |
+
+## [[de.03.25 The case of multiple eigenvalues\|de.03.25 Випадок кратних власних чисел]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.03.25 The case of multiple eigenvalues#^prop-commuting\|Комутуючі оператори]] | твердж. | [[al.06.05 Functions of a linear operator#^thm-4\|Теорема 4 і група]] | [[de.03.25 The case of multiple eigenvalues#^thm-block\|Формула]] |
+| [[de.03.25 The case of multiple eigenvalues#^thm-block\|Формула]] | теорема | [[de.03.25 The case of multiple eigenvalues#^prop-commuting\|Комутуючі оператори]], [[de.03.14 The exponential function#^prop-jordan\|Експонента жорданової клітки]] | [[de.03.25 The case of multiple eigenvalues#^cor-solutions\|Наслідки 1–3]] |
+| [[de.03.25 The case of multiple eigenvalues#^cor-solutions\|Наслідки 1–3]] | наслідок | [[de.03.25 The case of multiple eigenvalues#^thm-block\|Формула]], [[al.06.04 Jordan normal form#^thm-3\|Теорема 3 і наслідок]] | [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] |
+| [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] | теорема | [[de.03.25 The case of multiple eigenvalues#^cor-solutions\|Наслідки 1–3]], [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]] | [[de.03.25 The case of multiple eigenvalues#^cor-recurrent\|Наслідок 6]] |
+| [[de.03.25 The case of multiple eigenvalues#^cor-recurrent\|Наслідок 6]] | наслідок | [[de.03.25 The case of multiple eigenvalues#^thm-single\|Наслідки 4–5]] | — |
+| [[de.03.25 The case of multiple eigenvalues#^thm-oscillations\|Кліток немає]] | теорема | [[al.06.03 Linear operators and bilinear functions in Euclidean space#^cor-2\|Наслідок 2]] | — |
+| [[de.03.25 The case of multiple eigenvalues#^prop-chebyshev\|Чебишов]] | твердж. | — | — |

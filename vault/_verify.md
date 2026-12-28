@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 689 з 689 пунктів.**
+**Відкрито 692 з 692 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -174,6 +174,7 @@ tags: [moc, generated]
 | [[de.03.22 The topological classification of singular points#Перевірка\|§03.22]] | чернетка | 3 / 3 | с. 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214 |
 | [[de.03.23 Stability of equilibrium positions#Перевірка\|§03.23]] | чернетка | 3 / 3 | с. 214, 215, 216, 217, 218, 219 |
 | [[de.03.24 The case of purely imaginary eigenvalues#Перевірка\|§03.24]] | чернетка | 3 / 3 | с. 219, 220, 221, 222, 223, 224, 225 |
+| [[de.03.25 The case of multiple eigenvalues#Перевірка\|§03.25]] | чернетка | 3 / 3 | с. 225, 226, 227, 228, 229, 230, 231, 232, 233, 234 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1665,4 +1666,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.03.24 The case of purely imaginary eigenvalues#^verify-p219|с. 219–225]], [[de.03.24 The case of purely imaginary eigenvalues#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.24 The case of purely imaginary eigenvalues#^proof-centres|центри]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-torus|тор]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-rotation|лема]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-winding|теорема]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-weyl|Вейль]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-digits|цифри]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §03.25 Випадок кратних власних чисел
+
+Сторінки скану: с. 225, 226, 227, 228, 229, 230, 231, 232, 233, 234 · `uv run mathkit review de.03.25 --render`
+
+- ☐ Звірка зі сканом: [[de.03.25 The case of multiple eigenvalues#^verify-p225|с. 225–234]] (три друкарські неточності), [[de.03.25 The case of multiple eigenvalues#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.25 The case of multiple eigenvalues#^proof-block|формула (1)]], [[de.03.25 The case of multiple eigenvalues#^proof-solutions|наслідки 1–3]], [[de.03.25 The case of multiple eigenvalues#^proof-single|наслідки 4–5]], [[de.03.25 The case of multiple eigenvalues#^proof-recurrent|рекурентні]], [[de.03.25 The case of multiple eigenvalues#^proof-oscillations|малі коливання]], [[de.03.25 The case of multiple eigenvalues#^proof-chebyshev|Чебишов]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

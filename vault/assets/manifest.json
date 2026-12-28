@@ -21097,5 +21097,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.25-bowl": {
+    "file": "de.03.25-bowl.webp",
+    "node": "de.03.25",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a351c599b509e023",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.25-chebyshev": {
+    "file": "de.03.25-chebyshev.webp",
+    "node": "de.03.25",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4016c1323df5d031",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.25-delta": {
+    "file": "de.03.25-delta.svg",
+    "node": "de.03.25",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c886ba3b47ee9824",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.25-descent": {
+    "file": "de.03.25-descent.svg",
+    "node": "de.03.25",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3c238a54c6558c16",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.25-flutter": {
+    "file": "de.03.25-flutter.webp",
+    "node": "de.03.25",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "38eceb3768b42d85",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.25-hump": {
+    "file": "de.03.25-hump.svg",
+    "node": "de.03.25",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "86c49e5d1d2c3b7b",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.25-lissajous": {
+    "file": "de.03.25-lissajous.webp",
+    "node": "de.03.25",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d51fdfaaa044105c",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.25-molecule": {
+    "file": "de.03.25-molecule.webp",
+    "node": "de.03.25",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8080dcb61e50fc70",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.25-roots": {
+    "file": "de.03.25-roots.svg",
+    "node": "de.03.25",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6847c1c49f5aefc5",
+    "source": "src/mathkit/figures/ode/de_03_multiple_roots.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
