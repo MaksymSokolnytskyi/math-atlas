@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 664 з 664 пунктів.**
+**Відкрито 668 з 668 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -166,6 +166,7 @@ tags: [moc, generated]
 | [[de.03.14 The exponential function#Перевірка\|§03.14]] | чернетка | 3 / 3 | с. 160, 161, 162, 163, 164, 165, 166, 167 |
 | [[de.03.15 Properties of the exponential#Перевірка\|§03.15]] | чернетка | 3 / 3 | с. 167, 168, 169, 170, 171, 172 |
 | [[de.03.16 The determinant of an exponential#Перевірка\|§03.16]] | чернетка | 3 / 3 | с. 172, 173, 174, 175, 176, 177 |
+| [[de.03.17 Computing the exponential for real and distinct eigenvalues#Перевірка\|§03.17]] | чернетка | 4 / 4 | с. 177, 178, 179, 180 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1593,3 +1594,12 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.03.16 The determinant of an exponential#^verify-p172|с. 172–177]], [[de.03.16 The determinant of an exponential#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.16 The determinant of an exponential#^proof-ratio|об'єм]], [[de.03.16 The determinant of an exponential#^proof-vieta|слід]], [[de.03.16 The determinant of an exponential#^proof-linear|лінійна частина]], [[de.03.16 The determinant of an exponential#^proof-jacobi|формула Якобі]], [[de.03.16 The determinant of an exponential#^proof-main|$\det e^A$]], [[de.03.16 The determinant of an exponential#^proof-divergence|дивергенція]].
 - ☐ Вправи 1–2 (задачі автора), 3–5 і задачі 1–4 (наші).
+
+## §03.17 Практичне обчислення експоненти: дійсні різні власні числа
+
+Сторінки скану: с. 177, 178, 179, 180 · `uv run mathkit review de.03.17 --render`
+
+- ☐ Звірка зі сканом: [[de.03.17 Computing the exponential for real and distinct eigenvalues#^verify-p177|с. 177–180]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.17 Computing the exponential for real and distinct eigenvalues#^proof-recipe|рецепт]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^proof-overshoot|один проскок]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^proof-recurrence|рекурентні послідовності]].
+- ☐ Три рухи маятника (задача 1 автора) і перевернутий маятник (задача 2).
+- ☐ Вправи 1–5 і задачі 1–4 (наші; вправа 2 — за задачею автора).

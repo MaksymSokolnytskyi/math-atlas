@@ -20061,5 +20061,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.17-inverted": {
+    "file": "de.03.17-inverted.svg",
+    "node": "de.03.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9f2dfe057300f5bd",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.17-milking": {
+    "file": "de.03.17-milking.svg",
+    "node": "de.03.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bcafcb9e47846e1d",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.17-modes": {
+    "file": "de.03.17-modes.webp",
+    "node": "de.03.17",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3f97ff8087742059",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.17-motions": {
+    "file": "de.03.17-motions.webp",
+    "node": "de.03.17",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8be1dd9bbebde47b",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.17-node": {
+    "file": "de.03.17-node.svg",
+    "node": "de.03.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "597c2a3409632a33",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.17-replicas": {
+    "file": "de.03.17-replicas.svg",
+    "node": "de.03.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2030d2b70a0a76b8",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.17-sleep": {
+    "file": "de.03.17-sleep.svg",
+    "node": "de.03.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "13974a95ed382e93",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.17-space": {
+    "file": "de.03.17-space.webp",
+    "node": "de.03.17",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "23e23a1cab63fa84",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.17-streaks": {
+    "file": "de.03.17-streaks.webp",
+    "node": "de.03.17",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5402ca68a70ed885",
+    "source": "src/mathkit/figures/ode/de_03_real_spectrum.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
