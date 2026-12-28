@@ -20397,5 +20397,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.20-basins": {
+    "file": "de.03.20-basins.svg",
+    "node": "de.03.20",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c9de71400afc555b",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.20-cats": {
+    "file": "de.03.20-cats.webp",
+    "node": "de.03.20",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cec8fe797bd5c278",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.20-chart": {
+    "file": "de.03.20-chart.svg",
+    "node": "de.03.20",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9cdb50d1b76d915f",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.20-cycles": {
+    "file": "de.03.20-cycles.svg",
+    "node": "de.03.20",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "377b2f7110ec44b2",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.20-friction": {
+    "file": "de.03.20-friction.svg",
+    "node": "de.03.20",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cd1a8525562b4fd6",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.20-genes": {
+    "file": "de.03.20-genes.webp",
+    "node": "de.03.20",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1d327817945edec1",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.20-jet": {
+    "file": "de.03.20-jet.webp",
+    "node": "de.03.20",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "56f98bb99c2e9d5c",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.20-plane": {
+    "file": "de.03.20-plane.webp",
+    "node": "de.03.20",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "650cd815abaaea74",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.20-queue": {
+    "file": "de.03.20-queue.svg",
+    "node": "de.03.20",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e208d1e88a2d56a9",
+    "source": "src/mathkit/figures/ode/de_03_real_blocks.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

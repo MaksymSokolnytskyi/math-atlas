@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 674 з 674 пунктів.**
+**Відкрито 677 з 677 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -169,6 +169,7 @@ tags: [moc, generated]
 | [[de.03.17 Computing the exponential for real and distinct eigenvalues#Перевірка\|§03.17]] | чернетка | 4 / 4 | с. 177, 178, 179, 180 |
 | [[de.03.18 Complexification and realification#Перевірка\|§03.18]] | чернетка | 3 / 3 | с. 180, 181, 182, 183, 184 |
 | [[de.03.19 The linear equation with a complex phase space#Перевірка\|§03.19]] | чернетка | 3 / 3 | с. 184, 185, 186, 187, 188 |
+| [[de.03.20 The complexification of a real linear equation#Перевірка\|§03.20]] | чернетка | 3 / 3 | с. 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1621,3 +1622,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.03.19 The linear equation with a complex phase space#^verify-p184|с. 184–188]], [[de.03.19 The linear equation with a complex phase space#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.19 The linear equation with a complex phase space#^proof-main|головна теорема]], [[de.03.19 The linear equation with a complex phase space#^proof-decomposition|розклад]], [[de.03.19 The linear equation with a complex phase space#^proof-line|$\dot z=\lambda z$]], [[de.03.19 The linear equation with a complex phase space#^proof-real|дійсна частина]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §03.20 Комплексифікація дійсного лінійного рівняння
+
+Сторінки скану: с. 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198 · `uv run mathkit review de.03.20 --render`
+
+- ☐ Звірка зі сканом: [[de.03.20 The complexification of a real linear equation#^verify-p188|с. 188–198]] (зокрема рис. 140), [[de.03.20 The complexification of a real linear equation#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.20 The complexification of a real linear equation#^proof-conjugate|спряжені розв'язки]], [[de.03.20 The complexification of a real linear equation#^proof-decomposition|розклад]], [[de.03.20 The complexification of a real linear equation#^proof-plane|площина]], [[de.03.20 The complexification of a real linear equation#^proof-general|загальний розв'язок]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші; вправа 4 — за задачею автора).
