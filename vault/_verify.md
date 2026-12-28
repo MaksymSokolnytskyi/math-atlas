@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 711 з 711 пунктів.**
+**Відкрито 714 з 714 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -181,6 +181,7 @@ tags: [moc, generated]
 | [[de.03.29 Variation of constants#Перевірка\|§03.29]] | чернетка | 4 / 4 | с. 268, 269 |
 | [[de.04.30 Contraction mappings#Перевірка\|§04.30]] | чернетка | 3 / 3 | с. 270, 271 |
 | [[de.04.31 Existence and continuous dependence on initial conditions#Перевірка\|§04.31]] | чернетка | 3 / 3 | с. 272, 273, 274, 275, 276, 277, 278, 279, 280, 281 |
+| [[de.04.32 The theorem on differentiability#Перевірка\|§04.32]] | чернетка | 3 / 3 | с. 281, 282, 283, 284, 285, 286, 287, 288, 289, 290 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1729,4 +1730,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.04.31 Existence and continuous dependence on initial conditions#^verify-p272|с. 272–281]], [[de.04.31 Existence and continuous dependence on initial conditions#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.04.31 Existence and continuous dependence on initial conditions#^proof-lip|Ліпшиць]], [[de.04.31 Existence and continuous dependence on initial conditions#^proof-picard|стиск]], [[de.04.31 Existence and continuous dependence on initial conditions#^proof-existence|теорема]], [[de.04.31 Existence and continuous dependence on initial conditions#^proof-euler|Ейлер]]; [[de.04.31 Existence and continuous dependence on initial conditions#^proof-whiskers|вуса]] — лише план.
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §04.32 Теорема про диференційовність
+
+Сторінки скану: с. 281, 282, 283, 284, 285, 286, 287, 288, 289, 290 · `uv run mathkit review de.04.32 --render`
+
+- ☐ Звірка зі сканом: [[de.04.32 The theorem on differentiability#^verify-p281|с. 281–290]], [[de.04.32 The theorem on differentiability#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.04.32 The theorem on differentiability#^proof-differentiability|диференційовність]], [[de.04.32 The theorem on differentiability#^proof-higher|вищі похідні]], [[de.04.32 The theorem on differentiability#^proof-box|випрямлення]], [[de.04.32 The theorem on differentiability#^proof-last|остання похідна]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

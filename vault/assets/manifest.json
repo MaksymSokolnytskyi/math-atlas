@@ -21881,5 +21881,103 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.04.32-box": {
+    "file": "de.04.32-box.webp",
+    "node": "de.04.32",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "10eaacb8d1730afb",
+    "source": "src/mathkit/figures/ode/de_04_variational.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.32-capacity": {
+    "file": "de.04.32-capacity.svg",
+    "node": "de.04.32",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "586019002c474bb0",
+    "source": "src/mathkit/figures/ode/de_04_variational.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.32-carried": {
+    "file": "de.04.32-carried.webp",
+    "node": "de.04.32",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4e1dff607349b72c",
+    "source": "src/mathkit/figures/ode/de_04_variational.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.32-eight": {
+    "file": "de.04.32-eight.webp",
+    "node": "de.04.32",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b02ba0e71a03ff78",
+    "source": "src/mathkit/figures/ode/de_04_variational.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.32-gyre": {
+    "file": "de.04.32-gyre.svg",
+    "node": "de.04.32",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f4a40116fc75a324",
+    "source": "src/mathkit/figures/ode/de_04_variational.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.32-lorenz": {
+    "file": "de.04.32-lorenz.webp",
+    "node": "de.04.32",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e902215aeb7ba69b",
+    "source": "src/mathkit/figures/ode/de_04_variational.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.32-square": {
+    "file": "de.04.32-square.webp",
+    "node": "de.04.32",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9598f828f0435c47",
+    "source": "src/mathkit/figures/ode/de_04_variational.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
