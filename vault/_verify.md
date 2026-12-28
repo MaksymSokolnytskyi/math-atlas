@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 651 з 651 пунктів.**
+**Відкрито 655 з 655 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -162,6 +162,7 @@ tags: [moc, generated]
 | [[de.02.10 The derivative along a vector field and first integrals#Перевірка\|§02.10]] | чернетка | 4 / 4 | с. 124, 125, 126, 127, 128, 129, 130, 131, 132 |
 | [[de.02.11 First-order linear and quasi-linear partial differential equations#Перевірка\|§02.11]] | чернетка | 4 / 4 | с. 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142 |
 | [[de.02.12 The conservative system with one degree of freedom#Перевірка\|§02.12]] | чернетка | 3 / 3 | с. 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156 |
+| [[de.03.13 Linear problems#Перевірка\|§03.13]] | чернетка | 4 / 4 | с. 157, 158, 159, 160 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1556,3 +1557,12 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.02.12 The conservative system with one degree of freedom#^verify-p142|с. 142–156]] (дві друкарські помилки), [[de.02.12 The conservative system with one degree of freedom#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.02.12 The conservative system with one degree of freedom#^proof-energy|енергія]], [[de.02.12 The conservative system with one degree of freedom#^proof-levels|рівні]], [[de.02.12 The conservative system with one degree of freedom#^proof-morse|леми]], [[de.02.12 The conservative system with one degree of freedom#^proof-separatrix|сепаратриси]], [[de.02.12 The conservative system with one degree of freedom#^proof-forever|продовження]], [[de.02.12 The conservative system with one degree of freedom#^proof-cycle|цикл і період]], [[de.02.12 The conservative system with one degree of freedom#^proof-critical|критичний рівень]], [[de.02.12 The conservative system with one degree of freedom#^proof-averaging|приріст енергії]], [[de.02.12 The conservative system with one degree of freedom#^proof-torque|маятник із моментом]].
 - ☐ Вправи 1–5 (2 — за книгою), задачі 1–4 (наші).
+
+## §03.13 Лінійні задачі
+
+Сторінки скану: с. 157, 158, 159, 160 · `uv run mathkit review de.03.13 --render`
+
+- ☐ Звірка зі сканом: [[de.03.13 Linear problems#^verify-p157|с. 157–160]], [[de.03.13 Linear problems#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.13 Linear problems#^proof-invariance|інваріантність]], [[de.03.13 Linear problems#^proof-flow-derivative|похідна потоку]], [[de.03.13 Linear problems#^proof-group|лінійна група]], [[de.03.13 Linear problems#^proof-rotation|обертання]].
+- ☐ Контрприклади: [[de.03.13 Linear problems#^ex-nonsingular|неособлива точка]], [[de.03.13 Linear problems#^ex-hidden|що ховає лінеаризація]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).

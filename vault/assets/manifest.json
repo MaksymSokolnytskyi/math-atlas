@@ -19571,5 +19571,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.13-charts": {
+    "file": "de.03.13-charts.svg",
+    "node": "de.03.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "17f6df860bd3061e",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.13-collision": {
+    "file": "de.03.13-collision.svg",
+    "node": "de.03.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4edda7eb085471d2",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.13-hidden": {
+    "file": "de.03.13-hidden.svg",
+    "node": "de.03.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "55dfcbef813469aa",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.13-plate": {
+    "file": "de.03.13-plate.webp",
+    "node": "de.03.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8dcc24e47b70801b",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.13-pullin": {
+    "file": "de.03.13-pullin.webp",
+    "node": "de.03.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "93bb889dd0eb5124",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.13-ratio": {
+    "file": "de.03.13-ratio.svg",
+    "node": "de.03.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "50f02bb3b9862cc4",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.13-rigid": {
+    "file": "de.03.13-rigid.webp",
+    "node": "de.03.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9b6edacfcea6d0eb",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.13-trawler": {
+    "file": "de.03.13-trawler.webp",
+    "node": "de.03.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9e967c495eb664a1",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.13-zoom": {
+    "file": "de.03.13-zoom.webp",
+    "node": "de.03.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "17cfea920edfa1d8",
+    "source": "src/mathkit/figures/ode/de_03_linearization.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

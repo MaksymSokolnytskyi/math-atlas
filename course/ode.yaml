@@ -48,7 +48,7 @@ chapters:
     uk: Лінійні системи
     en: Linear systems
     sections:
-      - {n: 13, slug: linear-problems, uk: "Лінійні задачі", en: "Linear problems", src: ["arnold-ode:3.13"], status: todo}
+      - {n: 13, slug: linear-problems, uk: "Лінійні задачі", en: "Linear problems", src: ["arnold-ode:3.13"], status: drafted}
       - {n: 14, slug: exponential, uk: "Показникова функція", en: "The exponential function", src: ["arnold-ode:3.14"], status: todo}
       - {n: 15, slug: exponential-properties, uk: "Властивості експоненти", en: "Properties of the exponential", src: ["arnold-ode:3.15"], status: todo}
       - {n: 16, slug: exponential-determinant, uk: "Визначник експоненти", en: "The determinant of an exponential", src: ["arnold-ode:3.16"], status: todo}
