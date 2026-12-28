@@ -167,4 +167,5 @@ import MathAtlas.Ode.Ch04.Contractions
 import MathAtlas.Ode.Ch04.Picard
 import MathAtlas.Ode.Ch04.Variational
 import MathAtlas.Ode.Ch05.Atlases
+import MathAtlas.Ode.Ch05.Tangent
 import MathAtlas.Ode.Ch01.PhaseSpaces

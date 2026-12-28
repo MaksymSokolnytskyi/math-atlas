@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 717 з 717 пунктів.**
+**Відкрито 720 з 720 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -183,6 +183,7 @@ tags: [moc, generated]
 | [[de.04.31 Existence and continuous dependence on initial conditions#Перевірка\|§04.31]] | чернетка | 3 / 3 | с. 272, 273, 274, 275, 276, 277, 278, 279, 280, 281 |
 | [[de.04.32 The theorem on differentiability#Перевірка\|§04.32]] | чернетка | 3 / 3 | с. 281, 282, 283, 284, 285, 286, 287, 288, 289, 290 |
 | [[de.05.33 Differentiable manifolds#Перевірка\|§05.33]] | чернетка | 3 / 3 | с. 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301 |
+| [[de.05.34 The tangent bundle. Vector fields on a manifold#Перевірка\|§05.34]] | чернетка | 3 / 3 | с. 301, 302, 303, 304, 305, 306, 307 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1747,4 +1748,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.05.33 Differentiable manifolds#^verify-p291|с. 291–301]], [[de.05.33 Differentiable manifolds#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.05.33 Differentiable manifolds#^proof-one-chart|одна карта]], [[de.05.33 Differentiable manifolds#^proof-compact|компактність]], [[de.05.33 Differentiable manifolds#^proof-dimension|вимір]], [[de.05.33 Differentiable manifolds#^proof-five|п'ять облич]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §05.34 Дотичне розшарування. Векторні поля на многовиді
+
+Сторінки скану: с. 301, 302, 303, 304, 305, 306, 307 · `uv run mathkit review de.05.34 --render`
+
+- ☐ Звірка зі сканом: [[de.05.34 The tangent bundle. Vector fields on a manifold#^verify-p301|с. 301–307]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.05.34 The tangent bundle. Vector fields on a manifold#^proof-bundle|$TM$ — многовид]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^proof-spheres|сфери]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^proof-hedgehog|їжак]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^proof-functor|правило ланцюжка]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

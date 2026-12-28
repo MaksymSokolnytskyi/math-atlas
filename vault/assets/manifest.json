@@ -22077,5 +22077,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.05.34-antenna": {
+    "file": "de.05.34-antenna.webp",
+    "node": "de.05.34",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "456c7213556cd73f",
+    "source": "src/mathkit/figures/ode/de_05_tangent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.34-average": {
+    "file": "de.05.34-average.webp",
+    "node": "de.05.34",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b537eafc49163c71",
+    "source": "src/mathkit/figures/ode/de_05_tangent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.34-bundles": {
+    "file": "de.05.34-bundles.webp",
+    "node": "de.05.34",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7c5bebe85cd8bb88",
+    "source": "src/mathkit/figures/ode/de_05_tangent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.34-codes": {
+    "file": "de.05.34-codes.webp",
+    "node": "de.05.34",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5174a290a4d3058c",
+    "source": "src/mathkit/figures/ode/de_05_tangent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.34-components": {
+    "file": "de.05.34-components.svg",
+    "node": "de.05.34",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "abe8b92dd7705e05",
+    "source": "src/mathkit/figures/ode/de_05_tangent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.34-cylinder": {
+    "file": "de.05.34-cylinder.webp",
+    "node": "de.05.34",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "372f5b9591c1aeaf",
+    "source": "src/mathkit/figures/ode/de_05_tangent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.34-hedgehog": {
+    "file": "de.05.34-hedgehog.webp",
+    "node": "de.05.34",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "50bd374c9495b654",
+    "source": "src/mathkit/figures/ode/de_05_tangent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.34-pendulum": {
+    "file": "de.05.34-pendulum.webp",
+    "node": "de.05.34",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e1b9891b65458145",
+    "source": "src/mathkit/figures/ode/de_05_tangent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

@@ -81,6 +81,6 @@ chapters:
     en: Differential equations on manifolds
     sections:
       - {n: 33, slug: manifolds, uk: "Диференційовні многовиди", en: "Differentiable manifolds", src: ["arnold-ode:5.33"], status: drafted}
-      - {n: 34, slug: tangent-bundle, uk: "Дотичне розшарування. Векторні поля на многовиді", en: "The tangent bundle. Vector fields on a manifold", src: ["arnold-ode:5.34"], status: todo}
+      - {n: 34, slug: tangent-bundle, uk: "Дотичне розшарування. Векторні поля на многовиді", en: "The tangent bundle. Vector fields on a manifold", src: ["arnold-ode:5.34"], status: drafted}
       - {n: 35, slug: flow-on-manifold, uk: "Фазовий потік, заданий векторним полем", en: "The phase flow defined by a vector field", src: ["arnold-ode:5.35"], status: todo}
       - {n: 36, slug: indices, uk: "Індекси особливих точок векторного поля", en: "The indices of the singular points of a vector field", src: ["arnold-ode:5.36"], status: todo}
