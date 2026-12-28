@@ -155,4 +155,5 @@ import MathAtlas.Ode.Ch03.Complexification
 import MathAtlas.Ode.Ch03.ComplexLine
 import MathAtlas.Ode.Ch03.RealBlocks
 import MathAtlas.Ode.Ch03.FlowEquivalence
+import MathAtlas.Ode.Ch03.TopologicalType
 import MathAtlas.Ode.Ch01.PhaseSpaces

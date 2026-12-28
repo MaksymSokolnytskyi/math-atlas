@@ -20677,5 +20677,159 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.22-barrier": {
+    "file": "de.03.22-barrier.svg",
+    "node": "de.03.22",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d322d28881768337",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-cache": {
+    "file": "de.03.22-cache.svg",
+    "node": "de.03.22",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5d2ab65655a95bc6",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-classes": {
+    "file": "de.03.22-classes.svg",
+    "node": "de.03.22",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "750f2bdb6cdb92f2",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-cone": {
+    "file": "de.03.22-cone.webp",
+    "node": "de.03.22",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "743d3391c03f4d7c",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-corridor": {
+    "file": "de.03.22-corridor.svg",
+    "node": "de.03.22",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5965c2fc25b7be49",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-ellipse": {
+    "file": "de.03.22-ellipse.svg",
+    "node": "de.03.22",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "51bd843ed5f4bcd2",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-hartman": {
+    "file": "de.03.22-hartman.svg",
+    "node": "de.03.22",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5e82e9843a421b33",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-pipe": {
+    "file": "de.03.22-pipe.svg",
+    "node": "de.03.22",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "87f50900c81937fa",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-plateau": {
+    "file": "de.03.22-plateau.svg",
+    "node": "de.03.22",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "73f92611c45d93df",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-straighten": {
+    "file": "de.03.22-straighten.webp",
+    "node": "de.03.22",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8af9f6697baf50c2",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.22-whiskers": {
+    "file": "de.03.22-whiskers.webp",
+    "node": "de.03.22",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "24ac145de20aa8db",
+    "source": "src/mathkit/figures/ode/de_03_topological_type.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
