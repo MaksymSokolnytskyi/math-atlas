@@ -20957,5 +20957,145 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.24-audit": {
+    "file": "de.03.24-audit.svg",
+    "node": "de.03.24",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "686961094cb85627",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-beats": {
+    "file": "de.03.24-beats.svg",
+    "node": "de.03.24",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6a6f5b7cc8d14818",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-chart": {
+    "file": "de.03.24-chart.svg",
+    "node": "de.03.24",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "78342982ce1b266e",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-digits": {
+    "file": "de.03.24-digits.svg",
+    "node": "de.03.24",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cdab4d058f36c23c",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-grid": {
+    "file": "de.03.24-grid.svg",
+    "node": "de.03.24",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d611c3191294d58f",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-horse": {
+    "file": "de.03.24-horse.svg",
+    "node": "de.03.24",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e927a34f39578454",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-schedule": {
+    "file": "de.03.24-schedule.svg",
+    "node": "de.03.24",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d5b445da70f46feb",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-steps": {
+    "file": "de.03.24-steps.svg",
+    "node": "de.03.24",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ba31dade917ff8d0",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-torus": {
+    "file": "de.03.24-torus.webp",
+    "node": "de.03.24",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a848a8f4e186d46d",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.24-trojans": {
+    "file": "de.03.24-trojans.webp",
+    "node": "de.03.24",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "0b9a48a4d9514d39",
+    "source": "src/mathkit/figures/ode/de_03_torus_winding.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

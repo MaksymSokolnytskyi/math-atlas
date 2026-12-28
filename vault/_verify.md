@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 686 з 686 пунктів.**
+**Відкрито 689 з 689 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -173,6 +173,7 @@ tags: [moc, generated]
 | [[de.03.21 The classification of singular points of linear systems#Перевірка\|§03.21]] | чернетка | 3 / 3 | с. 198, 199, 200, 201, 202, 203 |
 | [[de.03.22 The topological classification of singular points#Перевірка\|§03.22]] | чернетка | 3 / 3 | с. 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214 |
 | [[de.03.23 Stability of equilibrium positions#Перевірка\|§03.23]] | чернетка | 3 / 3 | с. 214, 215, 216, 217, 218, 219 |
+| [[de.03.24 The case of purely imaginary eigenvalues#Перевірка\|§03.24]] | чернетка | 3 / 3 | с. 219, 220, 221, 222, 223, 224, 225 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1656,4 +1657,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.03.23 Stability of equilibrium positions#^verify-p214|с. 214–219]] (дві друкарські неточності), [[de.03.23 Stability of equilibrium positions#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.23 Stability of equilibrium positions#^proof-remarks|зауваження]], [[de.03.23 Stability of equilibrium positions#^proof-perturbation|лема]], [[de.03.23 Stability of equilibrium positions#^proof-first|теорема]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §03.24 Випадок суто уявних власних чисел
+
+Сторінки скану: с. 219, 220, 221, 222, 223, 224, 225 · `uv run mathkit review de.03.24 --render`
+
+- ☐ Звірка зі сканом: [[de.03.24 The case of purely imaginary eigenvalues#^verify-p219|с. 219–225]], [[de.03.24 The case of purely imaginary eigenvalues#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.24 The case of purely imaginary eigenvalues#^proof-centres|центри]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-torus|тор]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-rotation|лема]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-winding|теорема]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-weyl|Вейль]], [[de.03.24 The case of purely imaginary eigenvalues#^proof-digits|цифри]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

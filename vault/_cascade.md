@@ -2279,6 +2279,16 @@ flowchart TB
     de_03_23_lem_perturbation["твердж.: Лема"]:::prop
     de_03_23_thm_hurwitz["теорема: Критерій Гурвіца"]:::thm
   end
+  subgraph de_03_24["de.03.24 Випадок суто уявних власних чисел"]
+    de_03_24_prop_centres["твердж.: Центри"]:::prop
+    de_03_24_prop_torus["твердж.: Рух по тору"]:::prop
+    de_03_24_def_independence["озн.: Раціональна незалежність"]:::def
+    de_03_24_thm_winding["теорема: Намотка тора"]:::thm
+    de_03_24_lem_rotation["твердж.: Лема про поворот"]:::prop
+    de_03_24_def_equidistributed["озн.: Рівномірний розподіл"]:::def
+    de_03_24_thm_weyl["теорема: Вейль"]:::thm
+    de_03_24_cor_digits["наслідок: Сімка частіша за вісімку"]:::cor
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6374,6 +6384,15 @@ flowchart TB
   de_03_22_lem_open --> de_03_23_lem_perturbation
   de_02_10_def_lie_derivative --> de_03_23_lem_perturbation
   de_03_22_thm_lyapunov --> de_03_23_lem_perturbation
+  de_03_20_thm_portraits --> de_03_24_prop_centres
+  de_03_20_thm_decomposition --> de_03_24_prop_torus
+  al_02_02_def_dependence --> de_03_24_def_independence
+  de_03_24_lem_rotation --> de_03_24_thm_winding
+  de_03_24_prop_torus --> de_03_24_thm_winding
+  de_02_09_prop_closed_subgroups --> de_03_24_lem_rotation
+  an_04_08_thm_80_2 --> de_03_24_thm_weyl
+  de_03_24_def_independence --> de_03_24_thm_weyl
+  de_03_24_thm_weyl --> de_03_24_cor_digits
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -7220,7 +7239,7 @@ flowchart TB
 | [[an.04.08 Product of measures. Multiple integrals#^cor-79-2\|Наслідок 2]] | теорема | [[an.04.08 Product of measures. Multiple integrals#^thm-79\|Теорема 79]], [[an.04.05 Multiplying a measure by a function (densities)#^def-product\|Означення]], [[an.04.08 Product of measures. Multiple integrals#^cor-74\|Наслідок]] | — |
 | [[an.04.08 Product of measures. Multiple integrals#^thm-80\|Теорема 80]] | теорема | [[an.04.08 Product of measures. Multiple integrals#^thm-75\|Теорема 75]], [[an.04.07 Narrow convergence of Radon measures#^cor-66\|Наслідки 1–3]], [[an.04.07 Narrow convergence of Radon measures#^cor-65\|Наслідки 1–2]] | [[an.04.08 Product of measures. Multiple integrals#^cor-80\|Наслідок]] |
 | [[an.04.08 Product of measures. Multiple integrals#^cor-80\|Наслідок]] | теорема | [[an.04.07 Narrow convergence of Radon measures#^thm-68\|Теорема 68]], [[an.04.08 Product of measures. Multiple integrals#^thm-80\|Теорема 80]] | [[an.04.08 Product of measures. Multiple integrals#^thm-80-2\|Теорема 80₂]] |
-| [[an.04.08 Product of measures. Multiple integrals#^thm-80-2\|Теорема 80₂]] | теорема | [[an.04.02 Radon measures on a locally compact space#^cor-decomposable\|Наслідок 8]], [[an.04.08 Product of measures. Multiple integrals#^cor-80\|Наслідок]], [[an.04.07 Narrow convergence of Radon measures#^cor-66\|Наслідки 1–3]] | [[an.04.08 Product of measures. Multiple integrals#^cor-80-2\|Наслідок: одночасне наближення похідних]] |
+| [[an.04.08 Product of measures. Multiple integrals#^thm-80-2\|Теорема 80₂]] | теорема | [[an.04.02 Radon measures on a locally compact space#^cor-decomposable\|Наслідок 8]], [[an.04.08 Product of measures. Multiple integrals#^cor-80\|Наслідок]], [[an.04.07 Narrow convergence of Radon measures#^cor-66\|Наслідки 1–3]] | [[an.04.08 Product of measures. Multiple integrals#^cor-80-2\|Наслідок: одночасне наближення похідних]], [[de.03.24 The case of purely imaginary eigenvalues#^thm-weyl\|Вейль]] |
 | [[an.04.08 Product of measures. Multiple integrals#^cor-80-2\|Наслідок: одночасне наближення похідних]] | теорема | [[an.04.08 Product of measures. Multiple integrals#^thm-80-2\|Теорема 80₂]] | — |
 
 ## [[an.04.09 Radon measures on the real line\|an.04.09 Особливі властивості мір Радона на прямій]]
@@ -7810,7 +7829,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.09.01 Finitely generated abelian groups#^def-free\|Твірні, незалежність, базис; означення 1]] |
+| [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | озн. | [[al.01.06 Vector spaces#^def-vector-space\|Означення 1: векторний простір]] | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]], [[al.05.01 Subspaces#^thm-1\|Теорема 1]], [[al.05.01 Subspaces#^def-independent\|Означення 3]], [[al.09.01 Finitely generated abelian groups#^def-free\|Твірні, незалежність, базис; означення 1]], [[de.03.24 The case of purely imaginary eigenvalues#^def-independence\|Раціональна незалежність]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]], [[al.01.03 Rings and fields#^def-field\|Поле]] | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]], [[al.02.02 Basis and dimension of a vector space#^thm-basis-exists\|Теорема 1]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-2\|Лема 2]] | теорема | [[al.02.02 Basis and dimension of a vector space#^lem-1\|Лема 1]], [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^prop-maximal\|Пропозиція 2]] |
 | [[al.02.02 Basis and dimension of a vector space#^lem-3\|Лема 3]] | теорема | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[al.02.02 Basis and dimension of a vector space#^def-basis\|Означення 2, 3]], [[al.02.02 Basis and dimension of a vector space#^thm-change-coordinates\|Формула заміни координат]], [[al.06.01 The matrix of a linear operator#^thm-matrix-determines\|Оператор визначається матрицею; координати образу]] |
@@ -8939,7 +8958,7 @@ flowchart TB
 | [[de.02.09 The phase curves of an autonomous system#^thm-trichotomy\|Три види фазових кривих]] | теорема | [[de.02.09 The phase curves of an autonomous system#^lem-return\|Лема 1]], [[de.02.09 The phase curves of an autonomous system#^lem-periods\|Леми 2–4]], [[an.03.08 Implicit function theorem#^thm-inverse-function\|Теорема 29]] | [[de.02.12 The conservative system with one degree of freedom#^thm-cycle\|Цикл над відрізком]] |
 | [[de.02.09 The phase curves of an autonomous system#^lem-return\|Лема 1]] | твердж. | [[de.02.09 The phase curves of an autonomous system#^thm-shift\|Зсув розв'язку — розв'язок]], [[de.02.07 Rectification theorems#^cor-existence\|Наслідки 1–3]] | [[de.02.09 The phase curves of an autonomous system#^thm-trichotomy\|Три види фазових кривих]] |
 | [[de.02.09 The phase curves of an autonomous system#^lem-periods\|Леми 2–4]] | теорема | [[al.10.03 Group actions#^def-stabilizer\|Стабілізатор; ізоморфізм дій]], [[al.01.02 Abelian groups#^thm-subgroups-of-r\|Підгрупи ℝ: циклічні або щільні]] | [[de.02.09 The phase curves of an autonomous system#^thm-trichotomy\|Три види фазових кривих]], [[de.02.09 The phase curves of an autonomous system#^prop-closed-subgroups\|Замкнені підгрупи]] |
-| [[de.02.09 The phase curves of an autonomous system#^prop-closed-subgroups\|Замкнені підгрупи]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-4\|Теорема 4]], [[de.02.09 The phase curves of an autonomous system#^lem-periods\|Леми 2–4]] | — |
+| [[de.02.09 The phase curves of an autonomous system#^prop-closed-subgroups\|Замкнені підгрупи]] | твердж. | [[al.09.01 Finitely generated abelian groups#^thm-4\|Теорема 4]], [[de.02.09 The phase curves of an autonomous system#^lem-periods\|Леми 2–4]] | [[de.03.24 The case of purely imaginary eigenvalues#^lem-rotation\|Лема про поворот]] |
 
 ## [[de.02.10 The derivative along a vector field and first integrals\|de.02.10 Похідна вздовж векторного поля й перші інтеграли]]
 
@@ -9086,10 +9105,10 @@ flowchart TB
 |---|---|---|---|
 | [[de.03.20 The complexification of a real linear equation#^thm-conjugate\|Спряжені розв'язки]] | теорема | [[de.03.18 Complexification and realification#^prop-criteria\|Два критерії]], [[de.03.19 The linear equation with a complex phase space#^thm-main\|Головна теорема]] | [[de.03.20 The complexification of a real linear equation#^thm-general\|Формула]] |
 | [[de.03.20 The complexification of a real linear equation#^prop-parts\|Дійсна й уявна частини]] | твердж. | [[de.03.18 Complexification and realification#^def-complexification\|Комплексифікація]] | — |
-| [[de.03.20 The complexification of a real linear equation#^thm-decomposition\|Розклад дійсного простору]] | теорема | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[de.03.19 The linear equation with a complex phase space#^thm-decomposition\|Розклад на комплексні прямі]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[de.03.20 The complexification of a real linear equation#^cor-product\|Прямий добуток]], [[de.03.20 The complexification of a real linear equation#^thm-plane\|Оператор на площині — множення на]], [[de.03.21 The classification of singular points of linear systems#^thm-ten\|Десять грубих випадків]], [[de.03.21 The classification of singular points of linear systems#^thm-linear\|Лінійно еквівалентні — з однаковим спектром]] |
+| [[de.03.20 The complexification of a real linear equation#^thm-decomposition\|Розклад дійсного простору]] | теорема | [[al.06.02 Eigenvectors#^prop-1\|Пропозиція 1]], [[de.03.19 The linear equation with a complex phase space#^thm-decomposition\|Розклад на комплексні прямі]], [[al.05.01 Subspaces#^def-direct-sum\|Означення 5]] | [[de.03.20 The complexification of a real linear equation#^cor-product\|Прямий добуток]], [[de.03.20 The complexification of a real linear equation#^thm-plane\|Оператор на площині — множення на]], [[de.03.21 The classification of singular points of linear systems#^thm-ten\|Десять грубих випадків]], [[de.03.21 The classification of singular points of linear systems#^thm-linear\|Лінійно еквівалентні — з однаковим спектром]], [[de.03.24 The case of purely imaginary eigenvalues#^prop-torus\|Рух по тору]] |
 | [[de.03.20 The complexification of a real linear equation#^cor-product\|Прямий добуток]] | наслідок | [[de.03.20 The complexification of a real linear equation#^thm-decomposition\|Розклад дійсного простору]], [[de.01.02 Vector fields on the line#^thm-product\|Розв'язки прямого добутку]] | — |
 | [[de.03.20 The complexification of a real linear equation#^thm-plane\|Оператор на площині — множення на]] | теорема | [[de.03.20 The complexification of a real linear equation#^thm-decomposition\|Розклад дійсного простору]], [[de.03.18 Complexification and realification#^def-structure\|Оператори і]] | [[de.03.20 The complexification of a real linear equation#^thm-portraits\|Класифікація]], [[de.03.21 The classification of singular points of linear systems#^thm-linear\|Лінійно еквівалентні — з однаковим спектром]] |
-| [[de.03.20 The complexification of a real linear equation#^thm-portraits\|Класифікація]] | теорема | [[de.03.20 The complexification of a real linear equation#^thm-plane\|Оператор на площині — множення на]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recipe\|Розв'язок у власному базисі]] | — |
+| [[de.03.20 The complexification of a real linear equation#^thm-portraits\|Класифікація]] | теорема | [[de.03.20 The complexification of a real linear equation#^thm-plane\|Оператор на площині — множення на]], [[de.03.17 Computing the exponential for real and distinct eigenvalues#^thm-recipe\|Розв'язок у власному базисі]] | [[de.03.24 The case of purely imaginary eigenvalues#^prop-centres\|Центри]] |
 | [[de.03.20 The complexification of a real linear equation#^thm-general\|Формула]] | теорема | [[de.03.20 The complexification of a real linear equation#^thm-conjugate\|Спряжені розв'язки]], [[de.03.19 The linear equation with a complex phase space#^thm-decomposition\|Розклад на комплексні прямі]] | [[de.03.20 The complexification of a real linear equation#^cor-functions\|Вигляд розв'язків]] |
 | [[de.03.20 The complexification of a real linear equation#^cor-functions\|Вигляд розв'язків]] | наслідок | [[de.03.20 The complexification of a real linear equation#^thm-general\|Формула]], [[de.02.08 Applications to equations of higher order#^thm-system\|Еквівалентність системі]] | — |
 
@@ -9129,3 +9148,16 @@ flowchart TB
 | [[de.03.23 Stability of equilibrium positions#^thm-first\|Стійкість за першим наближенням]] | теорема | [[de.03.23 Stability of equilibrium positions#^lem-perturbation\|Лема]], [[de.03.22 The topological classification of singular points#^thm-lyapunov\|Функція Ляпунова]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]] | — |
 | [[de.03.23 Stability of equilibrium positions#^lem-perturbation\|Лема]] | твердж. | [[de.03.22 The topological classification of singular points#^lem-open\|Лема 5]], [[de.02.10 The derivative along a vector field and first integrals#^def-lie-derivative\|Похідна вздовж поля]], [[de.03.22 The topological classification of singular points#^thm-lyapunov\|Функція Ляпунова]] | [[de.03.23 Stability of equilibrium positions#^thm-first\|Стійкість за першим наближенням]] |
 | [[de.03.23 Stability of equilibrium positions#^thm-hurwitz\|Критерій Гурвіца]] | теорема | — | — |
+
+## [[de.03.24 The case of purely imaginary eigenvalues\|de.03.24 Випадок суто уявних власних чисел]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.03.24 The case of purely imaginary eigenvalues#^prop-centres\|Центри]] | твердж. | [[de.03.20 The complexification of a real linear equation#^thm-portraits\|Класифікація]] | — |
+| [[de.03.24 The case of purely imaginary eigenvalues#^prop-torus\|Рух по тору]] | твердж. | [[de.03.20 The complexification of a real linear equation#^thm-decomposition\|Розклад дійсного простору]] | [[de.03.24 The case of purely imaginary eigenvalues#^thm-winding\|Намотка тора]] |
+| [[de.03.24 The case of purely imaginary eigenvalues#^def-independence\|Раціональна незалежність]] | озн. | [[al.02.02 Basis and dimension of a vector space#^def-dependence\|Означення 1]] | [[de.03.24 The case of purely imaginary eigenvalues#^thm-weyl\|Вейль]] |
+| [[de.03.24 The case of purely imaginary eigenvalues#^thm-winding\|Намотка тора]] | теорема | [[de.03.24 The case of purely imaginary eigenvalues#^lem-rotation\|Лема про поворот]], [[de.03.24 The case of purely imaginary eigenvalues#^prop-torus\|Рух по тору]] | — |
+| [[de.03.24 The case of purely imaginary eigenvalues#^lem-rotation\|Лема про поворот]] | твердж. | [[de.02.09 The phase curves of an autonomous system#^prop-closed-subgroups\|Замкнені підгрупи]] | [[de.03.24 The case of purely imaginary eigenvalues#^thm-winding\|Намотка тора]] |
+| [[de.03.24 The case of purely imaginary eigenvalues#^def-equidistributed\|Рівномірний розподіл]] | озн. | — | — |
+| [[de.03.24 The case of purely imaginary eigenvalues#^thm-weyl\|Вейль]] | теорема | [[an.04.08 Product of measures. Multiple integrals#^thm-80-2\|Теорема 80₂]], [[de.03.24 The case of purely imaginary eigenvalues#^def-independence\|Раціональна незалежність]] | [[de.03.24 The case of purely imaginary eigenvalues#^cor-digits\|Сімка частіша за вісімку]] |
+| [[de.03.24 The case of purely imaginary eigenvalues#^cor-digits\|Сімка частіша за вісімку]] | наслідок | [[de.03.24 The case of purely imaginary eigenvalues#^thm-weyl\|Вейль]] | — |
