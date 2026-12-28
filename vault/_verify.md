@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 655 з 655 пунктів.**
+**Відкрито 658 з 658 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -163,6 +163,7 @@ tags: [moc, generated]
 | [[de.02.11 First-order linear and quasi-linear partial differential equations#Перевірка\|§02.11]] | чернетка | 4 / 4 | с. 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142 |
 | [[de.02.12 The conservative system with one degree of freedom#Перевірка\|§02.12]] | чернетка | 3 / 3 | с. 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156 |
 | [[de.03.13 Linear problems#Перевірка\|§03.13]] | чернетка | 4 / 4 | с. 157, 158, 159, 160 |
+| [[de.03.14 The exponential function#Перевірка\|§03.14]] | чернетка | 3 / 3 | с. 160, 161, 162, 163, 164, 165, 166, 167 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1566,3 +1567,11 @@ tags: [moc, generated]
 - ☐ Доведення: [[de.03.13 Linear problems#^proof-invariance|інваріантність]], [[de.03.13 Linear problems#^proof-flow-derivative|похідна потоку]], [[de.03.13 Linear problems#^proof-group|лінійна група]], [[de.03.13 Linear problems#^proof-rotation|обертання]].
 - ☐ Контрприклади: [[de.03.13 Linear problems#^ex-nonsingular|неособлива точка]], [[de.03.13 Linear problems#^ex-hidden|що ховає лінеаризація]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §03.14 Показникова функція
+
+Сторінки скану: с. 160, 161, 162, 163, 164, 165, 166, 167 · `uv run mathkit review de.03.14 --render`
+
+- ☐ Звірка зі сканом: [[de.03.14 The exponential function#^verify-p160|с. 160–167]], [[de.03.14 The exponential function#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.14 The exponential function#^proof-norm|норма]], [[de.03.14 The exponential function#^proof-exp|збіжність]], [[de.03.14 The exponential function#^proof-shift|зсув]], [[de.03.14 The exponential function#^proof-diagonal|діагональний]], [[de.03.14 The exponential function#^proof-nilpotent|нільпотентний]], [[de.03.14 The exponential function#^proof-unique|єдиність]], [[de.03.14 The exponential function#^proof-quasi|зсув квазімногочленів]], [[de.03.14 The exponential function#^proof-jordan|клітка]].
+- ☐ Вправи 1–5 (1 і 3 — за книгою), задачі 1–4 (наші).

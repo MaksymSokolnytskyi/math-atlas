@@ -3,7 +3,7 @@ type: def
 uk: "Експонента оператора (матриці)"
 ru: "Экспонента оператора"
 fr: "Exponentielle de matrice"
-nodes: [al.06.05, an.05.04]
+nodes: [al.06.05, an.05.04, de.03.14, de.03.15]
 aliases: [Експонента оператора, матрична експонента, exp матриці, однопараметрична група, matrix exponential]
 ---
 
@@ -23,6 +23,7 @@ aliases: [Експонента оператора, матрична експон
 - Вінберг, [[al.06.05 Functions of a linear operator#^thm-4|§06.05]] (с. 273–276): [[al.06.05 Functions of a linear operator#^thm-4|теорема 4]], [[al.06.05 Functions of a linear operator#^thm-5|теорема 5]], приклади 7–9.
 - Вінберг, [[al.06.04 Jordan normal form#^task-exp|§06.04, задача 4]]: $e^{tJ(\lambda)}$.
 - Шварц, [[an.05.04 Linear equations with constant coefficients#^thm-16|§05.04, теорема 16]] (т. 2, с. 58–61): банахів випадок і резольвента $R(x,\xi)=e^{(x-\xi)A}$.
+- Арнольд, [[de.03.14 The exponential function#^def-exp|§03.14]] (с. 160–166): ряд, [[de.03.14 The exponential function#^thm-norm|норма]], експонента похідної як зсув.
 - Застосування: лінійні ОДР і керування, ланцюги Маркова з неперервним часом, квантова еволюція, групи Лі ($SO(3)$), дискретизація state-space моделей (S4/Mamba).
 - Код: `mathkit.core.matrix_functions`.
 - mathlib: `NormedSpace.exp`, `NormedSpace.exp_add_of_commute`, `hasDerivAt_exp_smul_const`, `Matrix.det_exp`.

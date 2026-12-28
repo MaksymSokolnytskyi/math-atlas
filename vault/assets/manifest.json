@@ -19697,5 +19697,131 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.14-basis": {
+    "file": "de.03.14-basis.svg",
+    "node": "de.03.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e899fcf6b2d63d77",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.14-edge": {
+    "file": "de.03.14-edge.svg",
+    "node": "de.03.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b2bba9b45e34318f",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.14-lift": {
+    "file": "de.03.14-lift.webp",
+    "node": "de.03.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "91fde178956461bd",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.14-norm": {
+    "file": "de.03.14-norm.webp",
+    "node": "de.03.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "500e96dd6aab0f48",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.14-pipeline": {
+    "file": "de.03.14-pipeline.svg",
+    "node": "de.03.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "81f1d3c7ab19ae64",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.14-quasi": {
+    "file": "de.03.14-quasi.svg",
+    "node": "de.03.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d1600ad68bcac9e8",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.14-rod": {
+    "file": "de.03.14-rod.svg",
+    "node": "de.03.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3cc882de7b314bc2",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.14-series": {
+    "file": "de.03.14-series.webp",
+    "node": "de.03.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e9bc4bbdc09608f2",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.14-shift": {
+    "file": "de.03.14-shift.webp",
+    "node": "de.03.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8af62709b45db40e",
+    "source": "src/mathkit/figures/ode/de_03_exponential.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }
