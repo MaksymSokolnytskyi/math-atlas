@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 658 з 658 пунктів.**
+**Відкрито 661 з 661 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -164,6 +164,7 @@ tags: [moc, generated]
 | [[de.02.12 The conservative system with one degree of freedom#Перевірка\|§02.12]] | чернетка | 3 / 3 | с. 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156 |
 | [[de.03.13 Linear problems#Перевірка\|§03.13]] | чернетка | 4 / 4 | с. 157, 158, 159, 160 |
 | [[de.03.14 The exponential function#Перевірка\|§03.14]] | чернетка | 3 / 3 | с. 160, 161, 162, 163, 164, 165, 166, 167 |
+| [[de.03.15 Properties of the exponential#Перевірка\|§03.15]] | чернетка | 3 / 3 | с. 167, 168, 169, 170, 171, 172 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1575,3 +1576,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.03.14 The exponential function#^verify-p160|с. 160–167]], [[de.03.14 The exponential function#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.03.14 The exponential function#^proof-norm|норма]], [[de.03.14 The exponential function#^proof-exp|збіжність]], [[de.03.14 The exponential function#^proof-shift|зсув]], [[de.03.14 The exponential function#^proof-diagonal|діагональний]], [[de.03.14 The exponential function#^proof-nilpotent|нільпотентний]], [[de.03.14 The exponential function#^proof-unique|єдиність]], [[de.03.14 The exponential function#^proof-quasi|зсув квазімногочленів]], [[de.03.14 The exponential function#^proof-jordan|клітка]].
 - ☐ Вправи 1–5 (1 і 3 — за книгою), задачі 1–4 (наші).
+
+## §03.15 Властивості експоненти
+
+Сторінки скану: с. 167, 168, 169, 170, 171, 172 · `uv run mathkit review de.03.15 --render`
+
+- ☐ Звірка зі сканом: [[de.03.15 Properties of the exponential#^verify-p167|с. 167–172]], [[de.03.15 Properties of the exponential#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.03.15 Properties of the exponential#^proof-majorant|мажоранта]], [[de.03.15 Properties of the exponential#^proof-group|група]], [[de.03.15 Properties of the exponential#^proof-main|розв'язок]], [[de.03.15 Properties of the exponential#^proof-one-parameter|усі групи]], [[de.03.15 Properties of the exponential#^proof-second|друге означення]], [[de.03.15 Properties of the exponential#^proof-chernoff|довільний крок]], [[de.03.15 Properties of the exponential#^proof-euler|формула Ейлера]], [[de.03.15 Properties of the exponential#^proof-polygons|ламані]].
+- ☐ Вправи 1–5 (3 — за виноскою книги), задачі 1–4 (наші).

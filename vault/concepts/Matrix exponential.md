@@ -24,9 +24,10 @@ aliases: [Експонента оператора, матрична експон
 - Вінберг, [[al.06.04 Jordan normal form#^task-exp|§06.04, задача 4]]: $e^{tJ(\lambda)}$.
 - Шварц, [[an.05.04 Linear equations with constant coefficients#^thm-16|§05.04, теорема 16]] (т. 2, с. 58–61): банахів випадок і резольвента $R(x,\xi)=e^{(x-\xi)A}$.
 - Арнольд, [[de.03.14 The exponential function#^def-exp|§03.14]] (с. 160–166): ряд, [[de.03.14 The exponential function#^thm-norm|норма]], експонента похідної як зсув.
+- Арнольд, [[de.03.15 Properties of the exponential#^thm-second|§03.15]] (с. 167–172): $e^A=\lim\left(E+\frac Am\right)^m$, [[de.03.15 Properties of the exponential#^thm-one-parameter|усі однопараметричні групи]], [[de.03.15 Properties of the exponential#^thm-chernoff|будь-який крок першого порядку]].
 - Застосування: лінійні ОДР і керування, ланцюги Маркова з неперервним часом, квантова еволюція, групи Лі ($SO(3)$), дискретизація state-space моделей (S4/Mamba).
 - Код: `mathkit.core.matrix_functions`.
-- mathlib: `NormedSpace.exp`, `NormedSpace.exp_add_of_commute`, `hasDerivAt_exp_smul_const`, `Matrix.det_exp`.
+- mathlib: `NormedSpace.exp`, `NormedSpace.exp_add_of_commute`, `hasDerivAt_exp_smul_const`, `Matrix.exp_diagonal`, `Matrix.exp_conj`. Формули $\det e^A=e^{\operatorname{tr}A}$ там поки немає.
 
 ## Пов'язане
 
