@@ -72,7 +72,7 @@ chapters:
     en: Proofs of the main theorems
     sections:
       - {n: 30, slug: contractions, uk: "Стискальні відображення", en: "Contraction mappings", src: ["arnold-ode:4.30"], status: drafted}
-      - {n: 31, slug: existence, uk: "Існування й неперервна залежність від початкових умов", en: "Existence and continuous dependence on initial conditions", src: ["arnold-ode:4.31"], status: todo}
+      - {n: 31, slug: existence, uk: "Існування й неперервна залежність від початкових умов", en: "Existence and continuous dependence on initial conditions", src: ["arnold-ode:4.31"], status: drafted}
       - {n: 32, slug: differentiability, uk: "Теорема про диференційовність", en: "The theorem on differentiability", src: ["arnold-ode:4.32"], status: todo}
 
   - n: 5

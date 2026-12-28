@@ -21769,5 +21769,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.04.31-camera": {
+    "file": "de.04.31-camera.webp",
+    "node": "de.04.31",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "79aeddc2f7d63859",
+    "source": "src/mathkit/figures/ode/de_04_picard.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.31-clocks": {
+    "file": "de.04.31-clocks.svg",
+    "node": "de.04.31",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "00c4ddfbe1acc076",
+    "source": "src/mathkit/figures/ode/de_04_picard.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.31-cones": {
+    "file": "de.04.31-cones.svg",
+    "node": "de.04.31",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3629f70019d008be",
+    "source": "src/mathkit/figures/ode/de_04_picard.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.31-lagrange": {
+    "file": "de.04.31-lagrange.webp",
+    "node": "de.04.31",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "23c356b34e32df6b",
+    "source": "src/mathkit/figures/ode/de_04_picard.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.31-polygons": {
+    "file": "de.04.31-polygons.webp",
+    "node": "de.04.31",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "665009b6adf15d91",
+    "source": "src/mathkit/figures/ode/de_04_picard.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.31-rounds": {
+    "file": "de.04.31-rounds.svg",
+    "node": "de.04.31",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b543ce983e2bff71",
+    "source": "src/mathkit/figures/ode/de_04_picard.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.31-steps": {
+    "file": "de.04.31-steps.webp",
+    "node": "de.04.31",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b25ba60d0cb716d7",
+    "source": "src/mathkit/figures/ode/de_04_picard.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.04.31-whisker": {
+    "file": "de.04.31-whisker.webp",
+    "node": "de.04.31",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "bcf75f8e2eeda45e",
+    "source": "src/mathkit/figures/ode/de_04_picard.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

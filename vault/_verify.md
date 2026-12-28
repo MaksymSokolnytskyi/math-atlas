@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 708 з 708 пунктів.**
+**Відкрито 711 з 711 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -180,6 +180,7 @@ tags: [moc, generated]
 | [[de.03.28 Linear equations with periodic coefficients#Перевірка\|§03.28]] | чернетка | 3 / 3 | с. 260, 261, 262, 263, 264, 265, 266, 267 |
 | [[de.03.29 Variation of constants#Перевірка\|§03.29]] | чернетка | 4 / 4 | с. 268, 269 |
 | [[de.04.30 Contraction mappings#Перевірка\|§04.30]] | чернетка | 3 / 3 | с. 270, 271 |
+| [[de.04.31 Existence and continuous dependence on initial conditions#Перевірка\|§04.31]] | чернетка | 3 / 3 | с. 272, 273, 274, 275, 276, 277, 278, 279, 280, 281 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1721,3 +1722,11 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[de.04.30 Contraction mappings#^verify-p270|с. 270–271]] (одна описка), [[de.04.30 Contraction mappings#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.04.30 Contraction mappings#^proof-metric|метрика]], [[de.04.30 Contraction mappings#^proof-contraction|теорема]].
 - ☐ Вправи 1–4 і задачі 1–4 (наші).
+
+## §04.31 Існування й неперервна залежність від початкових умов
+
+Сторінки скану: с. 272, 273, 274, 275, 276, 277, 278, 279, 280, 281 · `uv run mathkit review de.04.31 --render`
+
+- ☐ Звірка зі сканом: [[de.04.31 Existence and continuous dependence on initial conditions#^verify-p272|с. 272–281]], [[de.04.31 Existence and continuous dependence on initial conditions#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.04.31 Existence and continuous dependence on initial conditions#^proof-lip|Ліпшиць]], [[de.04.31 Existence and continuous dependence on initial conditions#^proof-picard|стиск]], [[de.04.31 Existence and continuous dependence on initial conditions#^proof-existence|теорема]], [[de.04.31 Existence and continuous dependence on initial conditions#^proof-euler|Ейлер]]; [[de.04.31 Existence and continuous dependence on initial conditions#^proof-whiskers|вуса]] — лише план.
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
