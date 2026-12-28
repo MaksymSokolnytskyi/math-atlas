@@ -22189,5 +22189,89 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.05.35-compact": {
+    "file": "de.05.35-compact.webp",
+    "node": "de.05.35",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4eb6bdef9136017b",
+    "source": "src/mathkit/figures/ode/de_05_complete_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.35-echo": {
+    "file": "de.05.35-echo.webp",
+    "node": "de.05.35",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e4bdfa9fe5446ce8",
+    "source": "src/mathkit/figures/ode/de_05_complete_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.35-infinity": {
+    "file": "de.05.35-infinity.svg",
+    "node": "de.05.35",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8a4a5c944d1c65e0",
+    "source": "src/mathkit/figures/ode/de_05_complete_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.35-sorting": {
+    "file": "de.05.35-sorting.webp",
+    "node": "de.05.35",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d32291d8cdc67a5c",
+    "source": "src/mathkit/figures/ode/de_05_complete_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.35-stream": {
+    "file": "de.05.35-stream.webp",
+    "node": "de.05.35",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1619e143b1930877",
+    "source": "src/mathkit/figures/ode/de_05_complete_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.05.35-warp": {
+    "file": "de.05.35-warp.webp",
+    "node": "de.05.35",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7e7ca5517b63e85b",
+    "source": "src/mathkit/figures/ode/de_05_complete_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 720 з 720 пунктів.**
+**Відкрито 723 з 723 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -184,6 +184,7 @@ tags: [moc, generated]
 | [[de.04.32 The theorem on differentiability#Перевірка\|§04.32]] | чернетка | 3 / 3 | с. 281, 282, 283, 284, 285, 286, 287, 288, 289, 290 |
 | [[de.05.33 Differentiable manifolds#Перевірка\|§05.33]] | чернетка | 3 / 3 | с. 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301 |
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#Перевірка\|§05.34]] | чернетка | 3 / 3 | с. 301, 302, 303, 304, 305, 306, 307 |
+| [[de.05.35 The phase flow defined by a vector field#Перевірка\|§05.35]] | чернетка | 3 / 3 | с. 307, 308, 309, 310, 311 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1756,4 +1757,12 @@ tags: [moc, generated]
 
 - ☐ Звірка зі сканом: [[de.05.34 The tangent bundle. Vector fields on a manifold#^verify-p301|с. 301–307]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^verify-terms|термінологія]].
 - ☐ Доведення: [[de.05.34 The tangent bundle. Vector fields on a manifold#^proof-bundle|$TM$ — многовид]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^proof-spheres|сфери]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^proof-hedgehog|їжак]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^proof-functor|правило ланцюжка]].
+- ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §05.35 Фазовий потік, заданий векторним полем
+
+Сторінки скану: с. 307, 308, 309, 310, 311 · `uv run mathkit review de.05.35 --render`
+
+- ☐ Звірка зі сканом: [[de.05.35 The phase flow defined by a vector field#^verify-p307|с. 307–311]], [[de.05.35 The phase flow defined by a vector field#^verify-terms|термінологія]].
+- ☐ Доведення: [[de.05.35 The phase flow defined by a vector field#^proof-small|малий час]], [[de.05.35 The phase flow defined by a vector field#^proof-any|будь-який час]], [[de.05.35 The phase flow defined by a vector field#^proof-nonautonomous|змінне поле]], [[de.05.35 The phase flow defined by a vector field#^proof-infinity|нескінченність]], [[de.05.35 The phase flow defined by a vector field#^proof-linear|лінійне рівняння]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).

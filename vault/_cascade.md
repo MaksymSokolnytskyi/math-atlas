@@ -2382,6 +2382,13 @@ flowchart TB
     de_05_34_prop_functor["твердж.: Правило ланцюжка"]:::prop
     de_05_34_def_field["озн.: Векторне поле на многовиді"]:::def
   end
+  subgraph de_05_35["de.05.35 Фазовий потік, заданий векторним полем"]
+    de_05_35_thm_flow["теорема: Поле з компактним носієм має потік"]:::thm
+    de_05_35_cor_compact["наслідок: Наслідки 1–2"]:::cor
+    de_05_35_prop_nonautonomous["твердж.: Змінне поле"]:::prop
+    de_05_35_thm_infinity["теорема: Лінійне поле на нескінченності"]:::thm
+    de_05_35_cor_linear["наслідок: Лінійне рівняння живе вічно"]:::cor
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6594,6 +6601,14 @@ flowchart TB
   de_05_34_def_tangent_map --> de_05_34_prop_functor
   an_03_04_thm_chain --> de_05_34_prop_functor
   de_05_34_def_bundle --> de_05_34_def_field
+  de_05_34_def_field --> de_05_35_thm_flow
+  de_04_32_thm_differentiability --> de_05_35_thm_flow
+  de_05_33_def_topology --> de_05_35_thm_flow
+  de_05_35_thm_flow --> de_05_35_cor_compact
+  de_05_35_thm_flow --> de_05_35_prop_nonautonomous
+  de_05_35_thm_infinity --> de_05_35_cor_linear
+  de_05_35_prop_nonautonomous --> de_05_35_cor_linear
+  de_03_27_thm_space --> de_05_35_cor_linear
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -9393,7 +9408,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[de.03.27 Nonautonomous linear equations#^def-variable\|Лінійне рівняння зі змінними коефіцієнтами]] | озн. | — | [[de.04.32 The theorem on differentiability#^def-variations\|Рівняння у варіаціях]] |
-| [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]] | теорема | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]], [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]], [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]] | [[de.03.27 Nonautonomous linear equations#^prop-point\|Наслідки 5–10]], [[de.03.29 Variation of constants#^thm-variation\|Варіація сталих]] |
+| [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]] | теорема | [[an.05.03 Linear differential equations#^thm-9\|Теорема 9]], [[an.05.03 Linear differential equations#^thm-10\|Теорема 10]], [[de.02.07 Rectification theorems#^def-transition\|Перетворення]], [[de.02.07 Rectification theorems#^cor-continuation\|Наслідки 7–9]] | [[de.03.27 Nonautonomous linear equations#^prop-point\|Наслідки 5–10]], [[de.03.29 Variation of constants#^thm-variation\|Варіація сталих]], [[de.05.35 The phase flow defined by a vector field#^cor-linear\|Лінійне рівняння живе вічно]] |
 | [[de.03.27 Nonautonomous linear equations#^def-wronskian\|Визначник Вронського]] | озн. | — | — |
 | [[de.03.27 Nonautonomous linear equations#^prop-point\|Наслідки 5–10]] | твердж. | [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]], [[an.05.03 Linear differential equations#^cor-10\|Наслідки 1–2]] | [[de.03.27 Nonautonomous linear equations#^thm-separation\|Чергування нулів]] |
 | [[de.03.27 Nonautonomous linear equations#^thm-liouville\|Ліувілль]] | теорема | [[de.03.16 The determinant of an exponential#^thm-linear\|Визначник поруч з одиницею]], [[an.05.03 Linear differential equations#^thm-liouville\|Формула Ліувілля — Остроградського]] | [[de.03.27 Nonautonomous linear equations#^cor-swing\|Гойдалка ніколи не заспокоюється сама]], [[de.03.28 Linear equations with periodic coefficients#^thm-map\|Рівняння й відображення]] |
@@ -9451,7 +9466,7 @@ flowchart TB
 |---|---|---|---|
 | [[de.04.32 The theorem on differentiability#^def-variations\|Рівняння у варіаціях]] | озн. | [[de.03.27 Nonautonomous linear equations#^def-variable\|Лінійне рівняння зі змінними коефіцієнтами]] | [[de.04.32 The theorem on differentiability#^prop-velocity\|Один розв'язок даром]], [[de.04.32 The theorem on differentiability#^thm-differentiability\|Диференційовність за початковою точкою]], [[de.04.32 The theorem on differentiability#^thm-last\|Без втрат]] |
 | [[de.04.32 The theorem on differentiability#^prop-velocity\|Один розв'язок даром]] | твердж. | [[de.04.32 The theorem on differentiability#^def-variations\|Рівняння у варіаціях]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]], [[de.03.28 Linear equations with periodic coefficients#^def-monodromy\|Монодромія]] | — |
-| [[de.04.32 The theorem on differentiability#^thm-differentiability\|Диференційовність за початковою точкою]] | теорема | [[de.04.32 The theorem on differentiability#^def-variations\|Рівняння у варіаціях]], [[de.04.31 Existence and continuous dependence on initial conditions#^thm-picard\|Відображення]], [[an.04.11 Functions defined by series or integrals#^thm-111\|Теорема 111]], [[an.04.11 Functions defined by series or integrals#^thm-115\|Теорема 115]] | [[de.04.32 The theorem on differentiability#^thm-higher\|Теореми і]] |
+| [[de.04.32 The theorem on differentiability#^thm-differentiability\|Диференційовність за початковою точкою]] | теорема | [[de.04.32 The theorem on differentiability#^def-variations\|Рівняння у варіаціях]], [[de.04.31 Existence and continuous dependence on initial conditions#^thm-picard\|Відображення]], [[an.04.11 Functions defined by series or integrals#^thm-111\|Теорема 111]], [[an.04.11 Functions defined by series or integrals#^thm-115\|Теорема 115]] | [[de.04.32 The theorem on differentiability#^thm-higher\|Теореми і]], [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]] |
 | [[de.04.32 The theorem on differentiability#^thm-higher\|Теореми і]] | теорема | [[de.04.32 The theorem on differentiability#^thm-differentiability\|Диференційовність за початковою точкою]] | [[de.04.32 The theorem on differentiability#^thm-box\|Випрямлення]] |
 | [[de.04.32 The theorem on differentiability#^def-transversal\|Трансверсальність]] | озн. | — | [[de.04.32 The theorem on differentiability#^prop-transversal\|Два зауваження]] |
 | [[de.04.32 The theorem on differentiability#^prop-transversal\|Два зауваження]] | твердж. | [[de.04.32 The theorem on differentiability#^def-transversal\|Трансверсальність]] | [[de.04.32 The theorem on differentiability#^thm-box\|Випрямлення]] |
@@ -9464,7 +9479,7 @@ flowchart TB
 |---|---|---|---|
 | [[de.05.33 Differentiable manifolds#^def-manifold\|Многовид]] | озн. | [[an.03.09 Differentiable manifolds#^def-chart\|Карта, атлас]], [[an.03.08 Implicit function theorem#^def-diffeo\|Дифеоморфізм]] | [[de.05.33 Differentiable manifolds#^prop-one-chart\|Однієї карти замало]], [[de.05.33 Differentiable manifolds#^def-topology\|Топологія многовиду]], [[de.05.33 Differentiable manifolds#^def-smooth\|Диференційовне відображення]], [[de.05.33 Differentiable manifolds#^def-submanifold\|Підмноговид]], [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-vector\|Дотичний вектор]] |
 | [[de.05.33 Differentiable manifolds#^prop-one-chart\|Однієї карти замало]] | твердж. | [[de.05.33 Differentiable manifolds#^def-manifold\|Многовид]], [[an.02.07 Compact spaces. Elementary properties#^thm-compact-closed\|Теорема 21]] | — |
-| [[de.05.33 Differentiable manifolds#^def-topology\|Топологія многовиду]] | озн. | [[de.05.33 Differentiable manifolds#^def-manifold\|Многовид]], [[an.02.07 Compact spaces. Elementary properties#^def-compact\|Компактний простір]] | [[de.05.33 Differentiable manifolds#^thm-compact\|Компактність за картами]], [[de.05.33 Differentiable manifolds#^thm-dimension\|Вимір]] |
+| [[de.05.33 Differentiable manifolds#^def-topology\|Топологія многовиду]] | озн. | [[de.05.33 Differentiable manifolds#^def-manifold\|Многовид]], [[an.02.07 Compact spaces. Elementary properties#^def-compact\|Компактний простір]] | [[de.05.33 Differentiable manifolds#^thm-compact\|Компактність за картами]], [[de.05.33 Differentiable manifolds#^thm-dimension\|Вимір]], [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]] |
 | [[de.05.33 Differentiable manifolds#^thm-compact\|Компактність за картами]] | теорема | [[de.05.33 Differentiable manifolds#^def-topology\|Топологія многовиду]] | — |
 | [[de.05.33 Differentiable manifolds#^thm-dimension\|Вимір]] | теорема | [[de.05.33 Differentiable manifolds#^def-topology\|Топологія многовиду]], [[an.03.09 Differentiable manifolds#^cor-transition\|Наслідки 1, 2 теореми 33]] | — |
 | [[de.05.33 Differentiable manifolds#^def-smooth\|Диференційовне відображення]] | озн. | [[de.05.33 Differentiable manifolds#^def-manifold\|Многовид]], [[an.03.09 Differentiable manifolds#^thm-ck-local\|Теорема 33₃]] | [[de.05.33 Differentiable manifolds#^thm-five\|Відповідь на задачу 1]] |
@@ -9484,4 +9499,14 @@ flowchart TB
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#^cor-hedgehog\|Їжака не причесати]] | наслідок | [[de.05.34 The tangent bundle. Vector fields on a manifold#^thm-spheres\|Сфери]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]] | — |
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-tangent-map\|def-tangent-map]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-bundle\|def-bundle]], [[de.01.05 The action of diffeomorphisms on vector fields and direction fields#^def-image\|Образ вектора; похідна відображення]] | [[de.05.34 The tangent bundle. Vector fields on a manifold#^prop-functor\|Правило ланцюжка]] |
 | [[de.05.34 The tangent bundle. Vector fields on a manifold#^prop-functor\|Правило ланцюжка]] | твердж. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-tangent-map\|def-tangent-map]], [[an.03.04 Chain rule#^thm-chain\|Теорема 11]] | — |
-| [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-field\|Векторне поле на многовиді]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-bundle\|def-bundle]] | — |
+| [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-field\|Векторне поле на многовиді]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-bundle\|def-bundle]] | [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]] |
+
+## [[de.05.35 The phase flow defined by a vector field\|de.05.35 Фазовий потік, заданий векторним полем]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]] | теорема | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-field\|Векторне поле на многовиді]], [[de.04.32 The theorem on differentiability#^thm-differentiability\|Диференційовність за початковою точкою]], [[de.05.33 Differentiable manifolds#^def-topology\|Топологія многовиду]] | [[de.05.35 The phase flow defined by a vector field#^cor-compact\|Наслідки 1–2]], [[de.05.35 The phase flow defined by a vector field#^prop-nonautonomous\|Змінне поле]] |
+| [[de.05.35 The phase flow defined by a vector field#^cor-compact\|Наслідки 1–2]] | наслідок | [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]] | — |
+| [[de.05.35 The phase flow defined by a vector field#^prop-nonautonomous\|Змінне поле]] | твердж. | [[de.05.35 The phase flow defined by a vector field#^thm-flow\|Поле з компактним носієм має потік]] | [[de.05.35 The phase flow defined by a vector field#^cor-linear\|Лінійне рівняння живе вічно]] |
+| [[de.05.35 The phase flow defined by a vector field#^thm-infinity\|Лінійне поле на нескінченності]] | теорема | — | [[de.05.35 The phase flow defined by a vector field#^cor-linear\|Лінійне рівняння живе вічно]] |
+| [[de.05.35 The phase flow defined by a vector field#^cor-linear\|Лінійне рівняння живе вічно]] | наслідок | [[de.05.35 The phase flow defined by a vector field#^thm-infinity\|Лінійне поле на нескінченності]], [[de.05.35 The phase flow defined by a vector field#^prop-nonautonomous\|Змінне поле]], [[de.03.27 Nonautonomous linear equations#^thm-space\|Простір розв'язків]] | — |
