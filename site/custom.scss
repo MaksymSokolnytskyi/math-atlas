@@ -1,0 +1,34 @@
+@use "./base.scss";
+
+body { font-size: 17px; }
+article { line-height: 1.65; }
+h1, h2, .page-title a { font-weight: 400; }
+h1 { font-size: 2.1rem; } h2 { font-size: 1.6rem; }
+h3, h4, .explorer h2, .toc h3, .backlinks h3 { font-family: var(--bodyFont); font-weight: 600; }
+.breadcrumb-element p, .breadcrumb-element a { font-weight: 400; font-size: 0.9rem; }
+article img, article video { display: block; margin: 1.6em auto; max-width: 100%; height: auto; border-radius: 3px; }
+[saved-theme="dark"] article img { background: #faf8f3; padding: 10px; box-sizing: border-box; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.2em 0; }
+a.internal { background: none; padding: 0; font-weight: 500; }
+
+/* a block is a rule in the margin, not a box */
+.callout[data-callout] {
+  --color: #9a9a9a;
+  background: none; border: 0; border-left: 2px solid var(--color); border-radius: 0;
+  padding: 0.1em 0 0.1em 1.2em; margin: 1.6em 0;
+  > .callout-title { color: var(--dark) !important; padding: 0.2em 0; gap: 0; }
+  .callout-title-inner { font-weight: 600; }
+  .callout-icon { display: none; }
+}
+@each $name, $colour in (def: #2f5d8a, axiom: #b08a2e, ex: #5a7a3a, example: #5a7a3a, counterex: #a0522d, gap: #a0522d, verify: #b08a2e,
+  ml: #7a4a8a, app: #3f7f7a, solution: #5a7a3a, lean: #5a6a7a) {
+  .callout[data-callout="#{$name}"] { --color: #{$colour}; }
+}
+.callout[data-callout="thm"], .callout[data-callout="lemma"], .callout[data-callout="prop"], .callout[data-callout="cor"] {
+  --color: var(--dark); border-left-width: 3px;
+}
+.callout[data-callout="gap"], .callout[data-callout="solution"] { border-left-style: dashed; }
+[saved-theme="dark"] .callout[data-callout="def"] { --color: #6f9ccb; }
+.callout[data-callout="verify"], .callout[data-callout="en"] { border-left-style: dotted; }
+
+article [id] { scroll-margin-top: 1.2rem; }

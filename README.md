@@ -1,5 +1,7 @@
 # Math
 
+**Читати онлайн: [maksymsokolnytskyi.github.io/math-atlas](https://maksymsokolnytskyi.github.io/math-atlas/)**
+
 Книги з різних галузей математики, прочитані розділ за розділом разом із Claude.
 Нотатки в Obsidian, рисунки й анімації з коду, теореми як тести.
 
@@ -23,6 +25,7 @@ vault/                   Obsidian: відкривати цю папку як vau
   concepts/              одна нотатка на поняття/теорему — спільна для всіх книг
   assets/                рисунки (збирає `mathkit build`, руками не правити)
   _progress.md …         похідні сторінки (генерує `mathkit gen`)
+site/                    сайт атласу: `sh site/build.sh`, публікується сам після пушу в main
 src/mathkit/             core (математика) · viz (стиль) · figures (реєстр рисунків) · cli
 tests/                   перевірки коду + tests/theorems — теореми як тести
 ```

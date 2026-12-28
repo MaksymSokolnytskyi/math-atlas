@@ -74,6 +74,9 @@ uv run mathkit find supremum              # що вже є в базі (твер
 - Рисунки перезбираються лише коли змінилось джерело (хеш: модуль + `core/` + `viz/` + налаштування
   рендеру + версії бібліотек); `vault/assets/manifest.json` фіксує, з чого зібрано кожен файл.
 - Підписи в LaTeX-сценах Manim — англійською (кирилиця в LaTeX потребує окремих пакетів).
+- Сайт атласу (`site/`, Quartz 4) збирається з `vault/` і публікується сам після пушу (workflow `site`); нотатки під нього не
+  підлаштовуємо — розбіжності з Obsidian виправляє `site/content.py`, а `site/verify.py` ловить биті посилання, рисунки й формули.
+  Локально: `PYTHON=.venv/Scripts/python.exe sh site/build.sh`, перегляд — `site/serve.py`. Межа GitHub Pages — 1 ГБ.
 - Похідні сторінки vault (`_progress`, `_figures`, `_glossary`) руками не правити.
 - Трек «Алгебра» — за Вінбергом (`vinberg`, вузли `al.NN.SS`): рисунки `figures/algebra/al_<глава>_<slug>.py`,
   тести `tests/theorems/test_al_<глава>_<§>_<slug>.py`. У PDF є текстовий шар, але цифри набрані
