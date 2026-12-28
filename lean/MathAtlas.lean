@@ -149,4 +149,5 @@ import MathAtlas.Ode.Ch02.Conservative
 import MathAtlas.Ode.Ch03.Linearization
 import MathAtlas.Ode.Ch03.Exponential
 import MathAtlas.Ode.Ch03.ExponentialGroup
+import MathAtlas.Ode.Ch03.VolumeFlow
 import MathAtlas.Ode.Ch01.PhaseSpaces

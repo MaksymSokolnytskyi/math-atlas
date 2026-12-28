@@ -19949,5 +19949,117 @@
       "scipy": "1.18.1",
       "matplotlib": "3.11.2"
     }
+  },
+  "de.03.16-bodies": {
+    "file": "de.03.16-bodies.svg",
+    "node": "de.03.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4ebd6949dd5997fc",
+    "source": "src/mathkit/figures/ode/de_03_volume_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.16-cork": {
+    "file": "de.03.16-cork.svg",
+    "node": "de.03.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d8c8a5be7c5ca5e8",
+    "source": "src/mathkit/figures/ode/de_03_volume_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.16-epsilon": {
+    "file": "de.03.16-epsilon.svg",
+    "node": "de.03.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d424f6beafd38f36",
+    "source": "src/mathkit/figures/ode/de_03_volume_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.16-lorenz": {
+    "file": "de.03.16-lorenz.webp",
+    "node": "de.03.16",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "66fea253c87a8d1c",
+    "source": "src/mathkit/figures/ode/de_03_volume_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.16-pendulum": {
+    "file": "de.03.16-pendulum.webp",
+    "node": "de.03.16",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a3a915795d62f57d",
+    "source": "src/mathkit/figures/ode/de_03_volume_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.16-rain": {
+    "file": "de.03.16-rain.svg",
+    "node": "de.03.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ae764cb8dcb8f925",
+    "source": "src/mathkit/figures/ode/de_03_volume_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.16-squeeze": {
+    "file": "de.03.16-squeeze.svg",
+    "node": "de.03.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1107bd1eaccdf2a4",
+    "source": "src/mathkit/figures/ode/de_03_volume_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "de.03.16-triangles": {
+    "file": "de.03.16-triangles.svg",
+    "node": "de.03.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "198f67ed9d13f372",
+    "source": "src/mathkit/figures/ode/de_03_volume_flow.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
   }
 }

@@ -51,7 +51,7 @@ chapters:
       - {n: 13, slug: linear-problems, uk: "Лінійні задачі", en: "Linear problems", src: ["arnold-ode:3.13"], status: drafted}
       - {n: 14, slug: exponential, uk: "Показникова функція", en: "The exponential function", src: ["arnold-ode:3.14"], status: drafted}
       - {n: 15, slug: exponential-properties, uk: "Властивості експоненти", en: "Properties of the exponential", src: ["arnold-ode:3.15"], status: drafted}
-      - {n: 16, slug: exponential-determinant, uk: "Визначник експоненти", en: "The determinant of an exponential", src: ["arnold-ode:3.16"], status: todo}
+      - {n: 16, slug: exponential-determinant, uk: "Визначник експоненти", en: "The determinant of an exponential", src: ["arnold-ode:3.16"], status: drafted}
       - {n: 17, slug: real-distinct, uk: "Практичне обчислення експоненти: дійсні різні власні числа", en: "Computing the exponential for real and distinct eigenvalues", src: ["arnold-ode:3.17"], status: todo}
       - {n: 18, slug: complexification, uk: "Комплексифікація й оречевлення", en: "Complexification and realification", src: ["arnold-ode:3.18"], status: todo}
       - {n: 19, slug: complex-phase-space, uk: "Лінійне рівняння з комплексним фазовим простором", en: "The linear equation with a complex phase space", src: ["arnold-ode:3.19"], status: todo}
