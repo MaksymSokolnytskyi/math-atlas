@@ -53,7 +53,7 @@ books:
 
   shabat:
     track: analysis
-    role: companion        # продовження гл. VII Шварца
+    role: spine            # хребет треку «Комплексний аналіз» (course/complex.yaml); файл лишається в теці аналізу
     authors: [Б. В. Шабат]
     title: Введение в комплексный анализ
     title_en: Introduction to Complex Analysis
@@ -61,7 +61,7 @@ books:
     year: 1969             # за обсягом (577 с., обидві частини в одному томі); у назві файлу було 1961
     lang: ru
     volumes:
-      - {id: shabat, file: "Shabat - Introduction to Complex Analysis (1969, ru).pdf", pages: 577, text_layer: false, page_offset: null}
+      - {id: shabat, file: "Shabat - Introduction to Complex Analysis (1969, ru).pdf", pages: 577, text_layer: false, page_offset: 6, toc: toc.yaml}
 
   brezis:
     track: analysis

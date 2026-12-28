@@ -171,3 +171,4 @@ import MathAtlas.Ode.Ch05.Tangent
 import MathAtlas.Ode.Ch05.CompleteFlow
 import MathAtlas.Ode.Ch05.VectorIndex
 import MathAtlas.Ode.Ch01.PhaseSpaces
+import MathAtlas.Complex.Ch01.ComplexPlane

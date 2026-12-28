@@ -17822,6 +17822,146 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.01.01-balls": {
+    "file": "ca.01.01-balls.webp",
+    "node": "ca.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8c2dfe30dc3e41e8",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-dateline": {
+    "file": "ca.01.01-dateline.svg",
+    "node": "ca.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d31ee9e751b123ba",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-distance": {
+    "file": "ca.01.01-distance.svg",
+    "node": "ca.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f5820793d125f0ff",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-domains": {
+    "file": "ca.01.01-domains.svg",
+    "node": "ca.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "eccd1fec1127eb23",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-lengths": {
+    "file": "ca.01.01-lengths.svg",
+    "node": "ca.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "296cf5a3a61bda18",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-maze": {
+    "file": "ca.01.01-maze.webp",
+    "node": "ca.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ffe7eabc1592f628",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-paths": {
+    "file": "ca.01.01-paths.webp",
+    "node": "ca.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "52dd6c13ad59255f",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-sky": {
+    "file": "ca.01.01-sky.webp",
+    "node": "ca.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "999670c07bd88e1f",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-sphere": {
+    "file": "ca.01.01-sphere.webp",
+    "node": "ca.01.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7ac1df886c323a04",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.01-track": {
+    "file": "ca.01.01-track.svg",
+    "node": "ca.01.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6f8a740b9ced4afd",
+    "source": "src/mathkit/figures/complex/ca_01_complex_plane.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

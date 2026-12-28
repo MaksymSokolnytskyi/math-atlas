@@ -83,6 +83,10 @@ uv run mathkit find supremum              # що вже є в базі (твер
   глава 2 починається з `de.02.07`): `course/ode.yaml`, рисунки `figures/ode/de_<глава>_<slug>.py`, тести
   `test_de_<глава>_<§>_<slug>.py`, Lean `MathAtlas/Ode/ChNN/…`, простір імен `Atlas.DeNNSS`. PDF лежить у `library/analysis/`;
   цифри в текстовому шарі — той самий окремий шрифт, що й у Вінберга.
+- Трек «Комплексний аналіз» — за Шабатом (`shabat`, вузли `ca.<глава>.<§>`, § частини 1 нумеровані наскрізно 1–14:
+  глава 2 починається з `ca.02.04`): `course/complex.yaml`, рисунки `figures/complex/ca_<глава>_<slug>.py`, тести
+  `test_ca_<глава>_<§>_<slug>.py`, Lean `MathAtlas/Complex/ChNN/…`, простір імен `Atlas.CaNNSS`. PDF лежить у `library/analysis/`,
+  скан без текстового шару, зсув +6; частина 2 у змісті — глави 6–11.
 - Lean 4 + mathlib — у `lean/` (elan у `~/.elan`). Файл на параграф `MathAtlas/Analysis/ChNN/<Slug>.lean`
   (алгебра — `MathAtlas/Algebra/ChNN/…`), простір імен `Atlas.AnNNSS` / `Atlas.AlNNSS`; у нотатці — блок `[!lean]` з іменами в бектиках (`check` звіряє їх із файлами).
   Збірка: `cd lean; lake build` (перший раз — `lake exe cache get`).

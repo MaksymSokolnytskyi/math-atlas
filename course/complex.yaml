@@ -1,0 +1,66 @@
+# Хребет треку «Комплексний аналіз». Порядок і нумерація — за Шабатом
+# («Введение в комплексный анализ», Наука 1969), частина 1 — функції однієї змінної.
+#
+# Вузол = один § (папка у vault/complex/). id: ca.<глава>.<§>. Формат — як у course/analysis.yaml.
+# § у частині 1 нумеровані наскрізно (1–14), тому глава 2 починається з ca.02.04.
+# Частина 2 (кілька змінних) є у змісті книги як глави 6–11; у план її ще не внесено.
+#
+# Точки зустрічі з іншими треками (у каскаді — прямі посилання між нотатками):
+#   al.01.04 (поле комплексних чисел)        ↔  ca.01.01
+#   an.02.07–10 (компактність, зв'язність)   ↔  ca.01.01
+#   an.07.01–02 (диференційовність, Коші)    ↔  ca.01.02, ca.02.04
+#   an.07.03–05 (наслідки Коші, лишки)       ↔  ca.02.05–06, ca.04.10
+#   an.07.06 (Асколі, Монтель)               ↔  ca.04.11
+#   an.06.08 (гомотопія, однозв'язність)     ↔  ca.02.04
+
+track: complex
+title: Комплексний аналіз
+order: 4
+id_prefix: ca
+spine: shabat
+
+chapters:
+
+  - n: 1
+    slug: holomorphic-functions
+    uk: Голоморфні функції
+    en: Holomorphic functions
+    sections:
+      - {n: 1, slug: complex-plane, uk: "Комплексна площина", en: "The complex plane", src: ["shabat:1.1"], status: drafted}
+      - {n: 2, slug: functions-of-complex-variable, uk: "Функції комплексної змінної", en: "Functions of a complex variable", src: ["shabat:1.2"], status: todo}
+      - {n: 3, slug: elementary-functions, uk: "Елементарні функції", en: "Elementary functions", src: ["shabat:1.3"], status: todo}
+
+  - n: 2
+    slug: properties
+    uk: Властивості голоморфних функцій
+    en: Properties of holomorphic functions
+    sections:
+      - {n: 4, slug: integral, uk: "Інтеграл", en: "The integral", src: ["shabat:2.4"], status: todo}
+      - {n: 5, slug: taylor-series, uk: "Ряди Тейлора", en: "Taylor series", src: ["shabat:2.5"], status: todo}
+      - {n: 6, slug: laurent-singularities, uk: "Ряди Лорана й особливі точки", en: "Laurent series and singular points", src: ["shabat:2.6"], status: todo}
+
+  - n: 3
+    slug: analytic-continuation
+    uk: Аналітичне продовження
+    en: Analytic continuation
+    sections:
+      - {n: 7, slug: continuation, uk: "Поняття аналітичного продовження", en: "The concept of analytic continuation", src: ["shabat:3.7"], status: todo}
+      - {n: 8, slug: analytic-functions, uk: "Поняття аналітичної функції", en: "The concept of an analytic function", src: ["shabat:3.8"], status: todo}
+      - {n: 9, slug: riemann-surfaces, uk: "Поняття ріманової поверхні", en: "The concept of a Riemann surface", src: ["shabat:3.9"], status: todo}
+
+  - n: 4
+    slug: geometric-theory
+    uk: Основи геометричної теорії
+    en: Foundations of the geometric theory
+    sections:
+      - {n: 10, slug: geometric-principles, uk: "Геометричні принципи", en: "Geometric principles", src: ["shabat:4.10"], status: todo}
+      - {n: 11, slug: riemann-theorem, uk: "Теорема Рімана", en: "The Riemann mapping theorem", src: ["shabat:4.11"], status: todo}
+      - {n: 12, slug: boundary-symmetry, uk: "Відповідність меж і принцип симетрії", en: "Boundary correspondence and the symmetry principle", src: ["shabat:4.12"], status: todo}
+
+  - n: 5
+    slug: additional-topics
+    uk: Додаткові питання
+    en: Additional topics
+    sections:
+      - {n: 13, slug: expansions, uk: "Розклади цілих і мероморфних функцій", en: "Expansions of entire and meromorphic functions", src: ["shabat:5.13"], status: todo}
+      - {n: 14, slug: harmonic-subharmonic, uk: "Гармонічні й субгармонічні функції", en: "Harmonic and subharmonic functions", src: ["shabat:5.14"], status: todo}
