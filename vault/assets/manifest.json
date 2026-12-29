@@ -18592,6 +18592,118 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.02.06-echo": {
+    "file": "ca.02.06-echo.svg",
+    "node": "ca.02.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3cd71d8d0e7f48b2",
+    "source": "src/mathkit/figures/complex/ca_02_laurent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.06-edge": {
+    "file": "ca.02.06-edge.svg",
+    "node": "ca.02.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "5c06522f08e82944",
+    "source": "src/mathkit/figures/complex/ca_02_laurent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.06-fourier": {
+    "file": "ca.02.06-fourier.svg",
+    "node": "ca.02.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "627b63c8e117d264",
+    "source": "src/mathkit/figures/complex/ca_02_laurent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.06-impurity": {
+    "file": "ca.02.06-impurity.webp",
+    "node": "ca.02.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4dd9b4f2affdc9ef",
+    "source": "src/mathkit/figures/complex/ca_02_laurent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.06-queue": {
+    "file": "ca.02.06-queue.svg",
+    "node": "ca.02.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c1210599024bb967",
+    "source": "src/mathkit/figures/complex/ca_02_laurent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.06-radio": {
+    "file": "ca.02.06-radio.webp",
+    "node": "ca.02.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "32f1966fc1b1bfe0",
+    "source": "src/mathkit/figures/complex/ca_02_laurent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.06-rings": {
+    "file": "ca.02.06-rings.webp",
+    "node": "ca.02.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7866e753cd1291c5",
+    "source": "src/mathkit/figures/complex/ca_02_laurent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.06-sphere": {
+    "file": "ca.02.06-sphere.webp",
+    "node": "ca.02.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1db795707419f3f2",
+    "source": "src/mathkit/figures/complex/ca_02_laurent.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

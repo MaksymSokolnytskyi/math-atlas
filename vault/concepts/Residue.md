@@ -3,8 +3,8 @@ type: concept
 uk: "Лишок"
 ru: "Вычет"
 fr: "Résidu"
-nodes: [an.07.04]
-aliases: [Лишок, лишок функції, residue theorem, теорема про лишки, полюс, pole, мероморфна функція, meromorphic function, ряд Лорана, Laurent series, істотно особлива точка, принцип аргументу]
+nodes: [an.07.04, ca.02.06]
+aliases: [Лишок, лишок функції, residue theorem, теорема про лишки, полюс, pole, мероморфна функція, meromorphic function, істотно особлива точка, принцип аргументу]
 ---
 
 # Residue — лишок
@@ -23,9 +23,10 @@ aliases: [Лишок, лишок функції, residue theorem, теорема
 ## Де зустрічається
 
 - Шварц, [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19|§07.04]]: [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^task-beads|протон-кільце]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^task-howling|свист мікрофона]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^task-vortices|вихори]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^task-swap|обмін мод]].
+- Шабат, [[ca.02.06 Laurent series and singular points#^thm-residue|§02.06]]: [[ca.02.06 Laurent series and singular points#^task-echo|луна]], [[ca.02.06 Laurent series and singular points#^task-queue|черга]].
 - [[an.06.08 Applications of forms to algebraic topology#^thm-64|§06.08]]: лишки замкнених форм у $\mathbb R^N$.
 - Код: `mathkit.core.residues`; Lean: `Atlas.An0704`.
 
 ## Пов'язане
 
-- [[Cauchy integral formula]] · [[Index and topological degree]] · [[Maximum principle]]
+- [[Laurent series]] · [[Cauchy integral formula]] · [[Index and topological degree]] · [[Maximum principle]]

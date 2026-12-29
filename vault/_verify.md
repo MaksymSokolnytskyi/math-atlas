@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 750 з 750 пунктів.**
+**Відкрито 756 з 756 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -191,6 +191,7 @@ tags: [moc, generated]
 | [[ca.01.03 Elementary functions#Перевірка\|§01.03]] | чернетка | 5 / 5 | с. 62, 64 |
 | [[ca.02.04 The integral#Перевірка\|§02.04]] | чернетка | 5 / 5 | с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93 |
 | [[ca.02.05 Taylor series#Перевірка\|§02.05]] | чернетка | 6 / 6 | с. 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112 |
+| [[ca.02.06 Laurent series and singular points#Перевірка\|§02.06]] | чернетка | 6 / 6 | с. 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1829,3 +1830,14 @@ tags: [moc, generated]
 - ☐ Доведення, п. 22: [[ca.02.05 Taylor series#^proof-weierstrass|Вейєрштрасс]], [[ca.02.05 Taylor series#^proof-exhaustion|вичерпування]], [[ca.02.05 Taylor series#^proof-runge|Рунге]].
 - ☐ Чи згодні ви із [[ca.02.05 Taylor series#^gap-exhaustion|зауваженням про лінії рівня]]?
 - ☐ Наше: [[ca.02.05 Taylor series#^proof-edge|збіжність на колі]], [[ca.02.05 Taylor series#^proof-ring|замкнене кільце]], вправи 1–6, задачі 1–4.
+
+## §02.06 Ряди Лорана й особливі точки
+
+Сторінки скану: с. 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136 · `uv run mathkit review ca.02.06 --render`
+
+- ☐ Звірка зі сканом: [[ca.02.06 Laurent series and singular points#^verify-p112|с. 112–136]] (сім місць, передусім формули (18) і (22)), [[ca.02.06 Laurent series and singular points#^verify-terms|термінологія]].
+- ☐ Доведення, п. 23: [[ca.02.06 Laurent series and singular points#^proof-laurent|Лоран]], [[ca.02.06 Laurent series and singular points#^proof-ring|єдиність]], [[ca.02.06 Laurent series and singular points#^proof-fourier|Фур'є]].
+- ☐ Доведення, п. 24: [[ca.02.06 Laurent series and singular points#^proof-natural|природна межа]], [[ca.02.06 Laurent series and singular points#^proof-types|типи]], [[ca.02.06 Laurent series and singular points#^proof-sokhotski|Сохоцький]], [[ca.02.06 Laurent series and singular points#^proof-rational|раціональність]].
+- ☐ Доведення, п. 25: [[ca.02.06 Laurent series and singular points#^proof-residue|лишки]], [[ca.02.06 Laurent series and singular points#^proof-compute|формули]], [[ca.02.06 Laurent series and singular points#^proof-jordan|Жордан]].
+- ☐ Розв'язки задач автора 1–13 — наші; найтонші — 4, 10, 12.
+- ☐ Наше: вправи 1–4, задачі 1–4.
