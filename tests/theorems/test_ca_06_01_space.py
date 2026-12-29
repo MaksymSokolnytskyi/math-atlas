@@ -10,7 +10,8 @@ from hypothesis import strategies as st
 
 from mathkit.core import complex_space as C
 
-number = st.builds(complex, st.floats(-2, 2), st.floats(-2, 2))
+part = st.floats(-2, 2, allow_subnormal=False)  # q/|q| для |q| ~ 10⁻³²⁰ не порахувати
+number = st.builds(complex, part, part)
 vector = st.lists(number, min_size=2, max_size=2).map(np.array)
 
 

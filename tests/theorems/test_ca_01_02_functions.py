@@ -12,7 +12,8 @@ from mathkit.core import conformal as C
 from mathkit.core.complex_diff import split, wirtinger
 from mathkit.core.riemann_sphere import INF, chordal
 
-part = st.floats(-4, 4)
+# без денормалізованих чисел: np.sqrt(−5·10⁻³²⁴·i) у numpy дає −∞·i
+part = st.floats(-4, 4, allow_subnormal=False)
 points = st.builds(complex, part, part)
 upper = st.builds(complex, part, st.floats(0.05, 4))
 angles = st.floats(-math.pi, math.pi)

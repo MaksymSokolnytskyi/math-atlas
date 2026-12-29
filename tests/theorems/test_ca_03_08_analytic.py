@@ -51,7 +51,10 @@ def test_logarithm_climbs():
 def test_rational_power_has_q_values(z, p, q):
     g = math.gcd(p, q)
     w = M.power_values(z, p / q, np.arange(3 * q))
-    assert len(np.unique(np.round(w / abs(w[0]), 6))) == q // g
+    same = np.abs(w[:, None] - w) < 1e-6 * abs(
+        w[0]
+    )  # не округлення: воно ділить рівні на межі розряду
+    assert len(np.unique(same.argmax(axis=1))) == q // g
     assert np.allclose(w ** (q // g), z ** (p // g))
 
 
