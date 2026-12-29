@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 825 з 825 пунктів.**
+**Відкрито 837 з 837 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -206,6 +206,9 @@ tags: [moc, generated]
 | [[ca.07.04 Manifolds and forms#Перевірка\|§07.04]] | чернетка | 4 / 4 | с. — |
 | [[ca.07.05 The Cauchy-Poincare theorem#Перевірка\|§07.05]] | чернетка | 4 / 4 | с. 332, 333 |
 | [[ca.07.06 Integral representations#Перевірка\|§07.06]] | чернетка | 4 / 4 | с. 338, 339 |
+| [[ca.08.07 Domains of holomorphy#Перевірка\|§08.07]] | чернетка | 4 / 4 | с. 368, 373 |
+| [[ca.08.08 Pseudoconvexity#Перевірка\|§08.08]] | чернетка | 4 / 4 | с. 390 |
+| [[ca.08.09 Envelopes of holomorphy#Перевірка\|§08.09]] | чернетка | 4 / 4 | с. — |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1989,4 +1992,29 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[ca.07.06 Integral representations#^verify-orientation|знаки й орієнтація, с. 337–340]].
 - ☐ Прогалини: [[ca.07.06 Integral representations#^gap-jump|неперервність на межі]], [[ca.07.06 Integral representations#^gap-connected|зв'язність $D\setminus K$]], [[ca.07.06 Integral representations#^gap-hefer|теорема Хефера]].
 - ☐ Доведення: [[ca.07.06 Integral representations#^proof-bochner|Мартінеллі — Бохнер]], [[ca.07.06 Integral representations#^proof-leray|Лере]], [[ca.07.06 Integral representations#^proof-severi|Севері]], [[ca.07.06 Integral representations#^proof-osgood|Осґуд — Браун]], [[ca.07.06 Integral representations#^proof-weil|Вейль]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §08.07 Області голоморфності
+
+Сторінки скану: с. 368, 373 · `uv run mathkit review ca.08.07 --render`
+
+- ☐ Звірка зі сканом: [[ca.08.07 Domains of holomorphy#^verify-domains|одруки, с. 364, 368]].
+- ☐ Прогалини: [[ca.08.07 Domains of holomorphy#^gap-side|з якого боку]], [[ca.08.07 Domains of holomorphy#^gap-class|довільний клас $F$]].
+- ☐ Доведення: [[ca.08.07 Domains of holomorphy#^proof-hartogs|Гартогс]], [[ca.08.07 Domains of holomorphy#^proof-removable|усувні особливості]], [[ca.08.07 Domains of holomorphy#^proof-barrier|згущення]], [[ca.08.07 Domains of holomorphy#^proof-cartan|Картан — Туллен]], [[ca.08.07 Domains of holomorphy#^proof-properties|властивості]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §08.08 Псевдоопуклість
+
+Сторінки скану: с. 390 · `uv run mathkit review ca.08.08 --render`
+
+- ☐ Звірка зі сканом: [[ca.08.08 Pseudoconvexity#^verify-half|с. 383, (4)]], [[ca.08.08 Pseudoconvexity#^verify-hartogs|с. 386, приклад 3]], [[ca.08.08 Pseudoconvexity#^verify-shift|с. 398 і (8) на с. 390]].
+- ☐ Прогалини: [[ca.08.08 Pseudoconvexity#^gap-sheets|однозначність продовження]], [[ca.08.08 Pseudoconvexity#^gap-local|локальний максимум]], [[ca.08.08 Pseudoconvexity#^gap-radius|радіус Гартогса]], [[ca.08.08 Pseudoconvexity#^gap-sard|компактність і критичні рівні]].
+- ☐ Доведення: [[ca.08.08 Pseudoconvexity#^proof-continuity|принцип неперервності]], [[ca.08.08 Pseudoconvexity#^proof-prism|призма]], [[ca.08.08 Pseudoconvexity#^proof-levi|Леві — Кшоска]], [[ca.08.08 Pseudoconvexity#^proof-means|наближення]], [[ca.08.08 Pseudoconvexity#^proof-radius|радіус]], [[ca.08.08 Pseudoconvexity#^proof-equivalent|рівносильність]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §08.09 Оболонки голоморфності
+
+- ☐ Звірка зі сканом: [[ca.08.09 Envelopes of holomorphy#^verify-minus|с. 408, (7)]], [[ca.08.09 Envelopes of holomorphy#^verify-linear|с. 417, (1)]].
+- ☐ Прогалини: [[ca.08.09 Envelopes of holomorphy#^gap-tube|дві точки]], [[ca.08.09 Envelopes of holomorphy#^gap-monomial|коло в теоремі 5]], [[ca.08.09 Envelopes of holomorphy#^gap-order|порядок побудови]], [[ca.08.09 Envelopes of holomorphy#^gap-hausdorff|гаусдорфовість]].
+- ☐ Доведення: [[ca.08.09 Envelopes of holomorphy#^proof-basic|властивості]], [[ca.08.09 Envelopes of holomorphy#^proof-tube|Бохнер]], [[ca.08.09 Envelopes of holomorphy#^proof-sheets|аркуші]], [[ca.08.09 Envelopes of holomorphy#^proof-characters|характери]].
 - ☐ Наше: вправи 1–4, задачі 1–4.

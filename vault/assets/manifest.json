@@ -20342,6 +20342,286 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.08.07-anomaly": {
+    "file": "ca.08.07-anomaly.svg",
+    "node": "ca.08.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "76793aef66039be3",
+    "source": "src/mathkit/figures/complex/ca_08_domains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.07-cap": {
+    "file": "ca.08.07-cap.webp",
+    "node": "ca.08.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "18816030f3692307",
+    "source": "src/mathkit/figures/complex/ca_08_domains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.07-hulls": {
+    "file": "ca.08.07-hulls.svg",
+    "node": "ca.08.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "749d676b162b5f25",
+    "source": "src/mathkit/figures/complex/ca_08_domains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.07-merge": {
+    "file": "ca.08.07-merge.svg",
+    "node": "ca.08.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3cc66d07452a13db",
+    "source": "src/mathkit/figures/complex/ca_08_domains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.07-ramp": {
+    "file": "ca.08.07-ramp.webp",
+    "node": "ca.08.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "939c8a4a4ace791c",
+    "source": "src/mathkit/figures/complex/ca_08_domains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.07-reach": {
+    "file": "ca.08.07-reach.svg",
+    "node": "ca.08.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d46f0e2a2f520a66",
+    "source": "src/mathkit/figures/complex/ca_08_domains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.07-unseen": {
+    "file": "ca.08.07-unseen.svg",
+    "node": "ca.08.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1e5c8fc14db27412",
+    "source": "src/mathkit/figures/complex/ca_08_domains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.08-delays": {
+    "file": "ca.08.08-delays.svg",
+    "node": "ca.08.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b45ef0410498482a",
+    "source": "src/mathkit/figures/complex/ca_08_pseudoconvexity.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.08-discs": {
+    "file": "ca.08.08-discs.webp",
+    "node": "ca.08.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b540b487ea874d58",
+    "source": "src/mathkit/figures/complex/ca_08_pseudoconvexity.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.08-forecast": {
+    "file": "ca.08.08-forecast.svg",
+    "node": "ca.08.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "91c2da1b9ed3074e",
+    "source": "src/mathkit/figures/complex/ca_08_pseudoconvexity.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.08-mean": {
+    "file": "ca.08.08-mean.webp",
+    "node": "ca.08.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b29cb0ebb59eb7a4",
+    "source": "src/mathkit/figures/complex/ca_08_pseudoconvexity.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.08-prism": {
+    "file": "ca.08.08-prism.svg",
+    "node": "ca.08.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "310a00bbec9d98e7",
+    "source": "src/mathkit/figures/complex/ca_08_pseudoconvexity.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.08-saddles": {
+    "file": "ca.08.08-saddles.svg",
+    "node": "ca.08.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bc3f6dabd86f996f",
+    "source": "src/mathkit/figures/complex/ca_08_pseudoconvexity.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.08-speed": {
+    "file": "ca.08.08-speed.webp",
+    "node": "ca.08.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "215204023d62d241",
+    "source": "src/mathkit/figures/complex/ca_08_pseudoconvexity.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.09-camera": {
+    "file": "ca.08.09-camera.webp",
+    "node": "ca.08.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e49578e00b3668ff",
+    "source": "src/mathkit/figures/complex/ca_08_envelopes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.09-fan": {
+    "file": "ca.08.09-fan.webp",
+    "node": "ca.08.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "271959abbc42f715",
+    "source": "src/mathkit/figures/complex/ca_08_envelopes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.09-lattice": {
+    "file": "ca.08.09-lattice.svg",
+    "node": "ca.08.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0e269e217ff4145a",
+    "source": "src/mathkit/figures/complex/ca_08_envelopes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.09-molecules": {
+    "file": "ca.08.09-molecules.svg",
+    "node": "ca.08.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cdaa0c6205642441",
+    "source": "src/mathkit/figures/complex/ca_08_envelopes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.09-stopping": {
+    "file": "ca.08.09-stopping.webp",
+    "node": "ca.08.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3c43a6fb19dbf761",
+    "source": "src/mathkit/figures/complex/ca_08_envelopes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.08.09-tripod": {
+    "file": "ca.08.09-tripod.webp",
+    "node": "ca.08.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a8ad9d35fe90fc6c",
+    "source": "src/mathkit/figures/complex/ca_08_envelopes.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

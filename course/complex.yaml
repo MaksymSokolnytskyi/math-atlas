@@ -82,3 +82,12 @@ chapters:
       - {n: 4, slug: manifolds-forms, uk: "Многовиди й форми", en: "Manifolds and forms", src: ["shabat:7.4"], status: drafted}
       - {n: 5, slug: cauchy-poincare, uk: "Теорема Коші — Пуанкаре", en: "The Cauchy-Poincare theorem", src: ["shabat:7.5"], status: drafted}
       - {n: 6, slug: integral-representations, uk: "Інтегральні зображення", en: "Integral representations", src: ["shabat:7.6"], status: drafted}
+
+  - n: 8
+    slug: continuation-several
+    uk: Аналітичне продовження у багатьох змінних
+    en: Analytic continuation in several variables
+    sections:
+      - {n: 7, slug: domains-of-holomorphy, uk: "Області голоморфності", en: "Domains of holomorphy", src: ["shabat:8.7"], status: drafted}
+      - {n: 8, slug: pseudoconvexity, uk: "Псевдоопуклість", en: "Pseudoconvexity", src: ["shabat:8.8"], status: drafted}
+      - {n: 9, slug: envelopes-of-holomorphy, uk: "Оболонки голоморфності", en: "Envelopes of holomorphy", src: ["shabat:8.9"], status: drafted}

@@ -3,7 +3,7 @@ type: concept
 uk: "Ріманова поверхня"
 ru: "Риманова поверхность"
 fr: "Surface de Riemann"
-nodes: [ca.03.09, an.07.04]
+nodes: [ca.03.09, an.07.04, ca.08.09]
 aliases: [ріманова поверхня, рід поверхні, genus, пучок ростків, sheaf of germs]
 ---
 

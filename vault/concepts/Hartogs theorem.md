@@ -3,7 +3,7 @@ type: concept
 uk: "Теорема Гартогса"
 ru: "Теорема Хартогса"
 fr: "Théorème de Hartogs"
-nodes: [ca.06.02, ca.06.03, ca.07.06]
+nodes: [ca.06.02, ca.06.03, ca.07.06, ca.08.07]
 aliases: [теорема Гартогса, separate holomorphy, голоморфність за кожною змінною, Hartogs's theorem, лема Осґуда, Osgood lemma]
 ---
 

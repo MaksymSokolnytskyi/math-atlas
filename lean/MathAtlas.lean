@@ -191,3 +191,6 @@ import MathAtlas.Complex.Ch06.Functions
 import MathAtlas.Complex.Ch07.ManifoldsForms
 import MathAtlas.Complex.Ch07.Chains
 import MathAtlas.Complex.Ch07.IntegralRepresentations
+import MathAtlas.Complex.Ch08.HolomorphyDomains
+import MathAtlas.Complex.Ch08.Pseudoconvexity
+import MathAtlas.Complex.Ch08.Envelopes
