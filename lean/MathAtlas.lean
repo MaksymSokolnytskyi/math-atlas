@@ -177,3 +177,4 @@ import MathAtlas.Complex.Ch01.ElementaryFunctions
 import MathAtlas.Complex.Ch02.Integral
 import MathAtlas.Complex.Ch02.Taylor
 import MathAtlas.Complex.Ch02.Laurent
+import MathAtlas.Complex.Ch03.Continuation

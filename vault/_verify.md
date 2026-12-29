@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 756 з 756 пунктів.**
+**Відкрито 760 з 760 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -192,6 +192,7 @@ tags: [moc, generated]
 | [[ca.02.04 The integral#Перевірка\|§02.04]] | чернетка | 5 / 5 | с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93 |
 | [[ca.02.05 Taylor series#Перевірка\|§02.05]] | чернетка | 6 / 6 | с. 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112 |
 | [[ca.02.06 Laurent series and singular points#Перевірка\|§02.06]] | чернетка | 6 / 6 | с. 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136 |
+| [[ca.03.07 The concept of analytic continuation#Перевірка\|§03.07]] | чернетка | 4 / 4 | с. 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1840,4 +1841,13 @@ tags: [moc, generated]
 - ☐ Доведення, п. 24: [[ca.02.06 Laurent series and singular points#^proof-natural|природна межа]], [[ca.02.06 Laurent series and singular points#^proof-types|типи]], [[ca.02.06 Laurent series and singular points#^proof-sokhotski|Сохоцький]], [[ca.02.06 Laurent series and singular points#^proof-rational|раціональність]].
 - ☐ Доведення, п. 25: [[ca.02.06 Laurent series and singular points#^proof-residue|лишки]], [[ca.02.06 Laurent series and singular points#^proof-compute|формули]], [[ca.02.06 Laurent series and singular points#^proof-jordan|Жордан]].
 - ☐ Розв'язки задач автора 1–13 — наші; найтонші — 4, 10, 12.
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §03.07 Поняття аналітичного продовження
+
+Сторінки скану: с. 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151 · `uv run mathkit review ca.03.07 --render`
+
+- ☐ Звірка зі сканом: [[ca.03.07 The concept of analytic continuation#^verify-p137|с. 139 і 143]], [[ca.03.07 The concept of analytic continuation#^verify-terms|термінологія]].
+- ☐ Доведення, п. 26: [[ca.03.07 The concept of analytic continuation#^proof-gamma|гамма-функція]].
+- ☐ Доведення, п. 27: [[ca.03.07 The concept of analytic continuation#^proof-radius|радіуси]], [[ca.03.07 The concept of analytic continuation#^proof-path|єдиність і скінченність]], [[ca.03.07 The concept of analytic continuation#^proof-homotopy|гомотопія]] (наш варіант, з усуненою [[ca.03.07 The concept of analytic continuation#^gap-arcs|прогалиною]]).
 - ☐ Наше: вправи 1–4, задачі 1–4.

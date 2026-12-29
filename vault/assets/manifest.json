@@ -18704,6 +18704,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.03.07-cavity": {
+    "file": "ca.03.07-cavity.webp",
+    "node": "ca.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e39d22fd41dc5c64",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.07-chain": {
+    "file": "ca.03.07-chain.webp",
+    "node": "ca.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "98888fe4ba7853fc",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.07-composite": {
+    "file": "ca.03.07-composite.svg",
+    "node": "ca.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f1553d90cf8e7358",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.07-gamma": {
+    "file": "ca.03.07-gamma.webp",
+    "node": "ca.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "50df3fcb2079e1e4",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.07-homotopy": {
+    "file": "ca.03.07-homotopy.svg",
+    "node": "ca.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bc2e98d8376d8284",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.07-order": {
+    "file": "ca.03.07-order.webp",
+    "node": "ca.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "504cac3b90b10cc4",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.07-overlap": {
+    "file": "ca.03.07-overlap.webp",
+    "node": "ca.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "5960282391baef5f",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.07-plates": {
+    "file": "ca.03.07-plates.webp",
+    "node": "ca.03.07",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3caa34f5d6b788b6",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.07-radius": {
+    "file": "ca.03.07-radius.svg",
+    "node": "ca.03.07",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1210606dc135d05a",
+    "source": "src/mathkit/figures/complex/ca_03_continuation.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",
