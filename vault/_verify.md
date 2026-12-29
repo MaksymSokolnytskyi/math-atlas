@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 788 з 788 пунктів.**
+**Відкрито 793 з 793 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -198,6 +198,7 @@ tags: [moc, generated]
 | [[ca.04.10 Geometric principles#Перевірка\|§04.10]] | чернетка | 6 / 6 | с. — |
 | [[ca.04.11 The Riemann mapping theorem#Перевірка\|§04.11]] | чернетка | 6 / 6 | с. 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206 |
 | [[ca.04.12 Boundary correspondence and the symmetry principle#Перевірка\|§04.12]] | чернетка | 6 / 6 | с. 207, 217 |
+| [[ca.05.13 Expansions of entire and meromorphic functions#Перевірка\|§05.13]] | чернетка | 5 / 5 | с. 237 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1907,3 +1908,13 @@ tags: [moc, generated]
 - ☐ Доведення, п. 40: [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-gluing|склейка]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-reflection|принцип симетрії]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-arc|аналітична дуга]].
 - ☐ Доведення, п. 41: [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-sn|sn]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-modular|модулярна функція]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-picard|Пікар]].
 - ☐ Наше: вправи, задачі 1–4.
+
+## §05.13 Розклади цілих і мероморфних функцій
+
+Сторінки скану: с. 237 · `uv run mathkit review ca.05.13 --render`
+
+- ☐ Звірка зі сканом: [[ca.05.13 Expansions of entire and meromorphic functions#^verify-17|формула (17), с. 237]], [[ca.05.13 Expansions of entire and meromorphic functions#^verify-terms|термінологія]].
+- ☐ Прогалини: [[ca.05.13 Expansions of entire and meromorphic functions#^gap-moduli|модулі в (4)]], [[ca.05.13 Expansions of entire and meromorphic functions#^gap-sides|нулі біля розрізу]].
+- ☐ Доведення, п. 42: [[ca.05.13 Expansions of entire and meromorphic functions#^proof-mittag|теорема 1]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-cot|котангенс]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-cauchy-method|метод Коші]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-mittag-domain|довільна область]].
+- ☐ Доведення, п. 43: [[ca.05.13 Expansions of entire and meromorphic functions#^proof-product|добуток]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-factorisation|розклад]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-sine|синус]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-product-domain|довільна область]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-domain|область голоморфності]].
+- ☐ Наше: вправи 1–7, задачі 1–4.

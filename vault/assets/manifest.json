@@ -19418,6 +19418,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.05.13-correct": {
+    "file": "ca.05.13-correct.svg",
+    "node": "ca.05.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "747a15996ea4f42e",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.13-factors": {
+    "file": "ca.05.13-factors.svg",
+    "node": "ca.05.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "dfff8ef70f142bd9",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.13-fence": {
+    "file": "ca.05.13-fence.svg",
+    "node": "ca.05.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c2541bf005464364",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.13-floor": {
+    "file": "ca.05.13-floor.svg",
+    "node": "ca.05.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d71564209a3f9108",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.13-helium": {
+    "file": "ca.05.13-helium.webp",
+    "node": "ca.05.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cc9a092895116ecc",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.13-lost": {
+    "file": "ca.05.13-lost.svg",
+    "node": "ca.05.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8ec3702053dd679d",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.13-order": {
+    "file": "ca.05.13-order.svg",
+    "node": "ca.05.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d75d0201c5640a84",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.13-product": {
+    "file": "ca.05.13-product.webp",
+    "node": "ca.05.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d1ce812586d6b765",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.13-wire": {
+    "file": "ca.05.13-wire.svg",
+    "node": "ca.05.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "93b21d27576aff3b",
+    "source": "src/mathkit/figures/complex/ca_05_expansions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",
