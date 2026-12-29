@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 782 з 782 пунктів.**
+**Відкрито 788 з 788 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -197,6 +197,7 @@ tags: [moc, generated]
 | [[ca.03.09 The concept of a Riemann surface#Перевірка\|§03.09]] | чернетка | 5 / 5 | с. 174, 180 |
 | [[ca.04.10 Geometric principles#Перевірка\|§04.10]] | чернетка | 6 / 6 | с. — |
 | [[ca.04.11 The Riemann mapping theorem#Перевірка\|§04.11]] | чернетка | 6 / 6 | с. 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206 |
+| [[ca.04.12 Boundary correspondence and the symmetry principle#Перевірка\|§04.12]] | чернетка | 6 / 6 | с. 207, 217 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1895,3 +1896,14 @@ tags: [moc, generated]
 - ☐ Доведення, п. 37: [[ca.04.11 The Riemann mapping theorem#^proof-functional|максимум]], [[ca.04.11 The Riemann mapping theorem#^proof-hurwitz|Гурвіц]].
 - ☐ Доведення, п. 38: [[ca.04.11 The Riemann mapping theorem#^proof-riemann|теорема Рімана]] — усі дев'ять кроків.
 - ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §04.12 Відповідність меж і принцип симетрії
+
+Сторінки скану: с. 207, 217 · `uv run mathkit review ca.04.12 --render`
+
+- ☐ Звірка зі сканом: [[ca.04.12 Boundary correspondence and the symmetry principle#^verify-ray|с. 207 і 211]], [[ca.04.12 Boundary correspondence and the symmetry principle#^verify-poles|полюси, с. 217]], [[ca.04.12 Boundary correspondence and the symmetry principle#^verify-terms|термінологія]], [[ca.04.12 Boundary correspondence and the symmetry principle#^ex-3|вправа 3, с. 221]].
+- ☐ Прогалини: [[ca.04.12 Boundary correspondence and the symmetry principle#^gap-orientation|чому $+1$]], [[ca.04.12 Boundary correspondence and the symmetry principle#^gap-tiling|чому трикутники заповнюють круг]].
+- ☐ Доведення, п. 39: [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-wolff|лема Вольфа]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-converse|обернений принцип]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-rectangle|прямокутник]].
+- ☐ Доведення, п. 40: [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-gluing|склейка]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-reflection|принцип симетрії]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-arc|аналітична дуга]].
+- ☐ Доведення, п. 41: [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-sn|sn]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-modular|модулярна функція]], [[ca.04.12 Boundary correspondence and the symmetry principle#^proof-picard|Пікар]].
+- ☐ Наше: вправи, задачі 1–4.

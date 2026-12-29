@@ -19278,6 +19278,146 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.04.12-across": {
+    "file": "ca.04.12-across.svg",
+    "node": "ca.04.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c13c507e778177be",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-corner": {
+    "file": "ca.04.12-corner.svg",
+    "node": "ca.04.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ea212e2a2b6032ba",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-cross": {
+    "file": "ca.04.12-cross.svg",
+    "node": "ca.04.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4c15183947c39a86",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-edge": {
+    "file": "ca.04.12-edge.svg",
+    "node": "ca.04.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "aac31fefd9ca19b5",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-gears": {
+    "file": "ca.04.12-gears.svg",
+    "node": "ca.04.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "83bc1e5191c7429d",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-modular": {
+    "file": "ca.04.12-modular.webp",
+    "node": "ca.04.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4dc8b6e820aea448",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-probe": {
+    "file": "ca.04.12-probe.svg",
+    "node": "ca.04.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "43b06ae477fc065b",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-rectangle": {
+    "file": "ca.04.12-rectangle.webp",
+    "node": "ca.04.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ded84d2e1d040a53",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-sinus": {
+    "file": "ca.04.12-sinus.webp",
+    "node": "ca.04.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "159c87aac629556b",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.12-world": {
+    "file": "ca.04.12-world.svg",
+    "node": "ca.04.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "12682b44e3d1f8f2",
+    "source": "src/mathkit/figures/complex/ca_04_symmetry.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",
