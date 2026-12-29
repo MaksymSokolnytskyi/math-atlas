@@ -3,7 +3,7 @@
 #
 # Вузол = один § (папка у vault/complex/). id: ca.<глава>.<§>. Формат — як у course/analysis.yaml.
 # § у частині 1 нумеровані наскрізно (1–14), тому глава 2 починається з ca.02.04.
-# Частина 2 (кілька змінних) є у змісті книги як глави 6–11; у план її ще не внесено.
+# Частина 2 (кілька змінних) — глави 6–11, § знову з 1; у план вносимо глава за главою.
 #
 # Точки зустрічі з іншими треками (у каскаді — прямі посилання між нотатками):
 #   al.01.04 (поле комплексних чисел)        ↔  ca.01.01
@@ -64,3 +64,12 @@ chapters:
     sections:
       - {n: 13, slug: expansions, uk: "Розклади цілих і мероморфних функцій", en: "Expansions of entire and meromorphic functions", src: ["shabat:5.13"], status: drafted}
       - {n: 14, slug: harmonic-subharmonic, uk: "Гармонічні й субгармонічні функції", en: "Harmonic and subharmonic functions", src: ["shabat:5.14"], status: drafted}
+
+  - n: 6
+    slug: several-variables
+    uk: Голоморфні функції кількох змінних
+    en: Holomorphic functions of several variables
+    sections:
+      - {n: 1, slug: complex-space, uk: "Комплексний простір", en: "Complex space", src: ["shabat:6.1"], status: drafted}
+      - {n: 2, slug: holomorphy, uk: "Поняття голоморфності", en: "The concept of holomorphy", src: ["shabat:6.2"], status: drafted}
+      - {n: 3, slug: holomorphic-functions, uk: "Голоморфні функції", en: "Holomorphic functions", src: ["shabat:6.3"], status: drafted}

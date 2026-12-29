@@ -3,7 +3,7 @@ type: concept
 uk: "Степеневий ряд"
 ru: "Степенной ряд"
 fr: "Série entière"
-nodes: [an.07.03, ca.02.05]
+nodes: [an.07.03, ca.02.05, ca.06.03]
 aliases: [степеневий ряд, ряд Тейлора, Taylor series, радіус збіжності, radius of convergence, формула Коші — Адамара]
 ---
 

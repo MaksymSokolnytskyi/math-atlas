@@ -2602,6 +2602,42 @@ flowchart TB
     ca_05_14_cor_log["теорема: Наслідок"]:::thm
     ca_05_14_thm_hartogs["теорема: Теорема 6"]:::thm
   end
+  subgraph ca_06_01["ca.06.01 Комплексний простір"]
+    ca_06_01_def_space["озн.: Комплексний простір"]:::def
+    ca_06_01_def_plane["озн.: Аналітична площина"]:::def
+    ca_06_01_thm_invariant["теорема: Як упізнати"]:::thm
+    ca_06_01_def_metrics["озн.: Дві метрики"]:::def
+    ca_06_01_def_compact["озн.: Дві компактифікації"]:::def
+    ca_06_01_thm_hopf["теорема: Прямі як кола на сфері"]:::thm
+    ca_06_01_def_balls["озн.: Куля й полікруг"]:::def
+    ca_06_01_thm_slices["теорема: Прямі в кулі й бікрузі"]:::thm
+    ca_06_01_def_domains["озн.: Області з симетрією"]:::def
+  end
+  subgraph ca_06_02["ca.06.02 Поняття голоморфності"]
+    ca_06_02_def_holomorphic["озн.: Голоморфна функція"]:::def
+    ca_06_02_thm_cauchy["теорема: 1°–2°"]:::thm
+    ca_06_02_thm_series["теорема: 3°–6°"]:::thm
+    ca_06_02_def_pluriharmonic["озн.: Плюригармонічна функція"]:::def
+    ca_06_02_thm_pluriharmonic["теорема: Теореми 1, 2"]:::thm
+    ca_06_02_thm_dirichlet["теорема: Задача Діріхле для полікруга"]:::thm
+    ca_06_02_thm_hartogs["теорема: Теорема Гартогса"]:::thm
+    ca_06_02_cor_equivalent["теорема: Наслідок"]:::thm
+  end
+  subgraph ca_06_03["ca.06.03 Голоморфні функції"]
+    ca_06_03_thm_unique["теорема: Теорема 1"]:::thm
+    ca_06_03_thm_maximum["теорема: Теорема 2"]:::thm
+    ca_06_03_def_shilov["озн.: Межа Шилова"]:::def
+    ca_06_03_thm_shilov["теорема: Приклади 1, 2"]:::thm
+    ca_06_03_thm_limits["теорема: Теореми 3, 4"]:::thm
+    ca_06_03_thm_preparation["теорема: Теорема 5"]:::thm
+    ca_06_03_def_convergence["озн.: Область збіжності"]:::def
+    ca_06_03_thm_reinhardt["теорема: Теореми 1, 2"]:::thm
+    ca_06_03_thm_convex["теорема: Теорема 3"]:::thm
+    ca_06_03_thm_hadamard["теорема: Теорема 4"]:::thm
+    ca_06_03_def_hartogs_series["озн.: Ряд Гартогса"]:::def
+    ca_06_03_thm_hartogs_series["теорема: Теорема 1"]:::thm
+    ca_06_03_thm_laurent["теорема: Теорема 2"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -7200,6 +7236,47 @@ flowchart TB
   ca_05_14_thm_criterion --> ca_05_14_cor_log
   ca_05_14_thm_criterion --> ca_05_14_thm_hartogs
   an_04_04_lemma_36 --> ca_05_14_thm_hartogs
+  ca_06_01_def_space --> ca_06_01_def_plane
+  ca_06_01_def_plane --> ca_06_01_thm_invariant
+  ca_06_01_def_plane --> ca_06_01_def_compact
+  ca_01_01_def_sphere --> ca_06_01_def_compact
+  al_07_06_def_1 --> ca_06_01_def_compact
+  ca_06_01_def_compact --> ca_06_01_thm_hopf
+  an_02_08_thm_image_compact --> ca_06_01_thm_hopf
+  ca_06_01_def_balls --> ca_06_01_thm_slices
+  ca_06_01_def_space --> ca_06_02_def_holomorphic
+  ca_01_02_def_differentiable --> ca_06_02_def_holomorphic
+  ca_02_04_thm_formula --> ca_06_02_thm_cauchy
+  ca_06_01_def_balls --> ca_06_02_thm_cauchy
+  ca_06_02_thm_cauchy --> ca_06_02_thm_series
+  ca_05_14_def_harmonic --> ca_06_02_def_pluriharmonic
+  ca_06_02_def_pluriharmonic --> ca_06_02_thm_pluriharmonic
+  an_06_04_def_closed --> ca_06_02_thm_pluriharmonic
+  ca_05_14_thm_dirichlet --> ca_06_02_thm_dirichlet
+  ca_06_02_thm_hartogs --> ca_06_02_cor_equivalent
+  ca_06_02_thm_cauchy --> ca_06_02_cor_equivalent
+  ca_06_02_thm_series --> ca_06_03_thm_unique
+  ca_04_10_thm_maximum --> ca_06_03_thm_maximum
+  ca_06_03_thm_unique --> ca_06_03_thm_maximum
+  ca_06_03_thm_maximum --> ca_06_03_def_shilov
+  ca_06_03_def_shilov --> ca_06_03_thm_shilov
+  ca_06_01_def_balls --> ca_06_03_thm_shilov
+  ca_02_05_thm_weierstrass --> ca_06_03_thm_limits
+  ca_06_02_thm_hartogs --> ca_06_03_thm_limits
+  ca_06_02_thm_cauchy --> ca_06_03_thm_limits
+  ca_04_10_thm_argument --> ca_06_03_thm_preparation
+  ca_06_02_thm_hartogs --> ca_06_03_thm_preparation
+  al_03_08_thm_fundamental --> ca_06_03_thm_preparation
+  ca_06_02_thm_series --> ca_06_03_def_convergence
+  ca_06_01_def_domains --> ca_06_03_thm_reinhardt
+  ca_06_02_thm_cauchy --> ca_06_03_thm_reinhardt
+  ca_06_02_thm_series --> ca_06_03_thm_convex
+  ca_02_05_thm_hadamard --> ca_06_03_thm_hadamard
+  ca_06_03_thm_reinhardt --> ca_06_03_thm_hadamard
+  ca_06_01_def_domains --> ca_06_03_def_hartogs_series
+  ca_02_05_thm_taylor --> ca_06_03_thm_hartogs_series
+  ca_02_06_thm_laurent --> ca_06_03_thm_laurent
+  ca_06_02_thm_cauchy --> ca_06_03_thm_laurent
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -7454,7 +7531,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]] | теорема | [[an.02.07 Compact spaces. Elementary properties#^def-compact\|Компактний простір]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-open\|Теорема 7]] | [[an.02.08 Continuous functions on compact spaces#^cor-homeo\|Неперервна бієкція компакта]], [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.03.11 Calculus of variations#^thm-omega-open\|Теорема 37]], [[an.04.06 Image (push-forward) of a measure#^thm-56\|Теорема 56]] |
+| [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]] | теорема | [[an.02.07 Compact spaces. Elementary properties#^def-compact\|Компактний простір]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-open\|Теорема 7]] | [[an.02.08 Continuous functions on compact spaces#^cor-homeo\|Неперервна бієкція компакта]], [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.03.11 Calculus of variations#^thm-omega-open\|Теорема 37]], [[an.04.06 Image (push-forward) of a measure#^thm-56\|Теорема 56]], [[ca.06.01 Complex space#^thm-hopf\|Прямі як кола на сфері]] |
 | [[an.02.08 Continuous functions on compact spaces#^cor-homeo\|Неперервна бієкція компакта]] | наслідок | [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]], [[an.02.07 Compact spaces. Elementary properties#^thm-closed-in-compact\|Теорема 22]], [[an.02.07 Compact spaces. Elementary properties#^thm-compact-closed\|Теорема 21]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-homeomorphism\|Теорема 11]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-closed\|Теорема 8]] | — |
 | [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]] | теорема | [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]], [[an.02.07 Compact spaces. Elementary properties#^thm-compact-closed\|Теорема 21]], [[an.01.04 Order relations#^prop-extended-complete\|У ℝ̄ кожна частина має sup і inf]], [[an.02.07 Compact spaces. Elementary properties#^cor-nested\|Наслідки 1 і 2]], [[an.02.07 Compact spaces. Elementary properties#^thm-bolzano-weierstrass\|Теорема 25]] | [[an.02.08 Continuous functions on compact spaces#^cor-bounded\|Наслідки 1 і 2]], [[an.02.08 Continuous functions on compact spaces#^prop-nearest-point\|Найближча точка]], [[an.02.08 Continuous functions on compact spaces#^prop-set-distance\|Відстань між множинами]], [[an.02.08 Continuous functions on compact spaces#^thm-dalembert\|Теорема 30]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^cor-bc-banach\|Наслідки 1–3]], [[an.03.02 Real functions of a real variable. One-sided continuity#^thm-rolle\|Теорема 4]], [[an.03.07 Taylor's formula. Maxima and minima#^thm-extremum-test\|Теорема 24]], [[an.03.10 Constrained extrema#^prop-normals\|Нормалі з точки]], [[an.03.10 Constrained extrema#^thm-minkowski\|Теорема 35]], [[an.07.03 Consequences of Cauchy's second integral formula#^cor-dalembert\|Наслідок 5]], [[an.07.03 Consequences of Cauchy's second integral formula#^cor-boundary\|Наслідок 6]], [[de.03.22 The topological classification of singular points#^lem-open\|Лема 5]], [[ca.01.02 Functions of a complex variable#^thm-closed-continuous\|Неперервні функції на замкнених множинах]], [[ca.04.11 The Riemann mapping theorem#^thm-functional\|Теорема 4]] |
 | [[an.02.08 Continuous functions on compact spaces#^cor-bounded\|Наслідки 1 і 2]] | наслідок | [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-continuity-open\|Теорема 7]] | — |
@@ -8276,7 +8353,7 @@ flowchart TB
 | [[an.06.04 Coboundary (exterior derivative)#^thm-15\|Теорема 15]] | теорема | [[an.06.04 Coboundary (exterior derivative)#^def-d\|Зовнішній диференціал у координатах]], [[an.03.06 Higher-order derivatives#^thm-schwarz\|Теорема 16]], [[an.03.03 Derivative of a map between affine spaces#^thm-bilinear\|Теорема 9₂]] | [[an.06.04 Coboundary (exterior derivative)#^cor-15\|Наслідки]], [[an.06.04 Coboundary (exterior derivative)#^thm-16\|Теорема 16 і наслідок]], [[an.06.04 Coboundary (exterior derivative)#^def-closed\|Замкнена форма; точна форма]], [[an.06.04 Coboundary (exterior derivative)#^thm-18\|Теорема 18]], [[an.06.04 Coboundary (exterior derivative)#^thm-19\|Теорема 19]], [[an.06.07 Stokes' formula#^thm-riemann\|Формула Рімана]] |
 | [[an.06.04 Coboundary (exterior derivative)#^cor-15\|Наслідки]] | теорема | [[an.06.04 Coboundary (exterior derivative)#^thm-15\|Теорема 15]] | [[an.06.04 Coboundary (exterior derivative)#^thm-17\|Теорема 17]] |
 | [[an.06.04 Coboundary (exterior derivative)#^thm-16\|Теорема 16 і наслідок]] | теорема | [[an.06.04 Coboundary (exterior derivative)#^thm-15\|Теорема 15]] | — |
-| [[an.06.04 Coboundary (exterior derivative)#^def-closed\|Замкнена форма; точна форма]] | озн. | [[an.06.04 Coboundary (exterior derivative)#^thm-15\|Теорема 15]] | [[an.06.04 Coboundary (exterior derivative)#^thm-19\|Теорема 19]], [[an.06.04 Coboundary (exterior derivative)#^prop-cone\|Зіркові області]], [[an.06.08 Applications of forms to algebraic topology#^def-cycle\|Цикл і край]], [[de.01.06 Symmetries#^prop-multiplier\|Інтегрувальний множник Лі]], [[de.01.06 Symmetries#^def-multiplier\|Інтегрувальний множник]] |
+| [[an.06.04 Coboundary (exterior derivative)#^def-closed\|Замкнена форма; точна форма]] | озн. | [[an.06.04 Coboundary (exterior derivative)#^thm-15\|Теорема 15]] | [[an.06.04 Coboundary (exterior derivative)#^thm-19\|Теорема 19]], [[an.06.04 Coboundary (exterior derivative)#^prop-cone\|Зіркові області]], [[an.06.08 Applications of forms to algebraic topology#^def-cycle\|Цикл і край]], [[de.01.06 Symmetries#^prop-multiplier\|Інтегрувальний множник Лі]], [[de.01.06 Symmetries#^def-multiplier\|Інтегрувальний множник]], [[ca.06.02 The concept of holomorphy#^thm-pluriharmonic\|Теореми 1, 2]] |
 | [[an.06.04 Coboundary (exterior derivative)#^thm-17\|Теорема 17]] | теорема | [[an.06.03 Differential forms on an affine space#^thm-14\|Теорема 14]], [[an.06.04 Coboundary (exterior derivative)#^cor-15\|Наслідки]] | [[an.06.04 Coboundary (exterior derivative)#^thm-spherical\|Формули]], [[an.06.07 Stokes' formula#^thm-37\|Теорема 37]] |
 | [[an.06.04 Coboundary (exterior derivative)#^def-vector-analysis\|Три операції векторного аналізу]] | озн. | [[an.06.03 Differential forms on an affine space#^thm-fields\|Відповідність]], [[an.06.04 Coboundary (exterior derivative)#^def-d\|Зовнішній диференціал у координатах]] | [[an.06.04 Coboundary (exterior derivative)#^thm-18\|Теорема 18]], [[an.06.04 Coboundary (exterior derivative)#^thm-spherical\|Формули]], [[an.06.04 Coboundary (exterior derivative)#^cor-19\|Наслідки 1–2]], [[an.06.07 Stokes' formula#^thm-classical\|Градієнт, Остроградський, Стокс]], [[ca.01.02 Functions of a complex variable#^thm-potential\|Комплексний потенціал]] |
 | [[an.06.04 Coboundary (exterior derivative)#^thm-18\|Теорема 18]] | теорема | [[an.06.04 Coboundary (exterior derivative)#^thm-15\|Теорема 15]], [[an.06.04 Coboundary (exterior derivative)#^def-vector-analysis\|Три операції векторного аналізу]] | [[an.06.07 Stokes' formula#^thm-40\|Теорема 40]] |
@@ -8789,7 +8866,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.03.08 Symmetric polynomials#^def-symmetric\|Означення 1]] | озн. | — | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]] |
-| [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] | теорема | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]], [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]], [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]], [[al.11.05 Invariants#^ex-6\|Приклад 6]] |
+| [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] | теорема | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]], [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]], [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]], [[al.03.09 Cubic equations#^thm-lagrange\|Резольвенти Лагранжа]], [[al.11.05 Invariants#^ex-6\|Приклад 6]], [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] |
 | [[al.03.08 Symmetric polynomials#^lem-1\|Лема 1]] | теорема | [[al.03.08 Symmetric polynomials#^def-symmetric\|Означення 1]], [[al.03.07 Polynomials in several variables#^def-lex\|Лексикографічний порядок]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] |
 | [[al.03.08 Symmetric polynomials#^lem-2\|Лема 2]] | теорема | [[al.03.07 Polynomials in several variables#^prop-leading\|Пропозиція 3]] | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.03.09 Cubic equations#^thm-eq28\|Формула]] |
 | [[al.03.08 Symmetric polynomials#^thm-roots\|Формула]] | теорема | [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]], [[al.03.02 General properties of polynomial roots#^thm-vieta\|Формули Вієта]] | [[al.03.09 Cubic equations#^def-discriminant\|Означення]] |
@@ -9168,7 +9245,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.07.06 Projective spaces#^def-1\|Означення 1]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.07.06 Projective spaces#^def-2\|Означення 2]], [[al.07.06 Projective spaces#^thm-1\|Теорема 1]], [[al.07.06 Projective spaces#^def-3\|Означення 3]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]] |
+| [[al.07.06 Projective spaces#^def-1\|Означення 1]] | озн. | [[al.05.01 Subspaces#^def-sum\|Означення 2]] | [[al.07.06 Projective spaces#^def-2\|Означення 2]], [[al.07.06 Projective spaces#^thm-1\|Теорема 1]], [[al.07.06 Projective spaces#^def-3\|Означення 3]], [[al.08.04 The Grassmann algebra#^thm-63\|Мінори як координати]], [[ca.06.01 Complex space#^def-compact\|Дві компактифікації]] |
 | [[al.07.06 Projective spaces#^def-2\|Означення 2]] | озн. | [[al.07.01 Affine spaces#^def-2\|Означення 2]], [[al.07.06 Projective spaces#^def-1\|Означення 1]] | [[al.07.06 Projective spaces#^def-coords\|Стандартні карти]] |
 | [[al.07.06 Projective spaces#^def-coords\|Стандартні карти]] | озн. | [[al.07.06 Projective spaces#^def-2\|Означення 2]] | [[al.07.06 Projective spaces#^eq-39\|Формули –]], [[al.07.06 Projective spaces#^def-cross\|Двійне відношення]], [[al.07.06 Projective spaces#^eq-43\|Рівняння –]] |
 | [[al.07.06 Projective spaces#^thm-task1\|Задача 1 Вінберга]] | теорема | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | — |
@@ -10127,7 +10204,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[ca.01.01 The complex plane#^prop-dot-cross\|Добуток складається зі скалярного й векторного]] | твердж. | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | — |
-| [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | озн. | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[ca.01.02 Functions of a complex variable#^def-function\|Функція, однолиста функція]], [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]], [[ca.01.03 Elementary functions#^def-mobius\|Дробово-лінійне відображення]], [[ca.01.03 Elementary functions#^thm-stereo\|Стереографічна проєкція конформна і зберігає кола]], [[ca.01.03 Elementary functions#^def-symmetric\|Симетричні точки]] |
+| [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | озн. | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[ca.01.02 Functions of a complex variable#^def-function\|Функція, однолиста функція]], [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]], [[ca.01.03 Elementary functions#^def-mobius\|Дробово-лінійне відображення]], [[ca.01.03 Elementary functions#^thm-stereo\|Стереографічна проєкція конформна і зберігає кола]], [[ca.01.03 Elementary functions#^def-symmetric\|Симетричні точки]], [[ca.06.01 Complex space#^def-compact\|Дві компактифікації]] |
 | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]] | теорема | [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]], [[an.02.04 Metric spaces and topological spaces#^def-equivalent\|Еквівалентні метрики й норми]] | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]], [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]], [[ca.01.03 Elementary functions#^thm-stereo\|Стереографічна проєкція конформна і зберігає кола]] |
 | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]] | теорема | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[an.02.07 Compact spaces. Elementary properties#^thm-finite-dim-compact\|Теорема 23]], [[an.02.07 Compact spaces. Elementary properties#^thm-bolzano-weierstrass\|Теорема 25]] | [[ca.01.01 The complex plane#^thm-apart\|Теорема 1: між замкненими множинами є проміжок]], [[ca.01.02 Functions of a complex variable#^thm-closed-continuous\|Неперервні функції на замкнених множинах]], [[ca.02.04 The integral#^lem-2\|Лема 2: основна лема]], [[ca.02.05 Taylor series#^lem-exhaustion\|Лема про вичерпування]], [[ca.02.06 Laurent series and singular points#^thm-rational\|Нескінченність; цілі й мероморфні функції]], [[ca.03.07 The concept of analytic continuation#^lem-radius\|Лема про радіуси]] |
 | [[ca.01.01 The complex plane#^thm-apart\|Теорема 1: між замкненими множинами є проміжок]] | теорема | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]] | [[ca.02.05 Taylor series#^lem-exhaustion\|Лема про вичерпування]] |
@@ -10146,7 +10223,7 @@ flowchart TB
 | [[ca.01.02 Functions of a complex variable#^def-function\|Функція, однолиста функція]] | озн. | [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]] |
 | [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]] | озн. | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | [[ca.01.03 Elementary functions#^thm-bijection\|Теорема 1]], [[ca.02.06 Laurent series and singular points#^def-types\|Ізольована особлива точка та її типи]] |
 | [[ca.01.02 Functions of a complex variable#^thm-closed-continuous\|Неперервні функції на замкнених множинах]] | теорема | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]], [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.02.08 Continuous functions on compact spaces#^thm-heine-cantor\|Теорема 31]] | [[ca.02.04 The integral#^thm-boundary\|Теорема 2]], [[ca.02.05 Taylor series#^thm-inequalities\|Нерівності Коші й теорема Ліувілля]] |
-| [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | озн. | [[an.07.01 Real vs complex differentiability#^def-wirtinger\|Похідні за і]], [[an.07.01 Real vs complex differentiability#^prop-split\|Розклад]] | [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]], [[ca.01.02 Functions of a complex variable#^def-holomorphic\|Голоморфна функція]], [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]], [[ca.01.03 Elementary functions#^thm-split\|Гіперболічні комплексні числа]] |
+| [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | озн. | [[an.07.01 Real vs complex differentiability#^def-wirtinger\|Похідні за і]], [[an.07.01 Real vs complex differentiability#^prop-split\|Розклад]] | [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]], [[ca.01.02 Functions of a complex variable#^def-holomorphic\|Голоморфна функція]], [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]], [[ca.01.03 Elementary functions#^thm-split\|Гіперболічні комплексні числа]], [[ca.06.02 The concept of holomorphy#^def-holomorphic\|Голоморфна функція]] |
 | [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]] | теорема | [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | [[ca.01.02 Functions of a complex variable#^cor-two\|Двох напрямків досить]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]] |
 | [[ca.01.02 Functions of a complex variable#^cor-two\|Двох напрямків досить]] | наслідок | [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]] | — |
 | [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]] | теорема | [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]], [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]] | [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]], [[ca.01.02 Functions of a complex variable#^thm-stretch\|Модуль — розтяг, аргумент — поворот]], [[ca.01.03 Elementary functions#^thm-exp\|Експонента]], [[ca.02.04 The integral#^lem-2\|Лема 2: основна лема]], [[ca.05.14 Harmonic and subharmonic functions#^thm-real-part\|Теореми 1, 2]] |
@@ -10204,7 +10281,7 @@ flowchart TB
 | [[ca.02.04 The integral#^def-boundary\|Орієнтована межа]] | озн. | — | [[ca.02.04 The integral#^thm-holes\|Теорема 1]] |
 | [[ca.02.04 The integral#^thm-holes\|Теорема 1]] | теорема | [[ca.02.04 The integral#^thm-cauchy\|Теореми 2–4]], [[ca.02.04 The integral#^def-boundary\|Орієнтована межа]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^thm-6\|Теорема 6]] | [[ca.02.04 The integral#^thm-boundary\|Теорема 2]], [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]], [[ca.02.06 Laurent series and singular points#^thm-residue\|Теореми 1–3]] |
 | [[ca.02.04 The integral#^thm-boundary\|Теорема 2]] | теорема | [[ca.02.04 The integral#^thm-holes\|Теорема 1]], [[ca.02.04 The integral#^thm-properties\|Властивості інтеграла]], [[ca.01.02 Functions of a complex variable#^thm-closed-continuous\|Неперервні функції на замкнених множинах]] | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]] |
-| [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]] | теорема | [[ca.02.04 The integral#^thm-boundary\|Теорема 2]], [[ca.02.04 The integral#^thm-holes\|Теорема 1]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^thm-9\|Теорема 9]] | [[ca.02.04 The integral#^cor-mean\|Теорема 2: про середнє]], [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]], [[ca.02.05 Taylor series#^thm-runge\|Теорема 2]], [[ca.02.06 Laurent series and singular points#^thm-laurent\|Теорема 1]] |
+| [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]] | теорема | [[ca.02.04 The integral#^thm-boundary\|Теорема 2]], [[ca.02.04 The integral#^thm-holes\|Теорема 1]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^thm-9\|Теорема 9]] | [[ca.02.04 The integral#^cor-mean\|Теорема 2: про середнє]], [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]], [[ca.02.05 Taylor series#^thm-runge\|Теорема 2]], [[ca.02.06 Laurent series and singular points#^thm-laurent\|Теорема 1]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] |
 | [[ca.02.04 The integral#^cor-mean\|Теорема 2: про середнє]] | наслідок | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[an.07.03 Consequences of Cauchy's second integral formula#^thm-12\|Теорема 12 і наслідок 9]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]] |
 | [[ca.02.04 The integral#^thm-green\|Теорема 3: формула Коші — Гріна]] | теорема | [[an.07.01 Real vs complex differentiability#^def-wirtinger\|Похідні за і]], [[an.07.01 Real vs complex differentiability#^thm-2\|Теорема 2]] | — |
 
@@ -10212,10 +10289,10 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]] | теорема | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.02.04 The integral#^thm-homotopy\|Теорема 1]], [[an.07.03 Consequences of Cauchy's second integral formula#^thm-11\|Теорема 11]] | [[ca.02.05 Taylor series#^thm-inequalities\|Нерівності Коші й теорема Ліувілля]], [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]], [[ca.02.05 Taylor series#^thm-three\|Теорема 4]], [[ca.02.05 Taylor series#^thm-zero\|Теорема 1]], [[ca.02.05 Taylor series#^thm-runge\|Теорема 2]], [[ca.03.07 The concept of analytic continuation#^lem-radius\|Лема про радіуси]], [[ca.05.13 Expansions of entire and meromorphic functions#^thm-mittag\|Теорема 1]] |
+| [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]] | теорема | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.02.04 The integral#^thm-homotopy\|Теорема 1]], [[an.07.03 Consequences of Cauchy's second integral formula#^thm-11\|Теорема 11]] | [[ca.02.05 Taylor series#^thm-inequalities\|Нерівності Коші й теорема Ліувілля]], [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]], [[ca.02.05 Taylor series#^thm-three\|Теорема 4]], [[ca.02.05 Taylor series#^thm-zero\|Теорема 1]], [[ca.02.05 Taylor series#^thm-runge\|Теорема 2]], [[ca.03.07 The concept of analytic continuation#^lem-radius\|Лема про радіуси]], [[ca.05.13 Expansions of entire and meromorphic functions#^thm-mittag\|Теорема 1]], [[ca.06.03 Holomorphic functions#^thm-hartogs-series\|Теорема 1]] |
 | [[ca.02.05 Taylor series#^thm-inequalities\|Нерівності Коші й теорема Ліувілля]] | теорема | [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]], [[ca.02.04 The integral#^thm-properties\|Властивості інтеграла]], [[ca.01.02 Functions of a complex variable#^thm-closed-continuous\|Неперервні функції на замкнених множинах]] | [[ca.02.06 Laurent series and singular points#^thm-rational\|Нескінченність; цілі й мероморфні функції]], [[ca.04.11 The Riemann mapping theorem#^thm-montel\|Теореми 1–3]], [[ca.05.13 Expansions of entire and meromorphic functions#^def-order\|Порядок і тип]] |
 | [[ca.02.05 Taylor series#^thm-abel\|Лема і теорема Абеля]] | теорема | — | [[ca.02.05 Taylor series#^thm-hadamard\|Формула Коші — Адамара]], [[ca.02.05 Taylor series#^thm-sum\|Теорема 5]] |
-| [[ca.02.05 Taylor series#^thm-hadamard\|Формула Коші — Адамара]] | теорема | [[ca.02.05 Taylor series#^thm-abel\|Лема і теорема Абеля]] | [[ca.02.05 Taylor series#^thm-sum\|Теорема 5]], [[ca.02.06 Laurent series and singular points#^thm-ring\|Область збіжності й єдиність]], [[ca.03.07 The concept of analytic continuation#^def-path\|Канонічний елемент; продовження вздовж шляху]] |
+| [[ca.02.05 Taylor series#^thm-hadamard\|Формула Коші — Адамара]] | теорема | [[ca.02.05 Taylor series#^thm-abel\|Лема і теорема Абеля]] | [[ca.02.05 Taylor series#^thm-sum\|Теорема 5]], [[ca.02.06 Laurent series and singular points#^thm-ring\|Область збіжності й єдиність]], [[ca.03.07 The concept of analytic continuation#^def-path\|Канонічний елемент; продовження вздовж шляху]], [[ca.06.03 Holomorphic functions#^thm-hadamard\|Теорема 4]] |
 | [[ca.02.05 Taylor series#^thm-sum\|Теорема 5]] | теорема | [[ca.02.05 Taylor series#^thm-hadamard\|Формула Коші — Адамара]], [[ca.02.05 Taylor series#^thm-abel\|Лема і теорема Абеля]], [[ca.02.04 The integral#^lem-1\|Лема 1]], [[ca.02.04 The integral#^thm-cauchy\|Теореми 2–4]] | [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]], [[ca.02.05 Taylor series#^thm-three\|Теорема 4]], [[ca.02.05 Taylor series#^thm-zero\|Теорема 1]] |
 | [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]] | теорема | [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]], [[ca.02.05 Taylor series#^thm-sum\|Теорема 5]], [[ca.02.04 The integral#^thm-holes\|Теорема 1]], [[an.07.03 Consequences of Cauchy's second integral formula#^thm-10\|Теорема 10]] | [[ca.02.05 Taylor series#^thm-morera\|Теорема 3]], [[ca.02.05 Taylor series#^def-order\|Порядок нуля]], [[ca.02.05 Taylor series#^thm-weierstrass\|Теорема 1]], [[ca.02.06 Laurent series and singular points#^thm-compute\|Як рахувати]] |
 | [[ca.02.05 Taylor series#^thm-morera\|Теорема 3]] | теорема | [[ca.02.04 The integral#^lem-1\|Лема 1]], [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]] | [[ca.02.05 Taylor series#^thm-three\|Теорема 4]], [[ca.02.05 Taylor series#^thm-weierstrass\|Теорема 1]], [[ca.04.12 Boundary correspondence and the symmetry principle#^lem-gluing\|Лема про неперервне продовження]] |
@@ -10224,7 +10301,7 @@ flowchart TB
 | [[ca.02.05 Taylor series#^thm-unique\|Теорема 2: єдиності]] | теорема | [[ca.02.05 Taylor series#^thm-zero\|Теорема 1]], [[ca.01.01 The complex plane#^thm-clopen\|Теорема 2: відкрито-замкнена частина]], [[an.07.03 Consequences of Cauchy's second integral formula#^cor-identity\|Наслідки 3–6]] | [[ca.03.07 The concept of analytic continuation#^def-continuation\|Аналітичне продовження]], [[ca.03.07 The concept of analytic continuation#^thm-path\|Теореми 1–2]], [[ca.03.09 The concept of a Riemann surface#^thm-manifold\|Теорема 1]], [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]], [[ca.05.13 Expansions of entire and meromorphic functions#^thm-domain\|Теорема 4]], [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]] |
 | [[ca.02.05 Taylor series#^def-order\|Порядок нуля]] | озн. | [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]], [[ca.02.05 Taylor series#^thm-zero\|Теорема 1]] | [[ca.02.05 Taylor series#^thm-order\|Теорема 3]] |
 | [[ca.02.05 Taylor series#^thm-order\|Теорема 3]] | теорема | [[ca.02.05 Taylor series#^thm-zero\|Теорема 1]], [[ca.02.05 Taylor series#^def-order\|Порядок нуля]] | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]] |
-| [[ca.02.05 Taylor series#^thm-weierstrass\|Теорема 1]] | теорема | [[ca.02.05 Taylor series#^thm-morera\|Теорема 3]], [[ca.02.04 The integral#^lem-2\|Лема 2: основна лема]], [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]], [[an.07.03 Consequences of Cauchy's second integral formula#^thm-15\|Теорема 15 і наслідок 1]] | [[ca.02.06 Laurent series and singular points#^thm-ring\|Область збіжності й єдиність]], [[ca.03.07 The concept of analytic continuation#^thm-gamma\|Гамма-функція]], [[ca.05.13 Expansions of entire and meromorphic functions#^thm-mittag\|Теорема 1]], [[ca.05.13 Expansions of entire and meromorphic functions#^thm-product\|Теорема 1]] |
+| [[ca.02.05 Taylor series#^thm-weierstrass\|Теорема 1]] | теорема | [[ca.02.05 Taylor series#^thm-morera\|Теорема 3]], [[ca.02.04 The integral#^lem-2\|Лема 2: основна лема]], [[ca.02.05 Taylor series#^thm-derivatives\|Теореми 1 і 2]], [[an.07.03 Consequences of Cauchy's second integral formula#^thm-15\|Теорема 15 і наслідок 1]] | [[ca.02.06 Laurent series and singular points#^thm-ring\|Область збіжності й єдиність]], [[ca.03.07 The concept of analytic continuation#^thm-gamma\|Гамма-функція]], [[ca.05.13 Expansions of entire and meromorphic functions#^thm-mittag\|Теорема 1]], [[ca.05.13 Expansions of entire and meromorphic functions#^thm-product\|Теорема 1]], [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]] |
 | [[ca.02.05 Taylor series#^lem-exhaustion\|Лема про вичерпування]] | теорема | [[ca.01.01 The complex plane#^thm-apart\|Теорема 1: між замкненими множинами є проміжок]], [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]] | [[ca.02.05 Taylor series#^thm-runge\|Теорема 2]] |
 | [[ca.02.05 Taylor series#^thm-runge\|Теорема 2]] | теорема | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.02.05 Taylor series#^lem-exhaustion\|Лема про вичерпування]], [[ca.01.01 The complex plane#^thm-clopen\|Теорема 2: відкрито-замкнена частина]], [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]] | — |
 
@@ -10232,7 +10309,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[ca.02.06 Laurent series and singular points#^thm-laurent\|Теорема 1]] | теорема | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.02.04 The integral#^thm-homotopy\|Теорема 1]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-16\|Теорема 16]] | [[ca.02.06 Laurent series and singular points#^thm-fourier\|Ряд Фур'є — це ряд Лорана]], [[ca.02.06 Laurent series and singular points#^thm-types\|Теореми 1–3]], [[ca.03.08 The concept of an analytic function#^thm-puiseux\|Ряд Пюізо]] |
+| [[ca.02.06 Laurent series and singular points#^thm-laurent\|Теорема 1]] | теорема | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.02.04 The integral#^thm-homotopy\|Теорема 1]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-16\|Теорема 16]] | [[ca.02.06 Laurent series and singular points#^thm-fourier\|Ряд Фур'є — це ряд Лорана]], [[ca.02.06 Laurent series and singular points#^thm-types\|Теореми 1–3]], [[ca.03.08 The concept of an analytic function#^thm-puiseux\|Ряд Пюізо]], [[ca.06.03 Holomorphic functions#^thm-laurent\|Теорема 2]] |
 | [[ca.02.06 Laurent series and singular points#^thm-ring\|Область збіжності й єдиність]] | теорема | [[ca.02.05 Taylor series#^thm-hadamard\|Формула Коші — Адамара]], [[ca.02.05 Taylor series#^thm-weierstrass\|Теорема 1]] | [[ca.02.06 Laurent series and singular points#^thm-fourier\|Ряд Фур'є — це ряд Лорана]], [[ca.02.06 Laurent series and singular points#^thm-types\|Теореми 1–3]] |
 | [[ca.02.06 Laurent series and singular points#^thm-fourier\|Ряд Фур'є — це ряд Лорана]] | теорема | [[ca.02.06 Laurent series and singular points#^thm-laurent\|Теорема 1]], [[ca.02.06 Laurent series and singular points#^thm-ring\|Область збіжності й єдиність]] | — |
 | [[ca.02.06 Laurent series and singular points#^def-types\|Ізольована особлива точка та її типи]] | озн. | [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^def-residue\|Регулярна точка, полюс, істотна особливість, лишок]] | [[ca.02.06 Laurent series and singular points#^def-residue\|Лишок]], [[ca.03.08 The concept of an analytic function#^def-branch\|Ізольована особлива точка, розгалуження]] |
@@ -10286,13 +10363,13 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[ca.04.10 Geometric principles#^thm-argument\|Теореми 1 і 2]] | теорема | [[ca.02.06 Laurent series and singular points#^thm-residue\|Теореми 1–3]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-25\|Теореми 25 і 26]], [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[ca.03.08 The concept of an analytic function#^thm-root-log\|Корінь і логарифм]] | [[ca.04.10 Geometric principles#^thm-rouche\|Теорема 3]], [[ca.04.12 Boundary correspondence and the symmetry principle#^thm-converse\|Обернений принцип]] |
+| [[ca.04.10 Geometric principles#^thm-argument\|Теореми 1 і 2]] | теорема | [[ca.02.06 Laurent series and singular points#^thm-residue\|Теореми 1–3]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-25\|Теореми 25 і 26]], [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[ca.03.08 The concept of an analytic function#^thm-root-log\|Корінь і логарифм]] | [[ca.04.10 Geometric principles#^thm-rouche\|Теорема 3]], [[ca.04.12 Boundary correspondence and the symmetry principle#^thm-converse\|Обернений принцип]], [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] |
 | [[ca.04.10 Geometric principles#^thm-rouche\|Теорема 3]] | теорема | [[ca.04.10 Geometric principles#^thm-argument\|Теореми 1 і 2]] | [[ca.04.10 Geometric principles#^thm-fta\|Теорема 4]], [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]], [[ca.04.11 The Riemann mapping theorem#^thm-hurwitz\|Теорема 5 і наслідок]] |
 | [[ca.04.10 Geometric principles#^thm-fta\|Теорема 4]] | теорема | [[ca.04.10 Geometric principles#^thm-rouche\|Теорема 3]], [[al.03.03 Fundamental theorem of algebra#^thm-fta\|Теорема 1]] | — |
 | [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]] | теорема | [[ca.04.10 Geometric principles#^thm-rouche\|Теорема 3]], [[ca.02.05 Taylor series#^thm-unique\|Теорема 2: єдиності]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^cor-open\|Наслідки 4–5]] | [[ca.04.10 Geometric principles#^thm-local\|Локальне обернення; теорема 2]], [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]], [[ca.04.11 The Riemann mapping theorem#^thm-riemann\|Теорема Рімана]], [[ca.04.12 Boundary correspondence and the symmetry principle#^thm-converse\|Обернений принцип]] |
 | [[ca.04.10 Geometric principles#^thm-local\|Локальне обернення; теорема 2]] | теорема | [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]], [[ca.03.08 The concept of an analytic function#^def-branch\|Ізольована особлива точка, розгалуження]] | [[ca.04.10 Geometric principles#^thm-lagrange\|Ряд Бюрмана — Лагранжа]], [[ca.04.11 The Riemann mapping theorem#^def-isomorphism\|Конформний ізоморфізм]] |
 | [[ca.04.10 Geometric principles#^thm-lagrange\|Ряд Бюрмана — Лагранжа]] | теорема | [[ca.04.10 Geometric principles#^thm-local\|Локальне обернення; теорема 2]], [[ca.02.06 Laurent series and singular points#^thm-residue\|Теореми 1–3]] | — |
-| [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]] | теорема | [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]], [[an.07.03 Consequences of Cauchy's second integral formula#^cor-maximum\|Наслідки 1–4]] | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]], [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]] |
+| [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]] | теорема | [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]], [[an.07.03 Consequences of Cauchy's second integral formula#^cor-maximum\|Наслідки 1–4]] | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]], [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]], [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] |
 | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]] | теорема | [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]], [[ca.02.05 Taylor series#^thm-order\|Теорема 3]] | [[ca.04.11 The Riemann mapping theorem#^thm-automorphisms\|Теорема 2]], [[ca.04.11 The Riemann mapping theorem#^thm-pick\|Лема Шварца — Піка]], [[ca.04.11 The Riemann mapping theorem#^def-radius\|Конформний радіус]] |
 
 ## [[ca.04.11 The Riemann mapping theorem\|ca.04.11 Теорема Рімана]]
@@ -10348,14 +10425,59 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[ca.05.14 Harmonic and subharmonic functions#^def-harmonic\|Гармонічна функція]] | озн. | — | [[ca.05.14 Harmonic and subharmonic functions#^def-subharmonic\|Означення 1, 2]] |
+| [[ca.05.14 Harmonic and subharmonic functions#^def-harmonic\|Гармонічна функція]] | озн. | — | [[ca.05.14 Harmonic and subharmonic functions#^def-subharmonic\|Означення 1, 2]], [[ca.06.02 The concept of holomorphy#^def-pluriharmonic\|Плюригармонічна функція]] |
 | [[ca.05.14 Harmonic and subharmonic functions#^thm-real-part\|Теореми 1, 2]] | теорема | [[ca.02.04 The integral#^thm-homotopy\|Теорема 1]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]] |
 | [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-real-part\|Теореми 1, 2]], [[ca.02.04 The integral#^cor-mean\|Теорема 2: про середнє]], [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]], [[an.07.03 Consequences of Cauchy's second integral formula#^cor-liouville\|Наслідки]], [[ca.02.05 Taylor series#^thm-unique\|Теорема 2: єдиності]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] |
 | [[ca.05.14 Harmonic and subharmonic functions#^thm-mean\|Теорема 3]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-harnack\|Теорема 4]] |
 | [[ca.05.14 Harmonic and subharmonic functions#^thm-harnack\|Теорема 4]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-mean\|Теорема 3]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-36\|Теорема 36]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-criterion\|Теорема 5]] |
-| [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]], [[ca.04.11 The Riemann mapping theorem#^thm-riemann\|Теорема Рімана]], [[ca.04.12 Boundary correspondence and the symmetry principle#^thm-caratheodory\|Теорема Каратеодорі]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-mean\|Теорема 3]], [[ca.05.14 Harmonic and subharmonic functions#^thm-majorant\|Теореми 1–4]] |
+| [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]], [[ca.04.11 The Riemann mapping theorem#^thm-riemann\|Теорема Рімана]], [[ca.04.12 Boundary correspondence and the symmetry principle#^thm-caratheodory\|Теорема Каратеодорі]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-mean\|Теорема 3]], [[ca.05.14 Harmonic and subharmonic functions#^thm-majorant\|Теореми 1–4]], [[ca.06.02 The concept of holomorphy#^thm-dirichlet\|Задача Діріхле для полікруга]] |
 | [[ca.05.14 Harmonic and subharmonic functions#^def-subharmonic\|Означення 1, 2]] | озн. | [[ca.05.14 Harmonic and subharmonic functions#^def-harmonic\|Гармонічна функція]], [[an.02.08 Continuous functions on compact spaces#^def-semicontinuous\|Напівнеперервна функція]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-majorant\|Теореми 1–4]] |
 | [[ca.05.14 Harmonic and subharmonic functions#^thm-majorant\|Теореми 1–4]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^def-subharmonic\|Означення 1, 2]], [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | [[ca.05.14 Harmonic and subharmonic functions#^thm-criterion\|Теорема 5]] |
 | [[ca.05.14 Harmonic and subharmonic functions#^thm-criterion\|Теорема 5]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-harnack\|Теорема 4]], [[ca.05.14 Harmonic and subharmonic functions#^thm-majorant\|Теореми 1–4]] | [[ca.05.14 Harmonic and subharmonic functions#^cor-log\|Наслідок]], [[ca.05.14 Harmonic and subharmonic functions#^thm-hartogs\|Теорема 6]] |
 | [[ca.05.14 Harmonic and subharmonic functions#^cor-log\|Наслідок]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-criterion\|Теорема 5]] | — |
 | [[ca.05.14 Harmonic and subharmonic functions#^thm-hartogs\|Теорема 6]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-criterion\|Теорема 5]], [[an.04.04 Lebesgue convergence theorem. The space L1#^lemma-36\|Лема]] | — |
+
+## [[ca.06.01 Complex space\|ca.06.01 Комплексний простір]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.06.01 Complex space#^def-space\|Комплексний простір]] | озн. | — | [[ca.06.01 Complex space#^def-plane\|Аналітична площина]], [[ca.06.02 The concept of holomorphy#^def-holomorphic\|Голоморфна функція]] |
+| [[ca.06.01 Complex space#^def-plane\|Аналітична площина]] | озн. | [[ca.06.01 Complex space#^def-space\|Комплексний простір]] | [[ca.06.01 Complex space#^thm-invariant\|Як упізнати]], [[ca.06.01 Complex space#^def-compact\|Дві компактифікації]] |
+| [[ca.06.01 Complex space#^thm-invariant\|Як упізнати]] | теорема | [[ca.06.01 Complex space#^def-plane\|Аналітична площина]] | — |
+| [[ca.06.01 Complex space#^def-metrics\|Дві метрики]] | озн. | — | — |
+| [[ca.06.01 Complex space#^def-compact\|Дві компактифікації]] | озн. | [[ca.06.01 Complex space#^def-plane\|Аналітична площина]], [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]], [[al.07.06 Projective spaces#^def-1\|Означення 1]] | [[ca.06.01 Complex space#^thm-hopf\|Прямі як кола на сфері]] |
+| [[ca.06.01 Complex space#^thm-hopf\|Прямі як кола на сфері]] | теорема | [[ca.06.01 Complex space#^def-compact\|Дві компактифікації]], [[an.02.08 Continuous functions on compact spaces#^thm-image-compact\|Теорема 28]] | — |
+| [[ca.06.01 Complex space#^def-balls\|Куля й полікруг]] | озн. | — | [[ca.06.01 Complex space#^thm-slices\|Прямі в кулі й бікрузі]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]], [[ca.06.03 Holomorphic functions#^thm-shilov\|Приклади 1, 2]] |
+| [[ca.06.01 Complex space#^thm-slices\|Прямі в кулі й бікрузі]] | теорема | [[ca.06.01 Complex space#^def-balls\|Куля й полікруг]] | — |
+| [[ca.06.01 Complex space#^def-domains\|Області з симетрією]] | озн. | — | [[ca.06.03 Holomorphic functions#^thm-reinhardt\|Теореми 1, 2]], [[ca.06.03 Holomorphic functions#^def-hartogs-series\|Ряд Гартогса]] |
+
+## [[ca.06.02 The concept of holomorphy\|ca.06.02 Поняття голоморфності]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.06.02 The concept of holomorphy#^def-holomorphic\|Голоморфна функція]] | озн. | [[ca.06.01 Complex space#^def-space\|Комплексний простір]], [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | — |
+| [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | теорема | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.06.01 Complex space#^def-balls\|Куля й полікруг]] | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]], [[ca.06.02 The concept of holomorphy#^cor-equivalent\|Наслідок]], [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]], [[ca.06.03 Holomorphic functions#^thm-reinhardt\|Теореми 1, 2]], [[ca.06.03 Holomorphic functions#^thm-laurent\|Теорема 2]] |
+| [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]], [[ca.06.03 Holomorphic functions#^def-convergence\|Область збіжності]], [[ca.06.03 Holomorphic functions#^thm-convex\|Теорема 3]] |
+| [[ca.06.02 The concept of holomorphy#^def-pluriharmonic\|Плюригармонічна функція]] | озн. | [[ca.05.14 Harmonic and subharmonic functions#^def-harmonic\|Гармонічна функція]] | [[ca.06.02 The concept of holomorphy#^thm-pluriharmonic\|Теореми 1, 2]] |
+| [[ca.06.02 The concept of holomorphy#^thm-pluriharmonic\|Теореми 1, 2]] | теорема | [[ca.06.02 The concept of holomorphy#^def-pluriharmonic\|Плюригармонічна функція]], [[an.06.04 Coboundary (exterior derivative)#^def-closed\|Замкнена форма; точна форма]] | — |
+| [[ca.06.02 The concept of holomorphy#^thm-dirichlet\|Задача Діріхле для полікруга]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | — |
+| [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]] | теорема | — | [[ca.06.02 The concept of holomorphy#^cor-equivalent\|Наслідок]], [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]], [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] |
+| [[ca.06.02 The concept of holomorphy#^cor-equivalent\|Наслідок]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | — |
+
+## [[ca.06.03 Holomorphic functions\|ca.06.03 Голоморфні функції]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] |
+| [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] | теорема | [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]], [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]] | [[ca.06.03 Holomorphic functions#^def-shilov\|Межа Шилова]] |
+| [[ca.06.03 Holomorphic functions#^def-shilov\|Межа Шилова]] | озн. | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] | [[ca.06.03 Holomorphic functions#^thm-shilov\|Приклади 1, 2]] |
+| [[ca.06.03 Holomorphic functions#^thm-shilov\|Приклади 1, 2]] | теорема | [[ca.06.03 Holomorphic functions#^def-shilov\|Межа Шилова]], [[ca.06.01 Complex space#^def-balls\|Куля й полікруг]] | — |
+| [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]] | теорема | [[ca.02.05 Taylor series#^thm-weierstrass\|Теорема 1]], [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | — |
+| [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] | теорема | [[ca.04.10 Geometric principles#^thm-argument\|Теореми 1 і 2]], [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]], [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] | — |
+| [[ca.06.03 Holomorphic functions#^def-convergence\|Область збіжності]] | озн. | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | — |
+| [[ca.06.03 Holomorphic functions#^thm-reinhardt\|Теореми 1, 2]] | теорема | [[ca.06.01 Complex space#^def-domains\|Області з симетрією]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | [[ca.06.03 Holomorphic functions#^thm-hadamard\|Теорема 4]] |
+| [[ca.06.03 Holomorphic functions#^thm-convex\|Теорема 3]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | — |
+| [[ca.06.03 Holomorphic functions#^thm-hadamard\|Теорема 4]] | теорема | [[ca.02.05 Taylor series#^thm-hadamard\|Формула Коші — Адамара]], [[ca.06.03 Holomorphic functions#^thm-reinhardt\|Теореми 1, 2]] | — |
+| [[ca.06.03 Holomorphic functions#^def-hartogs-series\|Ряд Гартогса]] | озн. | [[ca.06.01 Complex space#^def-domains\|Області з симетрією]] | — |
+| [[ca.06.03 Holomorphic functions#^thm-hartogs-series\|Теорема 1]] | теорема | [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]] | — |
+| [[ca.06.03 Holomorphic functions#^thm-laurent\|Теорема 2]] | теорема | [[ca.02.06 Laurent series and singular points#^thm-laurent\|Теорема 1]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | — |

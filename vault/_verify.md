@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 799 з 799 пунктів.**
+**Відкрито 813 з 813 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -200,6 +200,9 @@ tags: [moc, generated]
 | [[ca.04.12 Boundary correspondence and the symmetry principle#Перевірка\|§04.12]] | чернетка | 6 / 6 | с. 207, 217 |
 | [[ca.05.13 Expansions of entire and meromorphic functions#Перевірка\|§05.13]] | чернетка | 5 / 5 | с. 237 |
 | [[ca.05.14 Harmonic and subharmonic functions#Перевірка\|§05.14]] | чернетка | 6 / 6 | с. 238, 244 |
+| [[ca.06.01 Complex space#Перевірка\|§06.01]] | чернетка | 4 / 4 | с. 263, 264, 266, 267, 268 |
+| [[ca.06.02 The concept of holomorphy#Перевірка\|§06.02]] | чернетка | 5 / 5 | с. 277 |
+| [[ca.06.03 Holomorphic functions#Перевірка\|§06.03]] | чернетка | 5 / 5 | с. 83, 291, 295 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1930,3 +1933,32 @@ tags: [moc, generated]
 - ☐ Доведення, п. 45–46: [[ca.05.14 Harmonic and subharmonic functions#^proof-dirichlet|Пуассон]], [[ca.05.14 Harmonic and subharmonic functions#^proof-majorant|мажоранти]], [[ca.05.14 Harmonic and subharmonic functions#^proof-criterion|критерій]], [[ca.05.14 Harmonic and subharmonic functions#^proof-log|логарифм]], [[ca.05.14 Harmonic and subharmonic functions#^proof-hartogs|Гартогс]].
 - ☐ Умови задач автора: додатність у [[ca.05.14 Harmonic and subharmonic functions#^ex-half-plane|вправі 5]], монотонність у [[ca.05.14 Harmonic and subharmonic functions#^ex-composition|вправі 9]].
 - ☐ Наше: вправи 1–10, задачі 1–4.
+
+## §06.01 Комплексний простір
+
+Сторінки скану: с. 263, 264, 266, 267, 268 · `uv run mathkit review ca.06.01 --render`
+
+- ☐ Звірка зі сканом: [[ca.06.01 Complex space#^verify-angles|межі для кутів, с. 266–268]], [[ca.06.01 Complex space#^verify-terms|термінологія]].
+- ☐ П. 1: [[ca.06.01 Complex space#^proof-invariant|інваріантність відносно множення на $i$]], [[ca.06.01 Complex space#^proof-hopf|кола на сфері]].
+- ☐ П. 2: [[ca.06.01 Complex space#^proof-slices|перерізи прямими]], таблиця діаграм.
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §06.02 Поняття голоморфності
+
+Сторінки скану: с. 277 · `uv run mathkit review ca.06.02 --render`
+
+- ☐ Звірка зі сканом: [[ca.06.02 The concept of holomorphy#^verify-terms|термінологія й риски на с. 277]].
+- ☐ Прогалини: [[ca.06.02 The concept of holomorphy#^gap-local|локально й глобально]], [[ca.06.02 The concept of holomorphy#^gap-mixed|змішані похідні, с. 273]].
+- ☐ Доведення, п. 3–4: [[ca.06.02 The concept of holomorphy#^proof-cauchy|кратна формула Коші]], [[ca.06.02 The concept of holomorphy#^proof-series|ряди]], [[ca.06.02 The concept of holomorphy#^proof-pluriharmonic|плюригармонічні]], [[ca.06.02 The concept of holomorphy#^proof-dirichlet|які дані годяться]].
+- ☐ Доведення, п. 5: [[ca.06.02 The concept of holomorphy#^proof-continuous|лема 1]], [[ca.06.02 The concept of holomorphy#^proof-osgood|Осґуд]], [[ca.06.02 The concept of holomorphy#^proof-hartogs|Гартогс]], [[ca.06.02 The concept of holomorphy#^proof-main|теорема]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §06.03 Голоморфні функції
+
+Сторінки скану: с. 83, 291, 295 · `uv run mathkit review ca.06.03 --render`
+
+- ☐ Звірка зі сканом: [[ca.06.03 Holomorphic functions#^verify-terms|термінологія й підписи рис. 83]].
+- ☐ Прогалини: [[ca.06.03 Holomorphic functions#^gap-shilov|існування межі Шилова]], [[ca.06.03 Holomorphic functions#^gap-radii|формула (6) і означення радіусів]].
+- ☐ Доведення, п. 6: [[ca.06.03 Holomorphic functions#^proof-unique|єдиність]], [[ca.06.03 Holomorphic functions#^proof-maximum|максимум]], [[ca.06.03 Holomorphic functions#^proof-shilov|межа Шилова]], [[ca.06.03 Holomorphic functions#^proof-limits|Ліувілль і Вейєрштрасс]], [[ca.06.03 Holomorphic functions#^proof-preparation|підготовча теорема]], [[ca.06.03 Holomorphic functions#^proof-parameter|параметр]].
+- ☐ Доведення, п. 7–8: [[ca.06.03 Holomorphic functions#^proof-reinhardt|ряди]], [[ca.06.03 Holomorphic functions#^proof-convex|логарифмічна опуклість]], [[ca.06.03 Holomorphic functions#^proof-hadamard|Коші — Адамар]].
+- ☐ Наше: вправи 1–4, задачі 1–4.

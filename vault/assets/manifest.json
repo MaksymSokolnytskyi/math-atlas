@@ -19670,6 +19670,384 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.06.01-bidisc": {
+    "file": "ca.06.01-bidisc.webp",
+    "node": "ca.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4df76e74de3e02b1",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-fibres": {
+    "file": "ca.06.01-fibres.webp",
+    "node": "ca.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7f9c2c12088a7c6a",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-hartogs": {
+    "file": "ca.06.01-hartogs.webp",
+    "node": "ca.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1dbcab5a80083fd3",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-lines": {
+    "file": "ca.06.01-lines.webp",
+    "node": "ca.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "082a56b02bb01dc2",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-peaks": {
+    "file": "ca.06.01-peaks.svg",
+    "node": "ca.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8684e0722754cee8",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-phases": {
+    "file": "ca.06.01-phases.webp",
+    "node": "ca.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "fb5980883e4e6580",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-planes": {
+    "file": "ca.06.01-planes.webp",
+    "node": "ca.06.01",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "90c19960002f5e2a",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-reinhardt": {
+    "file": "ca.06.01-reinhardt.svg",
+    "node": "ca.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4e8dae883c6de29b",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-slices": {
+    "file": "ca.06.01-slices.svg",
+    "node": "ca.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "8257fe89788e70d2",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.01-turns": {
+    "file": "ca.06.01-turns.svg",
+    "node": "ca.06.01",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b04a9a867aec8802",
+    "source": "src/mathkit/figures/complex/ca_06_space.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.02-kernel": {
+    "file": "ca.06.02-kernel.webp",
+    "node": "ca.06.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e3e34bf4e161a075",
+    "source": "src/mathkit/figures/complex/ca_06_holomorphy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.02-knobs": {
+    "file": "ca.06.02-knobs.svg",
+    "node": "ca.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "523fc0dff9518c0f",
+    "source": "src/mathkit/figures/complex/ca_06_holomorphy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.02-quadrants": {
+    "file": "ca.06.02-quadrants.svg",
+    "node": "ca.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4a282353628b2a0e",
+    "source": "src/mathkit/figures/complex/ca_06_holomorphy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.02-seats": {
+    "file": "ca.06.02-seats.svg",
+    "node": "ca.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4112621df77575d2",
+    "source": "src/mathkit/figures/complex/ca_06_holomorphy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.02-separate": {
+    "file": "ca.06.02-separate.webp",
+    "node": "ca.06.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d8ff79cc287d268c",
+    "source": "src/mathkit/figures/complex/ca_06_holomorphy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.02-spectra": {
+    "file": "ca.06.02-spectra.svg",
+    "node": "ca.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a823c76d1c4ee135",
+    "source": "src/mathkit/figures/complex/ca_06_holomorphy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.02-square": {
+    "file": "ca.06.02-square.webp",
+    "node": "ca.06.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e829eb6af62e91bf",
+    "source": "src/mathkit/figures/complex/ca_06_holomorphy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.02-steps": {
+    "file": "ca.06.02-steps.svg",
+    "node": "ca.06.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "123db0435510d17e",
+    "source": "src/mathkit/figures/complex/ca_06_holomorphy.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-alignments": {
+    "file": "ca.06.03-alignments.svg",
+    "node": "ca.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "83b355d43683ff75",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-cones": {
+    "file": "ca.06.03-cones.webp",
+    "node": "ca.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2ac0ec29eaa19327",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-corner": {
+    "file": "ca.06.03-corner.svg",
+    "node": "ca.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fde20706795c49c4",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-filters": {
+    "file": "ca.06.03-filters.svg",
+    "node": "ca.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d00c4de34425882f",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-gates": {
+    "file": "ca.06.03-gates.svg",
+    "node": "ca.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "48c6241abec6b6e8",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-hull": {
+    "file": "ca.06.03-hull.svg",
+    "node": "ca.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "13bacb14658a4ad4",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-radii": {
+    "file": "ca.06.03-radii.webp",
+    "node": "ca.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ce69f47c32704976",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-smoothers": {
+    "file": "ca.06.03-smoothers.svg",
+    "node": "ca.06.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3896d6a015a1e0a2",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.06.03-zeros": {
+    "file": "ca.06.03-zeros.webp",
+    "node": "ca.06.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "53fee8eda376e044",
+    "source": "src/mathkit/figures/complex/ca_06_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

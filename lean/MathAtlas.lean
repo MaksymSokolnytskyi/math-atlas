@@ -185,3 +185,6 @@ import MathAtlas.Complex.Ch04.Riemann
 import MathAtlas.Complex.Ch04.Symmetry
 import MathAtlas.Complex.Ch05.Expansions
 import MathAtlas.Complex.Ch05.Harmonic
+import MathAtlas.Complex.Ch06.Space
+import MathAtlas.Complex.Ch06.Holomorphy
+import MathAtlas.Complex.Ch06.Functions

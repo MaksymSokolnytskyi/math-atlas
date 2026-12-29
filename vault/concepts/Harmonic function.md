@@ -3,7 +3,7 @@ type: concept
 uk: "Гармонічна функція"
 ru: "Гармоническая функция"
 fr: "Fonction harmonique"
-nodes: [ca.05.14, ca.01.02]
+nodes: [ca.05.14, ca.01.02, ca.06.02]
 aliases: [гармонічна функція, harmonic functions, задача Діріхле, Dirichlet problem, ядро Пуассона, Poisson kernel, субгармонічна функція, subharmonic function, гармонічна міра, harmonic measure]
 ---
 
