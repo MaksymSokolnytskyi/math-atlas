@@ -36,7 +36,7 @@ chapters:
     en: Properties of holomorphic functions
     sections:
       - {n: 4, slug: integral, uk: "Інтеграл", en: "The integral", src: ["shabat:2.4"], status: drafted}
-      - {n: 5, slug: taylor-series, uk: "Ряди Тейлора", en: "Taylor series", src: ["shabat:2.5"], status: todo}
+      - {n: 5, slug: taylor-series, uk: "Ряди Тейлора", en: "Taylor series", src: ["shabat:2.5"], status: drafted}
       - {n: 6, slug: laurent-singularities, uk: "Ряди Лорана й особливі точки", en: "Laurent series and singular points", src: ["shabat:2.6"], status: todo}
 
   - n: 3

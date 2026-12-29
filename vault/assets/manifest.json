@@ -18466,6 +18466,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.02.05-comet": {
+    "file": "ca.02.05-comet.webp",
+    "node": "ca.02.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1c7801fee1608f13",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.05-disc": {
+    "file": "ca.02.05-disc.svg",
+    "node": "ca.02.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ce0da2023aba53fc",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.05-edge": {
+    "file": "ca.02.05-edge.webp",
+    "node": "ca.02.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "09e711cc3d55b6d3",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.05-exhaust": {
+    "file": "ca.02.05-exhaust.svg",
+    "node": "ca.02.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "46cae0dc3902a3ee",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.05-order": {
+    "file": "ca.02.05-order.svg",
+    "node": "ca.02.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "3d5c9fc5722b3fe7",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.05-poles": {
+    "file": "ca.02.05-poles.webp",
+    "node": "ca.02.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "7d959ba35b3aee23",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.05-polymer": {
+    "file": "ca.02.05-polymer.svg",
+    "node": "ca.02.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a66e233e71aff39e",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.05-runge": {
+    "file": "ca.02.05-runge.webp",
+    "node": "ca.02.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6a10b3cdc48d2c62",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.05-solver": {
+    "file": "ca.02.05-solver.svg",
+    "node": "ca.02.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c8d059fd729fcc78",
+    "source": "src/mathkit/figures/complex/ca_02_taylor.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

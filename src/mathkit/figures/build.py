@@ -12,6 +12,7 @@ import ast
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -125,11 +126,26 @@ class _WebPWriter(PillowWriter):
         )  # fmt: skip
 
 
+def _stable_ids(svg: Path) -> None:
+    """Рамки обрізання й маркери нумеруємо за порядком появи.
+
+    matplotlib називає їх хешем координат, а розкладка (constrained layout) обчислює ті координати
+    з точністю до останнього біта — тож однаковий малюнок інколи діставав різні назви."""
+    names: dict[bytes, bytes] = {}
+    text = re.sub(
+        rb'(id="|#)([pm][0-9a-f]{10})(?=[")])',
+        lambda m: m[1] + names.setdefault(m[2], b"%c%d" % (m[2][0], len(names) + 1)),
+        svg.read_bytes(),
+    )
+    svg.write_bytes(text)
+
+
 def _render(spec: FigureSpec, out: Path) -> None:
     style.use()
     rng = np.random.default_rng(spec.seed)
     if spec.kind == "svg":
         style.save(spec.obj(rng), out)
+        _stable_ids(out)
     elif spec.kind == "webp":
         import matplotlib.pyplot as plt
 

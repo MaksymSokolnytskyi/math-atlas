@@ -175,3 +175,4 @@ import MathAtlas.Complex.Ch01.ComplexPlane
 import MathAtlas.Complex.Ch01.ComplexFunctions
 import MathAtlas.Complex.Ch01.ElementaryFunctions
 import MathAtlas.Complex.Ch02.Integral
+import MathAtlas.Complex.Ch02.Taylor

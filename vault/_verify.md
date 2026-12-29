@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 744 з 744 пунктів.**
+**Відкрито 750 з 750 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -190,6 +190,7 @@ tags: [moc, generated]
 | [[ca.01.02 Functions of a complex variable#Перевірка\|§01.02]] | чернетка | 4 / 4 | с. 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42 |
 | [[ca.01.03 Elementary functions#Перевірка\|§01.03]] | чернетка | 5 / 5 | с. 62, 64 |
 | [[ca.02.04 The integral#Перевірка\|§02.04]] | чернетка | 5 / 5 | с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93 |
+| [[ca.02.05 Taylor series#Перевірка\|§02.05]] | чернетка | 6 / 6 | с. 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1817,3 +1818,14 @@ tags: [moc, generated]
 - ☐ Доведення, п. 16–18: [[ca.02.04 The integral#^proof-homotopy|гомотопія]], [[ca.02.04 The integral#^proof-cauchy|теорема Коші]], [[ca.02.04 The integral#^proof-holes|дірки]], [[ca.02.04 The integral#^proof-boundary|неперервність до межі]], [[ca.02.04 The integral#^proof-formula|формула Коші]], [[ca.02.04 The integral#^proof-green|Коші — Гріна]].
 - ☐ Чи згодні ви із [[ca.02.04 The integral#^gap-boundary|зауваженням до кроку 4]] у доведенні автора?
 - ☐ Наше: [[ca.02.04 The integral#^proof-boundary-star|коротке доведення для зіркових областей]], [[ca.02.04 The integral#^proof-pochhammer|петля Похгаммера]], вправи 1–5, задачі 1–4.
+
+## §02.05 Ряди Тейлора
+
+Сторінки скану: с. 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112 · `uv run mathkit review ca.02.05 --render`
+
+- ☐ Звірка зі сканом: [[ca.02.05 Taylor series#^verify-p93|с. 93–112]] (нерівність на с. 96), [[ca.02.05 Taylor series#^verify-terms|термінологія]].
+- ☐ Доведення, п. 19: [[ca.02.05 Taylor series#^proof-abel|Абель]], [[ca.02.05 Taylor series#^proof-hadamard|Коші — Адамара]] (випадки $R=0,\infty$ дописано), [[ca.02.05 Taylor series#^proof-sum|сума ряду]].
+- ☐ Доведення, п. 20–21: [[ca.02.05 Taylor series#^proof-morera|Морера]], [[ca.02.05 Taylor series#^proof-zero|нулі]], [[ca.02.05 Taylor series#^proof-unique|єдиність]], [[ca.02.05 Taylor series#^proof-order|порядок]].
+- ☐ Доведення, п. 22: [[ca.02.05 Taylor series#^proof-weierstrass|Вейєрштрасс]], [[ca.02.05 Taylor series#^proof-exhaustion|вичерпування]], [[ca.02.05 Taylor series#^proof-runge|Рунге]].
+- ☐ Чи згодні ви із [[ca.02.05 Taylor series#^gap-exhaustion|зауваженням про лінії рівня]]?
+- ☐ Наше: [[ca.02.05 Taylor series#^proof-edge|збіжність на колі]], [[ca.02.05 Taylor series#^proof-ring|замкнене кільце]], вправи 1–6, задачі 1–4.
