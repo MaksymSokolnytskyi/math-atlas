@@ -181,3 +181,4 @@ import MathAtlas.Complex.Ch03.Continuation
 import MathAtlas.Complex.Ch03.Analytic
 import MathAtlas.Complex.Ch03.Surfaces
 import MathAtlas.Complex.Ch04.Principles
+import MathAtlas.Complex.Ch04.Riemann

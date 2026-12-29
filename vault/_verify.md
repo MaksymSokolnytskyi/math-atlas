@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 776 з 776 пунктів.**
+**Відкрито 782 з 782 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -196,6 +196,7 @@ tags: [moc, generated]
 | [[ca.03.08 The concept of an analytic function#Перевірка\|§03.08]] | чернетка | 5 / 5 | с. 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170 |
 | [[ca.03.09 The concept of a Riemann surface#Перевірка\|§03.09]] | чернетка | 5 / 5 | с. 174, 180 |
 | [[ca.04.10 Geometric principles#Перевірка\|§04.10]] | чернетка | 6 / 6 | с. — |
+| [[ca.04.11 The Riemann mapping theorem#Перевірка\|§04.11]] | чернетка | 6 / 6 | с. 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1882,4 +1883,15 @@ tags: [moc, generated]
 - ☐ Доведення, п. 33: [[ca.04.10 Geometric principles#^proof-argument|аргумент]], [[ca.04.10 Geometric principles#^proof-rouche|Руше]], [[ca.04.10 Geometric principles#^proof-fta|корені многочлена]].
 - ☐ Доведення, п. 34: [[ca.04.10 Geometric principles#^proof-open|відкритість]], [[ca.04.10 Geometric principles#^proof-local|обернення]], [[ca.04.10 Geometric principles#^proof-lagrange|ряд Лагранжа]].
 - ☐ Доведення, п. 35: [[ca.04.10 Geometric principles#^proof-maximum|максимум]], [[ca.04.10 Geometric principles#^proof-schwarz|Шварц]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §04.11 Теорема Рімана
+
+Сторінки скану: с. 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206 · `uv run mathkit review ca.04.11 --render`
+
+- ☐ Звірка зі сканом: [[ca.04.11 The Riemann mapping theorem#^verify-p198|с. 198]], [[ca.04.11 The Riemann mapping theorem#^verify-terms|термінологія]].
+- ☐ Прогалина: [[ca.04.11 The Riemann mapping theorem#^gap-dense|щільна множина в доведенні Монтеля]].
+- ☐ Доведення, п. 36: [[ca.04.11 The Riemann mapping theorem#^proof-automorphisms|автоморфізми]], [[ca.04.11 The Riemann mapping theorem#^proof-normalised|нормування]], [[ca.04.11 The Riemann mapping theorem#^proof-pick|Шварц — Пік]].
+- ☐ Доведення, п. 37: [[ca.04.11 The Riemann mapping theorem#^proof-functional|максимум]], [[ca.04.11 The Riemann mapping theorem#^proof-hurwitz|Гурвіц]].
+- ☐ Доведення, п. 38: [[ca.04.11 The Riemann mapping theorem#^proof-riemann|теорема Рімана]] — усі дев'ять кроків.
 - ☐ Наше: вправи 1–4, задачі 1–4.

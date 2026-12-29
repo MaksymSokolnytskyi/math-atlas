@@ -19180,6 +19180,104 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.04.11-bicycle": {
+    "file": "ca.04.11-bicycle.svg",
+    "node": "ca.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1087472862e41c7a",
+    "source": "src/mathkit/figures/complex/ca_04_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.11-coins": {
+    "file": "ca.04.11-coins.svg",
+    "node": "ca.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1811644f472408ab",
+    "source": "src/mathkit/figures/complex/ca_04_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.11-freedom": {
+    "file": "ca.04.11-freedom.webp",
+    "node": "ca.04.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f52184b25896e75b",
+    "source": "src/mathkit/figures/complex/ca_04_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.11-koebe": {
+    "file": "ca.04.11-koebe.webp",
+    "node": "ca.04.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "91b2e4585fdd4be8",
+    "source": "src/mathkit/figures/complex/ca_04_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.11-line": {
+    "file": "ca.04.11-line.svg",
+    "node": "ca.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a4be5a5b07ea5797",
+    "source": "src/mathkit/figures/complex/ca_04_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.11-maps": {
+    "file": "ca.04.11-maps.svg",
+    "node": "ca.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "137a4873a44db5bb",
+    "source": "src/mathkit/figures/complex/ca_04_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.11-nets": {
+    "file": "ca.04.11-nets.svg",
+    "node": "ca.04.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e8f0b9bf43ec0ed4",
+    "source": "src/mathkit/figures/complex/ca_04_riemann.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",
