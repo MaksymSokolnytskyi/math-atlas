@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 765 з 765 пунктів.**
+**Відкрито 770 з 770 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -194,6 +194,7 @@ tags: [moc, generated]
 | [[ca.02.06 Laurent series and singular points#Перевірка\|§02.06]] | чернетка | 6 / 6 | с. 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136 |
 | [[ca.03.07 The concept of analytic continuation#Перевірка\|§03.07]] | чернетка | 4 / 4 | с. 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151 |
 | [[ca.03.08 The concept of an analytic function#Перевірка\|§03.08]] | чернетка | 5 / 5 | с. 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170 |
+| [[ca.03.09 The concept of a Riemann surface#Перевірка\|§03.09]] | чернетка | 5 / 5 | с. 174, 180 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1861,4 +1862,14 @@ tags: [moc, generated]
 - ☐ Доведення, п. 28: [[ca.03.08 The concept of an analytic function#^proof-domain|область]], [[ca.03.08 The concept of an analytic function#^proof-monodromy|монодромія]], [[ca.03.08 The concept of an analytic function#^proof-countable|Пуанкаре — Вольтерра]]; [[ca.03.08 The concept of an analytic function#^gap-sum|прогалина]] про суми.
 - ☐ Доведення, п. 29: [[ca.03.08 The concept of an analytic function#^proof-root-log|корінь і логарифм]], [[ca.03.08 The concept of an analytic function#^proof-power|степінь]].
 - ☐ Доведення, п. 30: [[ca.03.08 The concept of an analytic function#^proof-loop|лема]], [[ca.03.08 The concept of an analytic function#^proof-puiseux|ряд Пюізо]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §03.09 Поняття ріманової поверхні
+
+Сторінки скану: с. 174, 180 · `uv run mathkit review ca.03.09 --render`
+
+- ☐ Звірка зі сканом: [[ca.03.09 The concept of a Riemann surface#^verify-p174|с. 174]] (нескінченність арксинуса), [[ca.03.09 The concept of a Riemann surface#^verify-p180|с. 180]] (однолистість $\operatorname{sn}$), [[ca.03.09 The concept of a Riemann surface#^verify-terms|термінологія]].
+- ☐ Прогалини: [[ca.03.09 The concept of a Riemann surface#^gap-components|«область» чи компонента]], [[ca.03.09 The concept of a Riemann surface#^gap-punctures|точки розгалуження]].
+- ☐ Доведення: [[ca.03.09 The concept of a Riemann surface#^proof-manifold|многовид]] (передусім крок 2), [[ca.03.09 The concept of a Riemann surface#^proof-components|компоненти]], [[ca.03.09 The concept of a Riemann surface#^proof-genus|рід]].
+- ☐ Розв'язки задач автора 1–15 — наші; найтонші — 2, 6, 11.
 - ☐ Наше: вправи 1–4, задачі 1–4.

@@ -46,7 +46,7 @@ chapters:
     sections:
       - {n: 7, slug: continuation, uk: "Поняття аналітичного продовження", en: "The concept of analytic continuation", src: ["shabat:3.7"], status: drafted}
       - {n: 8, slug: analytic-functions, uk: "Поняття аналітичної функції", en: "The concept of an analytic function", src: ["shabat:3.8"], status: drafted}
-      - {n: 9, slug: riemann-surfaces, uk: "Поняття ріманової поверхні", en: "The concept of a Riemann surface", src: ["shabat:3.9"], status: todo}
+      - {n: 9, slug: riemann-surfaces, uk: "Поняття ріманової поверхні", en: "The concept of a Riemann surface", src: ["shabat:3.9"], status: drafted}
 
   - n: 4
     slug: geometric-theory

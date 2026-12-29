@@ -18942,6 +18942,118 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.03.09-arcsine": {
+    "file": "ca.03.09-arcsine.webp",
+    "node": "ca.03.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a1c3f9207adce0e2",
+    "source": "src/mathkit/figures/complex/ca_03_surfaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.09-cells": {
+    "file": "ca.03.09-cells.svg",
+    "node": "ca.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "23462e0b4d59f528",
+    "source": "src/mathkit/figures/complex/ca_03_surfaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.09-pendulum": {
+    "file": "ca.03.09-pendulum.webp",
+    "node": "ca.03.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6460f6a139ea2d01",
+    "source": "src/mathkit/figures/complex/ca_03_surfaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.09-periods": {
+    "file": "ca.03.09-periods.svg",
+    "node": "ca.03.09",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a0afa3a019607201",
+    "source": "src/mathkit/figures/complex/ca_03_surfaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.09-rolling": {
+    "file": "ca.03.09-rolling.webp",
+    "node": "ca.03.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "080e7727b3a3d3f3",
+    "source": "src/mathkit/figures/complex/ca_03_surfaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.09-screen": {
+    "file": "ca.03.09-screen.webp",
+    "node": "ca.03.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "59e486bba6357e1b",
+    "source": "src/mathkit/figures/complex/ca_03_surfaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.09-tiles": {
+    "file": "ca.03.09-tiles.webp",
+    "node": "ca.03.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e56c672691dad1d0",
+    "source": "src/mathkit/figures/complex/ca_03_surfaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.09-unfold": {
+    "file": "ca.03.09-unfold.webp",
+    "node": "ca.03.09",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e8417fa40e077806",
+    "source": "src/mathkit/figures/complex/ca_03_surfaces.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",
