@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 837 з 837 пунктів.**
+**Відкрито 849 з 849 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -209,6 +209,9 @@ tags: [moc, generated]
 | [[ca.08.07 Domains of holomorphy#Перевірка\|§08.07]] | чернетка | 4 / 4 | с. 368, 373 |
 | [[ca.08.08 Pseudoconvexity#Перевірка\|§08.08]] | чернетка | 4 / 4 | с. 390 |
 | [[ca.08.09 Envelopes of holomorphy#Перевірка\|§08.09]] | чернетка | 4 / 4 | с. — |
+| [[ca.09.10 Meromorphic functions#Перевірка\|§09.10]] | чернетка | 4 / 4 | с. 430, 433, 434, 435, 440 |
+| [[ca.09.11 Methods of sheaf theory#Перевірка\|§09.11]] | чернетка | 4 / 4 | с. 454 |
+| [[ca.09.12 Applications#Перевірка\|§09.12]] | чернетка | 4 / 4 | с. — |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -2018,3 +2021,28 @@ tags: [moc, generated]
 - ☐ Прогалини: [[ca.08.09 Envelopes of holomorphy#^gap-tube|дві точки]], [[ca.08.09 Envelopes of holomorphy#^gap-monomial|коло в теоремі 5]], [[ca.08.09 Envelopes of holomorphy#^gap-order|порядок побудови]], [[ca.08.09 Envelopes of holomorphy#^gap-hausdorff|гаусдорфовість]].
 - ☐ Доведення: [[ca.08.09 Envelopes of holomorphy#^proof-basic|властивості]], [[ca.08.09 Envelopes of holomorphy#^proof-tube|Бохнер]], [[ca.08.09 Envelopes of holomorphy#^proof-sheets|аркуші]], [[ca.08.09 Envelopes of holomorphy#^proof-characters|характери]].
 - ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §09.10 Мероморфні функції
+
+Сторінки скану: с. 430, 433, 434, 435, 440 · `uv run mathkit review ca.09.10 --render`
+
+- ☐ Звірка зі сканом: [[ca.09.10 Meromorphic functions#^verify-support|с. 432]], [[ca.09.10 Meromorphic functions#^verify-signs|с. 434–440]].
+- ☐ Прогалини: [[ca.09.10 Meromorphic functions#^gap-linear|лінійна заміна]], [[ca.09.10 Meromorphic functions#^gap-necessary|необхідність]], [[ca.09.10 Meromorphic functions#^gap-parameter|параметр]].
+- ☐ Доведення: [[ca.09.10 Meromorphic functions#^proof-smooth|гладкі коцикли]], [[ca.09.10 Meromorphic functions#^proof-dbar|$\bar\partial$-лема]], [[ca.09.10 Meromorphic functions#^proof-polydisc|полікруг]], [[ca.09.10 Meromorphic functions#^proof-extension|продовження]], [[ca.09.10 Meromorphic functions#^proof-hefer|Хефер]], [[ca.09.10 Meromorphic functions#^proof-second|друга проблема]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §09.11 Методи теорії пучків
+
+Сторінки скану: с. 454 · `uv run mathkit review ca.09.11 --render`
+
+- ☐ Звірка зі сканом: [[ca.09.11 Methods of sheaf theory#^verify-special|с. 452]], [[ca.09.11 Methods of sheaf theory#^verify-small|с. 453–454]].
+- ☐ Прогалини: [[ca.09.11 Methods of sheaf theory#^gap-coincide|збіг в одній точці]], [[ca.09.11 Methods of sheaf theory#^gap-presheaf|передпучок і перерізи]], [[ca.09.11 Methods of sheaf theory#^gap-paracompact|умова на простір]].
+- ☐ Доведення: [[ca.09.11 Methods of sheaf theory#^proof-refinement|подрібнення]], [[ca.09.11 Methods of sheaf theory#^proof-long|довга послідовність]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §09.12 Застосування
+
+- ☐ Звірка зі сканом: [[ca.09.12 Applications#^verify-prints|с. 464, 480]].
+- ☐ Прогалини: [[ca.09.12 Applications#^gap-fine|наслідки 1, 2]], [[ca.09.12 Applications#^gap-dent|вм'ятий полікруг]], [[ca.09.12 Applications#^gap-density|щільність]].
+- ☐ Доведення: [[ca.09.12 Applications#^proof-dolbeault|Дольбо]], [[ca.09.12 Applications#^proof-second|Серр]], [[ca.09.12 Applications#^proof-functional|лема 1]], [[ca.09.12 Applications#^proof-identity|тотожність]], [[ca.09.12 Applications#^proof-hormander|Хермандер]], [[ca.09.12 Applications#^proof-levi|проблема Леві]].
+- ☐ Наше: доведення прикладу Серра, вправи 1–4, задачі 1–4.

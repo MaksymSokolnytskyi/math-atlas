@@ -20622,6 +20622,258 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.09.10-chern": {
+    "file": "ca.09.10-chern.svg",
+    "node": "ca.09.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6bb47bf6f2d234d3",
+    "source": "src/mathkit/figures/complex/ca_09_cousin.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.10-clocks": {
+    "file": "ca.09.10-clocks.svg",
+    "node": "ca.09.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ffbfdc81a3bd5b74",
+    "source": "src/mathkit/figures/complex/ca_09_cousin.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.10-energy": {
+    "file": "ca.09.10-energy.svg",
+    "node": "ca.09.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d2ad5e5f69e78821",
+    "source": "src/mathkit/figures/complex/ca_09_cousin.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.10-glue": {
+    "file": "ca.09.10-glue.svg",
+    "node": "ca.09.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "412acc4d82a741a6",
+    "source": "src/mathkit/figures/complex/ca_09_cousin.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.10-indeterminacy": {
+    "file": "ca.09.10-indeterminacy.webp",
+    "node": "ca.09.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "99e849be56454527",
+    "source": "src/mathkit/figures/complex/ca_09_cousin.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.10-wind": {
+    "file": "ca.09.10-wind.svg",
+    "node": "ca.09.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0be8905cc62d9782",
+    "source": "src/mathkit/figures/complex/ca_09_cousin.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.11-count": {
+    "file": "ca.09.11-count.svg",
+    "node": "ca.09.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b5ea620ad7bbc8a2",
+    "source": "src/mathkit/figures/complex/ca_09_sheaves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.11-germs": {
+    "file": "ca.09.11-germs.svg",
+    "node": "ca.09.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "67287257f4453b54",
+    "source": "src/mathkit/figures/complex/ca_09_sheaves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.11-hole": {
+    "file": "ca.09.11-hole.svg",
+    "node": "ca.09.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "cac8b937306660fe",
+    "source": "src/mathkit/figures/complex/ca_09_sheaves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.11-impossible": {
+    "file": "ca.09.11-impossible.webp",
+    "node": "ca.09.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8eff5803de96474b",
+    "source": "src/mathkit/figures/complex/ca_09_sheaves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.11-phase": {
+    "file": "ca.09.11-phase.svg",
+    "node": "ca.09.11",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2bce32f3e56a8efd",
+    "source": "src/mathkit/figures/complex/ca_09_sheaves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.11-spiral": {
+    "file": "ca.09.11-spiral.webp",
+    "node": "ca.09.11",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "23de780d61f55774",
+    "source": "src/mathkit/figures/complex/ca_09_sheaves.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.12-dent": {
+    "file": "ca.09.12-dent.webp",
+    "node": "ca.09.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "409d949d26e109c4",
+    "source": "src/mathkit/figures/complex/ca_09_dbar.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.12-islands": {
+    "file": "ca.09.12-islands.svg",
+    "node": "ca.09.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f03d6c20727207dc",
+    "source": "src/mathkit/figures/complex/ca_09_dbar.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.12-landau": {
+    "file": "ca.09.12-landau.svg",
+    "node": "ca.09.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4941607a7cdc1af7",
+    "source": "src/mathkit/figures/complex/ca_09_dbar.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.12-sphere": {
+    "file": "ca.09.12-sphere.webp",
+    "node": "ca.09.12",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "65b062d474aacaff",
+    "source": "src/mathkit/figures/complex/ca_09_dbar.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.12-vortices": {
+    "file": "ca.09.12-vortices.svg",
+    "node": "ca.09.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "bf7934954efff8a8",
+    "source": "src/mathkit/figures/complex/ca_09_dbar.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.09.12-zeros": {
+    "file": "ca.09.12-zeros.svg",
+    "node": "ca.09.12",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c829d896b68f46a9",
+    "source": "src/mathkit/figures/complex/ca_09_dbar.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

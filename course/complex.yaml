@@ -91,3 +91,12 @@ chapters:
       - {n: 7, slug: domains-of-holomorphy, uk: "Області голоморфності", en: "Domains of holomorphy", src: ["shabat:8.7"], status: drafted}
       - {n: 8, slug: pseudoconvexity, uk: "Псевдоопуклість", en: "Pseudoconvexity", src: ["shabat:8.8"], status: drafted}
       - {n: 9, slug: envelopes-of-holomorphy, uk: "Оболонки голоморфності", en: "Envelopes of holomorphy", src: ["shabat:8.9"], status: drafted}
+
+  - n: 9
+    slug: cousin-problems
+    uk: Мероморфні функції та проблеми Кузена
+    en: Meromorphic functions and the Cousin problems
+    sections:
+      - {n: 10, slug: meromorphic-functions, uk: "Мероморфні функції", en: "Meromorphic functions", src: ["shabat:9.10"], status: drafted}
+      - {n: 11, slug: sheaves, uk: "Методи теорії пучків", en: "Methods of sheaf theory", src: ["shabat:9.11"], status: drafted}
+      - {n: 12, slug: applications, uk: "Застосування", en: "Applications", src: ["shabat:9.12"], status: drafted}

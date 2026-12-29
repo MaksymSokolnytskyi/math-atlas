@@ -194,3 +194,6 @@ import MathAtlas.Complex.Ch07.IntegralRepresentations
 import MathAtlas.Complex.Ch08.HolomorphyDomains
 import MathAtlas.Complex.Ch08.Pseudoconvexity
 import MathAtlas.Complex.Ch08.Envelopes
+import MathAtlas.Complex.Ch09.Cousin
+import MathAtlas.Complex.Ch09.Sheaves
+import MathAtlas.Complex.Ch09.Dbar
