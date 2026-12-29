@@ -3,8 +3,8 @@ type: concept
 uk: "Принцип максимуму"
 ru: "Принцип максимума"
 fr: "Principe du maximum"
-nodes: [an.07.03]
-aliases: [Принцип максимуму, maximum modulus principle, властивість середнього, mean value property, нерівності Коші, Cauchy inequalities, теорема Ліувілля, Liouville theorem]
+nodes: [an.07.03, ca.04.10]
+aliases: [Принцип максимуму, maximum modulus principle, властивість середнього, mean value property, нерівності Коші, Cauchy inequalities, теорема Ліувілля, Liouville theorem, лема Шварца, Schwarz lemma]
 ---
 
 # Maximum principle — принцип максимуму
@@ -25,6 +25,7 @@ aliases: [Принцип максимуму, maximum modulus principle, влас
 ## Де зустрічається
 
 - Шварц, [[an.07.03 Consequences of Cauchy's second integral formula#^cor-boundary|§07.03]]: [[an.07.03 Consequences of Cauchy's second integral formula#^task-kepler|рівняння Кеплера]], [[an.07.03 Consequences of Cauchy's second integral formula#^task-derivatives|старші похідні]], [[an.07.03 Consequences of Cauchy's second integral formula#^task-stick|балансування]], [[an.07.03 Consequences of Cauchy's second integral formula#^task-powers|степені матриці]].
+- Шабат, [[ca.04.10 Geometric principles#^thm-maximum|§04.10]]: лема Шварца й [[ca.04.10 Geometric principles#^task-rounding|похибка фільтра з округленими коефіцієнтами]], [[ca.04.10 Geometric principles#^task-forecast|прогноз за краєм даних]].
 - Код: `mathkit.core.analytic`; Lean: `Atlas.An0703`.
 
 ## Пов'язане

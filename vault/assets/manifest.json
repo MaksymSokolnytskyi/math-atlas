@@ -19054,6 +19054,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.04.10-fold": {
+    "file": "ca.04.10-fold.svg",
+    "node": "ca.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "76613c0de0017e45",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.10-forecast": {
+    "file": "ca.04.10-forecast.svg",
+    "node": "ca.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "da57dc27a2cfb0c3",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.10-landscape": {
+    "file": "ca.04.10-landscape.webp",
+    "node": "ca.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1cc3444184748cb7",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.10-leash": {
+    "file": "ca.04.10-leash.webp",
+    "node": "ca.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d334778b7e96f6cc",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.10-lobes": {
+    "file": "ca.04.10-lobes.svg",
+    "node": "ca.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "e0e06ed81ec88f44",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.10-outbreak": {
+    "file": "ca.04.10-outbreak.svg",
+    "node": "ca.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9073df25a253d131",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.10-rounding": {
+    "file": "ca.04.10-rounding.svg",
+    "node": "ca.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "46740ac2162dcd6c",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.10-schwarz": {
+    "file": "ca.04.10-schwarz.svg",
+    "node": "ca.04.10",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1e6bb19ecd59dfa1",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.04.10-turns": {
+    "file": "ca.04.10-turns.webp",
+    "node": "ca.04.10",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "a81b78cff022e3fb",
+    "source": "src/mathkit/figures/complex/ca_04_principles.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

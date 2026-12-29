@@ -53,7 +53,7 @@ chapters:
     uk: Основи геометричної теорії
     en: Foundations of the geometric theory
     sections:
-      - {n: 10, slug: geometric-principles, uk: "Геометричні принципи", en: "Geometric principles", src: ["shabat:4.10"], status: todo}
+      - {n: 10, slug: geometric-principles, uk: "Геометричні принципи", en: "Geometric principles", src: ["shabat:4.10"], status: drafted}
       - {n: 11, slug: riemann-theorem, uk: "Теорема Рімана", en: "The Riemann mapping theorem", src: ["shabat:4.11"], status: todo}
       - {n: 12, slug: boundary-symmetry, uk: "Відповідність меж і принцип симетрії", en: "Boundary correspondence and the symmetry principle", src: ["shabat:4.12"], status: todo}
 

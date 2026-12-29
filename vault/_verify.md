@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 770 з 770 пунктів.**
+**Відкрито 776 з 776 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -195,6 +195,7 @@ tags: [moc, generated]
 | [[ca.03.07 The concept of analytic continuation#Перевірка\|§03.07]] | чернетка | 4 / 4 | с. 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151 |
 | [[ca.03.08 The concept of an analytic function#Перевірка\|§03.08]] | чернетка | 5 / 5 | с. 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170 |
 | [[ca.03.09 The concept of a Riemann surface#Перевірка\|§03.09]] | чернетка | 5 / 5 | с. 174, 180 |
+| [[ca.04.10 Geometric principles#Перевірка\|§04.10]] | чернетка | 6 / 6 | с. — |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1872,4 +1873,13 @@ tags: [moc, generated]
 - ☐ Прогалини: [[ca.03.09 The concept of a Riemann surface#^gap-components|«область» чи компонента]], [[ca.03.09 The concept of a Riemann surface#^gap-punctures|точки розгалуження]].
 - ☐ Доведення: [[ca.03.09 The concept of a Riemann surface#^proof-manifold|многовид]] (передусім крок 2), [[ca.03.09 The concept of a Riemann surface#^proof-components|компоненти]], [[ca.03.09 The concept of a Riemann surface#^proof-genus|рід]].
 - ☐ Розв'язки задач автора 1–15 — наші; найтонші — 2, 6, 11.
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §04.10 Геометричні принципи
+
+- ☐ Звірка зі сканом: [[ca.04.10 Geometric principles#^verify-terms|термінологія]] і с. 194.
+- ☐ Прогалина: [[ca.04.10 Geometric principles#^gap-bounded|обмежена область]].
+- ☐ Доведення, п. 33: [[ca.04.10 Geometric principles#^proof-argument|аргумент]], [[ca.04.10 Geometric principles#^proof-rouche|Руше]], [[ca.04.10 Geometric principles#^proof-fta|корені многочлена]].
+- ☐ Доведення, п. 34: [[ca.04.10 Geometric principles#^proof-open|відкритість]], [[ca.04.10 Geometric principles#^proof-local|обернення]], [[ca.04.10 Geometric principles#^proof-lagrange|ряд Лагранжа]].
+- ☐ Доведення, п. 35: [[ca.04.10 Geometric principles#^proof-maximum|максимум]], [[ca.04.10 Geometric principles#^proof-schwarz|Шварц]].
 - ☐ Наше: вправи 1–4, задачі 1–4.
