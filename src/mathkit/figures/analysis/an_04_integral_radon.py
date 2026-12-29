@@ -302,14 +302,16 @@ def vector_measure(rng: np.random.Generator) -> plt.Figure:
     ax.set_title(r"$\vec p(x)=(\cos x,\ \sin x)$ уздовж $[0,2\pi]$", fontsize=11)
     _spines(ax)
     ax = axes[1]
-    p = lambda x: np.array([math.cos(x), math.sin(x)])  # noqa: E731
     pts = []
     knots = np.linspace(0, 2 * np.pi, 241)
+    # φ лінійна між вузлами, тож інтеграл точний: ∫ шапочка(x − xₖ)·p⃗ dx = 2(1 − cos h)/h · p⃗(xₖ)
+    step = knots[1]
+    moments = 2 * (1 - math.cos(step)) / step * np.stack([np.cos(knots), np.sin(knots)])
     for _ in range(500):
         th, k, t = rng.uniform(0, 2 * np.pi), rng.uniform(1, 30), rng.uniform(0, 1) ** 0.5
         vals = t * np.clip(k * np.cos(knots - th), -1, 1)
         vals[0] = vals[-1] = 0
-        pts.append(R.vector_density_apply(p, R.TestFn(tuple(knots), tuple(vals))))
+        pts.append(moments @ vals)
     pts = np.array(pts)
     ax.scatter(
         *pts.T,

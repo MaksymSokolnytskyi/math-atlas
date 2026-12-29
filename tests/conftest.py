@@ -1,6 +1,11 @@
 import pytest
+from hypothesis import settings
 
 from mathkit import catalog
+
+# Час одного прикладу залежить від завантаження машини, а не від правильності теореми.
+settings.register_profile("atlas", deadline=None)
+settings.load_profile("atlas")
 
 
 @pytest.fixture
