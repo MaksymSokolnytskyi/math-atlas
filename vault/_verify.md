@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 739 з 739 пунктів.**
+**Відкрито 744 з 744 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -189,6 +189,7 @@ tags: [moc, generated]
 | [[ca.01.01 The complex plane#Перевірка\|§01.01]] | чернетка | 4 / 4 | с. 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 |
 | [[ca.01.02 Functions of a complex variable#Перевірка\|§01.02]] | чернетка | 4 / 4 | с. 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42 |
 | [[ca.01.03 Elementary functions#Перевірка\|§01.03]] | чернетка | 5 / 5 | с. 62, 64 |
+| [[ca.02.04 The integral#Перевірка\|§02.04]] | чернетка | 5 / 5 | с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1806,3 +1807,13 @@ tags: [moc, generated]
 - ☐ Доведення, п. 11–13: [[ca.01.03 Elementary functions#^proof-zhukovsky|Жуковський]], [[ca.01.03 Elementary functions#^proof-exp|експонента]], [[ca.01.03 Elementary functions#^proof-trig|синус]], [[ca.01.03 Elementary functions#^proof-sine-map|смуги]].
 - ☐ Чи згодні ви із [[ca.01.03 Elementary functions#^gap-split|зауваженням до задачі 1 г)]] і з [[ca.01.03 Elementary functions#^exercise-convex|контрприкладом до задачі 5]]?
 - ☐ Наше: [[ca.01.03 Elementary functions#^proof-types|чотири типи]], [[ca.01.03 Elementary functions#^proof-cross|двійне відношення]], [[ca.01.03 Elementary functions#^proof-poincare|модель Пуанкаре]], [[ca.01.03 Elementary functions#^proof-rearrange|перестановка ряду]], вправи 1–5, задачі 1–4.
+
+## §02.04 Інтеграл
+
+Сторінки скану: с. 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93 · `uv run mathkit review ca.02.04 --render`
+
+- ☐ Звірка зі сканом: [[ca.02.04 The integral#^verify-p68|с. 68–93]] (особливо риски над $\zeta$ у формулі (8)), [[ca.02.04 The integral#^verify-terms|термінологія]].
+- ☐ Доведення, п. 14–15: [[ca.02.04 The integral#^proof-properties|оцінка]], [[ca.02.04 The integral#^proof-lem-1|лема 1]], [[ca.02.04 The integral#^proof-lem-2|лема 2]], [[ca.02.04 The integral#^proof-along|первісна вздовж шляху]].
+- ☐ Доведення, п. 16–18: [[ca.02.04 The integral#^proof-homotopy|гомотопія]], [[ca.02.04 The integral#^proof-cauchy|теорема Коші]], [[ca.02.04 The integral#^proof-holes|дірки]], [[ca.02.04 The integral#^proof-boundary|неперервність до межі]], [[ca.02.04 The integral#^proof-formula|формула Коші]], [[ca.02.04 The integral#^proof-green|Коші — Гріна]].
+- ☐ Чи згодні ви із [[ca.02.04 The integral#^gap-boundary|зауваженням до кроку 4]] у доведенні автора?
+- ☐ Наше: [[ca.02.04 The integral#^proof-boundary-star|коротке доведення для зіркових областей]], [[ca.02.04 The integral#^proof-pochhammer|петля Похгаммера]], вправи 1–5, задачі 1–4.

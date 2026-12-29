@@ -3,7 +3,7 @@ type: concept
 uk: "Інтегральна формула Коші"
 ru: "Интегральная формула Коши"
 fr: "Formule intégrale de Cauchy"
-nodes: [an.07.02]
+nodes: [an.07.02, ca.02.04]
 aliases: [Інтегральна формула Коші, теорема Коші, Cauchy theorem, голоморфна функція, holomorphic function, вітка логарифма, branch of the logarithm]
 ---
 
@@ -25,7 +25,8 @@ aliases: [Інтегральна формула Коші, теорема Кош�
 ## Де зустрічається
 
 - Шварц, [[an.07.02 Holomorphic functions. Cauchy integral formulas#^thm-9|§07.02]]: [[an.07.02 Holomorphic functions. Cauchy integral formulas#^task-escher|Ешер]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^task-nodes|поле біля межі]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^task-causality|причинність]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^task-wall|обернення Лапласа]].
-- Код: `mathkit.core.cauchy`; Lean: `Atlas.An0702`.
+- Шабат, [[ca.02.04 The integral#^thm-formula|§02.04]]: [[ca.02.04 The integral#^task-rotor|вітрильний ротор]], [[ca.02.04 The integral#^task-ring|кільце датчиків]], [[ca.02.04 The integral#^task-tail|хвіст затримок]], [[ca.02.04 The integral#^task-robot|робот на шнурі]].
+- Код: `mathkit.core.cauchy`, `mathkit.core.path_integrals`; Lean: `Atlas.An0702`, `Atlas.Ca0204`.
 
 ## Пов'язане
 

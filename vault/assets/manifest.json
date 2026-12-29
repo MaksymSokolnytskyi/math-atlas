@@ -18326,6 +18326,146 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.02.04-cuts": {
+    "file": "ca.02.04-cuts.svg",
+    "node": "ca.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a68ae253a269b083",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-goursat": {
+    "file": "ca.02.04-goursat.webp",
+    "node": "ca.02.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6befb39f935325a7",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-homotopy": {
+    "file": "ca.02.04-homotopy.webp",
+    "node": "ca.02.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "28d4175a98d6b919",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-pochhammer": {
+    "file": "ca.02.04-pochhammer.webp",
+    "node": "ca.02.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "508ab580364b2cfa",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-ring": {
+    "file": "ca.02.04-ring.svg",
+    "node": "ca.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6bc1d6480eff1d8c",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-robot": {
+    "file": "ca.02.04-robot.webp",
+    "node": "ca.02.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e0e6f456204445a4",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-rotor": {
+    "file": "ca.02.04-rotor.webp",
+    "node": "ca.02.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9ff1783257a4e210",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-sheet": {
+    "file": "ca.02.04-sheet.webp",
+    "node": "ca.02.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "31cb184ada4281a9",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-squares": {
+    "file": "ca.02.04-squares.svg",
+    "node": "ca.02.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "60a850cd68624f9a",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.02.04-tail": {
+    "file": "ca.02.04-tail.webp",
+    "node": "ca.02.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d2bbc0a25176b325",
+    "source": "src/mathkit/figures/complex/ca_02_integral.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",
