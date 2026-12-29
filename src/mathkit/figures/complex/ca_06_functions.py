@@ -255,7 +255,7 @@ def smoothers(rng):
     fig, axes = plt.subplots(
         1, 2, figsize=(8.4, 3.6), gridspec_kw={"width_ratios": (1, 1.7)}, layout="constrained"
     )
-    poles = np.roots(np.poly([0.95] * 12))
+    poles = D.true_poles(D.merged(0.95, 12), 0.95)
     axes[0].fill(np.cos(TURN), np.sin(TURN), color=PALE, lw=0)
     fine = np.linspace(-0.3, 0.3, 200)
     axes[0].plot(np.cos(fine), np.sin(fine), color=INK, lw=1.6)

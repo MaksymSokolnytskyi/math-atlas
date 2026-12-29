@@ -137,13 +137,32 @@ def test_regrouping_enlarges_the_domain():
 
 
 def test_task_smoothers():
-    poles = np.roots(np.poly([0.95] * 12))
-    assert np.abs(poles).max() > 1.04 and abs(poles.mean() - 0.95) < 1e-13
-    assert np.abs(np.roots(np.poly([0.95] * 4))).max() < 0.951
-    x = np.ones(1000)
+    largest = {}
+    for count in (4, 10, 11, 12):
+        poles = D.true_poles(D.merged(0.95, count), 0.95)
+        assert abs(poles.mean() - 0.95) < 1e-13
+        largest[count] = np.abs(poles).max()
+    assert largest[4] == pytest.approx(0.9501, abs=1e-4)
+    assert largest[10] == pytest.approx(0.985, abs=1e-3)
+    assert largest[11] == pytest.approx(1.006, abs=1e-3)
+    assert largest[12] == pytest.approx(1.033, abs=1e-3)
+    x = np.ones(4000)
     assert D.cascade(x, 0.95, 12)[-1] == pytest.approx(1)
-    assert abs(D.expanded(x, 0.95, 12)[500]) > 50
     assert D.expanded(x, 0.95, 4)[-1] == pytest.approx(1, abs=1e-8)
+    assert np.abs(D.expanded(x, 0.95, 10)).max() < 2  # неточно, але без вибуху
+    y = np.abs(D.expanded(x, 0.95, 12))
+    assert y[500] > 1000
+    # вихід росте саме з такою швидкістю, яку обіцяє найбільший полюс
+    assert (y[3500:].max() / y[1500:2000].max()) ** (1 / 2000) == pytest.approx(
+        largest[12], abs=1e-3
+    )
+
+
+def test_true_poles():
+    assert np.allclose(
+        np.sort(D.true_poles([1, -3, 2], 1.5)), [1, 2]
+    )  # далекі корені — як звичайно
+    assert np.array_equal(D.true_poles([1, -1, 0.25], 0.5), [0.5, 0.5])  # точно кратний корінь
 
 
 def test_task_alignments():

@@ -6,6 +6,9 @@
 
 from __future__ import annotations
 
+import math
+from fractions import Fraction
+
 import numpy as np
 
 # ── підготовча теорема Вейєрштрасса ─────────────────────────────────────────────────────────
@@ -67,9 +70,37 @@ def cascade(x, keep: float, count: int) -> np.ndarray:
     return y
 
 
+def merged(keep: float, count: int) -> np.ndarray:
+    """Коефіцієнти (z − keep)^count, кожен правильно округлений до float: однакові на всіх машинах."""
+    a = Fraction(keep)
+    return np.array([float(math.comb(count, k) * (-a) ** k) for k in range(count + 1)])
+
+
+def true_poles(c, centre: float) -> np.ndarray:
+    """Корені многочлена саме з цими float-коефіцієнтами, коли всі вони купчаться біля centre.
+
+    np.roots додає тут власну похибку, більшу за шукане. Тому зсув z = centre + w робимо точно,
+    у дробах, а корені шукаємо в масштабі w, де вони вже далекі один від одного.
+    """
+    a, q, shifted = Fraction(centre), [Fraction(float(v)) for v in c], []
+    while q:
+        row = [q[0]]
+        for v in q[1:]:
+            row.append(row[-1] * a + v)
+        shifted.append(row.pop())  # коефіцієнт при наступному степені w
+        q = row
+    n = len(shifted) - 1
+    scale = max(float(abs(v)) ** (1 / (n - k)) for k, v in enumerate(shifted[:-1]))
+    if scale == 0:
+        return np.full(n, centre, dtype=complex)
+    return centre + scale * np.roots(
+        [float(shifted[k]) / scale ** (n - k) for k in range(n, -1, -1)]
+    )
+
+
 def expanded(x, keep: float, count: int) -> np.ndarray:
     """Те саме одним рекурентним рівнянням порядку count: многочлен (z − keep)^count розкрито."""
-    c = np.poly([keep] * count)[1:]
+    c = merged(keep, count)[1:]
     y = np.zeros(len(x) + count)
     for t, value in enumerate(x):
         y[t + count] = (1 - keep) ** count * value - c @ y[t : t + count][::-1]
