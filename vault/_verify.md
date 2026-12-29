@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 760 з 760 пунктів.**
+**Відкрито 765 з 765 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -193,6 +193,7 @@ tags: [moc, generated]
 | [[ca.02.05 Taylor series#Перевірка\|§02.05]] | чернетка | 6 / 6 | с. 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112 |
 | [[ca.02.06 Laurent series and singular points#Перевірка\|§02.06]] | чернетка | 6 / 6 | с. 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136 |
 | [[ca.03.07 The concept of analytic continuation#Перевірка\|§03.07]] | чернетка | 4 / 4 | с. 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151 |
+| [[ca.03.08 The concept of an analytic function#Перевірка\|§03.08]] | чернетка | 5 / 5 | с. 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1850,4 +1851,14 @@ tags: [moc, generated]
 - ☐ Звірка зі сканом: [[ca.03.07 The concept of analytic continuation#^verify-p137|с. 139 і 143]], [[ca.03.07 The concept of analytic continuation#^verify-terms|термінологія]].
 - ☐ Доведення, п. 26: [[ca.03.07 The concept of analytic continuation#^proof-gamma|гамма-функція]].
 - ☐ Доведення, п. 27: [[ca.03.07 The concept of analytic continuation#^proof-radius|радіуси]], [[ca.03.07 The concept of analytic continuation#^proof-path|єдиність і скінченність]], [[ca.03.07 The concept of analytic continuation#^proof-homotopy|гомотопія]] (наш варіант, з усуненою [[ca.03.07 The concept of analytic continuation#^gap-arcs|прогалиною]]).
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §03.08 Поняття аналітичної функції
+
+Сторінки скану: с. 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170 · `uv run mathkit review ca.03.08 --render`
+
+- ☐ Звірка зі сканом: [[ca.03.08 The concept of an analytic function#^verify-p151|с. 152, 168, 170]] (передусім знак в останньому розкладі), [[ca.03.08 The concept of an analytic function#^verify-terms|термінологія]].
+- ☐ Доведення, п. 28: [[ca.03.08 The concept of an analytic function#^proof-domain|область]], [[ca.03.08 The concept of an analytic function#^proof-monodromy|монодромія]], [[ca.03.08 The concept of an analytic function#^proof-countable|Пуанкаре — Вольтерра]]; [[ca.03.08 The concept of an analytic function#^gap-sum|прогалина]] про суми.
+- ☐ Доведення, п. 29: [[ca.03.08 The concept of an analytic function#^proof-root-log|корінь і логарифм]], [[ca.03.08 The concept of an analytic function#^proof-power|степінь]].
+- ☐ Доведення, п. 30: [[ca.03.08 The concept of an analytic function#^proof-loop|лема]], [[ca.03.08 The concept of an analytic function#^proof-puiseux|ряд Пюізо]].
 - ☐ Наше: вправи 1–4, задачі 1–4.

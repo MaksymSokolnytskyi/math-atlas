@@ -18830,6 +18830,118 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.03.08-braid": {
+    "file": "ca.03.08-braid.webp",
+    "node": "ca.03.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "30b646f7808f5bde",
+    "source": "src/mathkit/figures/complex/ca_03_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.08-critical": {
+    "file": "ca.03.08-critical.webp",
+    "node": "ca.03.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f30c4770d60db315",
+    "source": "src/mathkit/figures/complex/ca_03_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.08-gap": {
+    "file": "ca.03.08-gap.svg",
+    "node": "ca.03.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c4e3423c65b8f34b",
+    "source": "src/mathkit/figures/complex/ca_03_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.08-nested": {
+    "file": "ca.03.08-nested.webp",
+    "node": "ca.03.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "30928eb948b87f09",
+    "source": "src/mathkit/figures/complex/ca_03_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.08-platform": {
+    "file": "ca.03.08-platform.svg",
+    "node": "ca.03.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "361c5fb268be4a72",
+    "source": "src/mathkit/figures/complex/ca_03_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.08-power": {
+    "file": "ca.03.08-power.svg",
+    "node": "ca.03.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "99ff174aed0a3ddf",
+    "source": "src/mathkit/figures/complex/ca_03_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.08-radar": {
+    "file": "ca.03.08-radar.svg",
+    "node": "ca.03.08",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d15d1e454e209853",
+    "source": "src/mathkit/figures/complex/ca_03_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.03.08-turns": {
+    "file": "ca.03.08-turns.webp",
+    "node": "ca.03.08",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b682a76c601737a9",
+    "source": "src/mathkit/figures/complex/ca_03_analytic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",
