@@ -3,7 +3,7 @@ type: concept
 uk: "Лишок"
 ru: "Вычет"
 fr: "Résidu"
-nodes: [an.07.04, ca.02.06]
+nodes: [an.07.04, ca.02.06, ca.10.13]
 aliases: [Лишок, лишок функції, residue theorem, теорема про лишки, полюс, pole, мероморфна функція, meromorphic function, істотно особлива точка, принцип аргументу]
 ---
 

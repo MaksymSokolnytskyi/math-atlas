@@ -3,7 +3,7 @@ type: concept
 uk: "Індекс і топологічний степінь"
 ru: "Индекс и топологическая степень"
 fr: "Indice et degré topologique"
-nodes: [an.06.08, ca.04.10]
+nodes: [an.06.08, ca.04.10, ca.10.13]
 aliases: [Індекс циклу, winding number, число обертів, топологічний степінь, topological degree, Rouché, теорема Руше, теорема Брауера, Brouwer fixed point]
 ---
 

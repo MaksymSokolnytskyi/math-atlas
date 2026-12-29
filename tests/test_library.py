@@ -44,8 +44,8 @@ def test_every_course_node_resolves():
     assert len(course.load("analysis")) == 63  # 62 § Шварца + додаток про Фур'є
     assert len(course.load("algebra")) == 74  # 12 глав Вінберга
     assert len(course.load("ode")) == 36  # § Арнольда, нумерація наскрізна
-    assert len(course.load("complex")) == 26  # Шабат: 14 § частини 1 + частина 2
-    assert len(nodes) == 63 + 74 + 36 + 26
+    assert len(course.load("complex")) == 29  # Шабат: 14 § частини 1 + частина 2
+    assert len(nodes) == 63 + 74 + 36 + 29
     for n in nodes.values():
         assert n.sources(), n.id
 

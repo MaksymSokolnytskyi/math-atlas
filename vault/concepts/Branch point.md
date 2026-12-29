@@ -3,7 +3,7 @@ type: concept
 uk: "Точка розгалуження"
 ru: "Точка ветвления"
 fr: "Point de branchement"
-nodes: [ca.03.08]
+nodes: [ca.03.08, ca.10.14]
 aliases: [точка розгалуження, ряд Пюізо, Puiseux series, вітка, branch cut, розріз]
 ---
 

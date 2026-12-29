@@ -2736,6 +2736,32 @@ flowchart TB
     ca_09_12_thm_levi["теорема: Теорема 3"]:::thm
     ca_09_12_thm_criterion["теорема: Теорема 4"]:::thm
   end
+  subgraph ca_10_13["ca.10.13 Багатовимірні лишки"]
+    ca_10_13_def_linking["озн.: Індекс перетину, коефіцієнт зачеплення"]:::def
+    ca_10_13_thm_duality["теорема: Двоїстість Александера — Понтрягіна"]:::thm
+    ca_10_13_thm_martinelli["теорема: Теореми 1, 2"]:::thm
+    ca_10_13_thm_form["теорема: Теорема 1, форма-лишок"]:::thm
+    ca_10_13_thm_leray["теорема: Теорема 2"]:::thm
+    ca_10_13_def_index["озн.: Індекс поверхні"]:::def
+    ca_10_13_thm_argument["теорема: Теорема 1, логарифмічний лишок"]:::thm
+    ca_10_13_thm_rouche["теорема: Теорема 2"]:::thm
+  end
+  subgraph ca_10_14["ca.10.14 Аналітичні множини"]
+    ca_10_14_def_analytic["озн.: Означення 1–2"]:::def
+    ca_10_14_thm_factor["теорема: Теорема 1"]:::thm
+    ca_10_14_def_regular["озн.: Звичайні й критичні точки"]:::def
+    ca_10_14_thm_discrete["теорема: Теорема 2"]:::thm
+    ca_10_14_thm_injective["теорема: Теорема 1"]:::thm
+    ca_10_14_thm_osgood["теорема: Теорема"]:::thm
+  end
+  subgraph ca_10_15["ca.10.15 Аналітичність множини особливостей"]
+    ca_10_15_thm_hartogs["теорема: Теорема 1"]:::thm
+    ca_10_15_thm_finite["теорема: Теорема 2"]:::thm
+    ca_10_15_thm_recurrence["теорема: Лема"]:::thm
+    ca_10_15_thm_levi["теорема: Теореми 1–2"]:::thm
+    ca_10_15_thm_kneser["теорема: Теорема 1"]:::thm
+    ca_10_15_thm_smooth["теорема: Теорема 2"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -7495,6 +7521,35 @@ flowchart TB
   ca_08_07_def_domain --> ca_09_12_thm_levi
   ca_09_12_thm_levi --> ca_09_12_thm_criterion
   ca_09_12_thm_dolbeault --> ca_09_12_thm_criterion
+  ca_07_05_def_chain --> ca_10_13_def_linking
+  ca_10_13_def_linking --> ca_10_13_thm_duality
+  ca_10_13_thm_duality --> ca_10_13_thm_martinelli
+  ca_07_05_thm_poincare --> ca_10_13_thm_martinelli
+  ca_10_13_thm_form --> ca_10_13_thm_leray
+  ca_07_05_thm_stokes --> ca_10_13_thm_leray
+  an_06_08_def_index --> ca_10_13_def_index
+  de_05_36_def_index_n --> ca_10_13_def_index
+  ca_10_13_def_index --> ca_10_13_thm_argument
+  ca_07_06_def_polyhedron --> ca_10_13_thm_argument
+  ca_10_13_thm_argument --> ca_10_13_thm_rouche
+  ca_06_02_def_holomorphic --> ca_10_14_def_analytic
+  ca_06_03_thm_preparation --> ca_10_14_thm_factor
+  ca_10_14_def_analytic --> ca_10_14_def_regular
+  ca_06_03_thm_preparation --> ca_10_14_thm_discrete
+  ca_10_13_thm_argument --> ca_10_14_thm_osgood
+  ca_06_03_thm_preparation --> ca_10_14_thm_osgood
+  ca_10_14_def_regular --> ca_10_14_thm_osgood
+  ca_08_08_thm_continuity --> ca_10_15_thm_hartogs
+  ca_08_08_thm_radius --> ca_10_15_thm_hartogs
+  ca_06_02_thm_hartogs --> ca_10_15_thm_hartogs
+  ca_10_15_thm_hartogs --> ca_10_15_thm_finite
+  ca_10_14_def_analytic --> ca_10_15_thm_finite
+  ca_06_03_thm_laurent --> ca_10_15_thm_recurrence
+  ca_06_03_thm_preparation --> ca_10_15_thm_recurrence
+  ca_10_15_thm_recurrence --> ca_10_15_thm_levi
+  ca_10_15_thm_hartogs --> ca_10_15_thm_levi
+  ca_08_08_thm_continuity --> ca_10_15_thm_kneser
+  ca_10_15_thm_kneser --> ca_10_15_thm_smooth
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -8660,7 +8715,7 @@ flowchart TB
 | [[an.06.08 Applications of forms to algebraic topology#^thm-60\|Теорема 60]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-homology\|Гомологія]] | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-60\|Теорема 60]], [[an.06.08 Applications of forms to algebraic topology#^thm-58\|Теорема 58]], [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.03.08 Implicit function theorem#^thm-inverse-function\|Теорема 29]], [[an.04.10 Multiple integrals in Rn. Lengths, areas, volumes. Change of variables#^thm-102-2\|Теорема 102₂]] | [[an.06.08 Applications of forms to algebraic topology#^cor-61\|Наслідок]], [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-63\|Теорема 63 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]], [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] |
 | [[an.06.08 Applications of forms to algebraic topology#^cor-61\|Наслідок]] | наслідок | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^cor-54\|Наслідки 2–6]] | — |
-| [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^cor-index\|Довільний цикл]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19\|Теореми 18 і 19]], [[de.05.36 The indices of the singular points of a vector field#^def-form\|Точне означення]], [[ca.04.10 Geometric principles#^thm-argument\|Теореми 1 і 2]] |
+| [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]] | [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^def-degree\|Топологічний степінь]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^cor-index\|Довільний цикл]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19\|Теореми 18 і 19]], [[de.05.36 The indices of the singular points of a vector field#^def-form\|Точне означення]], [[ca.04.10 Geometric principles#^thm-argument\|Теореми 1 і 2]], [[ca.10.13 Multidimensional residues#^def-index\|Індекс поверхні]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-51\|Теореми 50–53]], [[an.06.08 Applications of forms to algebraic topology#^thm-54\|Теорема 54]] | [[an.06.08 Applications of forms to algebraic topology#^thm-63\|Теорема 63 і наслідки]], [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]], [[an.06.08 Applications of forms to algebraic topology#^thm-69\|Теорема 69]], [[de.05.36 The indices of the singular points of a vector field#^prop-homotopy\|Індекс не помічає деформацій]] |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-63\|Теорема 63 і наслідки]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^thm-62\|Теорема 62 і наслідки]], [[an.06.05 Orientation of differentiable manifolds#^thm-28\|Теорема 28]] | — |
 | [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]] | теорема | [[an.06.08 Applications of forms to algebraic topology#^thm-61\|Теорема 61]], [[an.06.08 Applications of forms to algebraic topology#^thm-49\|Теорема 49]] | [[an.07.02 Holomorphic functions. Cauchy integral formulas#^cor-index\|Довільний цикл]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^thm-19\|Теореми 18 і 19]], [[de.05.36 The indices of the singular points of a vector field#^def-form\|Точне означення]] |
@@ -10414,7 +10469,7 @@ flowchart TB
 | [[de.05.36 The indices of the singular points of a vector field#^def-form\|Точне означення]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[an.06.08 Applications of forms to algebraic topology#^thm-64\|Клас лишків і теорема 64]] | — |
 | [[de.05.36 The indices of the singular points of a vector field#^def-degree\|Степінь відображення]] | озн. | [[de.05.34 The tangent bundle. Vector fields on a manifold#^def-tangent-map\|def-tangent-map]] | [[de.05.36 The indices of the singular points of a vector field#^thm-degree\|Степінь визначено коректно]], [[de.05.36 The indices of the singular points of a vector field#^def-index-n\|Індекс у]] |
 | [[de.05.36 The indices of the singular points of a vector field#^thm-degree\|Степінь визначено коректно]] | теорема | [[de.05.36 The indices of the singular points of a vector field#^def-degree\|Степінь відображення]], [[an.06.08 Applications of forms to algebraic topology#^thm-68\|Теореми 65–68]] | — |
-| [[de.05.36 The indices of the singular points of a vector field#^def-index-n\|Індекс у]] | озн. | [[de.05.36 The indices of the singular points of a vector field#^def-degree\|Степінь відображення]] | [[de.05.36 The indices of the singular points of a vector field#^cor-spheres\|Сфери, проєктивні простори, тори]] |
+| [[de.05.36 The indices of the singular points of a vector field#^def-index-n\|Індекс у]] | озн. | [[de.05.36 The indices of the singular points of a vector field#^def-degree\|Степінь відображення]] | [[de.05.36 The indices of the singular points of a vector field#^cor-spheres\|Сфери, проєктивні простори, тори]], [[ca.10.13 Multidimensional residues#^def-index\|Індекс поверхні]] |
 | [[de.05.36 The indices of the singular points of a vector field#^cor-spheres\|Сфери, проєктивні простори, тори]] | наслідок | [[de.05.36 The indices of the singular points of a vector field#^def-index-n\|Індекс у]] | — |
 
 ## [[ca.01.01 The complex plane\|ca.01.01 Комплексна площина]]
@@ -10673,13 +10728,13 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[ca.06.02 The concept of holomorphy#^def-holomorphic\|Голоморфна функція]] | озн. | [[ca.06.01 Complex space#^def-space\|Комплексний простір]], [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | [[ca.07.04 Manifolds and forms#^def-complex\|Комплексний многовид]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-implicit\|Теорема 3]], [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]], [[ca.08.07 Domains of holomorphy#^def-hull\|Оболонка відносно класу]], [[ca.08.09 Envelopes of holomorphy#^def-character\|Характер]], [[ca.09.10 Meromorphic functions#^def-meromorphic\|Мероморфна функція]] |
+| [[ca.06.02 The concept of holomorphy#^def-holomorphic\|Голоморфна функція]] | озн. | [[ca.06.01 Complex space#^def-space\|Комплексний простір]], [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | [[ca.07.04 Manifolds and forms#^def-complex\|Комплексний многовид]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-implicit\|Теорема 3]], [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]], [[ca.08.07 Domains of holomorphy#^def-hull\|Оболонка відносно класу]], [[ca.08.09 Envelopes of holomorphy#^def-character\|Характер]], [[ca.09.10 Meromorphic functions#^def-meromorphic\|Мероморфна функція]], [[ca.10.14 Analytic sets#^def-analytic\|Означення 1–2]] |
 | [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | теорема | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.06.01 Complex space#^def-balls\|Куля й полікруг]] | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]], [[ca.06.02 The concept of holomorphy#^cor-equivalent\|Наслідок]], [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]], [[ca.06.03 Holomorphic functions#^thm-reinhardt\|Теореми 1, 2]], [[ca.06.03 Holomorphic functions#^thm-laurent\|Теорема 2]] |
 | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]], [[ca.06.03 Holomorphic functions#^def-convergence\|Область збіжності]], [[ca.06.03 Holomorphic functions#^thm-convex\|Теорема 3]] |
 | [[ca.06.02 The concept of holomorphy#^def-pluriharmonic\|Плюригармонічна функція]] | озн. | [[ca.05.14 Harmonic and subharmonic functions#^def-harmonic\|Гармонічна функція]] | [[ca.06.02 The concept of holomorphy#^thm-pluriharmonic\|Теореми 1, 2]] |
 | [[ca.06.02 The concept of holomorphy#^thm-pluriharmonic\|Теореми 1, 2]] | теорема | [[ca.06.02 The concept of holomorphy#^def-pluriharmonic\|Плюригармонічна функція]], [[an.06.04 Coboundary (exterior derivative)#^def-closed\|Замкнена форма; точна форма]] | — |
 | [[ca.06.02 The concept of holomorphy#^thm-dirichlet\|Задача Діріхле для полікруга]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | — |
-| [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]] | теорема | — | [[ca.06.02 The concept of holomorphy#^cor-equivalent\|Наслідок]], [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]], [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-morera\|Теорема 2]] |
+| [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]] | теорема | — | [[ca.06.02 The concept of holomorphy#^cor-equivalent\|Наслідок]], [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]], [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-morera\|Теорема 2]], [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]] |
 | [[ca.06.02 The concept of holomorphy#^cor-equivalent\|Наслідок]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | — |
 
 ## [[ca.06.03 Holomorphic functions\|ca.06.03 Голоморфні функції]]
@@ -10691,14 +10746,14 @@ flowchart TB
 | [[ca.06.03 Holomorphic functions#^def-shilov\|Межа Шилова]] | озн. | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] | [[ca.06.03 Holomorphic functions#^thm-shilov\|Приклади 1, 2]] |
 | [[ca.06.03 Holomorphic functions#^thm-shilov\|Приклади 1, 2]] | теорема | [[ca.06.03 Holomorphic functions#^def-shilov\|Межа Шилова]], [[ca.06.01 Complex space#^def-balls\|Куля й полікруг]] | — |
 | [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]] | теорема | [[ca.02.05 Taylor series#^thm-weierstrass\|Теорема 1]], [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | — |
-| [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] | теорема | [[ca.04.10 Geometric principles#^thm-argument\|Теореми 1 і 2]], [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]], [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] | [[ca.08.07 Domains of holomorphy#^thm-removable\|Теореми 2 і 3]] |
+| [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] | теорема | [[ca.04.10 Geometric principles#^thm-argument\|Теореми 1 і 2]], [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]], [[al.03.08 Symmetric polynomials#^thm-fundamental\|Теорема 1]] | [[ca.08.07 Domains of holomorphy#^thm-removable\|Теореми 2 і 3]], [[ca.10.14 Analytic sets#^thm-factor\|Теорема 1]], [[ca.10.14 Analytic sets#^thm-discrete\|Теорема 2]], [[ca.10.14 Analytic sets#^thm-osgood\|Теорема]], [[ca.10.15 Analyticity of the singular set#^thm-recurrence\|Лема]] |
 | [[ca.06.03 Holomorphic functions#^def-convergence\|Область збіжності]] | озн. | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | — |
 | [[ca.06.03 Holomorphic functions#^thm-reinhardt\|Теореми 1, 2]] | теорема | [[ca.06.01 Complex space#^def-domains\|Області з симетрією]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | [[ca.06.03 Holomorphic functions#^thm-hadamard\|Теорема 4]] |
 | [[ca.06.03 Holomorphic functions#^thm-convex\|Теорема 3]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | [[ca.08.09 Envelopes of holomorphy#^thm-reinhardt\|Теорема 5]] |
 | [[ca.06.03 Holomorphic functions#^thm-hadamard\|Теорема 4]] | теорема | [[ca.02.05 Taylor series#^thm-hadamard\|Формула Коші — Адамара]], [[ca.06.03 Holomorphic functions#^thm-reinhardt\|Теореми 1, 2]] | — |
 | [[ca.06.03 Holomorphic functions#^def-hartogs-series\|Ряд Гартогса]] | озн. | [[ca.06.01 Complex space#^def-domains\|Області з симетрією]] | [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]] |
 | [[ca.06.03 Holomorphic functions#^thm-hartogs-series\|Теорема 1]] | теорема | [[ca.02.05 Taylor series#^thm-taylor\|Теорема 1]] | — |
-| [[ca.06.03 Holomorphic functions#^thm-laurent\|Теорема 2]] | теорема | [[ca.02.06 Laurent series and singular points#^thm-laurent\|Теорема 1]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | — |
+| [[ca.06.03 Holomorphic functions#^thm-laurent\|Теорема 2]] | теорема | [[ca.02.06 Laurent series and singular points#^thm-laurent\|Теорема 1]], [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | [[ca.10.15 Analyticity of the singular set#^thm-recurrence\|Лема]] |
 
 ## [[ca.07.04 Manifolds and forms\|ca.07.04 Многовиди й форми]]
 
@@ -10715,11 +10770,11 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[ca.07.05 The Cauchy-Poincare theorem#^def-chain\|Ланцюг і межа]] | озн. | [[an.06.02 Orientation of a finite-dimensional real vector space#^def-orientation\|Орієнтація]] | [[ca.07.05 The Cauchy-Poincare theorem#^thm-square\|Теорема]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-stokes\|Формула Стокса]] |
+| [[ca.07.05 The Cauchy-Poincare theorem#^def-chain\|Ланцюг і межа]] | озн. | [[an.06.02 Orientation of a finite-dimensional real vector space#^def-orientation\|Орієнтація]] | [[ca.07.05 The Cauchy-Poincare theorem#^thm-square\|Теорема]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-stokes\|Формула Стокса]], [[ca.10.13 Multidimensional residues#^def-linking\|Індекс перетину, коефіцієнт зачеплення]] |
 | [[ca.07.05 The Cauchy-Poincare theorem#^thm-square\|Теорема]] | теорема | [[ca.07.05 The Cauchy-Poincare theorem#^def-chain\|Ланцюг і межа]] | — |
 | [[ca.07.05 The Cauchy-Poincare theorem#^thm-implicit\|Теорема 3]] | теорема | [[ca.06.02 The concept of holomorphy#^def-holomorphic\|Голоморфна функція]], [[ca.07.04 Manifolds and forms#^thm-oriented\|Твердження]] | — |
-| [[ca.07.05 The Cauchy-Poincare theorem#^thm-stokes\|Формула Стокса]] | теорема | [[an.06.07 Stokes' formula#^thm-37\|Теорема 37]], [[ca.07.05 The Cauchy-Poincare theorem#^def-chain\|Ланцюг і межа]] | [[ca.07.05 The Cauchy-Poincare theorem#^thm-poincare\|Теорема Коші — Пуанкаре]], [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]] |
-| [[ca.07.05 The Cauchy-Poincare theorem#^thm-poincare\|Теорема Коші — Пуанкаре]] | теорема | [[ca.07.05 The Cauchy-Poincare theorem#^thm-stokes\|Формула Стокса]], [[ca.07.04 Manifolds and forms#^def-bidegree\|Бістепінь, голоморфна форма]] | [[ca.07.06 Integral representations#^thm-leray\|Формула Лере]] |
+| [[ca.07.05 The Cauchy-Poincare theorem#^thm-stokes\|Формула Стокса]] | теорема | [[an.06.07 Stokes' formula#^thm-37\|Теорема 37]], [[ca.07.05 The Cauchy-Poincare theorem#^def-chain\|Ланцюг і межа]] | [[ca.07.05 The Cauchy-Poincare theorem#^thm-poincare\|Теорема Коші — Пуанкаре]], [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]], [[ca.10.13 Multidimensional residues#^thm-leray\|Теорема 2]] |
+| [[ca.07.05 The Cauchy-Poincare theorem#^thm-poincare\|Теорема Коші — Пуанкаре]] | теорема | [[ca.07.05 The Cauchy-Poincare theorem#^thm-stokes\|Формула Стокса]], [[ca.07.04 Manifolds and forms#^def-bidegree\|Бістепінь, голоморфна форма]] | [[ca.07.06 Integral representations#^thm-leray\|Формула Лере]], [[ca.10.13 Multidimensional residues#^thm-martinelli\|Теореми 1, 2]] |
 | [[ca.07.05 The Cauchy-Poincare theorem#^thm-morera\|Теорема 2]] | теорема | [[ca.02.05 Taylor series#^thm-morera\|Теорема 3]], [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]] | — |
 
 ## [[ca.07.06 Integral representations\|ca.07.06 Інтегральні зображення]]
@@ -10730,7 +10785,7 @@ flowchart TB
 | [[ca.07.06 Integral representations#^thm-leray\|Формула Лере]] | теорема | [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-poincare\|Теорема Коші — Пуанкаре]] | — |
 | [[ca.07.06 Integral representations#^thm-severi\|Теорема 1]] | теорема | [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]], [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]] | [[ca.07.06 Integral representations#^thm-osgood\|Теорема 2]] |
 | [[ca.07.06 Integral representations#^thm-osgood\|Теорема 2]] | теорема | [[ca.07.06 Integral representations#^thm-severi\|Теорема 1]], [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]] | [[ca.09.10 Meromorphic functions#^ex-punctured\|Приклад]] |
-| [[ca.07.06 Integral representations#^def-polyhedron\|Аналітичний поліедр, область Вейля]] | озн. | — | [[ca.07.06 Integral representations#^thm-weil\|Теорема 1]] |
+| [[ca.07.06 Integral representations#^def-polyhedron\|Аналітичний поліедр, область Вейля]] | озн. | — | [[ca.07.06 Integral representations#^thm-weil\|Теорема 1]], [[ca.10.13 Multidimensional residues#^thm-argument\|Теорема 1, логарифмічний лишок]] |
 | [[ca.07.06 Integral representations#^thm-weil\|Теорема 1]] | теорема | [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]], [[ca.07.06 Integral representations#^def-polyhedron\|Аналітичний поліедр, область Вейля]] | [[ca.07.06 Integral representations#^thm-expansion\|Теорема 2 і наслідки]] |
 | [[ca.07.06 Integral representations#^thm-expansion\|Теорема 2 і наслідки]] | теорема | [[ca.07.06 Integral representations#^thm-weil\|Теорема 1]] | [[ca.08.07 Domains of holomorphy#^thm-properties\|Теореми 1–3]] |
 
@@ -10752,7 +10807,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | теорема | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] | [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]], [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]] |
+| [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | теорема | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] | [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]], [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]], [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]], [[ca.10.15 Analyticity of the singular set#^thm-kneser\|Теорема 1]] |
 | [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | озн. | [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]], [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]], [[ca.09.12 Applications#^thm-identity\|Тотожність]] |
 | [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]] | теорема | [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]], [[ca.08.08 Pseudoconvexity#^thm-five\|Теорема 4]] |
 | [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]], [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | [[ca.08.08 Pseudoconvexity#^thm-determinant\|Теорема 4]], [[ca.08.08 Pseudoconvexity#^thm-hessian\|Теореми 1, 2]] |
@@ -10762,7 +10817,7 @@ flowchart TB
 | [[ca.08.08 Pseudoconvexity#^thm-means\|Теореми 3, 4]] | теорема | [[ca.08.08 Pseudoconvexity#^def-psh\|Плюрисубгармонічна функція]], [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | [[ca.08.08 Pseudoconvexity#^thm-restriction\|Теорема 5]], [[ca.08.09 Envelopes of holomorphy#^thm-hartogs\|Теорема 6]] |
 | [[ca.08.08 Pseudoconvexity#^thm-restriction\|Теорема 5]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-hessian\|Теореми 1, 2]], [[ca.08.08 Pseudoconvexity#^thm-means\|Теореми 3, 4]] | [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]] |
 | [[ca.08.08 Pseudoconvexity#^def-pseudoconvex\|Псевдоопукла область]] | озн. | [[ca.08.08 Pseudoconvexity#^def-psh\|Плюрисубгармонічна функція]] | [[ca.09.12 Applications#^thm-hormander\|Теорема 1]] |
-| [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]] | теорема | [[ca.06.03 Holomorphic functions#^def-hartogs-series\|Ряд Гартогса]], [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]], [[ca.08.09 Envelopes of holomorphy#^thm-hartogs\|Теорема 6]] |
+| [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]] | теорема | [[ca.06.03 Holomorphic functions#^def-hartogs-series\|Ряд Гартогса]], [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]], [[ca.08.09 Envelopes of holomorphy#^thm-hartogs\|Теорема 6]], [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]] |
 | [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]], [[ca.08.08 Pseudoconvexity#^thm-restriction\|Теорема 5]] | [[ca.08.08 Pseudoconvexity#^thm-five\|Теорема 4]] |
 | [[ca.08.08 Pseudoconvexity#^thm-five\|Теорема 4]] | теорема | [[ca.08.07 Domains of holomorphy#^thm-cartan\|Теорема Картана — Туллена]], [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]], [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]], [[ca.08.07 Domains of holomorphy#^thm-properties\|Теореми 1–3]] | [[ca.08.09 Envelopes of holomorphy#^thm-hartogs\|Теорема 6]] |
 
@@ -10824,3 +10879,38 @@ flowchart TB
 | [[ca.09.12 Applications#^thm-smooth\|Теорема 2]] | теорема | [[ca.09.12 Applications#^thm-hormander\|Теорема 1]] | [[ca.09.12 Applications#^thm-exact\|Теорема II]], [[ca.09.12 Applications#^thm-levi\|Теорема 3]] |
 | [[ca.09.12 Applications#^thm-levi\|Теорема 3]] | теорема | [[ca.09.12 Applications#^thm-smooth\|Теорема 2]], [[ca.08.07 Domains of holomorphy#^def-domain\|Область голоморфності, голоморфне розширення]] | [[ca.09.12 Applications#^thm-criterion\|Теорема 4]] |
 | [[ca.09.12 Applications#^thm-criterion\|Теорема 4]] | теорема | [[ca.09.12 Applications#^thm-levi\|Теорема 3]], [[ca.09.12 Applications#^thm-dolbeault\|Теорема 1, теорема де Рама]] | — |
+
+## [[ca.10.13 Multidimensional residues\|ca.10.13 Багатовимірні лишки]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.10.13 Multidimensional residues#^def-linking\|Індекс перетину, коефіцієнт зачеплення]] | озн. | [[ca.07.05 The Cauchy-Poincare theorem#^def-chain\|Ланцюг і межа]] | [[ca.10.13 Multidimensional residues#^thm-duality\|Двоїстість Александера — Понтрягіна]] |
+| [[ca.10.13 Multidimensional residues#^thm-duality\|Двоїстість Александера — Понтрягіна]] | теорема | [[ca.10.13 Multidimensional residues#^def-linking\|Індекс перетину, коефіцієнт зачеплення]] | [[ca.10.13 Multidimensional residues#^thm-martinelli\|Теореми 1, 2]] |
+| [[ca.10.13 Multidimensional residues#^thm-martinelli\|Теореми 1, 2]] | теорема | [[ca.10.13 Multidimensional residues#^thm-duality\|Двоїстість Александера — Понтрягіна]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-poincare\|Теорема Коші — Пуанкаре]] | — |
+| [[ca.10.13 Multidimensional residues#^thm-form\|Теорема 1, форма-лишок]] | теорема | — | [[ca.10.13 Multidimensional residues#^thm-leray\|Теорема 2]] |
+| [[ca.10.13 Multidimensional residues#^thm-leray\|Теорема 2]] | теорема | [[ca.10.13 Multidimensional residues#^thm-form\|Теорема 1, форма-лишок]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-stokes\|Формула Стокса]] | — |
+| [[ca.10.13 Multidimensional residues#^def-index\|Індекс поверхні]] | озн. | [[an.06.08 Applications of forms to algebraic topology#^def-index\|Індекс циклу відносно точки]], [[de.05.36 The indices of the singular points of a vector field#^def-index-n\|Індекс у]] | [[ca.10.13 Multidimensional residues#^thm-argument\|Теорема 1, логарифмічний лишок]] |
+| [[ca.10.13 Multidimensional residues#^thm-argument\|Теорема 1, логарифмічний лишок]] | теорема | [[ca.10.13 Multidimensional residues#^def-index\|Індекс поверхні]], [[ca.07.06 Integral representations#^def-polyhedron\|Аналітичний поліедр, область Вейля]] | [[ca.10.13 Multidimensional residues#^thm-rouche\|Теорема 2]], [[ca.10.14 Analytic sets#^thm-osgood\|Теорема]] |
+| [[ca.10.13 Multidimensional residues#^thm-rouche\|Теорема 2]] | теорема | [[ca.10.13 Multidimensional residues#^thm-argument\|Теорема 1, логарифмічний лишок]] | — |
+
+## [[ca.10.14 Analytic sets\|ca.10.14 Аналітичні множини]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.10.14 Analytic sets#^def-analytic\|Означення 1–2]] | озн. | [[ca.06.02 The concept of holomorphy#^def-holomorphic\|Голоморфна функція]] | [[ca.10.14 Analytic sets#^def-regular\|Звичайні й критичні точки]], [[ca.10.15 Analyticity of the singular set#^thm-finite\|Теорема 2]] |
+| [[ca.10.14 Analytic sets#^thm-factor\|Теорема 1]] | теорема | [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] | — |
+| [[ca.10.14 Analytic sets#^def-regular\|Звичайні й критичні точки]] | озн. | [[ca.10.14 Analytic sets#^def-analytic\|Означення 1–2]] | [[ca.10.14 Analytic sets#^thm-osgood\|Теорема]] |
+| [[ca.10.14 Analytic sets#^thm-discrete\|Теорема 2]] | теорема | [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] | — |
+| [[ca.10.14 Analytic sets#^thm-injective\|Теорема 1]] | теорема | — | — |
+| [[ca.10.14 Analytic sets#^thm-osgood\|Теорема]] | теорема | [[ca.10.13 Multidimensional residues#^thm-argument\|Теорема 1, логарифмічний лишок]], [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]], [[ca.10.14 Analytic sets#^def-regular\|Звичайні й критичні точки]] | — |
+
+## [[ca.10.15 Analyticity of the singular set\|ca.10.15 Аналітичність множини особливостей]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]], [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]], [[ca.06.02 The concept of holomorphy#^thm-hartogs\|Теорема Гартогса]] | [[ca.10.15 Analyticity of the singular set#^thm-finite\|Теорема 2]], [[ca.10.15 Analyticity of the singular set#^thm-levi\|Теореми 1–2]] |
+| [[ca.10.15 Analyticity of the singular set#^thm-finite\|Теорема 2]] | теорема | [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]], [[ca.10.14 Analytic sets#^def-analytic\|Означення 1–2]] | — |
+| [[ca.10.15 Analyticity of the singular set#^thm-recurrence\|Лема]] | теорема | [[ca.06.03 Holomorphic functions#^thm-laurent\|Теорема 2]], [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] | [[ca.10.15 Analyticity of the singular set#^thm-levi\|Теореми 1–2]] |
+| [[ca.10.15 Analyticity of the singular set#^thm-levi\|Теореми 1–2]] | теорема | [[ca.10.15 Analyticity of the singular set#^thm-recurrence\|Лема]], [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]] | — |
+| [[ca.10.15 Analyticity of the singular set#^thm-kneser\|Теорема 1]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | [[ca.10.15 Analyticity of the singular set#^thm-smooth\|Теорема 2]] |
+| [[ca.10.15 Analyticity of the singular set#^thm-smooth\|Теорема 2]] | теорема | [[ca.10.15 Analyticity of the singular set#^thm-kneser\|Теорема 1]] | — |

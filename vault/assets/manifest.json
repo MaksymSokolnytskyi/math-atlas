@@ -20874,6 +20874,258 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.10.13-equilibria": {
+    "file": "ca.10.13-equilibria.svg",
+    "node": "ca.10.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9b0ef972f16ab7eb",
+    "source": "src/mathkit/figures/complex/ca_10_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.13-pendulum": {
+    "file": "ca.10.13-pendulum.svg",
+    "node": "ca.10.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c07ba60925565169",
+    "source": "src/mathkit/figures/complex/ca_10_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.13-strands": {
+    "file": "ca.10.13-strands.webp",
+    "node": "ca.10.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "6a138bfb1f84c61f",
+    "source": "src/mathkit/figures/complex/ca_10_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.13-tables": {
+    "file": "ca.10.13-tables.svg",
+    "node": "ca.10.13",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b9d0d7f83dd14857",
+    "source": "src/mathkit/figures/complex/ca_10_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.13-torus": {
+    "file": "ca.10.13-torus.webp",
+    "node": "ca.10.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "c5a34216080d9b5f",
+    "source": "src/mathkit/figures/complex/ca_10_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.13-tube": {
+    "file": "ca.10.13-tube.webp",
+    "node": "ca.10.13",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "14774cd919b79d4d",
+    "source": "src/mathkit/figures/complex/ca_10_residues.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.14-branches": {
+    "file": "ca.10.14-branches.webp",
+    "node": "ca.10.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e9c336604b4e352e",
+    "source": "src/mathkit/figures/complex/ca_10_analytic_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.14-features": {
+    "file": "ca.10.14-features.svg",
+    "node": "ca.10.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "18ae07bb53b73f0a",
+    "source": "src/mathkit/figures/complex/ca_10_analytic_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.14-gas": {
+    "file": "ca.10.14-gas.webp",
+    "node": "ca.10.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "3de14c87ec00753d",
+    "source": "src/mathkit/figures/complex/ca_10_analytic_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.14-levels": {
+    "file": "ca.10.14-levels.webp",
+    "node": "ca.10.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "346bfef38874144e",
+    "source": "src/mathkit/figures/complex/ca_10_analytic_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.14-reconcile": {
+    "file": "ca.10.14-reconcile.svg",
+    "node": "ca.10.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a8cc6f5be51b60c2",
+    "source": "src/mathkit/figures/complex/ca_10_analytic_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.14-umbrella": {
+    "file": "ca.10.14-umbrella.webp",
+    "node": "ca.10.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f14091bec8578f80",
+    "source": "src/mathkit/figures/complex/ca_10_analytic_sets.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.15-critical": {
+    "file": "ca.10.15-critical.svg",
+    "node": "ca.10.15",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d46ce11ed418aaac",
+    "source": "src/mathkit/figures/complex/ca_10_singular.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.15-edge": {
+    "file": "ca.10.15-edge.webp",
+    "node": "ca.10.15",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "0f40bc65b8a0dcdf",
+    "source": "src/mathkit/figures/complex/ca_10_singular.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.15-explosion": {
+    "file": "ca.10.15-explosion.svg",
+    "node": "ca.10.15",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6231e689c2aa0b5c",
+    "source": "src/mathkit/figures/complex/ca_10_singular.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.15-patterns": {
+    "file": "ca.10.15-patterns.svg",
+    "node": "ca.10.15",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fcd1976d421ffaff",
+    "source": "src/mathkit/figures/complex/ca_10_singular.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.15-radii": {
+    "file": "ca.10.15-radii.svg",
+    "node": "ca.10.15",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a17611b6479e1c9c",
+    "source": "src/mathkit/figures/complex/ca_10_singular.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.10.15-spins": {
+    "file": "ca.10.15-spins.webp",
+    "node": "ca.10.15",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "cc0015ae08be6652",
+    "source": "src/mathkit/figures/complex/ca_10_singular.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

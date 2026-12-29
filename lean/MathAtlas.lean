@@ -197,3 +197,6 @@ import MathAtlas.Complex.Ch08.Envelopes
 import MathAtlas.Complex.Ch09.Cousin
 import MathAtlas.Complex.Ch09.Sheaves
 import MathAtlas.Complex.Ch09.Dbar
+import MathAtlas.Complex.Ch10.Residues
+import MathAtlas.Complex.Ch10.AnalyticSets
+import MathAtlas.Complex.Ch10.Singular

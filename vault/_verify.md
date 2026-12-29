@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 849 з 849 пунктів.**
+**Відкрито 861 з 861 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -212,6 +212,9 @@ tags: [moc, generated]
 | [[ca.09.10 Meromorphic functions#Перевірка\|§09.10]] | чернетка | 4 / 4 | с. 430, 433, 434, 435, 440 |
 | [[ca.09.11 Methods of sheaf theory#Перевірка\|§09.11]] | чернетка | 4 / 4 | с. 454 |
 | [[ca.09.12 Applications#Перевірка\|§09.12]] | чернетка | 4 / 4 | с. — |
+| [[ca.10.13 Multidimensional residues#Перевірка\|§10.13]] | чернетка | 4 / 4 | с. 498 |
+| [[ca.10.14 Analytic sets#Перевірка\|§10.14]] | чернетка | 4 / 4 | с. 517 |
+| [[ca.10.15 Analyticity of the singular set#Перевірка\|§10.15]] | чернетка | 4 / 4 | с. 383 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -2046,3 +2049,30 @@ tags: [moc, generated]
 - ☐ Прогалини: [[ca.09.12 Applications#^gap-fine|наслідки 1, 2]], [[ca.09.12 Applications#^gap-dent|вм'ятий полікруг]], [[ca.09.12 Applications#^gap-density|щільність]].
 - ☐ Доведення: [[ca.09.12 Applications#^proof-dolbeault|Дольбо]], [[ca.09.12 Applications#^proof-second|Серр]], [[ca.09.12 Applications#^proof-functional|лема 1]], [[ca.09.12 Applications#^proof-identity|тотожність]], [[ca.09.12 Applications#^proof-hormander|Хермандер]], [[ca.09.12 Applications#^proof-levi|проблема Леві]].
 - ☐ Наше: доведення прикладу Серра, вправи 1–4, задачі 1–4.
+
+## §10.13 Багатовимірні лишки
+
+Сторінки скану: с. 498 · `uv run mathkit review ca.10.13 --render`
+
+- ☐ Звірка зі сканом: [[ca.10.13 Multidimensional residues#^verify-symmetry|с. 486]], [[ca.10.13 Multidimensional residues#^verify-crossing|с. 492]], [[ca.10.13 Multidimensional residues#^verify-orientation|с. 496–498]].
+- ☐ Прогалини: [[ca.10.13 Multidimensional residues#^gap-order|орієнтація]], [[ca.10.13 Multidimensional residues#^gap-skeleton|Руше на остові]].
+- ☐ Доведення: [[ca.10.13 Multidimensional residues#^proof-martinelli|Мартінеллі]], [[ca.10.13 Multidimensional residues#^proof-form|форма-лишок]], [[ca.10.13 Multidimensional residues#^proof-leray|Лере]], [[ca.10.13 Multidimensional residues#^proof-rouche|Руше]].
+- ☐ Наше: таблиця прикладів, вправи 1–4, задачі 1–4.
+
+## §10.14 Аналітичні множини
+
+Сторінки скану: с. 517 · `uv run mathkit review ca.10.14 --render`
+
+- ☐ Звірка зі сканом: [[ca.10.14 Analytic sets#^verify-discriminant|с. 517–518]], [[ca.10.14 Analytic sets#^verify-small|дрібне]].
+- ☐ Прогалини: [[ca.10.14 Analytic sets#^gap-dimension|вимірність]], [[ca.10.14 Analytic sets#^gap-projection|проєкція]].
+- ☐ Доведення: [[ca.10.14 Analytic sets#^proof-factor|розклад]], [[ca.10.14 Analytic sets#^proof-discrete|дискретні множини]], [[ca.10.14 Analytic sets#^proof-injective|якобіан]].
+- ☐ Наше: таблиця, вправи 1–4, задачі 1–4.
+
+## §10.15 Аналітичність множини особливостей
+
+Сторінки скану: с. 383 · `uv run mathkit review ca.10.15 --render`
+
+- ☐ Звірка зі сканом: [[ca.10.15 Analyticity of the singular set#^verify-bars|с. 522]], [[ca.10.15 Analyticity of the singular set#^verify-half|с. 527–528]], [[ca.10.15 Analyticity of the singular set#^verify-problems|с. 530–531]].
+- ☐ Прогалина: [[ca.10.15 Analyticity of the singular set#^gap-minors|мінори]].
+- ☐ Доведення: [[ca.10.15 Analyticity of the singular set#^proof-hartogs|Гартогс]], [[ca.10.15 Analyticity of the singular set#^proof-recurrence|лема]], [[ca.10.15 Analyticity of the singular set#^proof-kneser|Кнезер]].
+- ☐ Наше: таблиця, вправи 1–4, задачі 1–4.
