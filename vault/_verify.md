@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 730 з 730 пунктів.**
+**Відкрито 734 з 734 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -187,6 +187,7 @@ tags: [moc, generated]
 | [[de.05.35 The phase flow defined by a vector field#Перевірка\|§05.35]] | чернетка | 3 / 3 | с. 307, 308, 309, 310, 311 |
 | [[de.05.36 The indices of the singular points of a vector field#Перевірка\|§05.36]] | чернетка | 3 / 3 | с. 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325 |
 | [[ca.01.01 The complex plane#Перевірка\|§01.01]] | чернетка | 4 / 4 | с. 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 |
+| [[ca.01.02 Functions of a complex variable#Перевірка\|§01.02]] | чернетка | 4 / 4 | с. 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1785,3 +1786,12 @@ tags: [moc, generated]
 - ☐ Доведення: [[ca.01.01 The complex plane#^proof-dot-cross|два добутки]], [[ca.01.01 The complex plane#^proof-sphere|проєкція]], [[ca.01.01 The complex plane#^proof-chordal|метрика]], [[ca.01.01 The complex plane#^proof-compact|компактність]], [[ca.01.01 The complex plane#^proof-apart|теорема 1 п. 2]], [[ca.01.01 The complex plane#^proof-boundary|межа]], [[ca.01.01 The complex plane#^proof-clopen|теорема 2 п. 4]].
 - ☐ Чи згодні ви з двома [[ca.01.01 The complex plane#^gap-rectifiable|зауваженнями до с. 22–23]].
 - ☐ Вправи 1–5 і задачі 1–4 (наші).
+
+## §01.02 Функції комплексної змінної
+
+Сторінки скану: с. 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42 · `uv run mathkit review ca.01.02 --render`
+
+- ☐ Звірка зі сканом: [[ca.01.02 Functions of a complex variable#^verify-p26|с. 26–42]], [[ca.01.02 Functions of a complex variable#^verify-terms|термінологія]].
+- ☐ Доведення: [[ca.01.02 Functions of a complex variable#^proof-square|$z^2$]], [[ca.01.02 Functions of a complex variable#^proof-closed-continuous|замкнені множини]], [[ca.01.02 Functions of a complex variable#^proof-hodograph|коло похідних]], [[ca.01.02 Functions of a complex variable#^proof-derivative|похідна]], [[ca.01.02 Functions of a complex variable#^proof-conformal|конформність]], [[ca.01.02 Functions of a complex variable#^proof-stretch|розтяг і поворот]], [[ca.01.02 Functions of a complex variable#^proof-potential|потенціал]], [[ca.01.02 Functions of a complex variable#^proof-wall|стінка]].
+- ☐ Чи згодні ви з [[ca.01.02 Functions of a complex variable#^gap-chord|зауваженням до с. 38]]: хорда не завжди еквівалентна дузі.
+- ☐ Наше: [[ca.01.02 Functions of a complex variable#^cor-two|два напрямки]], спільний фокус парабол, вправи 1–5, задачі 1–4.

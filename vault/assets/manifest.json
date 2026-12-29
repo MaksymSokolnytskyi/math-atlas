@@ -17962,6 +17962,174 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.01.02-circles": {
+    "file": "ca.01.02-circles.webp",
+    "node": "ca.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "2e2c416a07e90688",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-flows": {
+    "file": "ca.01.02-flows.svg",
+    "node": "ca.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "a4236080f225abbf",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-hodograph": {
+    "file": "ca.01.02-hodograph.webp",
+    "node": "ca.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "daa6047cb3ba5935",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-magnet": {
+    "file": "ca.01.02-magnet.webp",
+    "node": "ca.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "21b41921d7e8985d",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-north": {
+    "file": "ca.01.02-north.svg",
+    "node": "ca.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "70f02523dc123915",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-receiver": {
+    "file": "ca.01.02-receiver.webp",
+    "node": "ca.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "673f64601181199e",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-relief": {
+    "file": "ca.01.02-relief.webp",
+    "node": "ca.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "62a00106448cf24d",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-seepage": {
+    "file": "ca.01.02-seepage.webp",
+    "node": "ca.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "ddaec6730db3bd66",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-spiral": {
+    "file": "ca.01.02-spiral.svg",
+    "node": "ca.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c540b46fbb7b4c79",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-square": {
+    "file": "ca.01.02-square.webp",
+    "node": "ca.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "e45e2c9ea791e381",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-step": {
+    "file": "ca.01.02-step.svg",
+    "node": "ca.01.02",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "21b724d47f6794d5",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.02-wall": {
+    "file": "ca.01.02-wall.webp",
+    "node": "ca.01.02",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f05cb919df9da5f7",
+    "source": "src/mathkit/figures/complex/ca_01_functions.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

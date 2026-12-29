@@ -55,6 +55,8 @@ tags: [moc, generated]
 | [[Quadric\|Квадрика]] | *Quadric* | Квадрика (гиперповерхность второго порядка) | Quadrique | def |
 | [[Quantifiers\|Квантори]] | *Quantifiers* | Кванторы | Quantificateurs | def |
 | [[Compact space\|Компактний простір]] | *Compact space* | Компактное пространство | Espace compact | def |
+| [[Complex potential\|Комплексний потенціал]] | *Complex potential* | Комплексный потенциал | potentiel complexe | def |
+| [[Conformal map\|Конформне відображення]] | *Conformal map* | Конформное отображение | application conforme | def |
 | [[Ring\|Кільце]] | *Ring* | Кольцо | Anneau | def |
 | [[Left and right inverses\|Ліве й праве обернене]] | *Left and right inverses* | Левое и правое обратное | Inverse à gauche et à droite | thm |
 | [[Linear operator\|Лінійний оператор]] | *Linear operator* | Линейный оператор | Opérateur linéaire (endomorphisme) | def |
