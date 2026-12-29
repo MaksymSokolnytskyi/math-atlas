@@ -200,3 +200,5 @@ import MathAtlas.Complex.Ch09.Dbar
 import MathAtlas.Complex.Ch10.Residues
 import MathAtlas.Complex.Ch10.AnalyticSets
 import MathAtlas.Complex.Ch10.Singular
+import MathAtlas.Complex.Ch11.Automorphisms
+import MathAtlas.Complex.Ch11.Bergman

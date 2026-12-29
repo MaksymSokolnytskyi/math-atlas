@@ -2762,6 +2762,24 @@ flowchart TB
     ca_10_15_thm_kneser["теорема: Теорема 1"]:::thm
     ca_10_15_thm_smooth["теорема: Теорема 2"]:::thm
   end
+  subgraph ca_11_16["ca.11.16 Автоморфізми найпростіших областей"]
+    ca_11_16_thm_cartan["теорема: Теореми 1–2"]:::thm
+    ca_11_16_thm_volume["теорема: Теореми 3–4"]:::thm
+    ca_11_16_thm_schwarz["теорема: Теорема 5"]:::thm
+    ca_11_16_thm_fatou["теорема: Приклад Фату"]:::thm
+    ca_11_16_thm_ball["теорема: Теореми 1–2"]:::thm
+    ca_11_16_thm_polydisc["теорема: Теорема 3"]:::thm
+  end
+  subgraph ca_11_17["ca.11.17 Інваріантна метрика"]
+    ca_11_17_thm_extremal["теорема: Теореми 1–2"]:::thm
+    ca_11_17_def_kernel["озн.: Кернфункція"]:::def
+    ca_11_17_thm_psh["теорема: Теореми 3–4"]:::thm
+    ca_11_17_thm_law["теорема: Теорема 1"]:::thm
+    ca_11_17_thm_metric["теорема: Теорема 2"]:::thm
+    ca_11_17_prop_invariant["твердж.: Інваріант"]:::prop
+    ca_11_17_thm_local["теорема: Теорема 1"]:::thm
+    ca_11_17_thm_hormander["теорема: Теорема 2"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -7550,6 +7568,28 @@ flowchart TB
   ca_10_15_thm_hartogs --> ca_10_15_thm_levi
   ca_08_08_thm_continuity --> ca_10_15_thm_kneser
   ca_10_15_thm_kneser --> ca_10_15_thm_smooth
+  ca_06_02_thm_series --> ca_11_16_thm_cartan
+  ca_06_03_thm_unique --> ca_11_16_thm_cartan
+  ca_11_16_thm_cartan --> ca_11_16_thm_volume
+  ca_04_11_thm_montel --> ca_11_16_thm_volume
+  ca_04_10_lem_schwarz --> ca_11_16_thm_schwarz
+  ca_10_14_thm_injective --> ca_11_16_thm_fatou
+  ca_11_16_thm_schwarz --> ca_11_16_thm_ball
+  ca_11_16_thm_cartan --> ca_11_16_thm_ball
+  ca_11_16_thm_cartan --> ca_11_16_thm_polydisc
+  ca_04_11_thm_automorphisms --> ca_11_16_thm_polydisc
+  ca_04_11_thm_montel --> ca_11_17_thm_extremal
+  ca_11_17_thm_extremal --> ca_11_17_def_kernel
+  ca_08_08_def_psh --> ca_11_17_thm_psh
+  ca_08_08_thm_equivalent --> ca_11_17_thm_psh
+  ca_11_17_def_kernel --> ca_11_17_thm_law
+  ca_10_14_thm_injective --> ca_11_17_thm_law
+  ca_11_17_thm_law --> ca_11_17_thm_metric
+  ca_11_17_thm_metric --> ca_11_17_prop_invariant
+  ca_11_16_thm_ball --> ca_11_17_prop_invariant
+  ca_09_12_thm_hormander --> ca_11_17_thm_local
+  ca_11_17_thm_local --> ca_11_17_thm_hormander
+  ca_08_08_def_levi --> ca_11_17_thm_hormander
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -10643,7 +10683,7 @@ flowchart TB
 | [[ca.04.10 Geometric principles#^thm-local\|Локальне обернення; теорема 2]] | теорема | [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]], [[ca.03.08 The concept of an analytic function#^def-branch\|Ізольована особлива точка, розгалуження]] | [[ca.04.10 Geometric principles#^thm-lagrange\|Ряд Бюрмана — Лагранжа]], [[ca.04.11 The Riemann mapping theorem#^def-isomorphism\|Конформний ізоморфізм]] |
 | [[ca.04.10 Geometric principles#^thm-lagrange\|Ряд Бюрмана — Лагранжа]] | теорема | [[ca.04.10 Geometric principles#^thm-local\|Локальне обернення; теорема 2]], [[ca.02.06 Laurent series and singular points#^thm-residue\|Теореми 1–3]] | — |
 | [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]] | теорема | [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]], [[an.07.03 Consequences of Cauchy's second integral formula#^cor-maximum\|Наслідки 1–4]] | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]], [[ca.05.14 Harmonic and subharmonic functions#^thm-properties\|Властивості 1–6]], [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] |
-| [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]] | теорема | [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]], [[ca.02.05 Taylor series#^thm-order\|Теорема 3]] | [[ca.04.11 The Riemann mapping theorem#^thm-automorphisms\|Теорема 2]], [[ca.04.11 The Riemann mapping theorem#^thm-pick\|Лема Шварца — Піка]], [[ca.04.11 The Riemann mapping theorem#^def-radius\|Конформний радіус]] |
+| [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]] | теорема | [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]], [[ca.02.05 Taylor series#^thm-order\|Теорема 3]] | [[ca.04.11 The Riemann mapping theorem#^thm-automorphisms\|Теорема 2]], [[ca.04.11 The Riemann mapping theorem#^thm-pick\|Лема Шварца — Піка]], [[ca.04.11 The Riemann mapping theorem#^def-radius\|Конформний радіус]], [[ca.11.16 Automorphisms of the simplest domains#^thm-schwarz\|Теорема 5]] |
 
 ## [[ca.04.11 The Riemann mapping theorem\|ca.04.11 Теорема Рімана]]
 
@@ -10651,10 +10691,10 @@ flowchart TB
 |---|---|---|---|
 | [[ca.04.11 The Riemann mapping theorem#^def-isomorphism\|Конформний ізоморфізм]] | озн. | [[ca.04.10 Geometric principles#^thm-local\|Локальне обернення; теорема 2]] | [[ca.04.11 The Riemann mapping theorem#^thm-all\|Теорема 1]] |
 | [[ca.04.11 The Riemann mapping theorem#^thm-all\|Теорема 1]] | теорема | [[ca.04.11 The Riemann mapping theorem#^def-isomorphism\|Конформний ізоморфізм]] | [[ca.04.11 The Riemann mapping theorem#^thm-normalised\|Теорема 3]] |
-| [[ca.04.11 The Riemann mapping theorem#^thm-automorphisms\|Теорема 2]] | теорема | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]], [[ca.02.06 Laurent series and singular points#^thm-rational\|Нескінченність; цілі й мероморфні функції]], [[ca.02.06 Laurent series and singular points#^thm-sokhotski\|Теорема 3′]] | [[ca.04.11 The Riemann mapping theorem#^thm-normalised\|Теорема 3]] |
+| [[ca.04.11 The Riemann mapping theorem#^thm-automorphisms\|Теорема 2]] | теорема | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]], [[ca.02.06 Laurent series and singular points#^thm-rational\|Нескінченність; цілі й мероморфні функції]], [[ca.02.06 Laurent series and singular points#^thm-sokhotski\|Теорема 3′]] | [[ca.04.11 The Riemann mapping theorem#^thm-normalised\|Теорема 3]], [[ca.11.16 Automorphisms of the simplest domains#^thm-polydisc\|Теорема 3]] |
 | [[ca.04.11 The Riemann mapping theorem#^thm-normalised\|Теорема 3]] | теорема | [[ca.04.11 The Riemann mapping theorem#^thm-all\|Теорема 1]], [[ca.04.11 The Riemann mapping theorem#^thm-automorphisms\|Теорема 2]] | [[ca.04.12 Boundary correspondence and the symmetry principle#^thm-modular\|Модулярна функція]] |
 | [[ca.04.11 The Riemann mapping theorem#^thm-pick\|Лема Шварца — Піка]] | теорема | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]], [[ca.01.03 Elementary functions#^thm-poincare\|Модель Пуанкаре]] | — |
-| [[ca.04.11 The Riemann mapping theorem#^thm-montel\|Теореми 1–3]] | теорема | [[an.07.06 Supplement Ascoli and Montel theorems#^thm-montel\|Наслідок 6]], [[ca.02.05 Taylor series#^thm-inequalities\|Нерівності Коші й теорема Ліувілля]] | [[ca.04.11 The Riemann mapping theorem#^thm-functional\|Теорема 4]] |
+| [[ca.04.11 The Riemann mapping theorem#^thm-montel\|Теореми 1–3]] | теорема | [[an.07.06 Supplement Ascoli and Montel theorems#^thm-montel\|Наслідок 6]], [[ca.02.05 Taylor series#^thm-inequalities\|Нерівності Коші й теорема Ліувілля]] | [[ca.04.11 The Riemann mapping theorem#^thm-functional\|Теорема 4]], [[ca.11.16 Automorphisms of the simplest domains#^thm-volume\|Теореми 3–4]], [[ca.11.17 The invariant metric#^thm-extremal\|Теореми 1–2]] |
 | [[ca.04.11 The Riemann mapping theorem#^thm-functional\|Теорема 4]] | теорема | [[ca.04.11 The Riemann mapping theorem#^thm-montel\|Теореми 1–3]], [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]] | [[ca.04.11 The Riemann mapping theorem#^thm-riemann\|Теорема Рімана]] |
 | [[ca.04.11 The Riemann mapping theorem#^thm-hurwitz\|Теорема 5 і наслідок]] | теорема | [[ca.04.10 Geometric principles#^thm-rouche\|Теорема 3]], [[an.07.04 Meromorphic functions. Poles, essential singularities, residues#^cor-hurwitz\|Наслідки 2–3]] | [[ca.04.11 The Riemann mapping theorem#^thm-riemann\|Теорема Рімана]] |
 | [[ca.04.11 The Riemann mapping theorem#^thm-riemann\|Теорема Рімана]] | теорема | [[ca.04.11 The Riemann mapping theorem#^thm-functional\|Теорема 4]], [[ca.04.11 The Riemann mapping theorem#^thm-hurwitz\|Теорема 5 і наслідок]], [[ca.03.08 The concept of an analytic function#^thm-monodromy\|Теорема 2]], [[ca.04.10 Geometric principles#^thm-open\|Теорема 1]] | [[ca.04.11 The Riemann mapping theorem#^def-radius\|Конформний радіус]], [[ca.04.12 Boundary correspondence and the symmetry principle#^thm-caratheodory\|Теорема Каратеодорі]], [[ca.04.12 Boundary correspondence and the symmetry principle#^thm-modular\|Модулярна функція]], [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] |
@@ -10730,7 +10770,7 @@ flowchart TB
 |---|---|---|---|
 | [[ca.06.02 The concept of holomorphy#^def-holomorphic\|Голоморфна функція]] | озн. | [[ca.06.01 Complex space#^def-space\|Комплексний простір]], [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | [[ca.07.04 Manifolds and forms#^def-complex\|Комплексний многовид]], [[ca.07.05 The Cauchy-Poincare theorem#^thm-implicit\|Теорема 3]], [[ca.07.06 Integral representations#^thm-bochner\|Формула Мартінеллі — Бохнера]], [[ca.08.07 Domains of holomorphy#^def-hull\|Оболонка відносно класу]], [[ca.08.09 Envelopes of holomorphy#^def-character\|Характер]], [[ca.09.10 Meromorphic functions#^def-meromorphic\|Мероморфна функція]], [[ca.10.14 Analytic sets#^def-analytic\|Означення 1–2]] |
 | [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | теорема | [[ca.02.04 The integral#^thm-formula\|Теореми 1 і 1′]], [[ca.06.01 Complex space#^def-balls\|Куля й полікруг]] | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]], [[ca.06.02 The concept of holomorphy#^cor-equivalent\|Наслідок]], [[ca.06.03 Holomorphic functions#^thm-limits\|Теореми 3, 4]], [[ca.06.03 Holomorphic functions#^thm-reinhardt\|Теореми 1, 2]], [[ca.06.03 Holomorphic functions#^thm-laurent\|Теорема 2]] |
-| [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]], [[ca.06.03 Holomorphic functions#^def-convergence\|Область збіжності]], [[ca.06.03 Holomorphic functions#^thm-convex\|Теорема 3]] |
+| [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-cauchy\|1°–2°]] | [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]], [[ca.06.03 Holomorphic functions#^def-convergence\|Область збіжності]], [[ca.06.03 Holomorphic functions#^thm-convex\|Теорема 3]], [[ca.11.16 Automorphisms of the simplest domains#^thm-cartan\|Теореми 1–2]] |
 | [[ca.06.02 The concept of holomorphy#^def-pluriharmonic\|Плюригармонічна функція]] | озн. | [[ca.05.14 Harmonic and subharmonic functions#^def-harmonic\|Гармонічна функція]] | [[ca.06.02 The concept of holomorphy#^thm-pluriharmonic\|Теореми 1, 2]] |
 | [[ca.06.02 The concept of holomorphy#^thm-pluriharmonic\|Теореми 1, 2]] | теорема | [[ca.06.02 The concept of holomorphy#^def-pluriharmonic\|Плюригармонічна функція]], [[an.06.04 Coboundary (exterior derivative)#^def-closed\|Замкнена форма; точна форма]] | — |
 | [[ca.06.02 The concept of holomorphy#^thm-dirichlet\|Задача Діріхле для полікруга]] | теорема | [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | — |
@@ -10741,7 +10781,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]], [[ca.07.04 Manifolds and forms#^thm-manifold\|Теореми 1, 2]], [[ca.07.06 Integral representations#^thm-severi\|Теорема 1]], [[ca.08.07 Domains of holomorphy#^thm-hartogs\|Теорема 1]] |
+| [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]] | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]], [[ca.07.04 Manifolds and forms#^thm-manifold\|Теореми 1, 2]], [[ca.07.06 Integral representations#^thm-severi\|Теорема 1]], [[ca.08.07 Domains of holomorphy#^thm-hartogs\|Теорема 1]], [[ca.11.16 Automorphisms of the simplest domains#^thm-cartan\|Теореми 1–2]] |
 | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] | теорема | [[ca.04.10 Geometric principles#^thm-maximum\|Теореми 1–3]], [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]] | [[ca.06.03 Holomorphic functions#^def-shilov\|Межа Шилова]], [[ca.07.04 Manifolds and forms#^thm-manifold\|Теореми 1, 2]], [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] |
 | [[ca.06.03 Holomorphic functions#^def-shilov\|Межа Шилова]] | озн. | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] | [[ca.06.03 Holomorphic functions#^thm-shilov\|Приклади 1, 2]] |
 | [[ca.06.03 Holomorphic functions#^thm-shilov\|Приклади 1, 2]] | теорема | [[ca.06.03 Holomorphic functions#^def-shilov\|Межа Шилова]], [[ca.06.01 Complex space#^def-balls\|Куля й полікруг]] | — |
@@ -10808,17 +10848,17 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | теорема | [[ca.06.03 Holomorphic functions#^thm-maximum\|Теорема 2]] | [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]], [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]], [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]], [[ca.10.15 Analyticity of the singular set#^thm-kneser\|Теорема 1]] |
-| [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | озн. | [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]], [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]], [[ca.09.12 Applications#^thm-identity\|Тотожність]] |
+| [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | озн. | [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]], [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]], [[ca.09.12 Applications#^thm-identity\|Тотожність]], [[ca.11.17 The invariant metric#^thm-hormander\|Теорема 2]] |
 | [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]] | теорема | [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]], [[ca.08.08 Pseudoconvexity#^thm-five\|Теорема 4]] |
 | [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]], [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | [[ca.08.08 Pseudoconvexity#^thm-determinant\|Теорема 4]], [[ca.08.08 Pseudoconvexity#^thm-hessian\|Теореми 1, 2]] |
 | [[ca.08.08 Pseudoconvexity#^thm-determinant\|Теорема 4]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]] | — |
-| [[ca.08.08 Pseudoconvexity#^def-psh\|Плюрисубгармонічна функція]] | озн. | [[ca.05.14 Harmonic and subharmonic functions#^def-subharmonic\|Означення 1, 2]], [[ca.05.14 Harmonic and subharmonic functions#^thm-criterion\|Теорема 5]] | [[ca.08.08 Pseudoconvexity#^thm-hessian\|Теореми 1, 2]], [[ca.08.08 Pseudoconvexity#^thm-means\|Теореми 3, 4]], [[ca.08.08 Pseudoconvexity#^def-pseudoconvex\|Псевдоопукла область]] |
+| [[ca.08.08 Pseudoconvexity#^def-psh\|Плюрисубгармонічна функція]] | озн. | [[ca.05.14 Harmonic and subharmonic functions#^def-subharmonic\|Означення 1, 2]], [[ca.05.14 Harmonic and subharmonic functions#^thm-criterion\|Теорема 5]] | [[ca.08.08 Pseudoconvexity#^thm-hessian\|Теореми 1, 2]], [[ca.08.08 Pseudoconvexity#^thm-means\|Теореми 3, 4]], [[ca.08.08 Pseudoconvexity#^def-pseudoconvex\|Псевдоопукла область]], [[ca.11.17 The invariant metric#^thm-psh\|Теореми 3–4]] |
 | [[ca.08.08 Pseudoconvexity#^thm-hessian\|Теореми 1, 2]] | теорема | [[ca.08.08 Pseudoconvexity#^def-psh\|Плюрисубгармонічна функція]], [[ca.08.08 Pseudoconvexity#^thm-levi\|Теорема 3]], [[ca.05.14 Harmonic and subharmonic functions#^def-harmonic\|Гармонічна функція]] | [[ca.08.08 Pseudoconvexity#^thm-restriction\|Теорема 5]] |
 | [[ca.08.08 Pseudoconvexity#^thm-means\|Теореми 3, 4]] | теорема | [[ca.08.08 Pseudoconvexity#^def-psh\|Плюрисубгармонічна функція]], [[ca.05.14 Harmonic and subharmonic functions#^thm-dirichlet\|Теорема 1]] | [[ca.08.08 Pseudoconvexity#^thm-restriction\|Теорема 5]], [[ca.08.09 Envelopes of holomorphy#^thm-hartogs\|Теорема 6]] |
 | [[ca.08.08 Pseudoconvexity#^thm-restriction\|Теорема 5]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-hessian\|Теореми 1, 2]], [[ca.08.08 Pseudoconvexity#^thm-means\|Теореми 3, 4]] | [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]] |
 | [[ca.08.08 Pseudoconvexity#^def-pseudoconvex\|Псевдоопукла область]] | озн. | [[ca.08.08 Pseudoconvexity#^def-psh\|Плюрисубгармонічна функція]] | [[ca.09.12 Applications#^thm-hormander\|Теорема 1]] |
 | [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]] | теорема | [[ca.06.03 Holomorphic functions#^def-hartogs-series\|Ряд Гартогса]], [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]], [[ca.08.09 Envelopes of holomorphy#^thm-hartogs\|Теорема 6]], [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]] |
-| [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]], [[ca.08.08 Pseudoconvexity#^thm-restriction\|Теорема 5]] | [[ca.08.08 Pseudoconvexity#^thm-five\|Теорема 4]] |
+| [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-radius\|Теорема 1]], [[ca.08.08 Pseudoconvexity#^thm-restriction\|Теорема 5]] | [[ca.08.08 Pseudoconvexity#^thm-five\|Теорема 4]], [[ca.11.17 The invariant metric#^thm-psh\|Теореми 3–4]] |
 | [[ca.08.08 Pseudoconvexity#^thm-five\|Теорема 4]] | теорема | [[ca.08.07 Domains of holomorphy#^thm-cartan\|Теорема Картана — Туллена]], [[ca.08.08 Pseudoconvexity#^thm-barrier\|Теореми 1, 1′, 2]], [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]], [[ca.08.07 Domains of holomorphy#^thm-properties\|Теореми 1–3]] | [[ca.08.09 Envelopes of holomorphy#^thm-hartogs\|Теорема 6]] |
 
 ## [[ca.08.09 Envelopes of holomorphy\|ca.08.09 Оболонки голоморфності]]
@@ -10875,7 +10915,7 @@ flowchart TB
 | [[ca.09.12 Applications#^def-divisor\|Дивізор]] | озн. | [[ca.09.10 Meromorphic functions#^def-meromorphic\|Мероморфна функція]] | [[ca.09.12 Applications#^thm-quotient\|Теореми 2, 3]] |
 | [[ca.09.12 Applications#^thm-quotient\|Теореми 2, 3]] | теорема | [[ca.09.12 Applications#^thm-second\|Теорема 1]], [[ca.09.12 Applications#^def-divisor\|Дивізор]] | — |
 | [[ca.09.12 Applications#^thm-identity\|Тотожність]] | теорема | [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | [[ca.09.12 Applications#^thm-hormander\|Теорема 1]] |
-| [[ca.09.12 Applications#^thm-hormander\|Теорема 1]] | теорема | [[ca.09.12 Applications#^thm-identity\|Тотожність]], [[ca.08.08 Pseudoconvexity#^def-pseudoconvex\|Псевдоопукла область]] | [[ca.09.12 Applications#^thm-smooth\|Теорема 2]] |
+| [[ca.09.12 Applications#^thm-hormander\|Теорема 1]] | теорема | [[ca.09.12 Applications#^thm-identity\|Тотожність]], [[ca.08.08 Pseudoconvexity#^def-pseudoconvex\|Псевдоопукла область]] | [[ca.09.12 Applications#^thm-smooth\|Теорема 2]], [[ca.11.17 The invariant metric#^thm-local\|Теорема 1]] |
 | [[ca.09.12 Applications#^thm-smooth\|Теорема 2]] | теорема | [[ca.09.12 Applications#^thm-hormander\|Теорема 1]] | [[ca.09.12 Applications#^thm-exact\|Теорема II]], [[ca.09.12 Applications#^thm-levi\|Теорема 3]] |
 | [[ca.09.12 Applications#^thm-levi\|Теорема 3]] | теорема | [[ca.09.12 Applications#^thm-smooth\|Теорема 2]], [[ca.08.07 Domains of holomorphy#^def-domain\|Область голоморфності, голоморфне розширення]] | [[ca.09.12 Applications#^thm-criterion\|Теорема 4]] |
 | [[ca.09.12 Applications#^thm-criterion\|Теорема 4]] | теорема | [[ca.09.12 Applications#^thm-levi\|Теорема 3]], [[ca.09.12 Applications#^thm-dolbeault\|Теорема 1, теорема де Рама]] | — |
@@ -10901,7 +10941,7 @@ flowchart TB
 | [[ca.10.14 Analytic sets#^thm-factor\|Теорема 1]] | теорема | [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] | — |
 | [[ca.10.14 Analytic sets#^def-regular\|Звичайні й критичні точки]] | озн. | [[ca.10.14 Analytic sets#^def-analytic\|Означення 1–2]] | [[ca.10.14 Analytic sets#^thm-osgood\|Теорема]] |
 | [[ca.10.14 Analytic sets#^thm-discrete\|Теорема 2]] | теорема | [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]] | — |
-| [[ca.10.14 Analytic sets#^thm-injective\|Теорема 1]] | теорема | — | — |
+| [[ca.10.14 Analytic sets#^thm-injective\|Теорема 1]] | теорема | — | [[ca.11.16 Automorphisms of the simplest domains#^thm-fatou\|Приклад Фату]], [[ca.11.17 The invariant metric#^thm-law\|Теорема 1]] |
 | [[ca.10.14 Analytic sets#^thm-osgood\|Теорема]] | теорема | [[ca.10.13 Multidimensional residues#^thm-argument\|Теорема 1, логарифмічний лишок]], [[ca.06.03 Holomorphic functions#^thm-preparation\|Теорема 5]], [[ca.10.14 Analytic sets#^def-regular\|Звичайні й критичні точки]] | — |
 
 ## [[ca.10.15 Analyticity of the singular set\|ca.10.15 Аналітичність множини особливостей]]
@@ -10914,3 +10954,27 @@ flowchart TB
 | [[ca.10.15 Analyticity of the singular set#^thm-levi\|Теореми 1–2]] | теорема | [[ca.10.15 Analyticity of the singular set#^thm-recurrence\|Лема]], [[ca.10.15 Analyticity of the singular set#^thm-hartogs\|Теорема 1]] | — |
 | [[ca.10.15 Analyticity of the singular set#^thm-kneser\|Теорема 1]] | теорема | [[ca.08.08 Pseudoconvexity#^thm-continuity\|Теорема Бенке — Зоммера]] | [[ca.10.15 Analyticity of the singular set#^thm-smooth\|Теорема 2]] |
 | [[ca.10.15 Analyticity of the singular set#^thm-smooth\|Теорема 2]] | теорема | [[ca.10.15 Analyticity of the singular set#^thm-kneser\|Теорема 1]] | — |
+
+## [[ca.11.16 Automorphisms of the simplest domains\|ca.11.16 Автоморфізми найпростіших областей]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.11.16 Automorphisms of the simplest domains#^thm-cartan\|Теореми 1–2]] | теорема | [[ca.06.02 The concept of holomorphy#^thm-series\|3°–6°]], [[ca.06.03 Holomorphic functions#^thm-unique\|Теорема 1]] | [[ca.11.16 Automorphisms of the simplest domains#^thm-volume\|Теореми 3–4]], [[ca.11.16 Automorphisms of the simplest domains#^thm-ball\|Теореми 1–2]], [[ca.11.16 Automorphisms of the simplest domains#^thm-polydisc\|Теорема 3]] |
+| [[ca.11.16 Automorphisms of the simplest domains#^thm-volume\|Теореми 3–4]] | теорема | [[ca.11.16 Automorphisms of the simplest domains#^thm-cartan\|Теореми 1–2]], [[ca.04.11 The Riemann mapping theorem#^thm-montel\|Теореми 1–3]] | — |
+| [[ca.11.16 Automorphisms of the simplest domains#^thm-schwarz\|Теорема 5]] | теорема | [[ca.04.10 Geometric principles#^lem-schwarz\|Лема Шварца]] | [[ca.11.16 Automorphisms of the simplest domains#^thm-ball\|Теореми 1–2]] |
+| [[ca.11.16 Automorphisms of the simplest domains#^thm-fatou\|Приклад Фату]] | теорема | [[ca.10.14 Analytic sets#^thm-injective\|Теорема 1]] | — |
+| [[ca.11.16 Automorphisms of the simplest domains#^thm-ball\|Теореми 1–2]] | теорема | [[ca.11.16 Automorphisms of the simplest domains#^thm-schwarz\|Теорема 5]], [[ca.11.16 Automorphisms of the simplest domains#^thm-cartan\|Теореми 1–2]] | [[ca.11.17 The invariant metric#^prop-invariant\|Інваріант]] |
+| [[ca.11.16 Automorphisms of the simplest domains#^thm-polydisc\|Теорема 3]] | теорема | [[ca.11.16 Automorphisms of the simplest domains#^thm-cartan\|Теореми 1–2]], [[ca.04.11 The Riemann mapping theorem#^thm-automorphisms\|Теорема 2]] | — |
+
+## [[ca.11.17 The invariant metric\|ca.11.17 Інваріантна метрика]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.11.17 The invariant metric#^thm-extremal\|Теореми 1–2]] | теорема | [[ca.04.11 The Riemann mapping theorem#^thm-montel\|Теореми 1–3]] | [[ca.11.17 The invariant metric#^def-kernel\|Кернфункція]] |
+| [[ca.11.17 The invariant metric#^def-kernel\|Кернфункція]] | озн. | [[ca.11.17 The invariant metric#^thm-extremal\|Теореми 1–2]] | [[ca.11.17 The invariant metric#^thm-law\|Теорема 1]] |
+| [[ca.11.17 The invariant metric#^thm-psh\|Теореми 3–4]] | теорема | [[ca.08.08 Pseudoconvexity#^def-psh\|Плюрисубгармонічна функція]], [[ca.08.08 Pseudoconvexity#^thm-equivalent\|Теореми 2, 3]] | — |
+| [[ca.11.17 The invariant metric#^thm-law\|Теорема 1]] | теорема | [[ca.11.17 The invariant metric#^def-kernel\|Кернфункція]], [[ca.10.14 Analytic sets#^thm-injective\|Теорема 1]] | [[ca.11.17 The invariant metric#^thm-metric\|Теорема 2]] |
+| [[ca.11.17 The invariant metric#^thm-metric\|Теорема 2]] | теорема | [[ca.11.17 The invariant metric#^thm-law\|Теорема 1]] | [[ca.11.17 The invariant metric#^prop-invariant\|Інваріант]] |
+| [[ca.11.17 The invariant metric#^prop-invariant\|Інваріант]] | твердж. | [[ca.11.17 The invariant metric#^thm-metric\|Теорема 2]], [[ca.11.16 Automorphisms of the simplest domains#^thm-ball\|Теореми 1–2]] | — |
+| [[ca.11.17 The invariant metric#^thm-local\|Теорема 1]] | теорема | [[ca.09.12 Applications#^thm-hormander\|Теорема 1]] | [[ca.11.17 The invariant metric#^thm-hormander\|Теорема 2]] |
+| [[ca.11.17 The invariant metric#^thm-hormander\|Теорема 2]] | теорема | [[ca.11.17 The invariant metric#^thm-local\|Теорема 1]], [[ca.08.08 Pseudoconvexity#^def-levi\|-опуклість]] | — |

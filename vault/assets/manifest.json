@@ -21126,6 +21126,174 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.11.16-basin": {
+    "file": "ca.11.16-basin.svg",
+    "node": "ca.11.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "75e087939214aada",
+    "source": "src/mathkit/figures/complex/ca_11_automorphisms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.16-descent": {
+    "file": "ca.11.16-descent.svg",
+    "node": "ca.11.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "74e96c49d7491074",
+    "source": "src/mathkit/figures/complex/ca_11_automorphisms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.16-orders": {
+    "file": "ca.11.16-orders.svg",
+    "node": "ca.11.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "2bb95521b0287eea",
+    "source": "src/mathkit/figures/complex/ca_11_automorphisms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.16-shears": {
+    "file": "ca.11.16-shears.webp",
+    "node": "ca.11.16",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9cc10cffe160d2ef",
+    "source": "src/mathkit/figures/complex/ca_11_automorphisms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.16-turn": {
+    "file": "ca.11.16-turn.svg",
+    "node": "ca.11.16",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "945b1cbee6ad9ce0",
+    "source": "src/mathkit/figures/complex/ca_11_automorphisms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.16-velocities": {
+    "file": "ca.11.16-velocities.webp",
+    "node": "ca.11.16",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1351dd2ed1f57ff4",
+    "source": "src/mathkit/figures/complex/ca_11_automorphisms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.17-barrier": {
+    "file": "ca.11.17-barrier.svg",
+    "node": "ca.11.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0951468005aacc51",
+    "source": "src/mathkit/figures/complex/ca_11_bergman.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.17-chip": {
+    "file": "ca.11.17-chip.webp",
+    "node": "ca.11.17",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "0a6c634df6ea700e",
+    "source": "src/mathkit/figures/complex/ca_11_bergman.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.17-extremal": {
+    "file": "ca.11.17-extremal.webp",
+    "node": "ca.11.17",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9f57db69f8b1336b",
+    "source": "src/mathkit/figures/complex/ca_11_bergman.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.17-metric": {
+    "file": "ca.11.17-metric.svg",
+    "node": "ca.11.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1c44eb1f21000fa5",
+    "source": "src/mathkit/figures/complex/ca_11_bergman.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.17-plan": {
+    "file": "ca.11.17-plan.svg",
+    "node": "ca.11.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "aec6b7c625c95e5c",
+    "source": "src/mathkit/figures/complex/ca_11_bergman.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.11.17-recover": {
+    "file": "ca.11.17-recover.svg",
+    "node": "ca.11.17",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "33387550354b4014",
+    "source": "src/mathkit/figures/complex/ca_11_bergman.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

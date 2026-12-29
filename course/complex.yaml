@@ -109,3 +109,11 @@ chapters:
       - {n: 13, slug: multidimensional-residues, uk: "Багатовимірні лишки", en: "Multidimensional residues", src: ["shabat:10.13"], status: drafted}
       - {n: 14, slug: analytic-sets, uk: "Аналітичні множини", en: "Analytic sets", src: ["shabat:10.14"], status: drafted}
       - {n: 15, slug: singular-sets, uk: "Аналітичність множини особливостей", en: "Analyticity of the singular set", src: ["shabat:10.15"], status: drafted}
+
+  - n: 11
+    slug: holomorphic-maps
+    uk: Голоморфні відображення
+    en: Holomorphic mappings
+    sections:
+      - {n: 16, slug: automorphisms, uk: "Автоморфізми найпростіших областей", en: "Automorphisms of the simplest domains", src: ["shabat:11.16"], status: drafted}
+      - {n: 17, slug: invariant-metric, uk: "Інваріантна метрика", en: "The invariant metric", src: ["shabat:11.17"], status: drafted}

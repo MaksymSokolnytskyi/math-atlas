@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 861 з 861 пунктів.**
+**Відкрито 869 з 869 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -215,6 +215,8 @@ tags: [moc, generated]
 | [[ca.10.13 Multidimensional residues#Перевірка\|§10.13]] | чернетка | 4 / 4 | с. 498 |
 | [[ca.10.14 Analytic sets#Перевірка\|§10.14]] | чернетка | 4 / 4 | с. 517 |
 | [[ca.10.15 Analyticity of the singular set#Перевірка\|§10.15]] | чернетка | 4 / 4 | с. 383 |
+| [[ca.11.16 Automorphisms of the simplest domains#Перевірка\|§11.16]] | чернетка | 4 / 4 | с. — |
+| [[ca.11.17 The invariant metric#Перевірка\|§11.17]] | чернетка | 4 / 4 | с. 560 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -2076,3 +2078,19 @@ tags: [moc, generated]
 - ☐ Прогалина: [[ca.10.15 Analyticity of the singular set#^gap-minors|мінори]].
 - ☐ Доведення: [[ca.10.15 Analyticity of the singular set#^proof-hartogs|Гартогс]], [[ca.10.15 Analyticity of the singular set#^proof-recurrence|лема]], [[ca.10.15 Analyticity of the singular set#^proof-kneser|Кнезер]].
 - ☐ Наше: таблиця, вправи 1–4, задачі 1–4.
+
+## §11.16 Автоморфізми найпростіших областей
+
+- ☐ Звірка зі сканом: [[ca.11.16 Automorphisms of the simplest domains#^verify-linear|с. 545–546]], [[ca.11.16 Automorphisms of the simplest domains#^verify-seven|с. 548]].
+- ☐ Прогалини: [[ca.11.16 Automorphisms of the simplest domains#^gap-negative|ітерації]], [[ca.11.16 Automorphisms of the simplest domains#^gap-planes|полікруг]].
+- ☐ Доведення: [[ca.11.16 Automorphisms of the simplest domains#^proof-cartan|Картан]], [[ca.11.16 Automorphisms of the simplest domains#^proof-volume|об'єм]], [[ca.11.16 Automorphisms of the simplest domains#^proof-schwarz|Шварц]], [[ca.11.16 Automorphisms of the simplest domains#^proof-fatou|Фату]], [[ca.11.16 Automorphisms of the simplest domains#^proof-ball|куля]], [[ca.11.16 Automorphisms of the simplest domains#^proof-polydisc|полікруг]].
+- ☐ Наше: таблиця, вправи 1–4, задачі 1–4.
+
+## §11.17 Інваріантна метрика
+
+Сторінки скану: с. 560 · `uv run mathkit review ca.11.17 --render`
+
+- ☐ Звірка зі сканом: [[ca.11.17 The invariant metric#^verify-formulas|с. 551, 560, 566]], [[ca.11.17 The invariant metric#^verify-distance|с. 568–569]], [[ca.11.17 The invariant metric#^verify-ten|с. 570]].
+- ☐ Прогалина: [[ca.11.17 The invariant metric#^gap-kind|області обмеженого виду]].
+- ☐ Доведення: [[ca.11.17 The invariant metric#^proof-extremal|екстремальна функція]], [[ca.11.17 The invariant metric#^proof-law|закон перетворення]], [[ca.11.17 The invariant metric#^proof-metric|метрика]], [[ca.11.17 The invariant metric#^proof-local|локалізація]].
+- ☐ Наше: [[ca.11.17 The invariant metric#^prop-invariant|інваріант]], таблиця, вправи 1–4, задачі 1–4.

@@ -3,7 +3,7 @@ type: concept
 uk: "Гільбертів простір"
 ru: "Гильбертово пространство"
 fr: "Espace de Hilbert"
-nodes: [ca.09.12]
+nodes: [ca.09.12, ca.11.17]
 aliases: [гільбертів простір, Hilbert spaces, теорема Ріса, Riesz representation theorem, спряжений оператор, adjoint operator, ортогональна проєкція, orthogonal projection, простір з вагою, weighted L2]
 ---
 
