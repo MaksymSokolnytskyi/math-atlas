@@ -17,7 +17,10 @@ from hypothesis import strategies as st
 from mathkit.core import radon as R
 
 finite = st.floats(-3, 3, allow_nan=False, allow_infinity=False)
-coef = st.complex_numbers(max_magnitude=3, allow_nan=False, allow_infinity=False)
+# без денормалізованих чисел: для маси 10⁻³¹³ одиничний напрям c̄/|c| уже не порахувати
+coef = st.complex_numbers(
+    max_magnitude=3, allow_nan=False, allow_infinity=False, allow_subnormal=False
+)
 FAST = settings(max_examples=20, deadline=None)
 
 
