@@ -19544,6 +19544,132 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.05.14-film": {
+    "file": "ca.05.14-film.webp",
+    "node": "ca.05.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "31a08014acdd25a7",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.14-jump": {
+    "file": "ca.05.14-jump.svg",
+    "node": "ca.05.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c02604267e389d60",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.14-kernel": {
+    "file": "ca.05.14-kernel.webp",
+    "node": "ca.05.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "63bec4d56b021ccf",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.14-labels": {
+    "file": "ca.05.14-labels.svg",
+    "node": "ca.05.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ec3cb4f356bd12b7",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.14-majorant": {
+    "file": "ca.05.14-majorant.svg",
+    "node": "ca.05.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "266c776339488ff5",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.14-needles": {
+    "file": "ca.05.14-needles.webp",
+    "node": "ca.05.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "eb81eca5a465a718",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.14-paste": {
+    "file": "ca.05.14-paste.svg",
+    "node": "ca.05.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "0deef89618ec591b",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.14-saddle": {
+    "file": "ca.05.14-saddle.webp",
+    "node": "ca.05.14",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "b69cac176ea76da9",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.05.14-scalp": {
+    "file": "ca.05.14-scalp.svg",
+    "node": "ca.05.14",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f5395b0adaefbef5",
+    "source": "src/mathkit/figures/complex/ca_05_harmonic.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

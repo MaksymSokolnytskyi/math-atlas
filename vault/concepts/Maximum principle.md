@@ -3,7 +3,7 @@ type: concept
 uk: "Принцип максимуму"
 ru: "Принцип максимума"
 fr: "Principe du maximum"
-nodes: [an.07.03, ca.04.10]
+nodes: [an.07.03, ca.04.10, ca.05.14]
 aliases: [Принцип максимуму, maximum modulus principle, властивість середнього, mean value property, нерівності Коші, Cauchy inequalities, теорема Ліувілля, Liouville theorem, лема Шварца, Schwarz lemma]
 ---
 
@@ -30,4 +30,4 @@ aliases: [Принцип максимуму, maximum modulus principle, влас
 
 ## Пов'язане
 
-- [[Cauchy integral formula]] · [[Wirtinger derivatives]]
+- [[Harmonic function]] · [[Cauchy integral formula]] · [[Wirtinger derivatives]]

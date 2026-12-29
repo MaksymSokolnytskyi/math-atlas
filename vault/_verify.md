@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 793 з 793 пунктів.**
+**Відкрито 799 з 799 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -199,6 +199,7 @@ tags: [moc, generated]
 | [[ca.04.11 The Riemann mapping theorem#Перевірка\|§04.11]] | чернетка | 6 / 6 | с. 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206 |
 | [[ca.04.12 Boundary correspondence and the symmetry principle#Перевірка\|§04.12]] | чернетка | 6 / 6 | с. 207, 217 |
 | [[ca.05.13 Expansions of entire and meromorphic functions#Перевірка\|§05.13]] | чернетка | 5 / 5 | с. 237 |
+| [[ca.05.14 Harmonic and subharmonic functions#Перевірка\|§05.14]] | чернетка | 6 / 6 | с. 238, 244 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1918,3 +1919,14 @@ tags: [moc, generated]
 - ☐ Доведення, п. 42: [[ca.05.13 Expansions of entire and meromorphic functions#^proof-mittag|теорема 1]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-cot|котангенс]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-cauchy-method|метод Коші]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-mittag-domain|довільна область]].
 - ☐ Доведення, п. 43: [[ca.05.13 Expansions of entire and meromorphic functions#^proof-product|добуток]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-factorisation|розклад]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-sine|синус]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-product-domain|довільна область]], [[ca.05.13 Expansions of entire and meromorphic functions#^proof-domain|область голоморфності]].
 - ☐ Наше: вправи 1–7, задачі 1–4.
+
+## §05.14 Гармонічні й субгармонічні функції
+
+Сторінки скану: с. 238, 244 · `uv run mathkit review ca.05.14 --render`
+
+- ☐ Звірка зі сканом: [[ca.05.14 Harmonic and subharmonic functions#^verify-laplacian|дві формули на с. 238]], [[ca.05.14 Harmonic and subharmonic functions#^verify-bars|риски на с. 244]], [[ca.05.14 Harmonic and subharmonic functions#^verify-terms|термінологія]].
+- ☐ Прогалини: [[ca.05.14 Harmonic and subharmonic functions#^gap-radius|радіуси в теоремі 3]], [[ca.05.14 Harmonic and subharmonic functions#^gap-local|наслідок на с. 250]].
+- ☐ Доведення, п. 44: [[ca.05.14 Harmonic and subharmonic functions#^proof-real-part|зв'язок із голоморфними]], [[ca.05.14 Harmonic and subharmonic functions#^proof-properties|властивості]], [[ca.05.14 Harmonic and subharmonic functions#^proof-mean|середнє]], [[ca.05.14 Harmonic and subharmonic functions#^proof-harnack|Гарнак]].
+- ☐ Доведення, п. 45–46: [[ca.05.14 Harmonic and subharmonic functions#^proof-dirichlet|Пуассон]], [[ca.05.14 Harmonic and subharmonic functions#^proof-majorant|мажоранти]], [[ca.05.14 Harmonic and subharmonic functions#^proof-criterion|критерій]], [[ca.05.14 Harmonic and subharmonic functions#^proof-log|логарифм]], [[ca.05.14 Harmonic and subharmonic functions#^proof-hartogs|Гартогс]].
+- ☐ Умови задач автора: додатність у [[ca.05.14 Harmonic and subharmonic functions#^ex-half-plane|вправі 5]], монотонність у [[ca.05.14 Harmonic and subharmonic functions#^ex-composition|вправі 9]].
+- ☐ Наше: вправи 1–10, задачі 1–4.

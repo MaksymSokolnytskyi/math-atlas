@@ -184,3 +184,4 @@ import MathAtlas.Complex.Ch04.Principles
 import MathAtlas.Complex.Ch04.Riemann
 import MathAtlas.Complex.Ch04.Symmetry
 import MathAtlas.Complex.Ch05.Expansions
+import MathAtlas.Complex.Ch05.Harmonic
