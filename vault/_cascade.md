@@ -2434,6 +2434,32 @@ flowchart TB
     ca_01_02_thm_stretch["теорема: Модуль — розтяг, аргумент — поворот"]:::thm
     ca_01_02_thm_potential["теорема: Комплексний потенціал"]:::thm
   end
+  subgraph ca_01_03["ca.01.03 Елементарні функції"]
+    ca_01_03_def_mobius["озн.: Дробово-лінійне відображення"]:::def
+    ca_01_03_thm_bijection["теорема: Теорема 1"]:::thm
+    ca_01_03_def_angle_infinity["озн.: Кут у нескінченності"]:::def
+    ca_01_03_thm_stereo["теорема: Стереографічна проєкція конформна і зберігає кола"]:::thm
+    ca_01_03_thm_conformal["теорема: Теорема 2"]:::thm
+    ca_01_03_thm_group["теорема: Теорема 3"]:::thm
+    ca_01_03_thm_types["теорема: Чотири типи руху"]:::thm
+    ca_01_03_thm_circles["теорема: Теорема 1: кругова властивість"]:::thm
+    ca_01_03_def_symmetric["озн.: Симетричні точки"]:::def
+    ca_01_03_thm_star["теорема: Властивість"]:::thm
+    ca_01_03_thm_symmetric["теорема: Теорема 2: симетричні точки"]:::thm
+    ca_01_03_thm_three["теорема: Теорема 1: три точки"]:::thm
+    ca_01_03_cor_cross["наслідок: Двійне відношення"]:::cor
+    ca_01_03_thm_disks["теорема: Теорема 2"]:::thm
+    ca_01_03_thm_half_plane["теорема: Півплощина на круг"]:::thm
+    ca_01_03_thm_disk_aut["теорема: Автоморфізми круга"]:::thm
+    ca_01_03_thm_zhukovsky["теорема: Функція Жуковського"]:::thm
+    ca_01_03_thm_exp["теорема: Експонента"]:::thm
+    ca_01_03_thm_trig["теорема: Синус і косинус"]:::thm
+    ca_01_03_thm_sine_map["теорема: Синус і тангенс як відображення"]:::thm
+    ca_01_03_thm_split["теорема: Гіперболічні комплексні числа"]:::thm
+    ca_01_03_thm_real["теорема: Автоморфізми півплощини"]:::thm
+    ca_01_03_thm_poincare["теорема: Модель Пуанкаре"]:::thm
+    ca_01_03_thm_rearrange["теорема: Перестановки заповнюють пряму"]:::thm
+  end
   an_01_01_ax_power_set --> an_01_01_thm_powerset_card
   an_01_01_def_set --> an_01_01_thm_powerset_card
   an_01_01_ax_separation --> an_01_01_def_complement
@@ -6729,6 +6755,57 @@ flowchart TB
   an_06_04_def_vector_analysis --> ca_01_02_thm_potential
   an_07_01_cor_cr --> ca_01_02_thm_potential
   de_02_10_def_first_integral --> ca_01_02_thm_potential
+  ca_01_01_def_sphere --> ca_01_03_def_mobius
+  ca_01_03_def_mobius --> ca_01_03_thm_bijection
+  ca_01_02_def_limit --> ca_01_03_thm_bijection
+  ca_01_02_def_conformal --> ca_01_03_def_angle_infinity
+  ca_01_01_def_sphere --> ca_01_03_thm_stereo
+  ca_01_01_thm_chordal --> ca_01_03_thm_stereo
+  ca_01_03_thm_bijection --> ca_01_03_thm_conformal
+  ca_01_03_def_angle_infinity --> ca_01_03_thm_conformal
+  ca_01_02_thm_conformal --> ca_01_03_thm_conformal
+  ca_01_03_thm_bijection --> ca_01_03_thm_group
+  al_04_01_def_group --> ca_01_03_thm_group
+  al_07_06_def_3 --> ca_01_03_thm_group
+  ca_01_03_thm_group --> ca_01_03_thm_types
+  ca_01_03_thm_bijection --> ca_01_03_thm_types
+  ca_01_03_thm_bijection --> ca_01_03_thm_circles
+  ca_01_01_def_sphere --> ca_01_03_def_symmetric
+  ca_01_03_def_symmetric --> ca_01_03_thm_star
+  ca_01_03_thm_star --> ca_01_03_thm_symmetric
+  ca_01_03_thm_circles --> ca_01_03_thm_symmetric
+  ca_01_03_thm_conformal --> ca_01_03_thm_symmetric
+  ca_01_03_thm_group --> ca_01_03_thm_three
+  al_07_06_thm_3 --> ca_01_03_thm_three
+  al_07_06_def_cross --> ca_01_03_cor_cross
+  ca_01_03_thm_three --> ca_01_03_cor_cross
+  ca_01_03_thm_circles --> ca_01_03_cor_cross
+  ca_01_03_thm_three --> ca_01_03_thm_disks
+  ca_01_03_thm_circles --> ca_01_03_thm_disks
+  ca_01_03_thm_symmetric --> ca_01_03_thm_half_plane
+  ca_01_03_thm_disks --> ca_01_03_thm_half_plane
+  ca_01_03_thm_symmetric --> ca_01_03_thm_disk_aut
+  ca_01_03_thm_group --> ca_01_03_thm_disk_aut
+  ca_01_03_def_mobius --> ca_01_03_thm_zhukovsky
+  ca_01_03_thm_circles --> ca_01_03_thm_zhukovsky
+  ca_01_03_thm_conformal --> ca_01_03_thm_zhukovsky
+  de_03_15_thm_euler --> ca_01_03_thm_exp
+  ca_01_02_thm_derivative --> ca_01_03_thm_exp
+  ca_01_02_thm_conformal --> ca_01_03_thm_exp
+  ca_01_03_thm_exp --> ca_01_03_thm_trig
+  ca_01_03_thm_trig --> ca_01_03_thm_sine_map
+  ca_01_03_thm_exp --> ca_01_03_thm_sine_map
+  ca_01_03_thm_zhukovsky --> ca_01_03_thm_sine_map
+  ca_01_03_thm_half_plane --> ca_01_03_thm_sine_map
+  al_01_03_def_ring --> ca_01_03_thm_split
+  ca_01_02_def_differentiable --> ca_01_03_thm_split
+  ca_01_03_thm_three --> ca_01_03_thm_real
+  ca_01_03_thm_disks --> ca_01_03_thm_real
+  ca_01_03_thm_disk_aut --> ca_01_03_thm_poincare
+  ca_01_03_thm_star --> ca_01_03_thm_poincare
+  ca_01_03_thm_circles --> ca_01_03_thm_poincare
+  ca_01_03_thm_symmetric --> ca_01_03_thm_poincare
+  an_02_14_def_unconditional --> ca_01_03_thm_rearrange
   classDef axiom fill:#f3ead7,stroke:#b08a2e
   classDef def fill:#e6eef6,stroke:#2f5d8a
   classDef thm fill:#ececec,stroke:#2b2b2b,stroke-width:2px
@@ -7089,7 +7166,7 @@ flowchart TB
 | [[an.02.14 Series in normed spaces#^thm-absolute\|Теорема 55]] | теорема | [[an.02.11 Complete metric spaces#^def-cauchy\|Послідовність Коші]], [[an.02.11 Complete metric spaces#^def-complete\|Повний метричний простір]], [[an.02.03 Continuous maps. Homeomorphisms#^thm-norm-continuous\|Теорема 9]] | [[an.02.14 Series in normed spaces#^thm-rearrangement\|Теорема 57]], [[an.02.14 Series in normed spaces#^thm-blocks\|Теорема 59]], [[an.02.14 Series in normed spaces#^thm-neumann\|Теорема 62]], [[an.02.14 Series in normed spaces#^thm-abel\|Теорема 63]], [[an.02.15 Common function spaces. Pointwise and uniform convergence#^thm-m-test\|Ознака Вейєрштрасса]], [[an.04.02 Radon measures on a locally compact space#^thm-atomic\|Атомарна міра і її норма]], [[an.04.02 Radon measures on a locally compact space#^def-vector-measure\|Векторна міра]], [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-37\|Теорема 37]], [[al.06.05 Functions of a linear operator#^prop-3-4\|Означення 3, пропозиції 3–4]], [[al.06.05 Functions of a linear operator#^thm-2\|Теорема 2]] |
 | [[an.02.14 Series in normed spaces#^thm-completeness-series\|Теорема 56]] | теорема | — | [[an.04.04 Lebesgue convergence theorem. The space L1#^thm-47\|Теорема 47]] |
 | [[an.02.14 Series in normed spaces#^thm-rearrangement\|Теорема 57]] | теорема | [[an.02.14 Series in normed spaces#^thm-absolute\|Теорема 55]] | [[an.02.14 Series in normed spaces#^thm-blocks\|Теорема 59]], [[al.06.05 Functions of a linear operator#^prop-3-4\|Означення 3, пропозиції 3–4]] |
-| [[an.02.14 Series in normed spaces#^def-unconditional\|Безумовна збіжність]] | озн. | — | [[an.02.14 Series in normed spaces#^thm-net\|Теорема 58]] |
+| [[an.02.14 Series in normed spaces#^def-unconditional\|Безумовна збіжність]] | озн. | — | [[an.02.14 Series in normed spaces#^thm-net\|Теорема 58]], [[ca.01.03 Elementary functions#^thm-rearrange\|Перестановки заповнюють пряму]] |
 | [[an.02.14 Series in normed spaces#^thm-net\|Теорема 58]] | теорема | [[an.02.14 Series in normed spaces#^def-unconditional\|Безумовна збіжність]] | [[an.02.14 Series in normed spaces#^thm-blocks\|Теорема 59]] |
 | [[an.02.14 Series in normed spaces#^thm-blocks\|Теорема 59]] | теорема | [[an.02.14 Series in normed spaces#^thm-absolute\|Теорема 55]], [[an.02.14 Series in normed spaces#^thm-rearrangement\|Теорема 57]], [[an.02.14 Series in normed spaces#^thm-net\|Теорема 58]] | [[an.02.14 Series in normed spaces#^thm-bilinear-series\|Теорема 61]], [[an.02.16 Infinite products of numbers and functions#^thm-euler\|Теорема 71]] |
 | [[an.02.14 Series in normed spaces#^thm-linear-series\|Теорема 60]] | теорема | [[an.02.13 Normed vector spaces and Banach spaces#^thm-bounded\|Теорема 47]], [[an.02.13 Normed vector spaces and Banach spaces#^def-operator-norm\|Норма оператора]], [[an.02.05 Sequences. Limits. Convergence#^thm-sequential-continuity\|Теорема 16]] | [[an.02.14 Series in normed spaces#^thm-bilinear-series\|Теорема 61]], [[an.02.14 Series in normed spaces#^thm-neumann\|Теорема 62]], [[an.04.02 Radon measures on a locally compact space#^thm-atomic\|Атомарна міра і її норма]] |
@@ -8070,7 +8147,7 @@ flowchart TB
 
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
-| [[al.01.03 Rings and fields#^def-ring\|Кільце]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[an.02.13 Normed vector spaces and Banach spaces#^def-normed-algebra\|Алгебра, нормована алгебра]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]], [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]], [[ca.01.02 Functions of a complex variable#^def-holomorphic\|Голоморфна функція]] |
+| [[al.01.03 Rings and fields#^def-ring\|Кільце]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group\|Абелева група]], [[al.01.01 Introduction#^def-operation\|Операція]] | [[an.02.13 Normed vector spaces and Banach spaces#^def-normed-algebra\|Алгебра, нормована алгебра]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]], [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-examples\|Приклади кілець]], [[al.01.03 Rings and fields#^prop-boolean-ring\|Булеве кільце]], [[al.01.03 Rings and fields#^def-zero-divisor\|Дільник нуля; кільце без дільників нуля]], [[al.01.03 Rings and fields#^def-subring\|Підкільце]], [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.05 Residue rings#^thm-zn-ring\|— кільце]], [[al.01.07 Algebras#^def-algebra\|Означення 1: алгебра]], [[al.09.02 Ideals and quotient rings#^def-ideal\|Ідеал]], [[ca.01.02 Functions of a complex variable#^def-holomorphic\|Голоморфна функція]], [[ca.01.03 Elementary functions#^thm-split\|Гіперболічні комплексні числа]] |
 | [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | твердж. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.02 Abelian groups#^thm-subtraction\|Віднімання]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]], [[al.01.03 Rings and fields#^prop-field-no-zero-divisors\|У полі немає дільників нуля]], [[al.01.03 Rings and fields#^thm-cancellation\|Скорочення]], [[al.01.06 Vector spaces#^prop-consequences\|Наслідки аксіом]] |
 | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]] | озн. | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[al.01.01 Introduction#^def-operation-properties\|Властивості операції]] | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]], [[al.01.03 Rings and fields#^def-invertible\|Оборотний елемент]], [[al.01.03 Rings and fields#^def-field\|Поле]], [[al.09.03 Modules over principal ideal domains#^def-module\|Означення 1]] |
 | [[al.01.03 Rings and fields#^prop-unity\|Одиниця єдина; кільце з нульове]] | твердж. | [[al.01.03 Rings and fields#^def-ring-properties\|Комутативне, асоціативне кільце; одиниця]], [[al.01.03 Rings and fields#^prop-ring-consequences\|Наслідки аксіом кільця]] | [[al.01.03 Rings and fields#^def-field\|Поле]] |
@@ -8348,7 +8425,7 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[al.04.01 Definition and examples#^def-transformation-group\|Означення 1]] | озн. | [[al.01.01 Introduction#^prop-composition-monoid\|Композиція відображень множини в себе]] | [[al.04.02 Groups in geometry and physics#^def-figure-equivalence\|Рівність фігур щодо групи]], [[al.04.02 Groups in geometry and physics#^prop-figure-equivalence\|Рівність фігур — еквівалентність]] |
-| [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.10.01 Direct and semidirect products#^def-direct\|Означення 1–2]] |
+| [[al.04.01 Definition and examples#^def-group\|Означення 2]] | озн. | [[al.01.02 Abelian groups#^def-abelian-group-mult\|Мультиплікативна абелева група]] | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]], [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]], [[al.04.03 Cyclic groups#^prop-exp-law\|Формула]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]], [[al.10.01 Direct and semidirect products#^def-direct\|Означення 1–2]], [[ca.01.03 Elementary functions#^thm-group\|Теорема 3]] |
 | [[al.04.01 Definition and examples#^prop-group-basics\|Наслідки аксіом]] | теорема | [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.01.02 Abelian groups#^prop-zero-unique\|Нуль єдиний]], [[al.01.02 Abelian groups#^prop-neg-unique\|Протилежний єдиний]] | [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]] |
 | [[al.04.01 Definition and examples#^def-subgroup\|Означення 3]] | озн. | [[al.01.02 Abelian groups#^def-subgroup\|Підгрупа]], [[al.04.01 Definition and examples#^def-group\|Означення 2]] | [[al.04.02 Groups in geometry and physics#^thm-trans-g\|Пропозиція 1]], [[al.04.03 Cyclic groups#^thm-subgroups\|Теорема 2]], [[al.04.04 Generating sets#^def-generated\|Формула]], [[al.04.04 Generating sets#^prop-generated\|— найменша підгрупа, що містить]], [[al.04.05 Partition into cosets#^def-coset\|Порівнянність за модулем підгрупи; суміжні класи]], [[al.04.06 Homomorphisms#^def-hom\|Гомоморфізм; образ; ядро]] |
 | [[al.04.01 Definition and examples#^thm-o2\|Опис]] | теорема | [[al.02.04 Determinants#^def-determinant\|Означення 3]] | [[al.04.02 Groups in geometry and physics#^thm-motions\|Пропозиція 2]], [[al.06.03 Linear operators and bilinear functions in Euclidean space#^thm-3\|Теорема 3]] |
@@ -8703,14 +8780,14 @@ flowchart TB
 | [[al.07.06 Projective spaces#^thm-task1\|Задача 1 Вінберга]] | теорема | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | — |
 | [[al.07.06 Projective spaces#^thm-1\|Теорема 1]] | теорема | [[al.07.06 Projective spaces#^def-1\|Означення 1]], [[al.07.01 Affine spaces#^thm-1\|Теорема 1]] | — |
 | [[al.07.06 Projective spaces#^thm-2\|Теорема 2]] | теорема | [[al.05.01 Subspaces#^cor-grassmann\|Наслідок]] | [[al.07.06 Projective spaces#^thm-4\|Теорема 4]] |
-| [[al.07.06 Projective spaces#^def-3\|Означення 3]] | озн. | [[al.07.06 Projective spaces#^def-1\|Означення 1]] | [[al.07.06 Projective spaces#^eq-39\|Формули –]], [[al.07.06 Projective spaces#^thm-5\|Теорема 5]] |
+| [[al.07.06 Projective spaces#^def-3\|Означення 3]] | озн. | [[al.07.06 Projective spaces#^def-1\|Означення 1]] | [[al.07.06 Projective spaces#^eq-39\|Формули –]], [[al.07.06 Projective spaces#^thm-5\|Теорема 5]], [[ca.01.03 Elementary functions#^thm-group\|Теорема 3]] |
 | [[al.07.06 Projective spaces#^lem-1\|Лема 1]] | теорема | [[al.06.02 Eigenvectors#^def-eigen\|Означення 1]], [[al.06.02 Eigenvectors#^thm-3\|Теорема 3 і наслідок]] | [[al.07.06 Projective spaces#^thm-3\|Теорема 3]] |
 | [[al.07.06 Projective spaces#^eq-39\|Формули –]] | теорема | [[al.07.06 Projective spaces#^def-coords\|Стандартні карти]], [[al.07.06 Projective spaces#^def-3\|Означення 3]] | — |
 | [[al.07.06 Projective spaces#^lem-2\|Лема 2]] | теорема | [[al.07.02 Affine maps#^def-1\|Означення 1]], [[al.07.01 Affine spaces#^def-1\|Означення 1]] | [[al.07.06 Projective spaces#^thm-task3\|Задача 3 Вінберга]], [[al.07.06 Projective spaces#^thm-task7\|Задача 7 Вінберга]] |
 | [[al.07.06 Projective spaces#^thm-task3\|Задача 3 Вінберга]] | теорема | [[al.06.02 Eigenvectors#^thm-1\|Теорема 1 і наслідок]], [[al.07.06 Projective spaces#^lem-2\|Лема 2]] | — |
 | [[al.07.06 Projective spaces#^def-general\|Загальне положення]] | озн. | — | [[al.07.06 Projective spaces#^thm-3\|Теорема 3]] |
-| [[al.07.06 Projective spaces#^thm-3\|Теорема 3]] | теорема | [[al.07.06 Projective spaces#^def-general\|Загальне положення]], [[al.07.06 Projective spaces#^lem-1\|Лема 1]] | [[al.07.06 Projective spaces#^def-cross\|Двійне відношення]] |
-| [[al.07.06 Projective spaces#^def-cross\|Двійне відношення]] | озн. | [[al.07.06 Projective spaces#^thm-3\|Теорема 3]], [[al.07.06 Projective spaces#^def-coords\|Стандартні карти]] | [[al.07.06 Projective spaces#^thm-task4\|Задача 4 Вінберга]] |
+| [[al.07.06 Projective spaces#^thm-3\|Теорема 3]] | теорема | [[al.07.06 Projective spaces#^def-general\|Загальне положення]], [[al.07.06 Projective spaces#^lem-1\|Лема 1]] | [[al.07.06 Projective spaces#^def-cross\|Двійне відношення]], [[ca.01.03 Elementary functions#^thm-three\|Теорема 1: три точки]] |
+| [[al.07.06 Projective spaces#^def-cross\|Двійне відношення]] | озн. | [[al.07.06 Projective spaces#^thm-3\|Теорема 3]], [[al.07.06 Projective spaces#^def-coords\|Стандартні карти]] | [[al.07.06 Projective spaces#^thm-task4\|Задача 4 Вінберга]], [[ca.01.03 Elementary functions#^cor-cross\|Двійне відношення]] |
 | [[al.07.06 Projective spaces#^thm-task4\|Задача 4 Вінберга]] | теорема | [[al.07.06 Projective spaces#^def-cross\|Двійне відношення]] | — |
 | [[al.07.06 Projective spaces#^def-4\|Означення 4]] | озн. | [[al.07.05 Quadrics#^def-3\|Означення 3]], [[al.05.04 Bilinear and quadratic functions#^def-quadratic\|Означення 3–4, поляризація]] | [[al.07.06 Projective spaces#^eq-43\|Рівняння –]] |
 | [[al.07.06 Projective spaces#^eq-43\|Рівняння –]] | теорема | [[al.07.06 Projective spaces#^def-4\|Означення 4]], [[al.07.06 Projective spaces#^def-coords\|Стандартні карти]] | [[al.07.06 Projective spaces#^thm-task6\|Задача 6 Вінберга]] |
@@ -9381,7 +9458,7 @@ flowchart TB
 | [[de.03.15 Properties of the exponential#^thm-one-parameter\|Усі лінійні однопараметричні групи]] | теорема | [[de.03.13 Linear problems#^thm-group\|Лінійна група задає лінійне рівняння]], [[de.03.15 Properties of the exponential#^thm-main\|Розв'язок лінійного рівняння]] | [[de.03.19 The linear equation with a complex phase space#^thm-main\|Головна теорема]] |
 | [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]] | теорема | [[de.03.14 The exponential function#^thm-exp\|Збіжність]] | [[de.03.15 Properties of the exponential#^thm-euler\|Експонента комплексного числа]], [[de.03.15 Properties of the exponential#^thm-polygons\|Збіжність для лінійного рівняння]], [[de.03.16 The determinant of an exponential#^thm-main\|Визначник експоненти]] |
 | [[de.03.15 Properties of the exponential#^thm-chernoff\|Підійде будь-який крок першого порядку]] | теорема | [[de.03.15 Properties of the exponential#^thm-group\|— однопараметрична група]] | [[de.03.15 Properties of the exponential#^thm-polygons\|Збіжність для лінійного рівняння]] |
-| [[de.03.15 Properties of the exponential#^thm-euler\|Експонента комплексного числа]] | теорема | [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]], [[de.03.14 The exponential function#^def-exp\|Експонента оператора]] | [[de.03.19 The linear equation with a complex phase space#^cor-real\|Дійсні й уявні частини координат]], [[de.03.19 The linear equation with a complex phase space#^thm-line\|Рівняння]] |
+| [[de.03.15 Properties of the exponential#^thm-euler\|Експонента комплексного числа]] | теорема | [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]], [[de.03.14 The exponential function#^def-exp\|Експонента оператора]] | [[de.03.19 The linear equation with a complex phase space#^cor-real\|Дійсні й уявні частини координат]], [[de.03.19 The linear equation with a complex phase space#^thm-line\|Рівняння]], [[ca.01.03 Elementary functions#^thm-exp\|Експонента]] |
 | [[de.03.15 Properties of the exponential#^def-polygon\|Ламана Ейлера]] | озн. | [[de.01.01 Phase spaces#^def-integral-curve\|Інтегральна крива; розв'язок]] | [[de.03.15 Properties of the exponential#^thm-polygons\|Збіжність для лінійного рівняння]] |
 | [[de.03.15 Properties of the exponential#^thm-polygons\|Збіжність для лінійного рівняння]] | теорема | [[de.03.15 Properties of the exponential#^def-polygon\|Ламана Ейлера]], [[de.03.15 Properties of the exponential#^thm-second\|Границя степенів]], [[de.03.15 Properties of the exponential#^thm-chernoff\|Підійде будь-який крок першого порядку]] | — |
 
@@ -9656,8 +9733,8 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[ca.01.01 The complex plane#^prop-dot-cross\|Добуток складається зі скалярного й векторного]] | твердж. | [[al.01.04 The field of complex numbers#^def-complex-pairs\|Поле комплексних чисел як пари]], [[al.01.04 The field of complex numbers#^prop-conjugation\|Властивості спряження]] | — |
-| [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | озн. | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[ca.01.02 Functions of a complex variable#^def-function\|Функція, однолиста функція]], [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]] |
-| [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]] | теорема | [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]], [[an.02.04 Metric spaces and topological spaces#^def-equivalent\|Еквівалентні метрики й норми]] | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]], [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]] |
+| [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | озн. | [[al.01.04 The field of complex numbers#^thm-construction\|— поле, що містить]] | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[ca.01.02 Functions of a complex variable#^def-function\|Функція, однолиста функція]], [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]], [[ca.01.03 Elementary functions#^def-mobius\|Дробово-лінійне відображення]], [[ca.01.03 Elementary functions#^thm-stereo\|Стереографічна проєкція конформна і зберігає кола]], [[ca.01.03 Elementary functions#^def-symmetric\|Симетричні точки]] |
+| [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]] | теорема | [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]], [[an.02.04 Metric spaces and topological spaces#^def-equivalent\|Еквівалентні метрики й норми]] | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]], [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]], [[ca.01.03 Elementary functions#^thm-stereo\|Стереографічна проєкція конформна і зберігає кола]] |
 | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]] | теорема | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[an.02.07 Compact spaces. Elementary properties#^thm-finite-dim-compact\|Теорема 23]], [[an.02.07 Compact spaces. Elementary properties#^thm-bolzano-weierstrass\|Теорема 25]] | [[ca.01.01 The complex plane#^thm-apart\|Теорема 1: між замкненими множинами є проміжок]], [[ca.01.02 Functions of a complex variable#^thm-closed-continuous\|Неперервні функції на замкнених множинах]] |
 | [[ca.01.01 The complex plane#^thm-apart\|Теорема 1: між замкненими множинами є проміжок]] | теорема | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]] | — |
 | [[ca.01.01 The complex plane#^def-path\|Шлях і крива]] | озн. | [[an.02.09 Connected spaces#^def-path\|Шлях]], [[an.01.03 Equivalence relations. Quotient set#^def-equivalence\|Відношення еквівалентності]], [[an.02.10 Supplement general topology of connected spaces#^thm-monotone-inverse\|Теорема 37]] | [[ca.01.01 The complex plane#^def-smooth\|Гладкість і довжина]] |
@@ -9673,14 +9750,43 @@ flowchart TB
 | Твердження | Тип | Спирається на | Використовується в |
 |---|---|---|---|
 | [[ca.01.02 Functions of a complex variable#^def-function\|Функція, однолиста функція]] | озн. | [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]] |
-| [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]] | озн. | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | — |
+| [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]] | озн. | [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]], [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | [[ca.01.03 Elementary functions#^thm-bijection\|Теорема 1]] |
 | [[ca.01.02 Functions of a complex variable#^thm-closed-continuous\|Неперервні функції на замкнених множинах]] | теорема | [[ca.01.01 The complex plane#^thm-compact\|Принцип компактності]], [[an.02.08 Continuous functions on compact spaces#^thm-extreme-value\|Теорема 29]], [[an.02.08 Continuous functions on compact spaces#^thm-heine-cantor\|Теорема 31]] | — |
-| [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | озн. | [[an.07.01 Real vs complex differentiability#^def-wirtinger\|Похідні за і]], [[an.07.01 Real vs complex differentiability#^prop-split\|Розклад]] | [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]], [[ca.01.02 Functions of a complex variable#^def-holomorphic\|Голоморфна функція]], [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]] |
+| [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | озн. | [[an.07.01 Real vs complex differentiability#^def-wirtinger\|Похідні за і]], [[an.07.01 Real vs complex differentiability#^prop-split\|Розклад]] | [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]], [[ca.01.02 Functions of a complex variable#^def-holomorphic\|Голоморфна функція]], [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]], [[ca.01.03 Elementary functions#^thm-split\|Гіперболічні комплексні числа]] |
 | [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]] | теорема | [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | [[ca.01.02 Functions of a complex variable#^cor-two\|Двох напрямків досить]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]] |
 | [[ca.01.02 Functions of a complex variable#^cor-two\|Двох напрямків досить]] | наслідок | [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]] | — |
-| [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]] | теорема | [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]], [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]] | [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]], [[ca.01.02 Functions of a complex variable#^thm-stretch\|Модуль — розтяг, аргумент — поворот]] |
+| [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]] | теорема | [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]], [[ca.01.02 Functions of a complex variable#^thm-hodograph\|Похідна за напрямком пробігає коло]] | [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]], [[ca.01.02 Functions of a complex variable#^thm-stretch\|Модуль — розтяг, аргумент — поворот]], [[ca.01.03 Elementary functions#^thm-exp\|Експонента]] |
 | [[ca.01.02 Functions of a complex variable#^def-holomorphic\|Голоморфна функція]] | озн. | [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]], [[an.07.02 Holomorphic functions. Cauchy integral formulas#^def-holomorphic\|-голоморфна функція]], [[al.01.03 Rings and fields#^def-ring\|Кільце]] | — |
-| [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]] | озн. | [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]], [[ca.01.02 Functions of a complex variable#^def-function\|Функція, однолиста функція]] | [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]] |
-| [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]] | теорема | [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]], [[an.07.01 Real vs complex differentiability#^prop-split\|Розклад]] | — |
+| [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]] | озн. | [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]], [[ca.01.02 Functions of a complex variable#^def-function\|Функція, однолиста функція]] | [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]], [[ca.01.03 Elementary functions#^def-angle-infinity\|Кут у нескінченності]] |
+| [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]] | теорема | [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]], [[an.07.01 Real vs complex differentiability#^prop-split\|Розклад]] | [[ca.01.03 Elementary functions#^thm-conformal\|Теорема 2]], [[ca.01.03 Elementary functions#^thm-exp\|Експонента]] |
 | [[ca.01.02 Functions of a complex variable#^thm-stretch\|Модуль — розтяг, аргумент — поворот]] | теорема | [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]], [[ca.01.01 The complex plane#^def-smooth\|Гладкість і довжина]], [[an.04.09 Radon measures on the real line#^cor-89-2\|Наслідок 2]] | — |
 | [[ca.01.02 Functions of a complex variable#^thm-potential\|Комплексний потенціал]] | теорема | [[an.06.04 Coboundary (exterior derivative)#^thm-19\|Теорема 19]], [[an.06.04 Coboundary (exterior derivative)#^def-vector-analysis\|Три операції векторного аналізу]], [[an.07.01 Real vs complex differentiability#^cor-cr\|Наслідки 1–3: умови Коші — Рімана]], [[de.02.10 The derivative along a vector field and first integrals#^def-first-integral\|Перший інтеграл]] | — |
+
+## [[ca.01.03 Elementary functions\|ca.01.03 Елементарні функції]]
+
+| Твердження | Тип | Спирається на | Використовується в |
+|---|---|---|---|
+| [[ca.01.03 Elementary functions#^def-mobius\|Дробово-лінійне відображення]] | озн. | [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | [[ca.01.03 Elementary functions#^thm-bijection\|Теорема 1]], [[ca.01.03 Elementary functions#^thm-zhukovsky\|Функція Жуковського]] |
+| [[ca.01.03 Elementary functions#^thm-bijection\|Теорема 1]] | теорема | [[ca.01.03 Elementary functions#^def-mobius\|Дробово-лінійне відображення]], [[ca.01.02 Functions of a complex variable#^def-limit\|Границя й неперервність]] | [[ca.01.03 Elementary functions#^thm-conformal\|Теорема 2]], [[ca.01.03 Elementary functions#^thm-group\|Теорема 3]], [[ca.01.03 Elementary functions#^thm-types\|Чотири типи руху]], [[ca.01.03 Elementary functions#^thm-circles\|Теорема 1: кругова властивість]] |
+| [[ca.01.03 Elementary functions#^def-angle-infinity\|Кут у нескінченності]] | озн. | [[ca.01.02 Functions of a complex variable#^def-conformal\|Конформне відображення]] | [[ca.01.03 Elementary functions#^thm-conformal\|Теорема 2]] |
+| [[ca.01.03 Elementary functions#^thm-stereo\|Стереографічна проєкція конформна і зберігає кола]] | теорема | [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]], [[ca.01.01 The complex plane#^thm-chordal\|Сферична метрика]] | — |
+| [[ca.01.03 Elementary functions#^thm-conformal\|Теорема 2]] | теорема | [[ca.01.03 Elementary functions#^thm-bijection\|Теорема 1]], [[ca.01.03 Elementary functions#^def-angle-infinity\|Кут у нескінченності]], [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]] | [[ca.01.03 Elementary functions#^thm-symmetric\|Теорема 2: симетричні точки]], [[ca.01.03 Elementary functions#^thm-zhukovsky\|Функція Жуковського]] |
+| [[ca.01.03 Elementary functions#^thm-group\|Теорема 3]] | теорема | [[ca.01.03 Elementary functions#^thm-bijection\|Теорема 1]], [[al.04.01 Definition and examples#^def-group\|Означення 2]], [[al.07.06 Projective spaces#^def-3\|Означення 3]] | [[ca.01.03 Elementary functions#^thm-types\|Чотири типи руху]], [[ca.01.03 Elementary functions#^thm-three\|Теорема 1: три точки]], [[ca.01.03 Elementary functions#^thm-disk-aut\|Автоморфізми круга]] |
+| [[ca.01.03 Elementary functions#^thm-types\|Чотири типи руху]] | теорема | [[ca.01.03 Elementary functions#^thm-group\|Теорема 3]], [[ca.01.03 Elementary functions#^thm-bijection\|Теорема 1]] | — |
+| [[ca.01.03 Elementary functions#^thm-circles\|Теорема 1: кругова властивість]] | теорема | [[ca.01.03 Elementary functions#^thm-bijection\|Теорема 1]] | [[ca.01.03 Elementary functions#^thm-symmetric\|Теорема 2: симетричні точки]], [[ca.01.03 Elementary functions#^cor-cross\|Двійне відношення]], [[ca.01.03 Elementary functions#^thm-disks\|Теорема 2]], [[ca.01.03 Elementary functions#^thm-zhukovsky\|Функція Жуковського]], [[ca.01.03 Elementary functions#^thm-poincare\|Модель Пуанкаре]] |
+| [[ca.01.03 Elementary functions#^def-symmetric\|Симетричні точки]] | озн. | [[ca.01.01 The complex plane#^def-sphere\|Замкнена площина і стереографічна проєкція]] | [[ca.01.03 Elementary functions#^thm-star\|Властивість]] |
+| [[ca.01.03 Elementary functions#^thm-star\|Властивість]] | теорема | [[ca.01.03 Elementary functions#^def-symmetric\|Симетричні точки]] | [[ca.01.03 Elementary functions#^thm-symmetric\|Теорема 2: симетричні точки]], [[ca.01.03 Elementary functions#^thm-poincare\|Модель Пуанкаре]] |
+| [[ca.01.03 Elementary functions#^thm-symmetric\|Теорема 2: симетричні точки]] | теорема | [[ca.01.03 Elementary functions#^thm-star\|Властивість]], [[ca.01.03 Elementary functions#^thm-circles\|Теорема 1: кругова властивість]], [[ca.01.03 Elementary functions#^thm-conformal\|Теорема 2]] | [[ca.01.03 Elementary functions#^thm-half-plane\|Півплощина на круг]], [[ca.01.03 Elementary functions#^thm-disk-aut\|Автоморфізми круга]], [[ca.01.03 Elementary functions#^thm-poincare\|Модель Пуанкаре]] |
+| [[ca.01.03 Elementary functions#^thm-three\|Теорема 1: три точки]] | теорема | [[ca.01.03 Elementary functions#^thm-group\|Теорема 3]], [[al.07.06 Projective spaces#^thm-3\|Теорема 3]] | [[ca.01.03 Elementary functions#^cor-cross\|Двійне відношення]], [[ca.01.03 Elementary functions#^thm-disks\|Теорема 2]], [[ca.01.03 Elementary functions#^thm-real\|Автоморфізми півплощини]] |
+| [[ca.01.03 Elementary functions#^cor-cross\|Двійне відношення]] | наслідок | [[al.07.06 Projective spaces#^def-cross\|Двійне відношення]], [[ca.01.03 Elementary functions#^thm-three\|Теорема 1: три точки]], [[ca.01.03 Elementary functions#^thm-circles\|Теорема 1: кругова властивість]] | — |
+| [[ca.01.03 Elementary functions#^thm-disks\|Теорема 2]] | теорема | [[ca.01.03 Elementary functions#^thm-three\|Теорема 1: три точки]], [[ca.01.03 Elementary functions#^thm-circles\|Теорема 1: кругова властивість]] | [[ca.01.03 Elementary functions#^thm-half-plane\|Півплощина на круг]], [[ca.01.03 Elementary functions#^thm-real\|Автоморфізми півплощини]] |
+| [[ca.01.03 Elementary functions#^thm-half-plane\|Півплощина на круг]] | теорема | [[ca.01.03 Elementary functions#^thm-symmetric\|Теорема 2: симетричні точки]], [[ca.01.03 Elementary functions#^thm-disks\|Теорема 2]] | [[ca.01.03 Elementary functions#^thm-sine-map\|Синус і тангенс як відображення]] |
+| [[ca.01.03 Elementary functions#^thm-disk-aut\|Автоморфізми круга]] | теорема | [[ca.01.03 Elementary functions#^thm-symmetric\|Теорема 2: симетричні точки]], [[ca.01.03 Elementary functions#^thm-group\|Теорема 3]] | [[ca.01.03 Elementary functions#^thm-poincare\|Модель Пуанкаре]] |
+| [[ca.01.03 Elementary functions#^thm-zhukovsky\|Функція Жуковського]] | теорема | [[ca.01.03 Elementary functions#^def-mobius\|Дробово-лінійне відображення]], [[ca.01.03 Elementary functions#^thm-circles\|Теорема 1: кругова властивість]], [[ca.01.03 Elementary functions#^thm-conformal\|Теорема 2]] | [[ca.01.03 Elementary functions#^thm-sine-map\|Синус і тангенс як відображення]] |
+| [[ca.01.03 Elementary functions#^thm-exp\|Експонента]] | теорема | [[de.03.15 Properties of the exponential#^thm-euler\|Експонента комплексного числа]], [[ca.01.02 Functions of a complex variable#^thm-derivative\|Теорема: похідна існує ⇔ диференційовність у сенсі]], [[ca.01.02 Functions of a complex variable#^thm-conformal\|Комплексна диференційовність = конформність]] | [[ca.01.03 Elementary functions#^thm-trig\|Синус і косинус]], [[ca.01.03 Elementary functions#^thm-sine-map\|Синус і тангенс як відображення]] |
+| [[ca.01.03 Elementary functions#^thm-trig\|Синус і косинус]] | теорема | [[ca.01.03 Elementary functions#^thm-exp\|Експонента]] | [[ca.01.03 Elementary functions#^thm-sine-map\|Синус і тангенс як відображення]] |
+| [[ca.01.03 Elementary functions#^thm-sine-map\|Синус і тангенс як відображення]] | теорема | [[ca.01.03 Elementary functions#^thm-trig\|Синус і косинус]], [[ca.01.03 Elementary functions#^thm-exp\|Експонента]], [[ca.01.03 Elementary functions#^thm-zhukovsky\|Функція Жуковського]], [[ca.01.03 Elementary functions#^thm-half-plane\|Півплощина на круг]] | — |
+| [[ca.01.03 Elementary functions#^thm-split\|Гіперболічні комплексні числа]] | теорема | [[al.01.03 Rings and fields#^def-ring\|Кільце]], [[ca.01.02 Functions of a complex variable#^def-differentiable\|Дві диференційовності]] | — |
+| [[ca.01.03 Elementary functions#^thm-real\|Автоморфізми півплощини]] | теорема | [[ca.01.03 Elementary functions#^thm-three\|Теорема 1: три точки]], [[ca.01.03 Elementary functions#^thm-disks\|Теорема 2]] | — |
+| [[ca.01.03 Elementary functions#^thm-poincare\|Модель Пуанкаре]] | теорема | [[ca.01.03 Elementary functions#^thm-disk-aut\|Автоморфізми круга]], [[ca.01.03 Elementary functions#^thm-star\|Властивість]], [[ca.01.03 Elementary functions#^thm-circles\|Теорема 1: кругова властивість]], [[ca.01.03 Elementary functions#^thm-symmetric\|Теорема 2: симетричні точки]] | — |
+| [[ca.01.03 Elementary functions#^thm-rearrange\|Перестановки заповнюють пряму]] | теорема | [[an.02.14 Series in normed spaces#^def-unconditional\|Безумовна збіжність]] | — |

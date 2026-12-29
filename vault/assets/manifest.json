@@ -18130,6 +18130,202 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.01.03-cable": {
+    "file": "ca.01.03-cable.webp",
+    "node": "ca.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "d9b323e32d62ad59",
+    "source": "src/mathkit/figures/complex/ca_01_mobius.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-disk": {
+    "file": "ca.01.03-disk.webp",
+    "node": "ca.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1b4b72501eb4b7e0",
+    "source": "src/mathkit/figures/complex/ca_01_mobius.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-exp": {
+    "file": "ca.01.03-exp.webp",
+    "node": "ca.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "f47aeca1c660506b",
+    "source": "src/mathkit/figures/complex/ca_01_elementary.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-filter": {
+    "file": "ca.01.03-filter.svg",
+    "node": "ca.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ba40a9d0a72ef4d7",
+    "source": "src/mathkit/figures/complex/ca_01_mobius.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-nets": {
+    "file": "ca.01.03-nets.svg",
+    "node": "ca.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "f57df9f0fe02869b",
+    "source": "src/mathkit/figures/complex/ca_01_elementary.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-rearrange": {
+    "file": "ca.01.03-rearrange.svg",
+    "node": "ca.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "1cd0d272aa03389d",
+    "source": "src/mathkit/figures/complex/ca_01_elementary.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-relief": {
+    "file": "ca.01.03-relief.webp",
+    "node": "ca.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "1c49ff67a761a0cf",
+    "source": "src/mathkit/figures/complex/ca_01_elementary.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-smith": {
+    "file": "ca.01.03-smith.webp",
+    "node": "ca.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "590059229051e150",
+    "source": "src/mathkit/figures/complex/ca_01_mobius.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-split": {
+    "file": "ca.01.03-split.svg",
+    "node": "ca.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "fafd58af7fa20692",
+    "source": "src/mathkit/figures/complex/ca_01_elementary.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-symmetric": {
+    "file": "ca.01.03-symmetric.svg",
+    "node": "ca.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "b36366d8c642c3b5",
+    "source": "src/mathkit/figures/complex/ca_01_mobius.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-tree": {
+    "file": "ca.01.03-tree.svg",
+    "node": "ca.01.03",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4e30c84ff4e6976c",
+    "source": "src/mathkit/figures/complex/ca_01_elementary.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-turn": {
+    "file": "ca.01.03-turn.webp",
+    "node": "ca.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "8fe7da51474a7ab6",
+    "source": "src/mathkit/figures/complex/ca_01_mobius.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-types": {
+    "file": "ca.01.03-types.webp",
+    "node": "ca.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "594d304b854d006c",
+    "source": "src/mathkit/figures/complex/ca_01_mobius.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.01.03-zhukovsky": {
+    "file": "ca.01.03-zhukovsky.webp",
+    "node": "ca.01.03",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "9f4afcdbffdbca00",
+    "source": "src/mathkit/figures/complex/ca_01_elementary.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",

@@ -173,3 +173,4 @@ import MathAtlas.Ode.Ch05.VectorIndex
 import MathAtlas.Ode.Ch01.PhaseSpaces
 import MathAtlas.Complex.Ch01.ComplexPlane
 import MathAtlas.Complex.Ch01.ComplexFunctions
+import MathAtlas.Complex.Ch01.ElementaryFunctions

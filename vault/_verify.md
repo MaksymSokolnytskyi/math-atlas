@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 734 з 734 пунктів.**
+**Відкрито 739 з 739 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -188,6 +188,7 @@ tags: [moc, generated]
 | [[de.05.36 The indices of the singular points of a vector field#Перевірка\|§05.36]] | чернетка | 3 / 3 | с. 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325 |
 | [[ca.01.01 The complex plane#Перевірка\|§01.01]] | чернетка | 4 / 4 | с. 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 |
 | [[ca.01.02 Functions of a complex variable#Перевірка\|§01.02]] | чернетка | 4 / 4 | с. 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42 |
+| [[ca.01.03 Elementary functions#Перевірка\|§01.03]] | чернетка | 5 / 5 | с. 62, 64 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1795,3 +1796,13 @@ tags: [moc, generated]
 - ☐ Доведення: [[ca.01.02 Functions of a complex variable#^proof-square|$z^2$]], [[ca.01.02 Functions of a complex variable#^proof-closed-continuous|замкнені множини]], [[ca.01.02 Functions of a complex variable#^proof-hodograph|коло похідних]], [[ca.01.02 Functions of a complex variable#^proof-derivative|похідна]], [[ca.01.02 Functions of a complex variable#^proof-conformal|конформність]], [[ca.01.02 Functions of a complex variable#^proof-stretch|розтяг і поворот]], [[ca.01.02 Functions of a complex variable#^proof-potential|потенціал]], [[ca.01.02 Functions of a complex variable#^proof-wall|стінка]].
 - ☐ Чи згодні ви з [[ca.01.02 Functions of a complex variable#^gap-chord|зауваженням до с. 38]]: хорда не завжди еквівалентна дузі.
 - ☐ Наше: [[ca.01.02 Functions of a complex variable#^cor-two|два напрямки]], спільний фокус парабол, вправи 1–5, задачі 1–4.
+
+## §01.03 Елементарні функції
+
+Сторінки скану: с. 62, 64 · `uv run mathkit review ca.01.03 --render`
+
+- ☐ Звірка зі сканом: [[ca.01.03 Elementary functions#^verify-misprints|дві друкарські помилки]] на с. 62 і 64, [[ca.01.03 Elementary functions#^verify-terms|термінологія]].
+- ☐ Доведення, п. 8–10: [[ca.01.03 Elementary functions#^proof-bijection|теорема 1]], [[ca.01.03 Elementary functions#^proof-stereo|стереографічна проєкція]], [[ca.01.03 Elementary functions#^proof-conformal|конформність]], [[ca.01.03 Elementary functions#^proof-circles|кола]], [[ca.01.03 Elementary functions#^proof-star|(∗)]], [[ca.01.03 Elementary functions#^proof-symmetric|симетричні точки]], [[ca.01.03 Elementary functions#^proof-three|три точки]], [[ca.01.03 Elementary functions#^proof-disk-aut|автоморфізми круга]].
+- ☐ Доведення, п. 11–13: [[ca.01.03 Elementary functions#^proof-zhukovsky|Жуковський]], [[ca.01.03 Elementary functions#^proof-exp|експонента]], [[ca.01.03 Elementary functions#^proof-trig|синус]], [[ca.01.03 Elementary functions#^proof-sine-map|смуги]].
+- ☐ Чи згодні ви із [[ca.01.03 Elementary functions#^gap-split|зауваженням до задачі 1 г)]] і з [[ca.01.03 Elementary functions#^exercise-convex|контрприкладом до задачі 5]]?
+- ☐ Наше: [[ca.01.03 Elementary functions#^proof-types|чотири типи]], [[ca.01.03 Elementary functions#^proof-cross|двійне відношення]], [[ca.01.03 Elementary functions#^proof-poincare|модель Пуанкаре]], [[ca.01.03 Elementary functions#^proof-rearrange|перестановка ряду]], вправи 1–5, задачі 1–4.

@@ -36,6 +36,7 @@ tags: [moc, generated]
 | [[Cartesian product\|Декартів добуток]] | *Cartesian product* | Произведение множеств | Produit cartésien | def |
 | [[Differentiable manifold\|Диференційовний многовид]] | *Differentiable manifold* | Дифференцируемое многообразие | Variété différentiable | def |
 | [[Differentiation under the integral sign\|Диференціювання під знаком інтеграла]] | *Differentiation under the integral sign* | Дифференцирование под знаком интеграла | Dérivation sous le signe somme | thm |
+| [[Mobius transformation\|Дробово-лінійне відображення]] | *Mobius transformation* | Дробно-линейное отображение | homographie, transformation de Möbius | def |
 | [[Zero divisor\|Дільник нуля]] | *Zero divisor* | Делитель нуля | Diviseur de zéro | def |
 | [[Group action\|Дія групи]] | *Group action* | Действие группы | Action de groupe | def |
 | [[Euclidean space\|Евклідів простір]] | *Euclidean space* | Евклидово пространство | Espace euclidien | def |
@@ -63,6 +64,7 @@ tags: [moc, generated]
 | [[Metric space\|Метричний простір]] | *Metric space* | Метрическое пространство | Espace métrique | def |
 | [[Power set\|Множина всіх частин]] | *Power set* | Множество всех частей | Ensemble des parties | def |
 | [[Lagrange multipliers\|Множники Лагранжа]] | *Lagrange multipliers* | Множители Лагранжа | Multiplicateurs de Lagrange | thm |
+| [[Poincare disk\|Модель Пуанкаре геометрії Лобачевського]] | *Poincare disk* | Модель Пуанкаре геометрии Лобачевского | disque de Poincaré | def |
 | [[Minimal polynomial\|Мінімальний многочлен]] | *Minimal polynomial* | Минимальный многочлен | Polynôme minimal | def |
 | [[Radon measure\|Міра Радона]] | *Radon measure* | Мера Радона | Mesure de Radon | def |
 | [[Continuous map\|Неперервне відображення]] | *Continuous map* | Непрерывное отображение | Application continue | def |
