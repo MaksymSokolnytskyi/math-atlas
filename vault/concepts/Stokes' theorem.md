@@ -2,7 +2,7 @@
 type: concept
 uk: "Формула Стокса"
 ru: "Формула Стокса"
-nodes: [an.06.07]
+nodes: [an.06.07, ca.07.05]
 aliases: [Формула Стокса, Stokes' theorem, теорема Стокса, формула Остроградського, divergence theorem, формула Гріна, Green's theorem, многовид із краєм, manifold with boundary]
 ---
 

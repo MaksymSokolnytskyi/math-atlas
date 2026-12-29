@@ -73,3 +73,12 @@ chapters:
       - {n: 1, slug: complex-space, uk: "Комплексний простір", en: "Complex space", src: ["shabat:6.1"], status: drafted}
       - {n: 2, slug: holomorphy, uk: "Поняття голоморфності", en: "The concept of holomorphy", src: ["shabat:6.2"], status: drafted}
       - {n: 3, slug: holomorphic-functions, uk: "Голоморфні функції", en: "Holomorphic functions", src: ["shabat:6.3"], status: drafted}
+
+  - n: 7
+    slug: integration
+    uk: Інтегрування
+    en: Integration
+    sections:
+      - {n: 4, slug: manifolds-forms, uk: "Многовиди й форми", en: "Manifolds and forms", src: ["shabat:7.4"], status: drafted}
+      - {n: 5, slug: cauchy-poincare, uk: "Теорема Коші — Пуанкаре", en: "The Cauchy-Poincare theorem", src: ["shabat:7.5"], status: drafted}
+      - {n: 6, slug: integral-representations, uk: "Інтегральні зображення", en: "Integral representations", src: ["shabat:7.6"], status: drafted}

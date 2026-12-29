@@ -3,7 +3,7 @@ type: concept
 uk: "Гомологія"
 ru: "Гомология"
 fr: "Homologie"
-nodes: [an.06.08, al.09.01]
+nodes: [an.06.08, al.09.01, ca.07.05]
 aliases: [Гомологія, гомології, гомологічні цикли, homologous cycles, когомології, cohomology, homology group, числа Бетті]
 ---
 

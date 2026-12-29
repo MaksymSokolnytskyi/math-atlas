@@ -9,7 +9,7 @@ tags: [moc, generated]
 
 Усе, що чекає твоєї перевірки, по всіх нотатках. Галочки ставиш **у самій нотатці** (розділ «Перевірка»), а тут видно, що лишилось. Сторінки скану для звірки готує `uv run mathkit review <вузол> --render`. Коли в нотатці все закрито — статус вузла в `course/` можна міняти на `verified`.
 
-**Відкрито 813 з 813 пунктів.**
+**Відкрито 825 з 825 пунктів.**
 
 | § | Статус | Відкрито | Звірка зі сканом |
 |---|---|--:|---|
@@ -203,6 +203,9 @@ tags: [moc, generated]
 | [[ca.06.01 Complex space#Перевірка\|§06.01]] | чернетка | 4 / 4 | с. 263, 264, 266, 267, 268 |
 | [[ca.06.02 The concept of holomorphy#Перевірка\|§06.02]] | чернетка | 5 / 5 | с. 277 |
 | [[ca.06.03 Holomorphic functions#Перевірка\|§06.03]] | чернетка | 5 / 5 | с. 83, 291, 295 |
+| [[ca.07.04 Manifolds and forms#Перевірка\|§07.04]] | чернетка | 4 / 4 | с. — |
+| [[ca.07.05 The Cauchy-Poincare theorem#Перевірка\|§07.05]] | чернетка | 4 / 4 | с. 332, 333 |
+| [[ca.07.06 Integral representations#Перевірка\|§07.06]] | чернетка | 4 / 4 | с. 338, 339 |
 
 ## §01.01 Множини. Елементарні операції
 
@@ -1961,4 +1964,29 @@ tags: [moc, generated]
 - ☐ Прогалини: [[ca.06.03 Holomorphic functions#^gap-shilov|існування межі Шилова]], [[ca.06.03 Holomorphic functions#^gap-radii|формула (6) і означення радіусів]].
 - ☐ Доведення, п. 6: [[ca.06.03 Holomorphic functions#^proof-unique|єдиність]], [[ca.06.03 Holomorphic functions#^proof-maximum|максимум]], [[ca.06.03 Holomorphic functions#^proof-shilov|межа Шилова]], [[ca.06.03 Holomorphic functions#^proof-limits|Ліувілль і Вейєрштрасс]], [[ca.06.03 Holomorphic functions#^proof-preparation|підготовча теорема]], [[ca.06.03 Holomorphic functions#^proof-parameter|параметр]].
 - ☐ Доведення, п. 7–8: [[ca.06.03 Holomorphic functions#^proof-reinhardt|ряди]], [[ca.06.03 Holomorphic functions#^proof-convex|логарифмічна опуклість]], [[ca.06.03 Holomorphic functions#^proof-hadamard|Коші — Адамар]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §07.04 Многовиди й форми
+
+- ☐ Звірка зі сканом: [[ca.07.04 Manifolds and forms#^verify-17|якобіан у формулі (17), с. 314]].
+- ☐ Прогалини: [[ca.07.04 Manifolds and forms#^gap-class|клас форми]], [[ca.07.04 Manifolds and forms#^gap-support|компактні носії]].
+- ☐ Доведення: [[ca.07.04 Manifolds and forms#^proof-oriented|орієнтовність]], [[ca.07.04 Manifolds and forms#^proof-manifold|єдиність і максимум]], [[ca.07.04 Manifolds and forms#^proof-integral|незалежність інтеграла]], [[ca.07.04 Manifolds and forms#^proof-cap|шапочка]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §07.05 Теорема Коші — Пуанкаре
+
+Сторінки скану: с. 332, 333 · `uv run mathkit review ca.07.05 --render`
+
+- ☐ Звірка зі сканом: [[ca.07.05 The Cauchy-Poincare theorem#^verify-stokes|формула Стокса, с. 334]].
+- ☐ Прогалини: [[ca.07.05 The Cauchy-Poincare theorem#^gap-smooth|скільки похідних]], [[ca.07.05 The Cauchy-Poincare theorem#^gap-base|основи призми]].
+- ☐ Доведення: [[ca.07.05 The Cauchy-Poincare theorem#^proof-square|межа межі]], [[ca.07.05 The Cauchy-Poincare theorem#^proof-implicit|неявна функція]], [[ca.07.05 The Cauchy-Poincare theorem#^proof-stokes|Стокс]], [[ca.07.05 The Cauchy-Poincare theorem#^proof-poincare|Коші — Пуанкаре]], [[ca.07.05 The Cauchy-Poincare theorem#^proof-morera|Морера]].
+- ☐ Наше: вправи 1–4, задачі 1–4.
+
+## §07.06 Інтегральні зображення
+
+Сторінки скану: с. 338, 339 · `uv run mathkit review ca.07.06 --render`
+
+- ☐ Звірка зі сканом: [[ca.07.06 Integral representations#^verify-orientation|знаки й орієнтація, с. 337–340]].
+- ☐ Прогалини: [[ca.07.06 Integral representations#^gap-jump|неперервність на межі]], [[ca.07.06 Integral representations#^gap-connected|зв'язність $D\setminus K$]], [[ca.07.06 Integral representations#^gap-hefer|теорема Хефера]].
+- ☐ Доведення: [[ca.07.06 Integral representations#^proof-bochner|Мартінеллі — Бохнер]], [[ca.07.06 Integral representations#^proof-leray|Лере]], [[ca.07.06 Integral representations#^proof-severi|Севері]], [[ca.07.06 Integral representations#^proof-osgood|Осґуд — Браун]], [[ca.07.06 Integral representations#^proof-weil|Вейль]].
 - ☐ Наше: вправи 1–4, задачі 1–4.

@@ -188,3 +188,6 @@ import MathAtlas.Complex.Ch05.Harmonic
 import MathAtlas.Complex.Ch06.Space
 import MathAtlas.Complex.Ch06.Holomorphy
 import MathAtlas.Complex.Ch06.Functions
+import MathAtlas.Complex.Ch07.ManifoldsForms
+import MathAtlas.Complex.Ch07.Chains
+import MathAtlas.Complex.Ch07.IntegralRepresentations

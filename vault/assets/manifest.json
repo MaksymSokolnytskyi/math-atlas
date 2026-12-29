@@ -20048,6 +20048,300 @@
       "matplotlib": "3.11.2"
     }
   },
+  "ca.07.04-charts": {
+    "file": "ca.07.04-charts.svg",
+    "node": "ca.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "9b678b1029ab1eb4",
+    "source": "src/mathkit/figures/complex/ca_07_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.04-film": {
+    "file": "ca.07.04-film.webp",
+    "node": "ca.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "81f3bc3b81ab7885",
+    "source": "src/mathkit/figures/complex/ca_07_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.04-glue": {
+    "file": "ca.07.04-glue.svg",
+    "node": "ca.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "22d9773bd6fb7234",
+    "source": "src/mathkit/figures/complex/ca_07_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.04-levels": {
+    "file": "ca.07.04-levels.webp",
+    "node": "ca.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "17189ce19656f6ec",
+    "source": "src/mathkit/figures/complex/ca_07_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.04-stars": {
+    "file": "ca.07.04-stars.svg",
+    "node": "ca.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "28faf8cb50780b1a",
+    "source": "src/mathkit/figures/complex/ca_07_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.04-types": {
+    "file": "ca.07.04-types.webp",
+    "node": "ca.07.04",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "08e771d5121b7ae1",
+    "source": "src/mathkit/figures/complex/ca_07_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.04-unity": {
+    "file": "ca.07.04-unity.svg",
+    "node": "ca.07.04",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "ea348ee2d265efa5",
+    "source": "src/mathkit/figures/complex/ca_07_forms.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.05-boundary": {
+    "file": "ca.07.05-boundary.webp",
+    "node": "ca.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "aab2973d25192158",
+    "source": "src/mathkit/figures/complex/ca_07_chains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.05-cycles": {
+    "file": "ca.07.05-cycles.webp",
+    "node": "ca.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "63580c72d66f756f",
+    "source": "src/mathkit/figures/complex/ca_07_chains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.05-field": {
+    "file": "ca.07.05-field.svg",
+    "node": "ca.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "4cedf73615b7df00",
+    "source": "src/mathkit/figures/complex/ca_07_chains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.05-holes": {
+    "file": "ca.07.05-holes.svg",
+    "node": "ca.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "29475746ffa1d704",
+    "source": "src/mathkit/figures/complex/ca_07_chains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.05-prism": {
+    "file": "ca.07.05-prism.svg",
+    "node": "ca.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "06a376dc0082510b",
+    "source": "src/mathkit/figures/complex/ca_07_chains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.05-shift": {
+    "file": "ca.07.05-shift.webp",
+    "node": "ca.07.05",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "4fd12e3943f631ea",
+    "source": "src/mathkit/figures/complex/ca_07_chains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.05-step": {
+    "file": "ca.07.05-step.svg",
+    "node": "ca.07.05",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "6ba6c9f0a889fbfe",
+    "source": "src/mathkit/figures/complex/ca_07_chains.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.06-islands": {
+    "file": "ca.07.06-islands.svg",
+    "node": "ca.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "edb44f565fe8bfc8",
+    "source": "src/mathkit/figures/complex/ca_07_kernels.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.06-kernels": {
+    "file": "ca.07.06-kernels.webp",
+    "node": "ca.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "152e659d99c1503c",
+    "source": "src/mathkit/figures/complex/ca_07_kernels.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.06-quantum": {
+    "file": "ca.07.06-quantum.svg",
+    "node": "ca.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "d09b15181b7c4277",
+    "source": "src/mathkit/figures/complex/ca_07_kernels.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.06-saddles": {
+    "file": "ca.07.06-saddles.webp",
+    "node": "ca.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "533cbcdd12c135a8",
+    "source": "src/mathkit/figures/complex/ca_07_kernels.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.06-severi": {
+    "file": "ca.07.06-severi.svg",
+    "node": "ca.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "56e5e05a874f8722",
+    "source": "src/mathkit/figures/complex/ca_07_kernels.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.06-shell": {
+    "file": "ca.07.06-shell.svg",
+    "node": "ca.07.06",
+    "kind": "svg",
+    "seed": 0,
+    "hash": "c02617841f14c4a0",
+    "source": "src/mathkit/figures/complex/ca_07_kernels.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "ca.07.06-skeleton": {
+    "file": "ca.07.06-skeleton.webp",
+    "node": "ca.07.06",
+    "kind": "webp",
+    "seed": 0,
+    "hash": "01885380cef24a5b",
+    "source": "src/mathkit/figures/complex/ca_07_kernels.py",
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
   "de.01.01-bottleneck": {
     "file": "de.01.01-bottleneck.svg",
     "node": "de.01.01",
